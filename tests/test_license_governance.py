@@ -96,3 +96,34 @@ def test_release_requires_versioned_distribution_and_source():
     record["deployedCommit"] = "b" * 40
     record["packages"][0]["selectedLicense"] = "NOASSERTION"
     assert evaluate(record, RULES) == ["NETWORK_SOURCE", "UNKNOWN_COMPONENT"]
+
+
+def test_reviewed_scope_requires_exact_regular_files():
+    from license_scan import verify_scope
+    entry = {"path": "src/main.ts", "blob": "a" * 40}
+    notice = dict(files=[entry], spdxExpression="AGPL-3.0-only OR MPL-2.0")
+    text = json.dumps(notice)
+    assert verify_scope(text, {"src/main.ts": "a" * 40}) == []
+    assert verify_scope(text, {"src/main.ts": "b" * 40}) == ["src/main.ts"]
+    assert verify_scope(text, {}) == ["src/main.ts"]
+    assert verify_scope("{}", {}) == []
+    notice["files"].append(entry)
+    assert verify_scope(json.dumps(notice), {}) == ["INVALID_MANIFEST"]
+    current = read(EVIDENCE / "fitimart.json.gz")["source"]
+    prior = dict(fingerprints=fingerprints(current), boundaries=current["notices"])
+    current["scopeErrors"] = ["src/main.ts"]
+    assert "FILE_GRANT_REVIEW" in drift({}, prior, current)
+    assert "FILE_GRANT_REVIEW" in flags(current, RULES)
+
+
+def test_gate_rejects_unresolved_choice_and_string_attestations():
+    from license_gate import evaluate
+    record = dict(commit="a" * 40, builtFrom="a" * 40, noticesVerified="false", copyrightVerified=True,
+                  distributionReviewed=True, inventoryComplete=True, sourceVerified=True,
+                  networkService=False, packages=[])
+    assert evaluate(record, RULES) == ["COVERAGE", "NOTICES"]
+    record["noticesVerified"] = True
+    for expr in ["MIT OR Apache-2.0", "MIT AND GPL-2.0-only"]:
+        record["packages"] = [dict(name="fixture", version="1", use="linked", selectedLicense=expr,
+                                   evidence="COPYING", compatible=True)]
+        assert evaluate(record, RULES) == ["COMPATIBILITY"]

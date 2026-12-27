@@ -106,12 +106,35 @@ def manifest(path, name, text, out):
         out["limitations"].append(path)
 
 
+def verify_scope(text, objects):
+    """A path may keep its name after the reviewed content has changed."""
+    try:
+        notice = json.loads(text)
+        if not isinstance(notice, dict):
+            return ["INVALID_MANIFEST"]
+        if "files" not in notice and "spdxExpression" not in notice:
+            return []  # Directory rules are monitored by the manifest fingerprint.
+        rows = notice["files"]
+        if (not isinstance(rows, list) or not rows or check(notice["spdxExpression"])
+                in {"INVALID", "AMBIGUOUS", "CUSTOM", "UNKNOWN"}):
+            return ["INVALID_MANIFEST"]
+        expected = {item["path"]: item["blob"] for item in rows}
+        if (len(expected) != len(rows) or any(
+                not isinstance(path, str) or not re.fullmatch("[a-f0-9]{40}", oid)
+                for path, oid in expected.items())):
+            return ["INVALID_MANIFEST"]
+        return sorted(path for path, oid in expected.items() if objects.get(path) != oid)
+    except (KeyError, TypeError, ValueError):
+        return ["INVALID_MANIFEST"]
+
+
 def scan(root, sha):
     if not re.fullmatch("[a-f0-9]{40}", sha):
         raise ValueError("full SHA required")
     out = dict(head=sha, notices={}, assets={}, spdx={}, manifests={}, readme={}, locks={},
                dependencies=[], declared=[], limitations=[], provenance={}, submodules={}, files=0)
     files = []
+    objects = {}
     for row in git(root, "ls-tree", "-rlz", sha).split(b"\0"):
         if not row:
             continue
@@ -124,6 +147,10 @@ def scan(root, sha):
         if kind == "commit":
             out["submodules"][path] = oid
             continue
+        if mode in {"100644", "100755"}:
+            objects[path] = oid
+        if path == "licensing.json":
+            out["scopeErrors"] = ["UNREADABLE"]
         # The generated registry describes grants and otherwise hashes itself.
         if path != "policy/license-inventory.json" and (
                 NOTICE.match(name) or name == "licensing.json"
@@ -147,6 +174,8 @@ def scan(root, sha):
             continue
         name = PurePosixPath(path).name.lower()
         text = data.decode("utf-8-sig", "replace")
+        if path == "licensing.json":
+            out["scopeErrors"] = verify_scope(text, objects)
         if path in out["locks"]:
             manifest(path, name, text, out)
         if name.startswith("readme"):

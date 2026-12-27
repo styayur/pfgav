@@ -25,6 +25,8 @@ def digest(value):
 
 def flags(result, rules):
     problems = set()
+    if result.get("scopeErrors"):
+        problems.add("FILE_GRANT_REVIEW")
     names = result["notices"]
     if not any("/" not in p and re.match(r"(?i)^(license|copying)(\.|$)", p) for p in names):
         problems.add("ROOT_UNVERIFIED")
@@ -70,6 +72,8 @@ def drift(row, prior, current):
     for key, value in fingerprints(current).items():
         if value != prior["fingerprints"].get(key):
             changes.append(key.upper() + "_CHANGED")
+    if current.get("scopeErrors"):
+        changes.append("FILE_GRANT_REVIEW")
     for path, oid in prior["boundaries"].items():
         if current["notices"].get(path) != oid:
             changes.append("BOUNDARY_CHANGED")

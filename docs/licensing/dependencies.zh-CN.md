@@ -36,7 +36,7 @@
 | [ogleans](../../evidence/licensing/ogleans.json.gz) | 0 | [227](../../evidence/licensing/ogleans.spdx.json.gz) | 6 | 1 | 6 | 2/3 | — |
 | [pearlite727](../../evidence/licensing/pearlite727.json.gz) | 0 | [8](../../evidence/licensing/pearlite727.spdx.json.gz) | 8 | 0 | 17 | 2/4 | [访问](https://styayur.github.io/pearlite727/) |
 | [petite-grace](../../evidence/licensing/petite-grace.json.gz) | 154 | [162](../../evidence/licensing/petite-grace.spdx.json.gz) | 8 | 0 | 7 | 1/5 | — |
-| [portfolio-governance](../../evidence/licensing/portfolio-governance.json.gz) | 0 | [12](../../evidence/licensing/portfolio-governance.spdx.json.gz) | 7 | 0 | 0 | 0/0 | — |
+| [portfolio-governance](../../evidence/licensing/portfolio-governance.json.gz) | 0 | [12](../../evidence/licensing/portfolio-governance.spdx.json.gz) | 7 | 92 | 0 | 0/0 | — |
 | [publishing-workbench](../../evidence/licensing/publishing-workbench.json.gz) | 816 | [800](../../evidence/licensing/publishing-workbench.spdx.json.gz) | 10 | 1 | 8 | 3/12 | — |
 | [purqiek](../../evidence/licensing/purqiek.json.gz) | 152 | [162](../../evidence/licensing/purqiek.spdx.json.gz) | 10 | 0 | 2 | 2/3 | [访问](https://styayur.github.io/purqiek/) |
 | [rhizomaybor](../../evidence/licensing/rhizomaybor.json.gz) | 1130 | [1089](../../evidence/licensing/rhizomaybor.spdx.json.gz) | 19 | 2 | 15 | 1/13 | [访问](https://styayur.github.io/rhizomaybor/) |

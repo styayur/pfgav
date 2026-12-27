@@ -16,22 +16,25 @@ def evaluate(evidence, rules):
     sha = evidence["commit"]
     if not re.fullmatch("[0-9a-f]{40}", sha) or evidence.get("builtFrom") != sha:
         issues.add("REVISION")
-    if not evidence.get("noticesVerified") or not evidence.get("copyrightVerified"):
+    if evidence.get("noticesVerified") is not True or evidence.get("copyrightVerified") is not True:
         issues.add("NOTICES")
-    if not evidence.get("distributionReviewed") or not evidence.get("inventoryComplete"):
+    if evidence.get("distributionReviewed") is not True or evidence.get("inventoryComplete") is not True:
         issues.add("COVERAGE")
-    if not evidence.get("sourceVerified"):
+    if evidence.get("sourceVerified") is not True:
         issues.add("SOURCE")
     if evidence.get("networkService") is not False:
-        if evidence.get("deployedCommit") != sha or not evidence.get("sourceLinkVerified"):
+        if evidence.get("deployedCommit") != sha or evidence.get("sourceLinkVerified") is not True:
             issues.add("NETWORK_SOURCE")
+    if not evidence.get("packages") and evidence.get("noDependenciesVerified") is not True:
+        issues.add("COVERAGE")
     for item in evidence["packages"]:
         expr = check(item.get("selectedLicense"))
         if (not item.get("version") or not item.get("name") or expr in rules["review"]
                 or item.get("use") not in {"build", "bundled", "linked", "external"}
                 or not item.get("evidence")):
             issues.add("UNKNOWN_COMPONENT")
-        if expr in rules["restricted"] or item.get("compatible") is not True:
+        if (expr in rules["restricted"] or " OR " in expr or item.get("compatible") is not True
+                or any(x in rules["restricted"] for x in expr.replace("(", " ").replace(")", " ").split())):
             issues.add("COMPATIBILITY")
     return sorted(issues)
 

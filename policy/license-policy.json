@@ -7,10 +7,10 @@
       "strategy": "MPL-2.0"
     },
     "Caligura": {
-      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "NOTICE.md",
-      "reason": "Node 运行时、MuPDF 与四套 OFL 字体分别保留。另授应用须取得原创权属证明和外部贡献同意，逐份核对测试 PDF 嵌入权。",
-      "strategy": "GPL-3.0-or-later"
+      "reason": "清单限定 4 个对象内的独占原创部分。网页工作区和 CLI。SDK、MuPDF、Node 与 OFL 字体独立。逐份核对测试 PDF 嵌入权。",
+      "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only)"
     },
     "Entomarium": {
       "decision": "MIXED_LICENSE_REQUIRED",
@@ -79,10 +79,10 @@
       "strategy": "AGPL-3.0-only + MIT"
     },
     "calligra": {
-      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "apps/web/public/THIRD_PARTY_NOTICE.md",
-      "reason": "保留字形索引、OFL、文鼎和扫描件独立条款。查 ec72514d932d7cd88ec258f12cfdfbdff4eb5ad6 联署内容，区分依赖更新与代码贡献，取得必要同意。",
-      "strategy": "GPL-3.0-or-later"
+      "reason": "清单限定 14 个对象内的独占原创部分。网页控件。排除未归属提交、API、字形索引、OFL、文鼎、CODH 与扫描件。",
+      "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only)"
     },
     "cdswitch": {
       "decision": "KEEP_EXISTING",
@@ -109,10 +109,10 @@
       "strategy": "AGPL-3.0-only"
     },
     "fitimart": {
-      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "package.json",
-      "reason": "需核对历史三次根授权和 Yur Stya 联署，另取原创程序再授权证明。外部行情与译文不随程序授权。",
-      "strategy": "MPL-2.0"
+      "reason": "清单限定 50 个对象内的独占原创部分。商城界面。外部行情、译文、通用组件和生成来源未确认的改动除外。",
+      "strategy": "AGPL-3.0-only OR MPL-2.0 (listed owner code only)"
     },
     "gitpad-plus": {
       "decision": "KEEP_EXISTING",
@@ -121,10 +121,10 @@
       "strategy": "AGPL-3.0-only"
     },
     "glyphibe": {
-      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "docs/adr/0001-license-and-clean-implementation.md",
-      "reason": "既有决议覆盖原创程序和知识条目。改变文件级复用承诺前须核验两类权利及应用与 CLI 边界。",
-      "strategy": "MPL-2.0"
+      "reason": "清单限定 10 个对象内的独占原创部分。桌面与面板。引擎、CLI、知识条目及外部集成保留原条款。",
+      "strategy": "AGPL-3.0-only OR MPL-2.0 (listed owner code only)"
     },
     "gtk-rs-core": {
       "decision": "UPSTREAM_PRESERVE",
@@ -165,8 +165,8 @@
     "ogleans": {
       "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "docs/licensing.md",
-      "reason": "浏览器应用保留 GPL 后续版本选项，SDK 与公共组件保留 MPL。再许可前核实联署及所有相关文件。",
-      "strategy": "MPL-2.0 + GPL-3.0-or-later"
+      "reason": "清单限定 8 个对象内的独占原创部分。浏览器应用。SDK 和通用包保留 MPL，用户数据与服务商内容单列。",
+      "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only) + MPL-2.0 SDK"
     },
     "pearlite727": {
       "decision": "MIXED_LICENSE_REQUIRED",
@@ -201,8 +201,8 @@
     "rhizomaybor": {
       "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "lib/project/export.ts",
-      "reason": "编辑器、模板和导出运行时须按实际带出文件核验 MPL。Muya、7-Zip 与 unRAR 条款单列。用户文字不自动改证，新宽松运行时需独立权属证明。",
-      "strategy": "MPL-2.0"
+      "reason": "清单限定 15 个对象内的独占原创部分。编辑器控件。模板、共享组件和导出运行时仍须按文件履行 MPL。Muya、7-Zip 与 unRAR 单列。用户内容自定。",
+      "strategy": "AGPL-3.0-only OR MPL-2.0 (listed owner code only)"
     },
     "ripple": {
       "decision": "KEEP_EXISTING",
