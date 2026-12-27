@@ -13,7 +13,7 @@
 | chat-exportable | [#17](https://github.com/styayur/chat-exportable/pull/17) | 已合并 [a120baab](https://github.com/styayur/chat-exportable/commit/a120baab99d2ae3ae5bb863ed6ac2157cf178e69) | 4/4 | [ZIP](https://github.com/styayur/chat-exportable/archive/a120baab99d2ae3ae5bb863ed6ac2157cf178e69.zip) |
 | compoto | [#83](https://github.com/styayur/compoto/pull/83) | 已合并 [c5edee4d](https://github.com/styayur/compoto/commit/c5edee4d5b442807fdcf52f595aedc292de5ae1e) | 9/12 | [ZIP](https://github.com/styayur/compoto/archive/c5edee4d5b442807fdcf52f595aedc292de5ae1e.zip) |
 | fitimart | [#75](https://github.com/styayur/fitimart/pull/75) | 已合并 [a47139e1](https://github.com/styayur/fitimart/commit/a47139e1e5430483a5ac46a3785adba93072ed36) | 6/6 | [ZIP](https://github.com/styayur/fitimart/archive/a47139e1e5430483a5ac46a3785adba93072ed36.zip) |
-| glyphibe | [#79](https://github.com/styayur/glyphibe/pull/79) | 候选 [7d63d741](https://github.com/styayur/glyphibe/commit/7d63d741196405c0b83977cd51b23834d95da99b) | 13/15 | — |
+| glyphibe | [#79](https://github.com/styayur/glyphibe/pull/79) | 已合并 [5eda4ccb](https://github.com/styayur/glyphibe/commit/5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2) | 14/15 | [ZIP](https://github.com/styayur/glyphibe/archive/5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2.zip) |
 | matsh | [#24](https://github.com/styayur/matsh/pull/24) | 已合并 [7b417d94](https://github.com/styayur/matsh/commit/7b417d94116c1060a63976c7a433beb596e5acc2) | 5/6 | [ZIP](https://github.com/styayur/matsh/archive/7b417d94116c1060a63976c7a433beb596e5acc2.zip) |
 | ogleans | [#59](https://github.com/styayur/ogleans/pull/59) | 已合并 [6cd07805](https://github.com/styayur/ogleans/commit/6cd078057b0e12e0ee334d3986b0cd8ad701667b) | 7/7 | [ZIP](https://github.com/styayur/ogleans/archive/6cd078057b0e12e0ee334d3986b0cd8ad701667b.zip) |
 | pearlite727 | [#32](https://github.com/styayur/pearlite727/pull/32) | 已合并 [32990cfd](https://github.com/styayur/pearlite727/commit/32990cfd595027239225daf22dad9599d6a5645a) | 5/6 | [ZIP](https://github.com/styayur/pearlite727/archive/32990cfd595027239225daf22dad9599d6a5645a.zip) |
@@ -43,4 +43,10 @@
 
 [离线重放](../../evidence/licensing/replay.json)按表内 47 个固定公开提交读取 Git 对象，指纹一致。该结果只说明快照可重现。ogleans 合并提交的树与审批候选一致，重新下载的源码包包含小写 licenses 目录及清单内全部 8 个对象。连同 fitimart 和 rhizomaybor 共回读 73 个对象。其余提案以实时 PR 为准。
 
-[24 个站点的独立入口探测](../../evidence/licensing/pages-readback.json)均能读取，14 个首页命中许可证关键词，1 个首页直接匹配带 40 位提交的 GitHub 源码链接。该启发式检查不执行页面脚本。matsh 的 [1a00446 部署](https://github.com/styayur/matsh/actions/runs/52144975625/job/161246303613)被主分支版本检查阻止，后续 7b417d9 的上线情况需独立回读。
+[24 个站点的独立入口探测](../../evidence/licensing/pages-readback.json)均能读取，14 个首页命中许可证关键词，1 个首页直接匹配带 40 位提交的 GitHub 源码链接。该启发式检查不执行页面脚本。matsh 的 [1a00446 部署](https://github.com/styayur/matsh/actions/runs/52144975625/job/161246303613)被主分支版本检查阻止，[后续 7b417d9 的部署作业](https://github.com/styayur/matsh/actions/runs/52146083132/job/161248479716)已成功。部署快照保留先前的失败记录。
+
+## 固定版本与最终抽验
+
+[中枢 #108](https://github.com/styayur/portfolio-governance/pull/108) 已通过六项检查并合并。[两次复核记录](../../evidence/licensing/hub-updates.json)保留提交与作业。表内快照之后，glyphibe 原生 macOS、Windows、Linux 及依赖审计均已通过，合并树与候选树一致，已回读全部 10 个对象。六仓中已合并的范围以[清单](../../evidence/licensing/file-grants.json)的 merged 字段为准。
+
+[依赖报告](dependencies.zh-CN.md)新增 49 个固定版本的工作流工具许可原文及摘要。原始图中的 444 条待核项不作静默豁免，分发验收继续阻塞。

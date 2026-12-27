@@ -253,24 +253,24 @@
     "base": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
     "checks": [
       [
-        "verify",
-        "success",
-        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161243295476"
-      ],
-      [
         "endurance",
         "success",
-        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161243281836"
+        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250106713"
+      ],
+      [
+        "verify",
+        "success",
+        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250074102"
       ],
       [
         "compatibility (windows-latest)",
         "success",
-        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161243247621"
+        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250073253"
       ],
       [
         "compatibility (macos-latest)",
         "queued",
-        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161243245361"
+        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250071551"
       ],
       [
         "preview-bundle",
@@ -569,7 +569,7 @@
       ],
       [
         "Rust (macos-latest)",
-        "queued",
+        "success",
         "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247102103"
       ],
       [
@@ -604,10 +604,10 @@
       ]
     ],
     "head": "7d63d741196405c0b83977cd51b23834d95da99b",
-    "merge": null,
-    "merged": false,
+    "merge": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
+    "merged": true,
     "pr": "https://github.com/styayur/glyphibe/pull/79",
-    "state": "blocked"
+    "state": "unknown"
   },
   "matsh": {
     "base": "1a004468e5fc58499e9817a8b68a3053ef6b5292",
