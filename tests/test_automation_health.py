@@ -332,3 +332,15 @@ def test_pinned_archive_imports_and_digest():
     files["package.json"] = json.dumps({"imports": imports})
     with pytest.raises(ValueError, match="Unmatched"):
         special_sources.check("Skimmer-Scraper", files.__getitem__)
+
+def test_retired_requires_exact_tree_and_event_only_is_not_main_ci():
+    now = datetime.now(timezone.utc)
+    w = dict(id=1, state="active", name="Security", path="scan.yml")
+    absent = dict(status="ABSENT", commit_sha="old")
+    assert health.classify(w, [], "new", absent, now)["status"] == "DEGRADED"
+    assert health.classify(w, [], "old", absent, now)["expectation"] == "RETIRED"
+    source = dict(uses_codeql=True, events=["pull_request"])
+    assert health.classify(w, [], "head", source, now)["status"] == "NOT_APPLICABLE"
+    assert health.problem(health.classify(w, [], "head", dict(source, push=True), now))
+    assert health.control_status({"branch_protection": "absent"}, []) == "NOT_APPLICABLE"
+    assert health.control_status({"branch_protection": "unknown"}, []) == "BLOCKED_PERMISSION"

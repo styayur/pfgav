@@ -56,6 +56,7 @@ def export(root):
                   for key in ALERTS if isinstance(r.get(key), dict)}
         coverage = r.get("codeql_coverage", {})
         inventory.append(dict(repository_id=rid, alerts=alerts,
+                              secret_frozen=r.get("secret_scanning_alerts", {}).get("status") == "POLICY_FROZEN",
                               coverage=enum(coverage.get("status"), {
                                   "SUCCESS", "FAILED", "MISSING", "PENDING", "DISABLED",
                                   "PERMISSION", "ERROR", "NOT_APPLICABLE"}),
@@ -80,12 +81,12 @@ def export(root):
                          controls=enum(row["controls"], STATES | {"VERIFIED"}),
                          expectation=enum(row["expectation"], {"REQUIRED_CI", "REQUIRED_SECURITY",
                              "SCHEDULED_GOVERNANCE", "SCHEDULED_SYNC", "ON_DEMAND_DEPLOYMENT",
-                             "ON_DEMAND_RELEASE", "OPTIONAL", "INTENTIONALLY_DISABLED", "ARCHIVED", "UPSTREAM_FORK"})))
+                             "ON_DEMAND_RELEASE", "OPTIONAL", "INTENTIONALLY_DISABLED", "RETIRED", "EVENT_DRIVEN", "ARCHIVED", "UPSTREAM_FORK"})))
     app = evidence.get("granted_permissions", {})
     perms = {k: enum(app.get(k, "none"), {"read", "write", "none"}) if app else "UNKNOWN" for k in PERMISSIONS}
     sources = [{"repository_id": ids[k], "status": enum(v.get("status"), {"verified", "unverified"})}
                for k, v in load("special-sources.json", {}).items()]
-    pages = [{"repository_id": ids[k], "status": enum(v, {"unreachable","match","mismatch","unverified"})}
+    pages = [{"repository_id": ids[k], "status": enum(v, {"unreachable","match","mismatch","unverified","not_configured"})}
              for k, v in load("pages-versions.json", {}).items()]
     # Runner-local only. Never include HEADs, prior state or action history in publish/.
     heads = {r["id"]: r.get("default_branch_sha") for r in repos}

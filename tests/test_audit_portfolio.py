@@ -1038,3 +1038,26 @@ def test_permission_diagnostics_preserve_errors_and_do_not_infer_grants():
     assert audit.permission_diagnostics([], app) == {}
     unknown = audit.permission_diagnostics([{"endpoint": "new", "error_category": "PERMISSION"}], app)
     assert unknown["unmapped"]["status"] == "UNKNOWN"
+
+def test_frozen_reads_require_full_installation_proof(monkeypatch):
+    layers = ("registration_permissions", "granted_permissions", "requested_permissions")
+    proof = {"authentication": "GITHUB_APP_INSTALLATION", **{k: {"metadata": "read"} for k in layers}}
+    assert audit.frozen_alerts(proof)
+    for layer in layers:
+        assert not audit.frozen_alerts({k: v for k, v in proof.items() if k != layer})
+        assert not audit.frozen_alerts({**proof, layer: {"metadata": "read", "secret_scanning_alerts": "read"}})
+    calls = mock_api(monkeypatch)
+    inv, _ = audit.collect_inventory(frozen=True)
+    assert not any("secret-scanning/alerts" in path for path, query in calls)
+    assert inv["repositories"][0]["secret_scanning_alerts"] == {"status": "POLICY_FROZEN", "count": None}
+    assert inv["meta"]["expected_unavailable_endpoints"][0]["reason"] == "POLICY_FROZEN"
+
+
+def test_no_analysis_response_is_not_a_zero_or_generic_404():
+    data = evidence()
+    data.update(workflows={"workflows": []}, workflow_sources={}, codeql_default_setup={"state": "not-configured"})
+    for message, status in [("no analysis found", "DISABLED"), ("Not Found", "ERROR")]:
+        data["codeql_analyses"] = audit.api_error(message, "NOT_FOUND", 1, 404)
+        result = audit.codeql_coverage(HEAD, "main", data)
+        assert result["status"] == status
+        assert result["current_analysis_count"] is None
