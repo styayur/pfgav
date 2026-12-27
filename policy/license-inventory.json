@@ -4229,7 +4229,7 @@
         "policy/license-compatibility.schema.json": "6b4f717c3a9437f1abb710c28937bcaf2df3c1c7",
         "policy/license-exemptions.json": "23f40f1128850cf050fca5a51b41675ffd65ca15",
         "policy/license-exemptions.schema.json": "26e0ab6021ef6ab03d7e511c3e8af4e2bc5ad9bc",
-        "policy/license-inventory.schema.json": "9759e377af70b856d5c3544c704402fcc66b3909",
+        "policy/license-inventory.schema.json": "72d64fe6bfdac81ed169d1d69daf3a4c94b73c1f",
         "policy/license-policy.json": "85a36d3b4e3a4553a06f303139ab529560b6e280",
         "policy/license-policy.schema.json": "9110cac816b8aeffcce2e0d9a99004a015012aa0",
         "scripts/license_audit.py": "a74df698903fdb20c518aa526439107cf48366c8",
@@ -4251,7 +4251,7 @@
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "notices": "9ccaff15f5a9852640bfab15af460b80bd69d38129f338b30d1ef40b5a72c4e8",
+        "notices": "385b85a4687541c8ae3f84d7ee410e88faddf3619dde7c5199ae0c0c04b00988",
         "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
         "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4277,7 +4277,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "e4e2e035a37e49cc195f86cec09ce2964217f2f8",
+      "reviewedCommit": "4b8750c6adb6caf9802aa6d2850c2fbc022e1cb6",
       "skipped": 92,
       "strategy": "MIT",
       "template": null,
