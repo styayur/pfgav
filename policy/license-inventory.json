@@ -3953,25 +3953,28 @@
         "media": 4
       },
       "boundaries": {
+        "APPLICATION-LICENSE.md": "b2e342f5afd16b3b26bad9ecbe4f4087b84c111f",
         "LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
         "NOTICE": "7a5dfa275b71899cca7c5c784177818996976367",
         "THIRD_PARTY.md": "67b4e0ec64e50a05996e2c54c268edfc35e6025d",
         "apps/browser-extension/LICENSE": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041",
         "docs/dependency-licenses.json": "ddd1b3280e62a295d5343c8d3ec2ab00487a6b7f",
+        "licenses/AGPL-3.0-only.txt": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "licenses/GPL-3.0-or-later.txt": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041",
-        "licenses/MPL-2.0.txt": "ee6256cdb62a765749a71aae3abea32884301cd1"
+        "licenses/MPL-2.0.txt": "ee6256cdb62a765749a71aae3abea32884301cd1",
+        "licensing.json": "a9260089bc94a5371a1ed7c8213d0387f7f4a2cc"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "2c6d663506656596fe66e9503585dd67e037cda3",
+      "default_branch_sha": "6cd078057b0e12e0ee334d3986b0cd8ad701667b",
       "evidencePath": "docs/licensing.md",
-      "files": 133,
+      "files": 136,
       "fingerprints": {
         "assets": "7bb6a82e9aabd782c3960e8af79946f058163f264e02a5dae9e3b1f139243eb1",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "fcb7f0a3d2c3321c2eb8d47e714962fb659e20d9c03098be5b83ff8e28190dc1",
         "manifests": "380a901014a80056bd02c12b83ea46d02c341b72a93b5aa6bad9769d49b9b867",
-        "notices": "97dd4687f9b86793cf434afa49860cc02e03ade30a9e866e410ed42c1e906a9b",
+        "notices": "e40b291253561852ac43fb1e2256fbf22844ccce6578b9728e6fea15054ce008",
         "readme": "6606aa0dd2395fc7a060aa1ac22f32972a468ff55b4fa7170a48e5ddf628e907",
         "spdx": "993e64b793ea28c5f72f055179f6c9994413e4331103746de997db9df0f3dd6a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4039,7 +4042,7 @@
         "MANIFEST_REVIEW",
         "RESOLUTION_REQUIRED"
       ],
-      "reviewedCommit": "2c6d663506656596fe66e9503585dd67e037cda3",
+      "reviewedCommit": "6cd078057b0e12e0ee334d3986b0cd8ad701667b",
       "skipped": 1,
       "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only) + MPL-2.0 SDK",
       "template": null,
@@ -4242,7 +4245,7 @@
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "19fd0e8a91ceca5bd75a31a397a26c6bc9516fda",
+      "default_branch_sha": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
       "evidencePath": "LICENSE",
       "files": 392,
       "fingerprints": {
@@ -4276,7 +4279,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "3bf04c4e5b34b3d5cce60abe356b81dd77eb64f6",
+      "reviewedCommit": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
       "skipped": 92,
       "strategy": "MIT",
       "template": null,

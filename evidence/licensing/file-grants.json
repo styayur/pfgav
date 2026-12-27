@@ -854,7 +854,7 @@
       "scope": "Original application code exclusively owned by styayur in the listed Git blobs only",
       "spdxExpression": "AGPL-3.0-only OR GPL-3.0-or-later"
     },
-    "merged": false,
+    "merged": true,
     "pr": "https://github.com/styayur/ogleans/pull/59",
     "reviewedHead": "e433ebc5de23bc24024a2650ffff2e571887ea51"
   },

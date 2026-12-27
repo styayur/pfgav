@@ -1,11 +1,11 @@
 # 合并、部署与验证记录
 
-2026-12-27 UTC 取证。此表覆盖本次证据更新前的 17 个 PR。PR 链接可查看后续状态。检查列只计 GitHub 返回的成功项，分母包含跳过、运行中和取消的检查。原生自动合并只依据各仓已设置的规则。工程验收另行保留失败和未完成项。
+2026-12-27 UTC 取证。此表覆盖首批 17 个 PR。后续[中枢复核 PR](https://github.com/styayur/portfolio-governance/pull/107)的 6 项检查均通过，已合并至 [97100cc](https://github.com/styayur/portfolio-governance/commit/97100ccdc0293b89b5c9a4eca67a07a42561b5d9)。PR 链接可查看后续状态。检查列只计 GitHub 返回的成功项，分母包含跳过、运行中和取消的检查。原生自动合并只依据各仓已设置的规则。工程验收另行保留失败和未完成项。
 
 | 项目 | PR | 合并提交或候选 | 检查成功 | 重新下载源码 |
 |---|---|---|---:|---|
-| Caligura | [#9](https://github.com/styayur/Caligura/pull/9) | 候选 [7b0dcd4c](https://github.com/styayur/Caligura/commit/7b0dcd4cc82024abec9bceb4c5f212211c542174) | 3/8 | — |
-| LGXT-Assistant | [#98](https://github.com/styayur/LGXT-Assistant/pull/98) | 已合并 [b69a8450](https://github.com/styayur/LGXT-Assistant/commit/b69a845011b019a3a6d4f4d883c7c1384d12dd5a) | 11/13 | [ZIP](https://github.com/styayur/LGXT-Assistant/archive/b69a845011b019a3a6d4f4d883c7c1384d12dd5a.zip) |
+| Caligura | [#9](https://github.com/styayur/Caligura/pull/9) | 候选 [7b0dcd4c](https://github.com/styayur/Caligura/commit/7b0dcd4cc82024abec9bceb4c5f212211c542174) | 7/8 | — |
+| LGXT-Assistant | [#98](https://github.com/styayur/LGXT-Assistant/pull/98) | 已合并 [b69a8450](https://github.com/styayur/LGXT-Assistant/commit/b69a845011b019a3a6d4f4d883c7c1384d12dd5a) | 12/13 | [ZIP](https://github.com/styayur/LGXT-Assistant/archive/b69a845011b019a3a6d4f4d883c7c1384d12dd5a.zip) |
 | Nickspeare | [#52](https://github.com/styayur/Nickspeare/pull/52) | 已合并 [73b4a215](https://github.com/styayur/Nickspeare/commit/73b4a2150be3a7871c88ef939fefc524d51a2a76) | 11/12 | [ZIP](https://github.com/styayur/Nickspeare/archive/73b4a2150be3a7871c88ef939fefc524d51a2a76.zip) |
 | OPin | [#12](https://github.com/styayur/OPin/pull/12) | 已合并 [6e6b1b95](https://github.com/styayur/OPin/commit/6e6b1b952635cb4fe22755ab15c19c633679e2bb) | 8/9 | [ZIP](https://github.com/styayur/OPin/archive/6e6b1b952635cb4fe22755ab15c19c633679e2bb.zip) |
 | V2Wpro | [#38](https://github.com/styayur/V2Wpro/pull/38) | 候选 [dd4de0c4](https://github.com/styayur/V2Wpro/commit/dd4de0c421a721c2d39ebe2e3aac9320490b4006) | 11/13 | — |
@@ -13,9 +13,9 @@
 | chat-exportable | [#17](https://github.com/styayur/chat-exportable/pull/17) | 已合并 [a120baab](https://github.com/styayur/chat-exportable/commit/a120baab99d2ae3ae5bb863ed6ac2157cf178e69) | 4/4 | [ZIP](https://github.com/styayur/chat-exportable/archive/a120baab99d2ae3ae5bb863ed6ac2157cf178e69.zip) |
 | compoto | [#83](https://github.com/styayur/compoto/pull/83) | 已合并 [c5edee4d](https://github.com/styayur/compoto/commit/c5edee4d5b442807fdcf52f595aedc292de5ae1e) | 9/12 | [ZIP](https://github.com/styayur/compoto/archive/c5edee4d5b442807fdcf52f595aedc292de5ae1e.zip) |
 | fitimart | [#75](https://github.com/styayur/fitimart/pull/75) | 已合并 [a47139e1](https://github.com/styayur/fitimart/commit/a47139e1e5430483a5ac46a3785adba93072ed36) | 6/6 | [ZIP](https://github.com/styayur/fitimart/archive/a47139e1e5430483a5ac46a3785adba93072ed36.zip) |
-| glyphibe | [#79](https://github.com/styayur/glyphibe/pull/79) | 候选 [7d63d741](https://github.com/styayur/glyphibe/commit/7d63d741196405c0b83977cd51b23834d95da99b) | 10/15 | — |
+| glyphibe | [#79](https://github.com/styayur/glyphibe/pull/79) | 候选 [7d63d741](https://github.com/styayur/glyphibe/commit/7d63d741196405c0b83977cd51b23834d95da99b) | 13/15 | — |
 | matsh | [#24](https://github.com/styayur/matsh/pull/24) | 已合并 [7b417d94](https://github.com/styayur/matsh/commit/7b417d94116c1060a63976c7a433beb596e5acc2) | 5/6 | [ZIP](https://github.com/styayur/matsh/archive/7b417d94116c1060a63976c7a433beb596e5acc2.zip) |
-| ogleans | [#59](https://github.com/styayur/ogleans/pull/59) | 候选 [e433ebc5](https://github.com/styayur/ogleans/commit/e433ebc5de23bc24024a2650ffff2e571887ea51) | 0/6 | — |
+| ogleans | [#59](https://github.com/styayur/ogleans/pull/59) | 已合并 [6cd07805](https://github.com/styayur/ogleans/commit/6cd078057b0e12e0ee334d3986b0cd8ad701667b) | 7/7 | [ZIP](https://github.com/styayur/ogleans/archive/6cd078057b0e12e0ee334d3986b0cd8ad701667b.zip) |
 | pearlite727 | [#32](https://github.com/styayur/pearlite727/pull/32) | 已合并 [32990cfd](https://github.com/styayur/pearlite727/commit/32990cfd595027239225daf22dad9599d6a5645a) | 5/6 | [ZIP](https://github.com/styayur/pearlite727/archive/32990cfd595027239225daf22dad9599d6a5645a.zip) |
 | petite-grace | [#31](https://github.com/styayur/petite-grace/pull/31) | 已合并 [cab9fa81](https://github.com/styayur/petite-grace/commit/cab9fa812c3a0f6bb564375657a4ce5293bc7833) | 6/6 | [ZIP](https://github.com/styayur/petite-grace/archive/cab9fa812c3a0f6bb564375657a4ce5293bc7833.zip) |
 | portfolio-governance | [#106](https://github.com/styayur/portfolio-governance/pull/106) | 已合并 [19fd0e8a](https://github.com/styayur/portfolio-governance/commit/19fd0e8a91ceca5bd75a31a397a26c6bc9516fda) | 6/6 | [ZIP](https://github.com/styayur/portfolio-governance/archive/19fd0e8a91ceca5bd75a31a397a26c6bc9516fda.zip) |
@@ -28,7 +28,7 @@
 
 [首次主分支运行](https://github.com/styayur/portfolio-governance/actions/runs/52143226150)完成 47 个公开仓库的采集和扫描。[观察结果](../../evidence/licensing/audit-52143226150.json)识别 styayur 的登记表变化、rhizomaybor 的新授权以及 [ogleans #58](https://github.com/styayur/ogleans/pull/58) 将 pnpm 从 12.4.2 更新为 12.28.0 产生的锁变化，按预期未放行。已逐项核对并录入新快照。该工具链仍需分发复核。源代码记录与初次导出的依赖图分别保留，图没有自动升级为新制品的 SBOM。
 
-[Pages 部署记录](../../evidence/licensing/deployments.json)检查 24 个站点，保留可读的部署提交、时间、状态和运行链接。terics 复查请求失败，标记为未核实。matchesSnapshot 仅表示与本轮仓库快照相等。旧部署仍可对应历史版本，排队中的部署不能当作已上线。未手动发布产品或重打标签。
+[Pages 部署记录](../../evidence/licensing/deployments.json)含 24 个站点的部署提交、时间、状态和运行链接。matchesSnapshot 仅表示与本轮仓库快照相等。旧部署仍可对应历史版本，排队中的部署不能当作已上线。未手动发布产品或重打标签。
 
 ## 测试和阻塞
 
@@ -38,3 +38,9 @@
 - PearLite727 合并提交在临时目录重建，网页包可复现，Chrome、Firefox、WebKit 各 48 章检查通过。Chrome 桌面及触摸相图曾通过，后续重复运行出现相图和保存按钮定位超时，仍需复核稳定性。没有重发旧版本。
 - calligra 网页构建与四组视觉测试通过。[API 审计](https://github.com/styayur/calligra/pull/112/checks)报告 Pillow 13.0.0 的 CVE-2026-137940，网页完整依赖检查也失败。[并行修复](https://github.com/styayur/calligra/pull/111)另行跟踪。
 - [compoto 原生审计](https://github.com/styayur/compoto/actions/runs/52143630192/job/161238092260)报告 src-tauri/Cargo.lock 中 zbus 5.19.0 的 RUSTSEC-2026-0724。包字段修正已由仓库原生流程合并，安全项继续阻断发行。V2Wpro 的 macOS 队列曾取消，已单独重试。其他运行中项目以各 PR 为准。
+
+## 追加回读
+
+[离线重放](../../evidence/licensing/replay.json)按表内 47 个固定公开提交读取 Git 对象，指纹一致。该结果只说明快照可重现。ogleans 合并提交的树与审批候选一致，重新下载的源码包包含小写 licenses 目录及清单内全部 8 个对象。连同 fitimart 和 rhizomaybor 共回读 73 个对象。其余提案以实时 PR 为准。
+
+[24 个站点的独立入口探测](../../evidence/licensing/pages-readback.json)均能读取，14 个首页命中许可证关键词，1 个首页直接匹配带 40 位提交的 GitHub 源码链接。该启发式检查不执行页面脚本。matsh 的 [1a00446 部署](https://github.com/styayur/matsh/actions/runs/52144975625/job/161246303613)被主分支版本检查阻止，后续 7b417d9 的上线情况需独立回读。

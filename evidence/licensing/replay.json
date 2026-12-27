@@ -1,0 +1,898 @@
+[
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "69066c8b854b345521dd186cd431ce794e3d541582948c82abbf64642aa581ad",
+      "dependencies": "feb3d23fecc5530848f1e228771ec6a32102aa583751f83ca89e33f52980057f",
+      "locks": "b3d1f34f9f1b6e812771014dbb2461939f88eb8c75621e5ac443f1f28387ae1e",
+      "manifests": "fa410794cf13f11a30d6ff409cdd31af2e13fd4bfa8eeb0c9097618f3de09bf7",
+      "notices": "5da864796e6ba8d7f86a34b408a90808c28c76e87b4221e2fa1d2d093786fc94",
+      "readme": "644b805f0a29ab4b2a036e876c551fee0a467aea0fd725bd1f833e0a407d8cfc",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "741fc658ac1b69c9480676a6f0a05fc02706b508",
+    "id": 1399679894,
+    "name": "AnamaAura",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "b99f1b4858246403d64e01610e01f78b28269b520a2fbc1ad3210d82fb337e2e",
+      "dependencies": "49bdec7cd544c6b35bd61d167c502526954e145ec82702d6d59e1e3f77a84c10",
+      "locks": "f621011a2af610bb7aca269c3854e6d4132b19ad6305b7fae5254612ff58e5b7",
+      "manifests": "cbda509e3e33481420ba7667341928dbeb49f1f9d5439fa3a6a3c3e5dd80463f",
+      "notices": "577096da0f8640b37ad621a78ab9d80f256ff9c1f749792345ceb14c05bead21",
+      "readme": "4cab8c32652c6374f682236552946f0b466b870dcc5fa201b00321753948fe81",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "6fa594433c92d3fd45c9bb7df06132cd096e739c",
+    "id": 1513516684,
+    "name": "Caligura",
+    "review": [
+      "COVERAGE_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "828f0b1c53437b791ec10085a19187e7c768c21ca7a6144803f4992239cd2a17",
+      "dependencies": "160893d9557c8d19895b403c452792ff075a16be50abf8813264c6f3f1b6ac9b",
+      "locks": "c71600cc39005e5319ed923438bb30ca46a21e7fddfd4ed215a6e195b042fe5b",
+      "manifests": "1ff26f9cdeae15ced0a58afff59829ebb373394965b3cd7433213e9e758cecce",
+      "notices": "1eb8efebaa2187d3ce9a6ae4dac638e0fac83b2de9cc2b0c0c4552d1d96395f1",
+      "readme": "0ea05c62b2901a67c7963de90e94e8a1073c2d35293684e7a1a236f12788d12a",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "4b87591dbd69767c905fe4348181455de7fc9390",
+    "id": 1512623118,
+    "name": "Entomarium",
+    "review": [
+      "COVERAGE_REVIEW",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "f3aa192539d9b32babd6c82f76c0c34a1f5b5a77c21b6106a14280ac80310577",
+      "dependencies": "8ad6fa10db40399200a13fdea7da23352c71df36dc3523de175c3f7cbfac25d2",
+      "locks": "6b585ea51fa0d139d54a721bb083b22f2588f35199dc93770344ef3ac277dd60",
+      "manifests": "cdec53e2d1905808f3a4bf7d4ca4ad06229e2e866ae5154e843c14d49747ce83",
+      "notices": "4d5c8ac5df5574a787cb9ef3c21781a61c0601178eaa7bcb53e7d81b3e912f23",
+      "readme": "66590041ce1735525316227aaa4970077587b3f2d65b711fd01633648f0eed1d",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "a2795f4cf7dc3b7330cfd996bffe1609fd22aebd",
+    "id": 1400085574,
+    "name": "Ergondesu",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "c0ba1b3e23ef94d0d752a394155ca230f723e03e164cd7ec72f389dd11db0720",
+      "dependencies": "e2ead88eb6f51d36243af6274b358e5691152ade6ef6cb0f4ff8cb060740e4f4",
+      "locks": "df88b19bc551ea93de171e1ad484e427633e109c70aa527c0737567f1b65d95c",
+      "manifests": "461adc6bafb5de70c7a294becf1c485ef6f1914cf8dbfc323b9ce0121428790d",
+      "notices": "7ae6e7b8867d65424f713d4801d1c6c06d1e127c7eb624242cccc4c3fb79a1d7",
+      "readme": "10ff001282589ef3fed576b379a964a17079afaec4cac591c059e81ccc23871a",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "b09079b9ce3ab159b59bb5267a9a1c3fba7f563d",
+    "id": 1477891960,
+    "name": "Jielliuq",
+    "review": [
+      "COVERAGE_REVIEW",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "af970d1e4d1f2209b020cfc0d3d0dc4afeee5a3f6cb82e2b885efbd08654d440",
+      "dependencies": "a3c1e186e57e3df89dc3b92a18d7f8e565e7462b5eb6d5f6bab5bc21d704674e",
+      "locks": "45138574ec1c9b9a88cfcb7d222089960edf7d338b79547bd6d750b08e50c512",
+      "manifests": "4b102f27a6d7c7359cebe5d9a5a0efc9d1b472b2fc708a1c0291c1ca7e1f1bed",
+      "notices": "a14bf6798d8d47277a615065ae1b53d6acb7736934e293a16df9b32b43957f55",
+      "readme": "5986c0f59067364e9dc0d7c093e1ff38e36dcf4d8584885d8ab0df5c4e4e420e",
+      "spdx": "7070acd3c841b16a93b33f09783b7cfe1b77e87a000c27ac64ee22d626018a06",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
+    "id": 1362863720,
+    "name": "LGXT-Assistant",
+    "review": [
+      "COVERAGE_REVIEW",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "a1b6f01c338720bb122770e1c06d41e230559b154e4088980844f8df0fc04086",
+      "dependencies": "4ed9c244458e2a74f73f74f58d2e299a2114de7a8d283455f222098e14824d93",
+      "locks": "eda767e4157f5f0b9b56b1ede8080e8c7458be83a59bb5ac236882fb3486e958",
+      "manifests": "d77923bf22b7968dc55415c05316a9373cd760a9da18b2a4d8d8648ba1d97077",
+      "notices": "931470e1ca765d7a2efa1ff9e1fadc57409c9316e79d2f45c358d76da164ae80",
+      "readme": "a5312721e3c6fffaa6d70d5f03f04b4cf40cbf4b0ac4086c8661b4060933c10f",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "73b4a2150be3a7871c88ef939fefc524d51a2a76",
+    "id": 1386888456,
+    "name": "Nickspeare",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "8201071fc67ad7159bdb67d722a12896ec20ababd8106ea2edd50fa02ec8b925",
+      "dependencies": "b9ae791cf98d501b570ae8838e8440d5351bd056206a07e6e8cdab3106c713eb",
+      "locks": "047729b238b3aab73aeaebf2089e051c9923a202ace051663552282b1091ab3a",
+      "manifests": "27590f650c714e438e2099c424db2d36ae401daf4779f73413c141baf91c5bab",
+      "notices": "222143925cb53fea3e39a82e88865d8e1e364f33df53577f6674ae0ab10f4a91",
+      "readme": "a760ef7f974658bb12db147bcb374ccff127fadd391d486f1fecbb9cc5417880",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "6e6b1b952635cb4fe22755ab15c19c633679e2bb",
+    "id": 1495135856,
+    "name": "OPin",
+    "review": [
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "e21e998ecab706fc7510a5ec02b8336f6425ebdea9bd9bc43b9f3febdbbcfa78",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "5bb407a70ec765eca818bd284e7da6d124e59aceda434801a689d2f788abb180",
+      "readme": "6a37ae50e0acecc75075cd5eea3e3e6fab042b3af59da6f8f8b17a2be684fd3e",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "73f0e291be08a9480850e648b1efeadebbad265c",
+    "id": 1401962528,
+    "name": "OmniRoute-PS",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "eb35d4eebf6d394cdb536021400839e6c61f3765a2d7c05e6258f17419321ece",
+      "dependencies": "915f35bb2a5521cd195f7aa76b63f44778a618f64297e41b4e7548d8799dcc71",
+      "locks": "4657f8d8d9b9fe24da7b381e6ae7e7fea4e37a780c0930eda15534501a3d21a3",
+      "manifests": "cbe3958c8d8186fadff8a937c1b81d260e7266a0ea7ad1f39f59ddb6b95e7d0a",
+      "notices": "23d5b866c670fedc61a09c098249c4a287795d3122b44f52256d4e994aec80bb",
+      "readme": "c610d6b6aa0f2f338eefe6f4a5cbb44216eba3391f0eed6d8c3d765e137dbf98",
+      "spdx": "543bfccd00f681b0854cd7c60bc3f3c8d9fb9d627ff5e9df017e918941f9f360",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "a0819cf50b8658ae2e1aa7630ad2ce1b8bc9418a",
+    "id": 1450106896,
+    "name": "Skimmer-Scraper",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "2cdddb04ea6efe360a7f3902e9c74451bd4f6469f442234bd00c75fadd215f03",
+      "dependencies": "de86c284eb2750047eedf964952f04897c90e0aa58786052c1cd9891248da8bb",
+      "locks": "c88d3ef213a3cf558a9f1b6d877d6c07cb22e397bd2645061eb17e6d79b8c0e9",
+      "manifests": "60b8961f2a5f5b94021ffea69334821b48465ec35ccd1a1c8ab846ab0f4a44b0",
+      "notices": "ae8792b92cb28dd1276f6c5cdd22c67e1becfee4ebeda3cd720e660abc37757e",
+      "readme": "1fcfe1f2aba27c3d4e5895c5d0f62d3923addbba64912d85305fc5e7b56c075e",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "48e71a5b3724e8fafccc3f347e3f8b8c8130dce9",
+    "id": 1402067510,
+    "name": "TinySTT",
+    "review": [
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "547fcd66eae6a0530574b4e29f811e95d822ed724f04878ac7923798e4a07b5d",
+      "dependencies": "add214e893d94e9e6191b26ca680f02ffa82bb761ded9094b72ac0a7e74304a9",
+      "locks": "11ce70c334e3a354e2ded89632cc57ee7996dc8ceb56d0212d0e05cf7351cbdf",
+      "manifests": "86001e9be7b8ebca008ecacda832881b236451a43d274aa836c7a1a5b84c1b65",
+      "notices": "5dbd121580be8057c917d5a21914065386951516678c9e72ad6cd14dbdd1c57f",
+      "readme": "4d7b8419e2c51a6469f2f1f73a52b0d49c037c70184c19107415b4e287ac4e58",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "8694a367cfe85fefdead5dba89ba1c4f1cc19f5c",
+    "id": 1392894388,
+    "name": "TinyTTS",
+    "review": [
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "e7b8c4581a7be79b77d82f666cdc2b936979e99a947b514292aba0d88739140e",
+      "dependencies": "3bc38282a672588f210759c79560d7e7efc9646b2cc9646a5dada43aeb613599",
+      "locks": "67c47d128bc5a16bbc0d4aa882f6c4106a12d65e615a1583569673e2a40949d9",
+      "manifests": "4971f34c35416209e417b9e5d680acc19741bdc67d661be16d04b718900a2393",
+      "notices": "ddca00c9096dc2f9775e096b25470bf1be5331b80787b03d5cb44d6928a41521",
+      "readme": "2f4501dd85198c852c24d193c4ed8873e12993e30d88edb3f158b97ed06070d9",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
+    "id": 1473960218,
+    "name": "V2Wpro",
+    "review": [
+      "COVERAGE_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "55c18157cc88c06f2ae1a62a3c9b4d6f9a82bfbcbcd6aaac1ba357fb5f8c9314",
+      "dependencies": "51a89e5ac83737cb45136d2de1446aa426f80f0af1576016e6dd4e8efe29f69a",
+      "locks": "554ebb28b522da9ee3fa7ef42fedf11756a3b590ab88cf37fae2e06512aca946",
+      "manifests": "0bb4f5224705da45e177113dcef2a354da233936a73ee47644485345ced4de2c",
+      "notices": "63e04c0211d635de8c4a7deb4562329c2a2a4809ee1d5f59a94ad2947ffba0bf",
+      "readme": "42fb43670cf622016cf56b04607cd78bab492c11707f3b89d9c202e3828d2caf",
+      "spdx": "77a07c19593d14aab10e87ec8dc0e4d6fb59776f6bd4dc401b4e184c29fac81a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "4476bc1abf283c0f65a2494f8936622cff0730f4",
+    "id": 1371635211,
+    "name": "calligra",
+    "review": [
+      "COVERAGE_REVIEW",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "08fc232993f130c1571c72988fc8b4b83cf3a39f96b45371161ee98acffec4cf",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "4401b2e6fe7a2144c3edbf441032a87a7c3bdcae313cd60d1da506e83823e4e6",
+      "readme": "0b365b5fbd8f83a45b5b08f5fd606db6a471d869d3dea4bc26abf949c4b211eb",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "a11c3a5755a74a9cbaa0cb8a877c08f61b88dcda",
+    "id": 1403467202,
+    "name": "cdswitch",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "236eecb48768c7e75a6468bce4b2f54ec2534d5405f6095b5c769141ba22754b",
+      "dependencies": "d22239181aeee4b28f5b657e1a0403d3760afb61519fb380a1175fbd03f2d1c0",
+      "locks": "e5a48672e53d98f6772cf76e04417f2d66b695bc9868bff39f9ca0c2849aa5af",
+      "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
+      "notices": "5936f5e4e331db6a6f8ef93caeb38092e7a3b3bdc94c1436a30fb5b6b537e19d",
+      "readme": "ef2ae81164da4c32df6a3863fbf71be3cc8dab90975160ab68a20fa2115df9c8",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "18b2b90cf624d2f6320a320b2fd899ff544f272d",
+    "id": 1504631712,
+    "name": "chat-exportable",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "readme": "d003609a738ae584d1d7651361f18adb90bee5407874bbdf59d842054a7d84f8",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "adb86a14d0024f0564e84baaa21a8f380fbbfd7f",
+    "id": 1512582329,
+    "name": "chat-exportable-beta",
+    "review": [
+      "ROOT_UNVERIFIED"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "d37a9afdacca7627e7fcb653424c1eb4ccf221735c6312c71bb1e799aa7e5703",
+      "dependencies": "25d8ede836919c1e426fcb696d6cb1f8a7282b584684b74b9d13d238550654b1",
+      "locks": "f43591da4048293f315352cca3ead98de75d115e6166d38bf8f5c4a3cb7e4b70",
+      "manifests": "29cda9137263b641d90e1efa62fa5b748bd55dbabc30c0ff0708db20edc520ab",
+      "notices": "0008fe5b4000bf53e693105caf0e0703c4e25c368ab6d3488b8858dd81e27efc",
+      "readme": "7a9051d41d72db07c7047cc601efadea123854ee8e52d8afa10d1215afbbca07",
+      "spdx": "79db1abaf85cb0e671fd9fe7a01308eaf0d30ace1e6b10254474789e560371bc",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "c5edee4d5b442807fdcf52f595aedc292de5ae1e",
+    "id": 1388710049,
+    "name": "compoto",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "1f5d3e67c10b4abf191da161a41586fb6bc01a39fdd63b28704c1fd5821ecc45",
+      "dependencies": "b0fdfd1f88832f6ff32b95d1d03154bb289c11336195cb8882c3b73adddc37ff",
+      "locks": "05d39837c4fc8135baeb550e2cc32e3a7ed0bc196ccd69acf8221d571619188d",
+      "manifests": "c9c5b05f224f8d1366159ef3e239b9fd7bf4ad17babe9d2df22b8553735c8fd1",
+      "notices": "f369f0ad21caf31b1986d7a137a195786bed48c2ae91b0abb7bdd8cd85937cde",
+      "readme": "510ad1a25300cfdf8f18753321b7815e9bdf2e598c670e437e018b681bd76127",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "a47139e1e5430483a5ac46a3785adba93072ed36",
+    "id": 1364395119,
+    "name": "fitimart",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "58b66c633cd0b08f942608cce1f9373e43df4644c3daaa9235657daf862490b2",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "b5f37a22743acbc7aa12eb5fe09cabac8d1690cbc7dbbf70b1c714c186956a6a",
+      "manifests": "c150a8e1a48b481e3c03a0d1cabc54e740a7387f7a5c273540927dde6e289191",
+      "notices": "f2e168cd5c051ea4215c6b3d5faa2f3225bd915099b1734acaed600ff85e0105",
+      "readme": "f83896aba23d47281b3e2419561afc3278bdc7bf244106947d3b6113d5e2ac73",
+      "spdx": "1147110273ecf71afd1770092eb1181b61fd4560e332c225dd742b3943660eca",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "2310a35b0f2511d17e9bd725ec996eaf0edc6a54",
+    "id": 1440448445,
+    "name": "gitpad-plus",
+    "review": [
+      "COVERAGE_REVIEW",
+      "RESOLUTION_REQUIRED",
+      "SPDX_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "8cec970a700f07fd910e290245390f16739ec2362e816cb35ab6e55ebf6e5dfb",
+      "dependencies": "6ad96af6700e565bb5e2a52f60b586ec8ef26bcbfe663d7d5e6bb025f04b876c",
+      "locks": "83dfae62abaf177808fa09d5a0b085eb2ed728ccf5b8698c0229fcc36996c3c8",
+      "manifests": "bf41a97a2789e4833bfff948be8765cffd4fe9711dce828c092b8ae8e0d8f042",
+      "notices": "64eb53c26daaafa38adb1b3886a701055704df176193af5fecf42f9048a9c78a",
+      "readme": "00a795298f9d370161cc99f9c6b0ebad43aec08ddf911bca29ca61cd29064246",
+      "spdx": "9082d908d49729e57e0182e62cedd24d50ddd6205b826261c6b060f11ac7eed7",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "26aa12e5a3e35baa5881f8fba9c15e1aae695685",
+    "id": 1435515075,
+    "name": "glyphibe",
+    "review": [
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW",
+      "SPDX_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "9a579d556c6baf576cc696334bb83a2ea2fa6f1ed60b5f657e42fc0969ea9426",
+      "dependencies": "ed09411729bbc831f96223e869e672ed84f95463735594b5ad0cd80eea3882b0",
+      "locks": "b26fe87fe5cba39b85260f7b505b32aeb0ec73b71429eb908cff58de4bac9e83",
+      "manifests": "6cca2df839e3dc95b1f06341b3e40544f5c48a7e9fab507c6742e3c2808b0b91",
+      "notices": "d808fa07d9b0fd24e328d4d6ccf4676400993cc85a952af511e8b40c9cd5c871",
+      "readme": "0d9ee74c14f94955800eb74afc5ffbc1609e20172e7d0a93c2fe7ecfeaca9b10",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "a6ea1dc60273dbc1cae8dceb4bff66e924f95f18acd6342ad73f985091d0a42b"
+    },
+    "head": "c50ff0666e594b3de7e3d505bed1e825db767823",
+    "id": 1501881713,
+    "name": "gtk-rs-core",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "53af25b9b4f3fc86a9e9296f75988b4f77f531b46c42140df465ac87bcd1ba5b",
+      "dependencies": "d714f16433a409681636337fa3c569db75d735605e4e5d5e9bdfd34332708dc1",
+      "locks": "d96b2a85eb64ad4b02cc0ff59a4dd6a74b7b030f8b9c5568a26b9efd0aca196d",
+      "manifests": "e6724f1c52eb15bff4f472ee0d2798cdd393d36658e18efa3c601d780f3c018d",
+      "notices": "6755400be61a0c902ce3af4200913b3bf3e54d15b687b1edcd1d7a572ab5c29f",
+      "readme": "d91176022d57d28b29c7dba2263145f336f5fb49bd1b2a79b17e077713c95f6f",
+      "spdx": "2ae13340c48154f2664f1204f623fa241731cdbb10f68b3cad5bc73e1d1f0eb9",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "4b0a33e92e2738c8a0f951d558c1a0b942d53eac",
+    "id": 1409449480,
+    "name": "ipa-first-tts",
+    "review": [
+      "DEPENDENCY_UNKNOWN",
+      "SPDX_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "6337a511c29f02f13c6cecf92e35e9ec5e1f1bbde00868ab1bc597d2c077986b",
+      "dependencies": "ae791eac2c2c492cfd992b07b45685a15f8a877f13e402478c2dbc48533bb81a",
+      "locks": "498a436671e3cf35100c44ecdeed60d5561e099dbd73b7ace486e4671a5ce90d",
+      "manifests": "419a39e768a40c9709d86986130722669f2f16e0616ec5c117b54132cf3b810e",
+      "notices": "5c8cd3298c883c0aa4b2701a3036d72ce14a90ec1bf984f888d7af654dda5fdd",
+      "readme": "9a5808dd252f222da5e4ae03d7a11324eab448865cbd80c33c32a457e1525dd6",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "7b417d94116c1060a63976c7a433beb596e5acc2",
+    "id": 1512384641,
+    "name": "matsh",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "91d6ca92a4fb1cebffaeafb7551712cbf45907ff18052931f9558c2d77772b74",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "2277b3bb957e334fea1bc63b1f34721f3f188d008b6f91101bdb561bf55db8ac",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "9d09817f92120214b876745b73cb2ade86e76c8800b22bfd985e14fc23552bc4",
+      "readme": "bf63fa0c39b663beea92b78c50cf454f884b8c53f5bcf0a7e9dca5921466f21d",
+      "spdx": "927d5dd0b9edaba8549f0875089539f63692c0229b576506c4d03f89ce3d7bc4",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "aafe3790a365095d6fdb558918abac82600d224d",
+    "id": 1385662827,
+    "name": "musical-spinningtop",
+    "review": [
+      "COVERAGE_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "39f83a43ac99390694f18a2dffadc3ca93bf13a0a920ee4c9f59a42a0b116df5",
+      "dependencies": "91772b1ff9c95d01b61450ccda0ac69b0f19dcce61b651cc5e18c0922f4d2c04",
+      "locks": "2258ae793dd210e64c83ff3ae7a3c8ffa0d3ecbbd2727a1227464eb3f24750f3",
+      "manifests": "b0113fb1d26184ceebe04c80e6a8e9556229417482845fdf6a2cd76f93fe7b03",
+      "notices": "d6579b10300d6fbf87979e80ae49ac381184e7a41bfb1137234c5170bfd6ebdb",
+      "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "6cc0527d56744e8f3c13c88d9b0bf2e5cca0cba2",
+    "id": 1435188519,
+    "name": "mzk",
+    "review": [
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "544ae195dfb679bcac16d3768fe291c4afa0fbc45b512f25842794a69033c1db",
+      "dependencies": "1a65c6ee386711b263c9d31cae61710a000c1ebe32eefe89fa58250de17bd444",
+      "locks": "da56ec2c1ba6c2caf6c7f84d10635742793611203724a33a6d4708c7bee2f754",
+      "manifests": "b0113fb1d26184ceebe04c80e6a8e9556229417482845fdf6a2cd76f93fe7b03",
+      "notices": "4401b2e6fe7a2144c3edbf441032a87a7c3bdcae313cd60d1da506e83823e4e6",
+      "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "e8cff74a60a0845eeab8ef23479d0be87e4a8586",
+    "id": 1498946961,
+    "name": "mzkpi",
+    "review": [
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "7bb6a82e9aabd782c3960e8af79946f058163f264e02a5dae9e3b1f139243eb1",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "fcb7f0a3d2c3321c2eb8d47e714962fb659e20d9c03098be5b83ff8e28190dc1",
+      "manifests": "380a901014a80056bd02c12b83ea46d02c341b72a93b5aa6bad9769d49b9b867",
+      "notices": "e40b291253561852ac43fb1e2256fbf22844ccce6578b9728e6fea15054ce008",
+      "readme": "6606aa0dd2395fc7a060aa1ac22f32972a468ff55b4fa7170a48e5ddf628e907",
+      "spdx": "993e64b793ea28c5f72f055179f6c9994413e4331103746de997db9df0f3dd6a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "6cd078057b0e12e0ee334d3986b0cd8ad701667b",
+    "id": 1409441558,
+    "name": "ogleans",
+    "review": [
+      "COVERAGE_REVIEW",
+      "MANIFEST_REVIEW",
+      "RESOLUTION_REQUIRED"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "6f787f3982be73a68db0750bb17659cbbe4a73a191db008ab8c87a03c9f91143",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "75d14cf8589b957c554a9dcc0a87e99b484e7fb4b712a874d7811e4fa402c38b",
+      "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
+      "notices": "cab6a03a9d2a6ab25208d5fe11c256196cf56ffe4597a7005aa71a0dd8b7921f",
+      "readme": "63c7a7bd66268854fde2626d08fff1cb4cb39d259a8ead3a013d3b0261495aef",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "4ef68c3a4ad068ae293745405d0ca310eb214550",
+    "id": 1478679482,
+    "name": "pearlite727",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "e966a212fe4a14896886618cf23267e459cf46874f5b8ea0f025e9ad81d94bd5",
+      "dependencies": "171dc6eb4e19567591491361243b9250bd863955df2b44207714a731c7f53b7b",
+      "locks": "12a836f23106205849392c8c27254d02268b0a45dea5903a02419b510cfd2bf5",
+      "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
+      "notices": "b26c2ab6a6cc52718a894050a9b938fe2bb64e91c2b6118289b24661acc1e9e3",
+      "readme": "caa0b203328421c5a375db15a51e7bea91dfd9957921fe759788aed44c5f377b",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "2ff660f73cec060bcaafc29313706b6580220007",
+    "id": 1451642496,
+    "name": "petite-grace",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "e241f6b679a76b7a3546a276f60aa2b32e0faec8ddcbc23f498f157ef92d5f34",
+      "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
+      "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
+    "id": 1449400406,
+    "name": "portfolio-governance",
+    "review": [
+      "COVERAGE_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "f6473aba495f40203b98863660c4e92651e9d3a0105b618be25caeae199f1dc9",
+      "dependencies": "be0718008fbaff1e63525b498b388eb68895a463d76bd992f91a5a00b70aa9a9",
+      "locks": "8542eb4b40c0cb1188033451b08ea51b20570b01c0129ab23347d26ca487e4bd",
+      "manifests": "157cdd054e66a2bc056e3dc4516f17dd74624b50baa8fc459138b9e27be08535",
+      "notices": "6db003fc79d4a2d939ae1a882b7d116c502abf1c39e0d9217d6139d6f6a4d3d0",
+      "readme": "0cb30ce13f0825d50dd5586b89e3f61dfc6af5e202c36812efdddf958d0f360f",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "c1b1019dd97d4a9bc4d3793512e4052c1e5f5dc1",
+    "id": 1409472340,
+    "name": "publishing-workbench",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "18b76f5a6cd6af70c1cf8b919c28ebb1438e134e6728466d719b1174291b8e01",
+      "dependencies": "9d75e1819123f86590f1c851d791afb4b86fd12d7a93ab32fe08c4cf95c58775",
+      "locks": "d23970697b9a7a6b0879e82b0b91e5b5726d78d8f498c0e14008273259a23746",
+      "manifests": "3b6f9bc8d90280499c641f72c55c8c24bba3b16d44a2a83a6ba959efc944a3ee",
+      "notices": "f2d36d45020af7351bf4bee68f3d174712775f781523b5c5f1a57d912cee0af4",
+      "readme": "967b1f2bbbfdecfce387f4b424de1d0dc0e4f7049e3d398ba16359170d62d4c7",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "0e7b3aa0b929fb25b5496966f893aa090bc4989c",
+    "id": 1492906477,
+    "name": "purqiek",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "51a22365b93b05df7394d5bed34b1c8d8736cdb3503c7961d9109cf4b7a5c282",
+      "dependencies": "8ba304a40099b7460c14b4ecc49287d34aced6d6c409b9a6c41d82f41983bbc8",
+      "locks": "cbecd7529a2eedcab6fbec70f90e4a1e11e4ce522daee8c938a686e094eada19",
+      "manifests": "167c072a2b533ec4e043bce1d2844cf4a1a2e6018e9fcd6bdeefd929f3230b1d",
+      "notices": "7976afcc3bbb456993bfa7b4412b84fdfda5f2b958a8a434aadc03c038609f35",
+      "readme": "be925befb796b287225b791a9ff8fe0c5e0f0bc2e52e5beec5b06b664685c470",
+      "spdx": "a60459720dc18397d8c56bc71da099c1588c205a3e2b5f9230f73beab63903c4",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",
+    "id": 1399208491,
+    "name": "rhizomaybor",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "c2334ef580a6dc05826520799607e94cf8b92fa4098f4ddb829c4816a54e36c2",
+      "dependencies": "2f1abc2d78495896fcf33917deb02763f56c88e6cca427ff553886885716399d",
+      "locks": "48dce88eed2721a1780b1376763246ccc87fee481c8a38c13622bd07e3d0e8b7",
+      "manifests": "c9c5b05f224f8d1366159ef3e239b9fd7bf4ad17babe9d2df22b8553735c8fd1",
+      "notices": "516c66a0b15f3ad72b1d26081c6d99bf2f7232ffc868964616e76ae12e17c0c0",
+      "readme": "3467ba56b738ba801294f493a5e3eaed4df978ad0f258a1ce5a723b5feb6ddaa",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "4cf6b3a8e10765703764ee613e2dc44aa6c6229f",
+    "id": 1433866493,
+    "name": "ripple",
+    "review": [
+      "COVERAGE_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "97d69df05c1f20cb06916ad6d6afabedae33404ff78798a800fdb99d24b0db03",
+      "dependencies": "336d23aef2f9abfbe14c97964908c04df595d182efc48e73b0b785f491ffe4f5",
+      "locks": "250d06223f297e336946abc0b9205f54b7682dbd522be71291408233f5bbe5f0",
+      "manifests": "ed6094fbf86148938c4419e7c87666cc27320c3915e5ac5021ca28f83f0e04d7",
+      "notices": "448203dce715cefc04e1a6715cfc6788b1b564027c37ec73fcead3cbfb48c261",
+      "readme": "cffcb531ec25e82f813dfe70f91bc3b51416e61d9a6d86ce06e3c3675e83995a",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "279a17d003a0676c6d6fdf121031b9856573068f",
+    "id": 1501805191,
+    "name": "sherpa-onnx",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "a519ceea1450ec6ba028da1fde0c5457a6d40be8694380ee01176a2305e95ff7",
+      "dependencies": "d8574004953288e3cfd7604eb1e40e6751dfc5674e5c0023d9f8a520752d6e9d",
+      "locks": "3ef4990d97118c1f094f020b7f384dd92c7071cedb9eb74295cc0d274c0a99aa",
+      "manifests": "e02ab95c2c6b5c0c3a099c4730aa24570178e096317fe3bd333898d193149daf",
+      "notices": "f86a7a628ca34427dcf68eddff2d2143f08adc2a4dfb5a708103173bca9ecf1c",
+      "readme": "ba9bf634d40a44c278bab7938bb8ef7c3ce42bfc656e01086ab3bae93b70e010",
+      "spdx": "6c518c7ad54af1e8ef01c7e8cb1e9f17d0eefd0cf1fa5caa276dc81402f9ece3",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "75bc2312066896a983b3b90ce2eac8cd8799b625",
+    "id": 1462484035,
+    "name": "siny",
+    "review": [
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "e5d7b8a75129f83814cadc0f8a93da3d5e6f6506b88c17f1b5bf9b20e80131a8",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "8c0ffebb10db1b1db1f090b10b3c1e7c3f91f8e49d3caf712d8f3cf248050856",
+      "readme": "c23f0b0a7a4f32ccadf15eada43a4d8a9bbcbb930cdb6e7c5908c31c2628d289",
+      "spdx": "0418a4d0683bd32be5adf122fd3b1c8ca474d3f2dd689dae12dee8c0ce50e956",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "910d469a30b54374491587d90734fea71384e313",
+    "id": 1398635384,
+    "name": "styayur",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "00ed8efdf3e633448f3c81144c2b30c00075008c9a499c88b4cf41feba6c3d94",
+      "readme": "c6233a44a33e09ecbda4a23aaa884c9427b0a17c849e16edfb6575f851edad6c",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "893016b8477e7158176c8b8d3a17fef82192e9a5",
+    "id": 1362258046,
+    "name": "styayur.github.io",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "c7150e092da9ed1a0f9bb7baebd0738a9f01a1a33bc176cc657b384e291fbad1",
+      "dependencies": "5e9e16eb2cd2d0c5a5be3068c0d524d4ce114a264b4db5f84cd95e96fe7a328d",
+      "locks": "f5bd50c53373b8bbd46135911e1398a9cb7c0e5a30a94bfb8936877286b2deca",
+      "manifests": "45683f965baab6f5606368ba452d3d0ab86d6c567051a07486ff56a8d8703162",
+      "notices": "78baa0985824efa19f30b5f1c6b83dd90406cf4cb14cadf68c32ff91e1b4332f",
+      "readme": "8047b9e594c7db753daddc4feca05f5c5eb7f0a205781811ef69381838dce269",
+      "spdx": "30ee868ff8783b92350bc300b1b945130217175af4510cfda4e7b05e81371995",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "8e3d606960d7dd757fbaec99c8ca5b1ee20274c7",
+    "id": 1446492624,
+    "name": "terics",
+    "review": [
+      "COVERAGE_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "0684ba35d6467208f128f018d70a58e1a675bbfb42d0e7bf304d748ffd212cf3",
+      "dependencies": "83eb265514061e612765525262cf58fd47aa2d3d01f24d4cdc486b5e938f4687",
+      "locks": "2532c31c9962e5af7f586737916bd481c057cce63406eae2cc923733ddb83705",
+      "manifests": "419a39e768a40c9709d86986130722669f2f16e0616ec5c117b54132cf3b810e",
+      "notices": "9dd5a03c22390b29ccf4b2ea1f9ca31b6c443a4cb4e918b8b59690d8c56221df",
+      "readme": "d003609a738ae584d1d7651361f18adb90bee5407874bbdf59d842054a7d84f8",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "37ea8d772c9260e73df9f9731a4935d6b015836d",
+    "id": 1501847208,
+    "name": "three-mesh-bvh",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "b03200bf84e76ef7e2e65db88daa7bfaa18fb955b296ffb04ff3291300c578ce",
+      "dependencies": "91e0495bc7a1157fe38a0f05d7ef7c63ae54daa71803cb7f4f236147a3354a37",
+      "locks": "946fa1ed9624c3cdf62cea23eafbd2a0f2ec6c98b89102de0fee44b1e59b3b6f",
+      "manifests": "92952a4dbdb633c95846dae131e48d8db3418904ab8f96329cf8d82770c63454",
+      "notices": "3d923788b8ff48821d52ba74aa3fa2c2f43e7c14fe0b3556a3ba5dcd645489c9",
+      "readme": "95be45a23327c97b6c43951086fd83f130f7d6c197bf188e7db05b6249d48b48",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "d42af720517d20cc539ceff94261165aa9312c56",
+    "id": 1431300746,
+    "name": "trucli",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "960862ea01a0512e416f48ac7007c7b246cc927c4408ae2fc1b6970c5f515b30",
+      "dependencies": "5d3ca8c94a32ad4ea1d26ec39b761d179102c66a74aa99023fb1b827d5c1f682",
+      "locks": "f7718756bc5d6ade159545d02ad44c9fd5e7921cf641c7f67a398917e8916e3b",
+      "manifests": "157cdd054e66a2bc056e3dc4516f17dd74624b50baa8fc459138b9e27be08535",
+      "notices": "f0b5fd1c284410c0ee49e5361a43e8986b32323e976a7755faa9e15bab30b83f",
+      "readme": "831a080af992cde6a073f54f828ef6f118a978a8c0dff8e44fef18b01d05a71e",
+      "spdx": "78ba0dc3626b9b7f5fd6ee26aacf546fde519ffb85719e76aa1f163466e69bc7",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "a30335f19e9c460c9dedaf44af4de131fef67453",
+    "id": 1393107744,
+    "name": "vextessera",
+    "review": [
+      "COVERAGE_REVIEW",
+      "DEPENDENCY_UNKNOWN",
+      "MANIFEST_REVIEW"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "a3adca941fae13e81b6b77b4108344fc5aafc2d46e342eb80c5010a519a87031",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "4401b2e6fe7a2144c3edbf441032a87a7c3bdcae313cd60d1da506e83823e4e6",
+      "readme": "1869b98975a7b2c649a1342ee2b85b1c6d2e26f2984c2b279d65f7c4f9199709",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "59524e3c68161491f3fed77b3941bf05b783c9dc",
+    "id": 1378504882,
+    "name": "whinset",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "81fc782483bfc79149c81225c8c6f85d4c24946aaa1904bc4ad5446de483c9f5",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "3c00fe90f305cd14a100658ffbda8b105e02397467d4a5998f488ef1c2d55274",
+      "manifests": "f052560026ebb8bfd970fa0ee0f00bd07b19d04ad0fc696173ddd413da3b68a9",
+      "notices": "5bbc85ff1cfee0f0f87ac193ffd041598e4b63e7f396f93810b24ad799c5542b",
+      "readme": "668e298ad147e0be9c958b15fa4c576c0b8d0a917675886de1f62fab5dba1009",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "e1cd90846db8713a690c71f6b428febb17f1fca5",
+    "id": 1490898098,
+    "name": "wumen",
+    "review": [
+      "COVERAGE_REVIEW",
+      "RESOLUTION_REQUIRED"
+    ]
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "5251e04ce12bfbec26617dc22f525d0dc79d1991b82d9e4bba5d56b40c9f4458",
+      "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+      "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "notices": "1c6ec5f506706b0c2050d0ff2de11b1c4fe54cd17170df041e98b7c607366878",
+      "readme": "5fd893f2f5df8d5ddbacc2832d445b91f5fac79f4da8e4228c99083835d351c5",
+      "spdx": "8db19117bde895fcfb29d957adcfa0a554c948076132963b5c39a6ec276ca9ed",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "1ef0e7345858ca82538837e2df449681aba7aa32",
+    "id": 1409885379,
+    "name": "wutnet",
+    "review": []
+  },
+  {
+    "changes": [],
+    "fingerprints": {
+      "assets": "4e990b94df943fec7b09f3c1c56b25bd618ffe1f59b8b947185f0ad21f4923ff",
+      "dependencies": "8aadaf28d9045a337483b3739c619966675524ae7dcfc64f4052b629bb922394",
+      "locks": "b27dced4e6ffdbb0e68b70e3feb764b423532c5fb325ad11366658d9ef2945b3",
+      "manifests": "3b6f9bc8d90280499c641f72c55c8c24bba3b16d44a2a83a6ba959efc944a3ee",
+      "notices": "cf63a8a1539ad7118e6d636f643f1b82081ca592abce5108b8820c2697f2a8ff",
+      "readme": "e96c6d58f978d87decf28f7149319cd74997a168226798876b6f9b857330bad4",
+      "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+    },
+    "head": "dd65c34aa5207d2ff3d28856edcf3144d28a3385",
+    "id": 1492901801,
+    "name": "zakruor",
+    "review": []
+  }
+]

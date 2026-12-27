@@ -9,21 +9,21 @@
     "url": "https://styayur.github.io/AnamaAura/"
   },
   "Caligura": {
-    "deployment": 8884628170,
-    "log": "https://github.com/styayur/Caligura/actions/runs/52139546277/job/161225421740",
-    "matchesSnapshot": false,
-    "sha": "a0ee411ca09502e015248e9c53b5acf3ff0cd8a1",
+    "deployment": 8885418667,
+    "log": "https://github.com/styayur/Caligura/actions/runs/52144504050/job/161246464087",
+    "matchesSnapshot": true,
+    "sha": "6fa594433c92d3fd45c9bb7df06132cd096e739c",
     "status": "success",
-    "updated": "2026-12-27T16:44:40Z",
+    "updated": "2026-12-27T17:38:38Z",
     "url": "https://styayur.github.io/Caligura/"
   },
   "Entomarium": {
-    "deployment": 8884790278,
-    "log": "https://github.com/styayur/Entomarium/actions/runs/52139893496/job/161229808341",
-    "matchesSnapshot": false,
-    "sha": "0e9a508735a021d3bf335e2ba676fd64db9a15cf",
+    "deployment": 8885428242,
+    "log": "https://github.com/styayur/Entomarium/actions/runs/52145349084/job/161246726021",
+    "matchesSnapshot": true,
+    "sha": "4b87591dbd69767c905fe4348181455de7fc9390",
     "status": "success",
-    "updated": "2026-12-27T16:57:39Z",
+    "updated": "2026-12-27T17:39:29Z",
     "url": "https://styayur.github.io/Entomarium/"
   },
   "Jielliuq": {
@@ -49,9 +49,9 @@
     "log": "https://github.com/styayur/Nickspeare/actions/runs/52145773286/job/161246172007",
     "matchesSnapshot": true,
     "sha": "73b4a2150be3a7871c88ef939fefc524d51a2a76",
-    "status": "queued",
-    "updated": "2026-12-27T17:36:43Z",
-    "url": ""
+    "status": "success",
+    "updated": "2026-12-27T17:37:42Z",
+    "url": "https://styayur.github.io/Nickspeare/"
   },
   "OPin": {
     "deployment": 8884952755,
@@ -130,8 +130,8 @@
     "log": "https://github.com/styayur/matsh/actions/runs/52144975625/job/161246303613",
     "matchesSnapshot": false,
     "sha": "1a004468e5fc58499e9817a8b68a3053ef6b5292",
-    "status": "queued",
-    "updated": "2026-12-27T17:37:04Z",
+    "status": "failure",
+    "updated": "2026-12-27T17:38:55Z",
     "url": ""
   },
   "musical-spinningtop": {
@@ -180,8 +180,13 @@
     "url": "https://styayur.github.io/"
   },
   "terics": {
-    "matchesSnapshot": false,
-    "status": "UNVERIFIED"
+    "deployment": 8885027429,
+    "log": "https://github.com/styayur/terics/actions/runs/52142730372/job/161236095474",
+    "matchesSnapshot": true,
+    "sha": "8e3d606960d7dd757fbaec99c8ca5b1ee20274c7",
+    "status": "success",
+    "updated": "2026-12-27T17:11:48Z",
+    "url": "https://styayur.github.io/terics/"
   },
   "vextessera": {
     "deployment": 8875650731,

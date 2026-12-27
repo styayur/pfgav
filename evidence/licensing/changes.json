@@ -4,17 +4,17 @@
     "checks": [
       [
         "CodeQL",
-        "neutral",
+        "success",
         "https://github.com/styayur/Caligura/runs/161243843886"
       ],
       [
         "CodeQL (javascript-typescript)",
-        "queued",
+        "success",
         "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317304"
       ],
       [
         "CodeQL (python)",
-        "queued",
+        "success",
         "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317148"
       ],
       [
@@ -29,7 +29,7 @@
       ],
       [
         "test (ubuntu-latest)",
-        "queued",
+        "success",
         "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243316940"
       ],
       [
@@ -69,7 +69,7 @@
       ],
       [
         "Android Flet renderer (synthetic browser)",
-        "in_progress",
+        "success",
         "https://github.com/styayur/LGXT-Assistant/actions/runs/52143630953/job/161244649167"
       ],
       [
@@ -528,54 +528,54 @@
     "base": "26aa12e5a3e35baa5881f8fba9c15e1aae695685",
     "checks": [
       [
-        "CodeQL",
-        "neutral",
-        "https://github.com/styayur/glyphibe/runs/161239038450"
-      ],
-      [
-        "Generate dependency inventory candidate",
-        "skipped",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238032270"
-      ],
-      [
-        "Rust (macos-latest)",
-        "queued",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030941"
-      ],
-      [
-        "Rust (ubuntu-latest)",
+        "Optimized GLib source regression (Linux)",
         "success",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030925"
-      ],
-      [
-        "Dependency and license audit",
-        "success",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030893"
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247161100"
       ],
       [
         "Windows desktop build",
-        "in_progress",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030873"
-      ],
-      [
-        "Rust (windows-latest)",
         "success",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030833"
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247160186"
       ],
       [
         "Browser extension (WASM, parity, E2E)",
         "success",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030810"
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247157843"
       ],
       [
-        "Optimized GLib source regression (Linux)",
+        "Rust (ubuntu-latest)",
         "success",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030722"
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247137614"
+      ],
+      [
+        "Rust (windows-latest)",
+        "success",
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247104077"
+      ],
+      [
+        "Generate dependency inventory candidate",
+        "skipped",
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247104065"
+      ],
+      [
+        "Dependency and license audit",
+        "success",
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247103298"
       ],
       [
         "Frontend and graph E2E",
         "success",
-        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161238030540"
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247103087"
+      ],
+      [
+        "Rust (macos-latest)",
+        "queued",
+        "https://github.com/styayur/glyphibe/actions/runs/52143610796/job/161247102103"
+      ],
+      [
+        "CodeQL",
+        "success",
+        "https://github.com/styayur/glyphibe/runs/161239038450"
       ],
       [
         "enable",
@@ -589,7 +589,7 @@
       ],
       [
         "Analyze (rust)",
-        "in_progress",
+        "success",
         "https://github.com/styayur/glyphibe/actions/runs/52143608012/job/161238026781"
       ],
       [
@@ -653,41 +653,46 @@
     "base": "2c6d663506656596fe66e9503585dd67e037cda3",
     "checks": [
       [
+        "CodeQL",
+        "success",
+        "https://github.com/styayur/ogleans/runs/161246498397"
+      ],
+      [
         "verify",
-        "queued",
+        "success",
         "https://github.com/styayur/ogleans/actions/runs/52146139139/job/161246104424"
       ],
       [
         "enable",
-        "queued",
+        "success",
         "https://github.com/styayur/ogleans/actions/runs/52146139068/job/161246104095"
       ],
       [
         "verify",
-        "queued",
+        "success",
         "https://github.com/styayur/ogleans/actions/runs/52146139063/job/161246103537"
       ],
       [
         "Analyze (python)",
-        "queued",
+        "success",
         "https://github.com/styayur/ogleans/actions/runs/52146137113/job/161246102703"
       ],
       [
         "Analyze (javascript-typescript)",
-        "queued",
+        "success",
         "https://github.com/styayur/ogleans/actions/runs/52146137113/job/161246102650"
       ],
       [
         "Analyze (actions)",
-        "queued",
+        "success",
         "https://github.com/styayur/ogleans/actions/runs/52146137113/job/161246102266"
       ]
     ],
     "head": "e433ebc5de23bc24024a2650ffff2e571887ea51",
-    "merge": null,
-    "merged": false,
+    "merge": "6cd078057b0e12e0ee334d3986b0cd8ad701667b",
+    "merged": true,
     "pr": "https://github.com/styayur/ogleans/pull/59",
-    "state": "blocked"
+    "state": "unknown"
   },
   "pearlite727": {
     "base": "1d8e6708150a94c6604f15ff50667bbeb2095342",
