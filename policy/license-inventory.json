@@ -1274,21 +1274,23 @@
       "boundaries": {
         "LICENSE": "f3becaaa569c23e0358c1636e19b0f74e2be9e61",
         "acceptance/cosmotheque/licenses.log": "3544f74b1bf08351bcf619193d1370ae2e8fedc8",
+        "licensing.json": "473a9c0675a743a7fd37fdb539b1c4eb2112a400",
         "stream/LICENSE": "f3becaaa569c23e0358c1636e19b0f74e2be9e61",
-        "tools/licenses.js": "4091db4e6e01e8e97bfa7c1e1f0fc4c785fda27b"
+        "tools/licenses.js": "f65829521dd0834b830817f2ce5200e4c84e2002",
+        "web/LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
+      "default_branch_sha": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
       "evidencePath": "sdk.js",
-      "files": 869,
+      "files": 872,
       "fingerprints": {
         "assets": "e7b8c4581a7be79b77d82f666cdc2b936979e99a947b514292aba0d88739140e",
         "dependencies": "3bc38282a672588f210759c79560d7e7efc9646b2cc9646a5dada43aeb613599",
-        "locks": "67c47d128bc5a16bbc0d4aa882f6c4106a12d65e615a1583569673e2a40949d9",
-        "manifests": "4971f34c35416209e417b9e5d680acc19741bdc67d661be16d04b718900a2393",
-        "notices": "ddca00c9096dc2f9775e096b25470bf1be5331b80787b03d5cb44d6928a41521",
-        "readme": "2f4501dd85198c852c24d193c4ed8873e12993e30d88edb3f158b97ed06070d9",
+        "locks": "ed08414a23b9e0cd7cd6603e9dabf164f9277ece00ebbb676e3711c58f083efe",
+        "manifests": "4f9afd86ff859ac201d093042f1eb83886fae9e5906ea16e298c64c575104b49",
+        "notices": "12c35221359de8a346ae19088b25bc2642b03013e5defae8bb4205c38f21dd64",
+        "readme": "4bf5bacb83346090afd5fee64ae452e8aa5ab9b12db808c90c685e37959c5e07",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
@@ -1345,8 +1347,8 @@
       ],
       "lockedEntries": 35,
       "manifests": {
-        "package-lock.json": "MIT",
-        "package.json": "MIT",
+        "package-lock.json": "AGPL-3.0-only AND MIT",
+        "package.json": "AGPL-3.0-only AND MIT",
         "stream/package.json": "MIT"
       },
       "mirror": false,
@@ -1358,7 +1360,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
+      "reviewedCommit": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
       "skipped": 8,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,

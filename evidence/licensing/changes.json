@@ -258,6 +258,11 @@
     "base": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
     "checks": [
       [
+        "deploy",
+        "skipped",
+        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161254423058"
+      ],
+      [
         "endurance",
         "success",
         "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250106713"
@@ -274,7 +279,7 @@
       ],
       [
         "compatibility (macos-latest)",
-        "queued",
+        "success",
         "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250071551"
       ],
       [
@@ -324,10 +329,10 @@
       ]
     ],
     "head": "dd4de0c421a721c2d39ebe2e3aac9320490b4006",
-    "merge": null,
-    "merged": false,
+    "merge": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
+    "merged": true,
     "pr": "https://github.com/styayur/V2Wpro/pull/38",
-    "state": "blocked"
+    "state": "unknown"
   },
   "calligra": {
     "base": "4476bc1abf283c0f65a2494f8936622cff0730f4",
