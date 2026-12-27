@@ -27,6 +27,149 @@
       ],
       "securityScanning": "codeql",
       "exceptions": []
+    },
+    "styayur/chat-exportable": {
+      "name": "chat-exportable",
+      "lifecycle": "ACTIVE",
+      "defaultBranch": "main",
+      "stack": [
+        "TypeScript",
+        "Vite",
+        "static GitHub Pages"
+      ],
+      "requiredChecks": [
+        "Check, test and build",
+        "E2E (Chromium + Firefox)",
+        "analyze"
+      ],
+      "rulesetId": 30639634,
+      "privateAdvisories": "https://github.com/styayur/chat-exportable/security/advisories/new",
+      "admissionPullRequest": "https://github.com/styayur/chat-exportable/pull/16",
+      "profile": "static-site",
+      "ciWorkflow": ".github/workflows/ci.yml",
+      "dependencyUpdates": [
+        "npm",
+        "github-actions"
+      ],
+      "securityScanning": "codeql",
+      "exceptions": [],
+      "productionUrl": "https://styayur.github.io/chat-exportable/",
+      "productionSource": "verified stable archive",
+      "releaseUrl": "https://github.com/styayur/chat-exportable/releases"
+    },
+    "styayur/Caligura": {
+      "name": "Caligura",
+      "lifecycle": "ACTIVE",
+      "defaultBranch": "main",
+      "stack": [
+        "JavaScript",
+        "Python",
+        "static GitHub Pages"
+      ],
+      "requiredChecks": [
+        "CodeQL (actions)",
+        "CodeQL (javascript-typescript)",
+        "CodeQL (python)",
+        "test (macos-15-intel)",
+        "test (ubuntu-latest)",
+        "test (windows-latest)"
+      ],
+      "rulesetId": 30639620,
+      "privateAdvisories": "https://github.com/styayur/Caligura/security/advisories/new",
+      "admissionPullRequest": "https://github.com/styayur/Caligura/pull/3",
+      "profile": "static-site",
+      "ciWorkflow": ".github/workflows/verify.yml",
+      "dependencyUpdates": [
+        "npm",
+        "github-actions"
+      ],
+      "securityScanning": "codeql",
+      "exceptions": [],
+      "productionUrl": "https://styayur.github.io/Caligura/",
+      "productionSource": "verified main build",
+      "releaseUrl": "https://github.com/styayur/Caligura/releases"
+    },
+    "styayur/Entomarium": {
+      "name": "Entomarium",
+      "lifecycle": "ACTIVE",
+      "defaultBranch": "main",
+      "stack": [
+        "TypeScript",
+        "Python",
+        "offline PWA"
+      ],
+      "requiredChecks": [
+        "Analyze (actions)",
+        "Analyze (javascript-typescript)",
+        "Analyze (python)",
+        "App (typecheck · lint · unit · build)",
+        "Data gates (offline verify)",
+        "E2E (Playwright)"
+      ],
+      "rulesetId": 30639642,
+      "privateAdvisories": "https://github.com/styayur/Entomarium/security/advisories/new",
+      "admissionPullRequest": "https://github.com/styayur/Entomarium/pull/24",
+      "profile": "static-site",
+      "ciWorkflow": ".github/workflows/ci.yml",
+      "dependencyUpdates": [
+        "npm",
+        "pip",
+        "github-actions"
+      ],
+      "securityScanning": "codeql",
+      "exceptions": [],
+      "productionUrl": "https://styayur.github.io/Entomarium/",
+      "productionSource": "verified main build",
+      "releaseUrl": "https://github.com/styayur/Entomarium/releases"
+    },
+    "styayur/mzkpi": {
+      "name": "mzkPi",
+      "lifecycle": "ACTIVE",
+      "defaultBranch": "main",
+      "stack": [
+        "Rust",
+        "Python"
+      ],
+      "requiredChecks": [
+        "native (ubuntu-24.04)",
+        "native (windows-2025)"
+      ],
+      "rulesetId": 30639649,
+      "privateAdvisories": "https://github.com/styayur/mzkpi/security/advisories/new",
+      "admissionPullRequest": "https://github.com/styayur/mzkpi/pull/5",
+      "profile": "software",
+      "ciWorkflow": ".github/workflows/ci.yml",
+      "dependencyUpdates": [
+        "cargo",
+        "github-actions"
+      ],
+      "securityScanning": "codeql",
+      "exceptions": [],
+      "releaseUrl": "https://github.com/styayur/mzkpi/releases"
+    },
+    "styayur/chat-exportable-beta": {
+      "name": "chat-exportable-beta",
+      "lifecycle": "ACTIVE",
+      "defaultBranch": "main",
+      "stack": [
+        "GitHub Pages",
+        "published RC archive"
+      ],
+      "requiredChecks": [
+        "preview"
+      ],
+      "rulesetId": 30639653,
+      "privateAdvisories": "https://github.com/styayur/chat-exportable-beta/security/advisories/new",
+      "admissionPullRequest": "https://github.com/styayur/chat-exportable-beta/pull/1",
+      "profile": "static-site",
+      "ciWorkflow": ".github/workflows/preview.yml",
+      "dependencyUpdates": [
+        "github-actions"
+      ],
+      "securityScanning": "codeql",
+      "exceptions": [],
+      "productionUrl": "https://styayur.github.io/chat-exportable-beta/",
+      "productionSource": "verified prerelease archive"
     }
   },
   "profiles": {
