@@ -441,6 +441,11 @@ def codeql_coverage(sha, branch, evidence, *, archived=False):
         result.update(status=status, reason="DEFAULT_BRANCH_SHA_UNAVAILABLE")
     elif any(analysis["error"] for analysis in current) or failed_runs:
         result.update(status="FAILED", reason="CURRENT_COMMIT_ANALYSIS_OR_WORKFLOW_FAILED")
+    elif (set(errors) == {"codeql_analyses"} and is_error(analyses)
+          and analyses.get("_http_status") == 404
+          and analyses["_error"].casefold() == "no analysis found" and setup.get("state") == "not-configured"
+          and not active_paths):
+        result.update(status="DISABLED", reason="NO_ANALYSIS_REPORTED")
     elif errors and {error["_category"] for error in errors.values()} != {"DISABLED"}:
         categories = {error["_category"] for error in errors.values()}
         status = "PERMISSION" if categories & {"PERMISSION", "AUTHENTICATION"} else "ERROR"
@@ -460,6 +465,7 @@ def codeql_coverage(sha, branch, evidence, *, archived=False):
         result.update(reason="CURRENT_COMMIT_SCAN_NOT_SUCCESSFUL")
     elif any(
         run["path"].startswith(".github/workflows/")
+        and not sources.get(run["path"], {}).get("local_sarif")
         and not any(
             analysis["analysis_key"].split(":", 1)[0] == run["path"].split("@", 1)[0]
             and analysis["created_at"] >= (run.get("run_started_at") or run["created_at"])
@@ -499,7 +505,15 @@ def collect_sarif_languages(repository, sha, branch, evidence):
         )
 
 
-def audit_repository(repository):
+def frozen_alerts(app):
+    return app.get("authentication") == "GITHUB_APP_INSTALLATION" and all(
+        app.get(layer, {}).get("metadata") == "read" and
+        app[layer].get("secret_scanning_alerts", "none") == "none"
+        for layer in ("registration_permissions", "granted_permissions", "requested_permissions")
+    )
+
+
+def audit_repository(repository, *, frozen=False):
     import yaml
     name = repository["full_name"]
     branch = repository.get("default_branch") or "main"
@@ -542,7 +556,11 @@ def audit_repository(repository):
         evidence["repository_languages"] = api_error("Invalid repository language data", "INVALID_RESPONSE")
     community = read("community", "/community/profile", required={"health_percentage": int})
     dependabot = read("dependabot", "/dependabot/alerts?state=open&per_page=100", True)
-    secret_scanning = read("secret_scanning", "/secret-scanning/alerts?state=open&per_page=100", True)
+    if frozen:
+        secret_scanning = evidence["secret_scanning"] = api_error(
+            "Not requested under the installation freeze", "POLICY_FROZEN")
+    else:
+        secret_scanning = read("secret_scanning", "/secret-scanning/alerts?state=open&per_page=100", True)
     code_scanning = read("code_scanning", "/code-scanning/alerts?state=open&per_page=100", True)
     # Never persist alert bodies, nested metadata or upstream error text.
     for key, result in (("secret_scanning", secret_scanning), ("dependabot", dependabot),
@@ -583,7 +601,7 @@ def audit_repository(repository):
     workflow_tree_paths = None
     for workflow in workflows.get("workflows", []):
         path = workflow["path"]
-        if not path.startswith(".github/workflows/") or workflow["state"] != "active" or not sha:
+        if not path.startswith(".github/workflows/") or not sha:
             continue
         source = gh_json([endpoint(name, f"/contents/{path}?{urlencode({'ref': sha})}")])
         if is_error(source) and source["_category"] == "NOT_FOUND":
@@ -619,7 +637,12 @@ def audit_repository(repository):
             if isinstance(events, list):
                 events = dict.fromkeys(events, {})
             push = events.get("push") or {}
+            analyses = [step for job in workflow.get("jobs", {}).values()
+                        for step in job.get("steps", [])
+                        if step.get("uses", "").lower().startswith("github/codeql-action/analyze@")]
             sources[path] = {
+                "local_sarif": bool(analyses) and all(
+                    step.get("with", {}).get("upload") in ("false", "never") for step in analyses),
                 "events": list(events), "schedule": events.get("schedule", []),
                 "scheduled": "schedule" in events,
                 "push": "push" in events and not any(k in push for k in ("paths", "paths-ignore"))
@@ -701,6 +724,13 @@ def audit_repository(repository):
             item["api_status"][key] = {"status": "OK"}
     for key, error in item["codeql_coverage"]["errors"].items():
         item["api_status"][key] = count_or_error(error)
+    if frozen:
+        item["api_status"]["secret_scanning"].update(expected_unavailable=True, reason="POLICY_FROZEN")
+        item["secret_scanning_alerts"] = {"status": "POLICY_FROZEN", "count": None}
+    if item["fork"] and item["api_status"]["dependabot"].get("error_category") == "DISABLED":
+        item["api_status"]["dependabot"].update(expected_unavailable=True, reason="UPSTREAM_FORK")
+    if item["codeql_coverage"]["reason"] == "NO_ANALYSIS_REPORTED":
+        item["api_status"]["codeql_analyses"].update(expected_unavailable=True, reason="NO_ANALYSIS_REPORTED")
     for key in ARCHIVED_SECURITY_ENDPOINTS:
         status = item["api_status"][key]
         if item["archived"] is True and status.get("error_category") in {"DISABLED", "NOT_APPLICABLE"}:
@@ -708,7 +738,7 @@ def audit_repository(repository):
     return item, evidence
 
 
-def collect_inventory():
+def collect_inventory(*, frozen=False):
     repositories = gh_json([
         f"users/{OWNER}/repos?type=owner&per_page=100",
     ], paginate=True)
@@ -729,7 +759,7 @@ def collect_inventory():
         errors.append({"endpoint": "repositories", **count_or_error(repositories)})
     else:
         for repository in sorted(filter(public_repository, repositories), key=lambda row: row["full_name"]):
-            item, evidence = audit_repository(repository)
+            item, evidence = audit_repository(repository, frozen=frozen)
             inventory.append(item)
             raw[repository["full_name"]] = evidence
             for key, status in item["api_status"].items():
@@ -938,9 +968,14 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT / "evidence" / "current")
     args = parser.parse_args(argv)
-    inventory, raw = collect_inventory()
-    if (args.output_dir / "app-permissions.json").is_file():
-        print("Installation public inventory match", installation_scope(inventory["repositories"]))
+    proof = args.output_dir / "app-permissions.json"
+    app = json.loads(proof.read_text()) if proof.is_file() else {}
+    inventory, raw = collect_inventory(frozen=frozen_alerts(app))
+    if proof.is_file():
+        scope = installation_scope(inventory["repositories"])
+        print("Installation public inventory match", scope)
+        if scope != "MATCH":
+            return 1
     write_evidence(args.output_dir, inventory, raw)
     print(f"wrote {inventory['meta']['repo_count']} repos to {args.output_dir}")
     return 0 if inventory["meta"]["status"] == "COMPLETE" else 1

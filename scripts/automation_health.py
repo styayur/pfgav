@@ -27,7 +27,11 @@ def classify(w, runs, head, source, now, inactive=False):
         issues.append(w["state"])
     next_due = None
     identity = (w["name"] + " " + w["path"]).lower()
-    required = bool(source.get("push") or source.get("uses_codeql") or w["path"].startswith("dynamic/github-code-scanning"))
+    required = bool(source.get("push") or w["path"].startswith("dynamic/github-code-scanning"))
+    retired = source.get("status") == "ABSENT" and source.get("commit_sha") == head and bool(head)
+    if retired and not inactive:
+        inactive = True
+        source = dict(source, inactive="RETIRED")
     if inactive:
         expectation = source.get("inactive", "ARCHIVED")
     elif source.get("intentional") and w["state"] != "active":
@@ -41,13 +45,18 @@ def classify(w, runs, head, source, now, inactive=False):
             issues.append("UNKNOWN_SCHEDULE")
     elif required:
         expectation = "REQUIRED_SECURITY" if any(k in identity for k in ("codeql","security","scan")) else "REQUIRED_CI"
+    elif source.get("events") and set(source["events"]) <= {
+        "pull_request", "pull_request_target", "pull_request_review", "merge_group",
+        "workflow_call", "issue_comment", "issues", "workflow_run",
+    } and w["state"] == "active" and not history:
+        expectation = "EVENT_DRIVEN"
     elif "release" in identity:
         expectation = "ON_DEMAND_RELEASE"
     elif "deploy" in identity:
         expectation = "ON_DEMAND_DEPLOYMENT"
     else:
         expectation = "OPTIONAL"
-    if required:
+    if required and not inactive:
         matching = [r for r in history if r["head_sha"] == head and r["event"] in
                     ("push", "workflow_dispatch", "dynamic", "schedule")]
         if not head or not matching:
@@ -72,7 +81,7 @@ def classify(w, runs, head, source, now, inactive=False):
         if failures:
             issues.append("dependabot_directory_failure")
     status = "NO_EVIDENCE"
-    if inactive or expectation == "INTENTIONALLY_DISABLED":
+    if inactive or expectation in ("INTENTIONALLY_DISABLED", "EVENT_DRIVEN"):
         status = "NOT_APPLICABLE"
     elif result in ("failure", "timed_out", "startup_failure"):
         status = "FAILED"
@@ -104,6 +113,8 @@ def pages_version(name, authorized):
             return "unreachable"
         html = response.read(1_000_000).decode("utf-8", errors="replace")
         matches = re.findall(r'<meta name="git-commit" content="([a-f0-9]{40})"', html)
+        if not authorized and not matches and "git-commit" not in html:
+            return "not_configured"
         if len(matches) != 1 or not authorized:
             return "unverified"
         return "match" if matches[0] == authorized else "mismatch"
@@ -122,12 +133,14 @@ def problem(row):
 def control_status(repo, rules):
     if not isinstance(rules, list) or repo.get("branch_protection") == "unknown":
         return "BLOCKED_PERMISSION"
+    if not rules and repo.get("branch_protection") == "absent":
+        return "NOT_APPLICABLE"
     if not rules or not repo.get("default_branch_sha"):
         return "NO_EVIDENCE"
     tasks = [c for rule in rules if rule.get("type") == "required_status_checks"
              for c in rule.get("parameters", {}).get("required_status_checks", [])]
     if not tasks:
-        return "NO_EVIDENCE"
+        return "NOT_APPLICABLE" if repo.get("branch_protection") == "absent" else "NO_EVIDENCE"
     head = repo["default_branch_sha"]
     checks = gh_json([f"repos/{repo['full_name']}/commits/{head}/check-runs?per_page=100"],
                      paginate=True, collection="check_runs")
@@ -171,7 +184,12 @@ def collect(folder):
             source = raw[name]["workflow_sources"].get(w["path"], {})
             source = dict(source, inactive="ARCHIVED" if repo["archived"] else "UPSTREAM_FORK",
                           intentional=w["path"] in exceptions.get(name, []))
-            row = classify(w, history, repo["default_branch_sha"], source, now, inactive)
+            observations = history
+            if (not inactive and source.get("scheduled") and len(history) == 100
+                    and not any(r["workflow_id"] == w["id"] and r["event"] == "schedule" for r in history)):
+                scheduled = gh_json([f"{base}/workflows/{w['id']}/runs?branch={branch}&event=schedule&per_page=10"])
+                observations = history + scheduled.get("workflow_runs", [])
+            row = classify(w, observations, repo["default_branch_sha"], source, now, inactive)
             row.update(repository=name, category="archived" if repo["archived"] else
                        "fork" if repo["fork"] else "governance" if name.endswith("/portfolio-governance") else "owned")
             row["controls"] = controls.get(name, "NOT_APPLICABLE")
@@ -198,8 +216,8 @@ def collect(folder):
     with (folder / "audit-summary.md").open("a", encoding="utf-8") as out:
         print(f"\n## Actions health\n\n{len(rows)} workflows, {len(problems)} need investigation. "
               "Window: last 100 default branch runs per repository. See automation-health.json.", file=out)
-    return int(any(v != "VERIFIED" for v in controls.values()) or bool(problems) or not rows or len(sources) != 3
-               or any(v != "match" for v in pages.values())
+    return int(any(v not in ("VERIFIED", "NOT_APPLICABLE") for v in controls.values()) or bool(problems) or not rows or len(sources) != 3
+               or any(v not in ("match", "not_configured") for v in pages.values())
                or any(s["status"] != "verified" for s in sources.values()))
 
 
