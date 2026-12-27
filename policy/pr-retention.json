@@ -50,7 +50,7 @@
     "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
     "resume": "产品维护者确认兼容性与主版本迁移",
     "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
-    "head": "b2652173b45b68e0b3c1950cce7e06a7b7aaebc0",
+    "head": "ab6b5a4b79ced53f7d1bddb3aea49f84970445e4",
     "evidence": "https://github.com/styayur/Entomarium/pull/2"
   },
   "styayur/Entomarium#3": {
