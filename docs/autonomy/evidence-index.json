@@ -4,30 +4,43 @@
     "audit_coverage": "COMPLETE",
     "portfolio_health": "DEGRADED",
     "external_dependencies": "PENDING",
-    "run_id": 52064450480,
-    "prior_run": null,
-    "reused_files": 0,
+    "pr_flags": {
+      "HEAD_CHANGED": 1,
+      "JUSTIFY": 0,
+      "MANDATORY_REVIEW": 0,
+      "UNAVAILABLE": 0,
+      "UNTRACKED": 2,
+      "DOCUMENTED": 14
+    },
+    "run_id": 52083951419,
+    "prior_run": 52066160469,
+    "reused_files": 322,
     "collection_errors": 0,
     "faults": [],
+    "repository_classes": {
+      "EXTERNAL_BLOCKER": 5,
+      "ACCEPTED_EXCEPTION": 41,
+      "UNKNOWN_RESTRICTED": 0
+    },
     "workflow_classes": {
       "ACCEPTED_EXCEPTION": 0,
-      "ACTIVE_FAILURE": 12,
-      "EVIDENCE_PENDING": 37,
+      "ACTIVE_FAILURE": 13,
+      "EVIDENCE_PENDING": 35,
       "EXTERNAL_BLOCKER": 0,
-      "HISTORICAL_FAILURE": 9,
+      "HISTORICAL_FAILURE": 8,
       "NOT_APPLICABLE": 118,
       "UNKNOWN_RESTRICTED": 0
     },
     "changes": {
-      "NEW": 340,
-      "CHANGED": 0,
-      "UNCHANGED": 0,
-      "REVERIFIED": 0
+      "NEW": 0,
+      "CHANGED": 16,
+      "UNCHANGED": 319,
+      "REVERIFIED": 5
     },
-    "sha": "2e818ccd42d5280a62ec5720b53242381b52acd9",
-    "artifact_id": 17958287189,
-    "digest": "sha256:813a0331dbbe7480292c674b4f1221ff0c3b568a45db05e7351747425d22d28b",
-    "repositories": 46,
+    "sha": "eb2a9d668adeb67b1469fc9115fef155e06d5538",
+    "artifact_id": 17966181801,
+    "digest": "sha256:1519b5cdb681acf4e9a421019b44a3c70cfe55c25b94d22525c791f8ffbfa0d7",
+    "repositories": 47,
     "workflows": 340
   },
   "changes": [
@@ -39,6 +52,31 @@
         "https://github.com/styayur/portfolio-governance/actions/runs/52064307246",
         "https://github.com/styayur/portfolio-governance/actions/runs/52064450480",
         "https://github.com/styayur/portfolio-governance/actions/runs/52064455512"
+      ]
+    },
+    {
+      "pr": "https://github.com/styayur/portfolio-governance/pull/101",
+      "commit": "https://github.com/styayur/portfolio-governance/commit/6ed64dc15e32e6c5c7e46a470d87053e63a367c5",
+      "runs": [
+        "https://github.com/styayur/portfolio-governance/actions/runs/52065838663",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52065970156",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52066160469",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52066164606",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52076999136"
+      ]
+    },
+    {
+      "pr": "https://github.com/styayur/portfolio-governance/pull/102",
+      "commit": "https://github.com/styayur/portfolio-governance/commit/eb2a9d668adeb67b1469fc9115fef155e06d5538",
+      "runs": [
+        "https://github.com/styayur/portfolio-governance/actions/runs/52083644045",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52083785969",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52083951419",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52083956819",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52084069852",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52084188099",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52084298298",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52084380963"
       ]
     },
     {
@@ -90,7 +128,7 @@
     "PR": "https://github.com/styayur/{repository}/pull/{number}"
   },
   "production": {
-    "checked_at": "2026-12-27T05:35:33.974964+00:00",
+    "checked_at": "2026-12-27T08:48:40.031565+00:00",
     "sitemap_routes": 56,
     "resources": 60,
     "anchor_targets_per_document": 1008,
@@ -116,161 +154,168 @@
       "id": 8875501048,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:12.799959+00:00"
+      "verified_at": "2026-12-27T08:58:40.338042+00:00"
     },
     {
       "repo": "LGXT-Assistant",
       "id": 8861536729,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:12.766362+00:00"
+      "verified_at": "2026-12-27T08:58:40.601139+00:00"
     },
     {
       "repo": "fitimart",
       "id": 8873794724,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:12.817977+00:00"
+      "verified_at": "2026-12-27T08:58:40.387906+00:00"
     },
     {
       "repo": "calligra",
       "id": 8731810862,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:12.787587+00:00"
+      "verified_at": "2026-12-27T08:58:40.303961+00:00"
     },
     {
       "repo": "whinset",
       "id": 8865110839,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:13.372695+00:00"
+      "verified_at": "2026-12-27T08:58:40.919963+00:00"
     },
     {
       "repo": "musical-spinningtop",
       "id": 8865404986,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:13.343829+00:00"
+      "verified_at": "2026-12-27T08:58:40.886186+00:00"
     },
     {
       "repo": "Nickspeare",
       "id": 8874038209,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:13.444160+00:00"
+      "verified_at": "2026-12-27T08:58:40.930438+00:00"
     },
     {
       "repo": "compoto",
       "id": 8873510374,
       "status": 200,
       "relation": "BRANCH",
-      "verified_at": "2026-12-27T05:52:13.389410+00:00"
+      "verified_at": "2026-12-27T08:58:41.159795+00:00"
     },
     {
       "repo": "vextessera",
       "id": 8875650731,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:13.922311+00:00"
+      "verified_at": "2026-12-27T08:58:41.484715+00:00"
     },
     {
       "repo": "rhizomaybor",
-      "id": 8875657381,
+      "id": 8877854788,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:13.981398+00:00"
+      "verified_at": "2026-12-27T08:58:41.398584+00:00"
     },
     {
       "repo": "AnamaAura",
       "id": 8860836643,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:14.004986+00:00"
+      "verified_at": "2026-12-27T08:58:41.503628+00:00"
     },
     {
       "repo": "terics",
       "id": 8873717922,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:14.481942+00:00"
+      "verified_at": "2026-12-27T08:58:41.990803+00:00"
     },
     {
       "repo": "Skimmer-Scraper",
       "id": 8856848305,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:14.577543+00:00"
+      "verified_at": "2026-12-27T08:58:42.045859+00:00"
     },
     {
       "repo": "V2Wpro",
       "id": 8874138825,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:14.605655+00:00"
+      "verified_at": "2026-12-27T08:58:42.095964+00:00"
     },
     {
       "repo": "Jielliuq",
       "id": 8708481150,
       "status": 200,
       "relation": "BRANCH",
-      "verified_at": "2026-12-27T05:52:14.786917+00:00"
+      "verified_at": "2026-12-27T08:58:42.553330+00:00"
     },
     {
       "repo": "pearlite727",
       "id": 8707417485,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:15.050846+00:00"
+      "verified_at": "2026-12-27T08:58:42.568385+00:00"
     },
     {
       "repo": "zakruor",
       "id": 8873742048,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:15.202461+00:00"
+      "verified_at": "2026-12-27T08:58:42.647354+00:00"
     },
     {
       "repo": "purqiek",
       "id": 8635780919,
       "status": 200,
       "relation": "REVIEW",
-      "verified_at": "2026-12-27T05:52:15.199030+00:00"
+      "verified_at": "2026-12-27T08:58:42.652914+00:00"
     },
     {
       "repo": "OPin",
       "id": 8873999137,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:15.696261+00:00"
+      "verified_at": "2026-12-27T08:58:43.226464+00:00"
     },
     {
       "repo": "chat-exportable",
       "id": 8865927935,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:15.828596+00:00"
+      "verified_at": "2026-12-27T08:58:43.233470+00:00"
     },
     {
       "repo": "matsh",
-      "id": 8873780859,
+      "id": 8877912382,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:15.880152+00:00"
+      "verified_at": "2026-12-27T08:58:43.801464+00:00"
     },
     {
       "repo": "chat-exportable-beta",
       "id": 8864088564,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:16.524887+00:00"
+      "verified_at": "2026-12-27T08:58:43.788434+00:00"
     },
     {
       "repo": "Entomarium",
-      "id": 8874300332,
+      "id": 8878028180,
       "status": 200,
       "relation": "HEAD",
-      "verified_at": "2026-12-27T05:52:16.434163+00:00"
+      "verified_at": "2026-12-27T08:58:43.962044+00:00"
+    },
+    {
+      "repo": "Caligura",
+      "id": 8878001685,
+      "status": 200,
+      "relation": "REVIEW",
+      "verified_at": "2026-12-27T08:58:44.170193+00:00"
     }
   ],
   "product_security": {
@@ -291,21 +336,46 @@
   "repository_ids": "../../policy/observation-scope.json",
   "counts": {
     "coverage": {
-      "SUCCESS": 38,
+      "SUCCESS": 41,
+      "PENDING": 1,
       "NOT_APPLICABLE": 2,
-      "DISABLED": 3,
-      "PENDING": 3
+      "DISABLED": 3
     },
     "workflows": {
       "NOT_APPLICABLE": 118,
-      "HEALTHY": 164,
-      "NO_EVIDENCE": 30,
+      "HEALTHY": 166,
+      "NO_EVIDENCE": 33,
       "FAILED": 8,
-      "DEGRADED": 20
+      "DEGRADED": 15
     },
     "reviews": {
       "ACCEPTED_EXCEPTION": 41,
+      "EVIDENCE_PENDING": 1,
       "NOT_APPLICABLE": 5
+    },
+    "matrix": {
+      "PASS": 34,
+      "NOT_VERIFIED": 3,
+      "EVIDENCE_PENDING": 1,
+      "NOT_APPLICABLE": 1,
+      "EXTERNAL_BLOCKER": 1
     }
-  }
+  },
+  "scheduled_sync": {
+    "url": "https://github.com/styayur/portfolio-governance/actions/runs/52076999136",
+    "timing": "ACTIVE_FAILURE",
+    "late_seconds": 198,
+    "outcome": "success",
+    "read_back": 3
+  },
+  "checked_at": "2026-12-27T09:01:21.455487+00:00",
+  "baseline_workflows": {
+    "NOT_APPLICABLE": 117,
+    "HEALTHY": 167,
+    "NO_EVIDENCE": 32,
+    "FAILED": 6,
+    "DEGRADED": 17
+  },
+  "baseline_alerts": 26,
+  "current_alerts": 9
 }

@@ -1,5 +1,5 @@
 {
-  "run": 52064450480,
+  "run": 52083951419,
   "scope": "reviewed-public-only",
   "governance": "OPERATIONAL",
   "audit_coverage": "COMPLETE",
@@ -44,7 +44,7 @@
     "B02": {
       "previous": "PASS",
       "status": "PASS",
-      "basis": "核验真实主线 Project 预览，未重放旧写入"
+      "basis": "核对两次主线项目新增写入及回读，末次预览 365 项无需改变"
     },
     "B03": {
       "previous": "PASS",
@@ -84,7 +84,7 @@
     "C03": {
       "previous": "PASS",
       "status": "EVIDENCE_PENDING",
-      "basis": "按本次审计采样时的同提交 CodeQL 统计，后续证据单列"
+      "basis": "全量保留主线采样时的 CodeQL 结果，新增仓库和待完成证据见分项记录。"
     },
     "C04": {
       "previous": "PASS",
@@ -206,5 +206,61 @@
       "status": "PASS",
       "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
     }
+  },
+  "public_receipt": {
+    "governance": "OPERATIONAL",
+    "audit_coverage": "COMPLETE",
+    "portfolio_health": "DEGRADED",
+    "external_dependencies": "PENDING",
+    "pr_flags": {
+      "HEAD_CHANGED": 1,
+      "JUSTIFY": 0,
+      "MANDATORY_REVIEW": 0,
+      "UNAVAILABLE": 0,
+      "UNTRACKED": 2,
+      "DOCUMENTED": 14
+    },
+    "run_id": 52083951419,
+    "prior_run": 52066160469,
+    "reused_files": 322,
+    "collection_errors": 0,
+    "faults": [],
+    "repository_classes": {
+      "EXTERNAL_BLOCKER": 5,
+      "ACCEPTED_EXCEPTION": 41,
+      "UNKNOWN_RESTRICTED": 0
+    },
+    "workflow_classes": {
+      "ACCEPTED_EXCEPTION": 0,
+      "ACTIVE_FAILURE": 13,
+      "EVIDENCE_PENDING": 35,
+      "EXTERNAL_BLOCKER": 0,
+      "HISTORICAL_FAILURE": 8,
+      "NOT_APPLICABLE": 118,
+      "UNKNOWN_RESTRICTED": 0
+    },
+    "changes": {
+      "NEW": 0,
+      "CHANGED": 16,
+      "UNCHANGED": 319,
+      "REVERIFIED": 5
+    },
+    "sha": "eb2a9d668adeb67b1469fc9115fef155e06d5538",
+    "artifact_id": 17966181801,
+    "digest": "sha256:1519b5cdb681acf4e9a421019b44a3c70cfe55c25b94d22525c791f8ffbfa0d7",
+    "repositories": 47,
+    "workflows": 340
+  },
+  "tests": {
+    "previous": 395,
+    "current": 414
+  },
+  "reviewed": 55,
+  "counts": {
+    "PASS": 34,
+    "NOT_VERIFIED": 3,
+    "EVIDENCE_PENDING": 1,
+    "NOT_APPLICABLE": 1,
+    "EXTERNAL_BLOCKER": 1
   }
 }

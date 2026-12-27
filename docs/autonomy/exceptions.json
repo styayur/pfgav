@@ -1,12 +1,12 @@
 {
-  "audit": 52064450480,
+  "audit": 52083951419,
   "baseline": 52051707927,
   "reviewed": 55,
   "counts": {
-    "EVIDENCE_PENDING": 30,
-    "HISTORICAL_FAILURE": 9,
-    "EVIDENCE_RECOVERED": 3,
-    "ACTIVE_FAILURE": 12,
+    "EVIDENCE_PENDING": 31,
+    "HISTORICAL_FAILURE": 8,
+    "EVIDENCE_RECOVERED": 2,
+    "ACTIVE_FAILURE": 13,
     "SERVICE_VERIFIED": 1
   },
   "grace_unit": "minutes",
@@ -33,7 +33,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-10-13T12:16:26Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "AnamaAura",
@@ -54,7 +55,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/AnamaAura/actions/runs/49434958155",
+        "run": "https://github.com/styayur/AnamaAura/actions/runs/49434958155"
+      }
     },
     {
       "repository": "Entomarium",
@@ -62,16 +67,26 @@
       "path": ".github/workflows/ci.yml",
       "before": "NO_EVIDENCE",
       "before_run": 52052434335,
-      "observed": "HEALTHY",
-      "run": 52052434335,
-      "classification": "HEALTHY",
-      "disposition": "EVIDENCE_RECOVERED",
-      "signals": [],
+      "observed": "DEGRADED",
+      "run": 52083885893,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [
+        "head_not_successful"
+      ],
       "failed_updates": [],
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "核对同提交原生成功回执，保留原采样记录"
+      "recheck": "采样后同一运行已成功，包括部署与匿名生产检查。原始采样保留。",
+      "evidence": {
+        "before_run": "https://github.com/styayur/Entomarium/actions/runs/52052434335",
+        "run": "https://github.com/styayur/Entomarium/actions/runs/52083885893"
+      },
+      "follow_up": {
+        "id": 52083885893,
+        "conclusion": "success"
+      }
     },
     {
       "repository": "Entomarium",
@@ -80,7 +95,7 @@
       "before": "NO_EVIDENCE",
       "before_run": 52052434355,
       "observed": "HEALTHY",
-      "run": 52052434355,
+      "run": 52083885892,
       "classification": "HEALTHY",
       "disposition": "EVIDENCE_RECOVERED",
       "signals": [],
@@ -96,9 +111,15 @@
           "expected": "2026-12-21T04:30:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T04:30:00+00:00",
-          "registered": "2026-12-26T22:36:42.000+08:00"
+          "registered": "2026-12-26T22:36:42.000+08:00",
+          "nominal": "2026-12-21T04:30:00+00:00",
+          "grace_until": "2026-12-21T10:30:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/Entomarium/actions/runs/52052434355",
+        "run": "https://github.com/styayur/Entomarium/actions/runs/52083885892"
+      }
     },
     {
       "repository": "Ergondesu",
@@ -121,7 +142,8 @@
         "event": "pull_request",
         "conclusion": "success",
         "created_at": "2026-12-20T18:00:36Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "Ergondesu",
@@ -148,9 +170,16 @@
           "expected": "2026-12-21T04:17:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T04:17:00+00:00",
-          "registered": "2026-10-01T21:55:47.000+08:00"
+          "registered": "2026-10-01T21:55:47.000+08:00",
+          "nominal": "2026-12-21T04:17:00+00:00",
+          "grace_until": "2026-12-21T10:17:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/Ergondesu/actions/runs/50793671481",
+        "run": "https://github.com/styayur/Ergondesu/actions/runs/50793671481",
+        "scheduled_run": "https://github.com/styayur/Ergondesu/actions/runs/50793671481"
+      }
     },
     {
       "repository": "Ergondesu",
@@ -171,7 +200,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/Ergondesu/actions/runs/49994428449",
+        "run": "https://github.com/styayur/Ergondesu/actions/runs/49994430110"
+      }
     },
     {
       "repository": "Jielliuq",
@@ -194,7 +227,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-12-20T17:29:28Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "LGXT-Assistant",
@@ -217,7 +251,8 @@
         "event": "workflow_dispatch",
         "conclusion": "success",
         "created_at": "2026-10-23T18:29:37Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "LGXT-Assistant",
@@ -240,7 +275,8 @@
         "event": "workflow_dispatch",
         "conclusion": "failure",
         "created_at": "2026-10-23T18:13:39Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "LGXT-Assistant",
@@ -263,7 +299,8 @@
         "event": "workflow_dispatch",
         "conclusion": "failure",
         "created_at": "2026-10-23T18:13:41Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "Nickspeare",
@@ -286,7 +323,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-11-08T15:54:11Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "Nickspeare",
@@ -303,7 +341,8 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景"
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "evidence": {}
     },
     {
       "repository": "OPin",
@@ -320,17 +359,20 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "recheck": "首次到期后核对自然运行与宽限，未取得前不得标记成功",
       "schedule_windows": [
         {
           "cron": "37 */6 * * *",
           "timezone": "UTC",
           "expected": "2026-12-27T00:37:00+00:00",
           "grace": 180.0,
-          "next": "2026-12-27T06:37:00+00:00",
-          "registered": "2026-12-27T10:48:44.000+08:00"
+          "next": "2026-12-27T12:37:00+00:00",
+          "registered": "2026-12-27T10:48:44.000+08:00",
+          "nominal": "2026-12-27T06:37:00+00:00",
+          "grace_until": "2026-12-27T09:37:00+00:00"
         }
-      ]
+      ],
+      "evidence": {}
     },
     {
       "repository": "V2Wpro",
@@ -353,7 +395,8 @@
         "event": "pull_request",
         "conclusion": "success",
         "created_at": "2026-12-27T02:54:42Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "calligra",
@@ -375,7 +418,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "保持安全门禁。上游修复后同步三份依赖，复验 #111、#110 和主线"
+      "recheck": "保持安全门禁。上游修复后同步三份依赖，复验 #111、#110 和主线",
+      "evidence": {
+        "before_run": "https://github.com/styayur/calligra/actions/runs/51283346373",
+        "run": "https://github.com/styayur/calligra/actions/runs/51283346373"
+      }
     },
     {
       "repository": "chat-exportable",
@@ -398,7 +445,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-26T17:08:31Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "compoto",
@@ -425,9 +473,16 @@
           "expected": "2026-12-21T04:23:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T04:23:00+00:00",
-          "registered": "2026-09-27T21:41:55.000+08:00"
+          "registered": "2026-09-27T21:41:55.000+08:00",
+          "nominal": "2026-12-21T04:23:00+00:00",
+          "grace_until": "2026-12-21T10:23:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/compoto/actions/runs/52051948727",
+        "run": "https://github.com/styayur/compoto/actions/runs/52051948727",
+        "scheduled_run": "https://github.com/styayur/compoto/actions/runs/50795657455"
+      }
     },
     {
       "repository": "compoto",
@@ -444,7 +499,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "核对同提交原生成功回执，保留原采样记录"
+      "recheck": "核对同提交原生成功回执，保留原采样记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/compoto/actions/runs/52051941429",
+        "run": "https://github.com/styayur/compoto/actions/runs/52051941429"
+      }
     },
     {
       "repository": "compoto",
@@ -467,7 +526,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-11-09T10:38:40Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "compoto",
@@ -488,7 +548,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/compoto/actions/runs/49434956307",
+        "run": "https://github.com/styayur/compoto/actions/runs/49434956361"
+      }
     },
     {
       "repository": "compoto",
@@ -511,7 +575,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-11-13T04:46:40Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "compoto",
@@ -534,7 +599,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-12-27T02:40:54Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "fitimart",
@@ -561,9 +627,16 @@
           "expected": "2026-12-21T03:23:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T03:23:00+00:00",
-          "registered": "2026-11-07T16:31:30.000+08:00"
+          "registered": "2026-11-07T16:31:30.000+08:00",
+          "nominal": "2026-12-21T03:23:00+00:00",
+          "grace_until": "2026-12-21T09:23:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/fitimart/actions/runs/51937026197",
+        "run": "https://github.com/styayur/fitimart/actions/runs/51937026197",
+        "scheduled_run": "https://github.com/styayur/fitimart/actions/runs/50784864881"
+      }
     },
     {
       "repository": "fitimart",
@@ -580,7 +653,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景"
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "evidence": {
+        "before_run": "https://github.com/styayur/fitimart/actions/runs/52048860817",
+        "run": "https://github.com/styayur/fitimart/actions/runs/52048860817"
+      }
     },
     {
       "repository": "fitimart",
@@ -603,7 +680,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-26T10:55:27Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "fitimart",
@@ -624,7 +702,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/fitimart/actions/runs/49438459565",
+        "run": "https://github.com/styayur/fitimart/actions/runs/49438459565"
+      }
     },
     {
       "repository": "fitimart",
@@ -647,7 +729,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-11-13T04:14:39Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "gitpad-plus",
@@ -669,7 +752,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/gitpad-plus/actions/runs/50288704814",
+        "run": "https://github.com/styayur/gitpad-plus/actions/runs/50288706172"
+      }
     },
     {
       "repository": "musical-spinningtop",
@@ -696,9 +783,16 @@
           "expected": "2026-12-21T04:23:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T04:23:00+00:00",
-          "registered": "2026-09-25T01:04:55.000+08:00"
+          "registered": "2026-09-25T01:04:55.000+08:00",
+          "nominal": "2026-12-21T04:23:00+00:00",
+          "grace_until": "2026-12-21T10:23:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/musical-spinningtop/actions/runs/51975937816",
+        "run": "https://github.com/styayur/musical-spinningtop/actions/runs/51975937816",
+        "scheduled_run": "https://github.com/styayur/musical-spinningtop/actions/runs/50795641991"
+      }
     },
     {
       "repository": "mzk",
@@ -719,7 +813,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/mzk/actions/runs/49435108316",
+        "run": "https://github.com/styayur/mzk/actions/runs/49435108316"
+      }
     },
     {
       "repository": "ogleans",
@@ -742,7 +840,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-19T09:10:53Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "petite-grace",
@@ -765,7 +864,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-03T15:45:34Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "petite-grace",
@@ -792,9 +892,16 @@
           "expected": "2026-12-21T03:17:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T03:17:00+00:00",
-          "registered": "2026-11-10T01:14:38.000+08:00"
+          "registered": "2026-11-10T01:14:38.000+08:00",
+          "nominal": "2026-12-21T03:17:00+00:00",
+          "grace_until": "2026-12-21T09:17:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/petite-grace/actions/runs/52049442074",
+        "run": "https://github.com/styayur/petite-grace/actions/runs/52049442074",
+        "scheduled_run": "https://github.com/styayur/petite-grace/actions/runs/50781754805"
+      }
     },
     {
       "repository": "portfolio-governance",
@@ -803,7 +910,7 @@
       "before": "DEGRADED",
       "before_run": 52051707927,
       "observed": "DEGRADED",
-      "run": 52064450480,
+      "run": 52083951419,
       "classification": "EVIDENCE_PENDING",
       "disposition": "SERVICE_VERIFIED",
       "signals": [
@@ -821,9 +928,16 @@
           "expected": "2026-12-21T01:23:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T01:23:00+00:00",
-          "registered": "2026-11-07T22:45:10.000+08:00"
+          "registered": "2026-11-07T22:45:10.000+08:00",
+          "nominal": "2026-12-21T01:23:00+00:00",
+          "grace_until": "2026-12-21T07:23:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/portfolio-governance/actions/runs/52051707927",
+        "run": "https://github.com/styayur/portfolio-governance/actions/runs/52083951419",
+        "scheduled_run": "https://github.com/styayur/portfolio-governance/actions/runs/50750572085"
+      }
     },
     {
       "repository": "portfolio-governance",
@@ -832,27 +946,34 @@
       "before": "DEGRADED",
       "before_run": 52051110306,
       "observed": "DEGRADED",
-      "run": 52064455512,
-      "classification": "HISTORICAL_FAILURE",
-      "disposition": "HISTORICAL_FAILURE",
+      "run": 52084380963,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
       "signals": [
         "schedule_overdue"
       ],
       "failed_updates": [],
-      "scheduled_run": 51917669442,
-      "scheduled_outcome": "failure",
+      "scheduled_run": 52076999136,
+      "scheduled_outcome": "success",
       "owner": "styayur",
-      "recheck": "同步预览通过，保留定时失败。核对下次定时写入与回读",
+      "recheck": "12 月 27 日自然调度晚于宽限 198 秒。3 项写入已回读。保留逾期信号并核对下次自然运行",
       "schedule_windows": [
         {
           "cron": "43 1 * * *",
           "timezone": "UTC",
-          "expected": "2026-12-26T01:43:00+00:00",
+          "expected": "2026-12-27T01:43:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T01:43:00+00:00",
-          "registered": "2026-11-07T23:02:18.000+08:00"
+          "registered": "2026-11-07T23:02:18.000+08:00",
+          "nominal": "2026-12-27T01:43:00+00:00",
+          "grace_until": "2026-12-27T07:43:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/portfolio-governance/actions/runs/52051110306",
+        "run": "https://github.com/styayur/portfolio-governance/actions/runs/52084380963",
+        "scheduled_run": "https://github.com/styayur/portfolio-governance/actions/runs/52076999136"
+      }
     },
     {
       "repository": "portfolio-governance",
@@ -875,7 +996,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-12-16T06:46:18Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "portfolio-governance",
@@ -898,7 +1020,8 @@
         "event": "dynamic",
         "conclusion": "success",
         "created_at": "2026-12-01T01:36:34Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "purqiek",
@@ -925,9 +1048,16 @@
           "expected": "2026-12-21T03:17:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T03:17:00+00:00",
-          "registered": "2026-12-12T00:23:08.000+08:00"
+          "registered": "2026-12-12T00:23:08.000+08:00",
+          "nominal": "2026-12-21T03:17:00+00:00",
+          "grace_until": "2026-12-21T09:17:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/purqiek/actions/runs/52047617580",
+        "run": "https://github.com/styayur/purqiek/actions/runs/52047617580",
+        "scheduled_run": "https://github.com/styayur/purqiek/actions/runs/50784427862"
+      }
     },
     {
       "repository": "purqiek",
@@ -950,7 +1080,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-16T10:21:24Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "rhizomaybor",
@@ -973,7 +1104,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-26T14:52:52Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "rhizomaybor",
@@ -994,7 +1126,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/rhizomaybor/actions/runs/51610039216",
+        "run": "https://github.com/styayur/rhizomaybor/actions/runs/51610039216"
+      }
     },
     {
       "repository": "siny",
@@ -1017,7 +1153,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-11-19T11:22:05Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "styayur",
@@ -1044,9 +1181,16 @@
           "expected": "2026-12-21T02:17:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T02:17:00+00:00",
-          "registered": "2026-10-22T22:22:25.000+08:00"
+          "registered": "2026-10-22T22:22:25.000+08:00",
+          "nominal": "2026-12-21T02:17:00+00:00",
+          "grace_until": "2026-12-21T08:17:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/styayur/actions/runs/50766290371",
+        "run": "https://github.com/styayur/styayur/actions/runs/50766290371",
+        "scheduled_run": "https://github.com/styayur/styayur/actions/runs/50766290371"
+      }
     },
     {
       "repository": "terics",
@@ -1069,7 +1213,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-11T04:15:45Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "trucli",
@@ -1092,7 +1237,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-21T04:34:24Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "trucli",
@@ -1113,7 +1259,11 @@
       "scheduled_run": null,
       "scheduled_outcome": null,
       "owner": "styayur",
-      "recheck": "已合并 #26 且告警清零。下次同目录更新核验，保留失败记录"
+      "recheck": "已合并 #26 且告警清零。下次同目录更新核验，保留失败记录",
+      "evidence": {
+        "before_run": "https://github.com/styayur/trucli/actions/runs/51496290915",
+        "run": "https://github.com/styayur/trucli/actions/runs/51496290915"
+      }
     },
     {
       "repository": "vextessera",
@@ -1136,7 +1286,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-19T08:38:05Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "vextessera",
@@ -1163,9 +1314,16 @@
           "expected": "2026-12-21T03:23:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T03:23:00+00:00",
-          "registered": "2026-10-04T17:02:24.000+08:00"
+          "registered": "2026-10-04T17:02:24.000+08:00",
+          "nominal": "2026-12-21T03:23:00+00:00",
+          "grace_until": "2026-12-21T09:23:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/vextessera/actions/runs/52047989790",
+        "run": "https://github.com/styayur/vextessera/actions/runs/52047989790",
+        "scheduled_run": "https://github.com/styayur/vextessera/actions/runs/50784109157"
+      }
     },
     {
       "repository": "whinset",
@@ -1188,7 +1346,8 @@
         "event": "pull_request",
         "conclusion": "success",
         "created_at": "2026-12-26T11:03:50Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "whinset",
@@ -1211,7 +1370,8 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-26T11:07:40Z"
-      }
+      },
+      "evidence": {}
     },
     {
       "repository": "wumen",
@@ -1238,9 +1398,16 @@
           "expected": "2026-12-21T03:24:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T03:24:00+00:00",
-          "registered": "2026-12-10T14:28:26.000+08:00"
+          "registered": "2026-12-10T14:28:26.000+08:00",
+          "nominal": "2026-12-21T03:24:00+00:00",
+          "grace_until": "2026-12-21T09:24:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/wumen/actions/runs/52049451621",
+        "run": "https://github.com/styayur/wumen/actions/runs/52065067223",
+        "scheduled_run": "https://github.com/styayur/wumen/actions/runs/50784857721"
+      }
     },
     {
       "repository": "wumen",
@@ -1267,7 +1434,9 @@
           "expected": "2026-12-23T19:17:00+00:00",
           "grace": 360.0,
           "next": "2026-12-27T19:17:00+00:00",
-          "registered": "2026-12-20T19:17:38.000+08:00"
+          "registered": "2026-12-20T19:17:38.000+08:00",
+          "nominal": "2026-12-23T19:17:00+00:00",
+          "grace_until": "2026-12-24T01:17:00+00:00"
         },
         {
           "cron": "43 4 * * 1,4",
@@ -1275,9 +1444,16 @@
           "expected": "2026-12-24T04:43:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T04:43:00+00:00",
-          "registered": "2026-12-20T19:17:38.000+08:00"
+          "registered": "2026-12-20T19:17:38.000+08:00",
+          "nominal": "2026-12-24T04:43:00+00:00",
+          "grace_until": "2026-12-24T10:43:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/wumen/actions/runs/51579750155",
+        "run": "https://github.com/styayur/wumen/actions/runs/52055714314",
+        "scheduled_run": "https://github.com/styayur/wumen/actions/runs/51579750155"
+      }
     },
     {
       "repository": "zakruor",
@@ -1304,9 +1480,16 @@
           "expected": "2026-12-21T04:23:00+00:00",
           "grace": 360.0,
           "next": "2026-12-28T04:23:00+00:00",
-          "registered": "2026-12-12T00:19:05.000+08:00"
+          "registered": "2026-12-12T00:19:05.000+08:00",
+          "nominal": "2026-12-21T04:23:00+00:00",
+          "grace_until": "2026-12-21T10:23:00+00:00"
         }
-      ]
+      ],
+      "evidence": {
+        "before_run": "https://github.com/styayur/zakruor/actions/runs/52047617109",
+        "run": "https://github.com/styayur/zakruor/actions/runs/52047617109",
+        "scheduled_run": "https://github.com/styayur/zakruor/actions/runs/50794977883"
+      }
     },
     {
       "repository": "zakruor",
@@ -1329,7 +1512,148 @@
         "event": "push",
         "conclusion": "success",
         "created_at": "2026-12-16T10:11:45Z"
-      }
+      },
+      "evidence": {}
     }
-  ]
+  ],
+  "additional": [
+    {
+      "repository": "gitpad-plus",
+      "path": ".github/workflows/android.yml",
+      "owner": "styayur",
+      "evidence": "https://github.com/styayur/gitpad-plus/actions/runs/52084567470",
+      "repository_id": 1440448445,
+      "workflow_id": 402449724,
+      "run_id": 52084567470,
+      "classification": "EVIDENCE_PENDING",
+      "schedule_id": null,
+      "schedule_outcome": null,
+      "failed_update_ids": [],
+      "signals": [],
+      "runtime_health": "PENDING",
+      "governance_evidence": "VERIFIED",
+      "remediation_state": "RUNTIME_PENDING",
+      "autonomy_state": "OBSERVE_ONLY",
+      "status": "NO_EVIDENCE",
+      "controls": "VERIFIED",
+      "expectation": "OPTIONAL",
+      "delta": "CHANGED",
+      "recheck": "按产品原生检查核对同一主线提交的完成状态、制品和扫描结论。按需任务等待真实触发"
+    },
+    {
+      "repository": "gitpad-plus",
+      "path": ".github/workflows/ci.yml",
+      "owner": "styayur",
+      "evidence": "https://github.com/styayur/gitpad-plus/actions/runs/52084532780",
+      "repository_id": 1440448445,
+      "workflow_id": 402449726,
+      "run_id": 52084532780,
+      "classification": "EVIDENCE_PENDING",
+      "schedule_id": null,
+      "schedule_outcome": null,
+      "failed_update_ids": [],
+      "signals": [],
+      "runtime_health": "PENDING",
+      "governance_evidence": "VERIFIED",
+      "remediation_state": "RUNTIME_PENDING",
+      "autonomy_state": "OBSERVE_ONLY",
+      "status": "NO_EVIDENCE",
+      "controls": "VERIFIED",
+      "expectation": "REQUIRED_CI",
+      "delta": "CHANGED",
+      "recheck": "按产品原生检查核对同一主线提交的完成状态、制品和扫描结论。按需任务等待真实触发"
+    },
+    {
+      "repository": "gitpad-plus",
+      "path": "dynamic/github-code-scanning/codeql",
+      "owner": "styayur",
+      "evidence": "https://github.com/styayur/gitpad-plus/actions/runs/52084531939",
+      "repository_id": 1440448445,
+      "workflow_id": 439130606,
+      "run_id": 52084531939,
+      "classification": "EVIDENCE_PENDING",
+      "schedule_id": null,
+      "schedule_outcome": null,
+      "failed_update_ids": [],
+      "signals": [],
+      "runtime_health": "PENDING",
+      "governance_evidence": "VERIFIED",
+      "remediation_state": "RUNTIME_PENDING",
+      "autonomy_state": "OBSERVE_ONLY",
+      "status": "NO_EVIDENCE",
+      "controls": "VERIFIED",
+      "expectation": "REQUIRED_SECURITY",
+      "delta": "CHANGED",
+      "recheck": "按产品原生检查核对同一主线提交的完成状态、制品和扫描结论。按需任务等待真实触发"
+    }
+  ],
+  "current_classes": {
+    "ACCEPTED_EXCEPTION": 0,
+    "ACTIVE_FAILURE": 13,
+    "EVIDENCE_PENDING": 35,
+    "EXTERNAL_BLOCKER": 0,
+    "HISTORICAL_FAILURE": 8,
+    "NOT_APPLICABLE": 118,
+    "UNKNOWN_RESTRICTED": 0
+  },
+  "security": [
+    {
+      "repository": "Entomarium",
+      "owner": "styayur",
+      "open": 1,
+      "classification": "EXTERNAL_BLOCKER",
+      "resume": "上游安全发行后审计相应平台的锁定依赖、原生测试与构建，核对默认分支告警"
+    },
+    {
+      "repository": "LGXT-Assistant",
+      "owner": "styayur",
+      "open": 2,
+      "classification": "EXTERNAL_BLOCKER",
+      "resume": "上游安全发行后审计相应平台的锁定依赖、原生测试与构建，核对默认分支告警"
+    },
+    {
+      "repository": "Nickspeare",
+      "owner": "styayur",
+      "open": 1,
+      "classification": "EXTERNAL_BLOCKER",
+      "resume": "上游安全发行后审计相应平台的锁定依赖、原生测试与构建，核对默认分支告警"
+    },
+    {
+      "repository": "calligra",
+      "owner": "styayur",
+      "open": 4,
+      "classification": "EXTERNAL_BLOCKER",
+      "resume": "上游安全发行后审计相应平台的锁定依赖、原生测试与构建，核对默认分支告警"
+    },
+    {
+      "repository": "musical-spinningtop",
+      "owner": "styayur",
+      "open": 1,
+      "classification": "EXTERNAL_BLOCKER",
+      "resume": "上游安全发行后审计相应平台的锁定依赖、原生测试与构建，核对默认分支告警"
+    }
+  ],
+  "evidence_gaps": [
+    {
+      "repository": "Caligura",
+      "classification": "EVIDENCE_PENDING",
+      "coverage": "PENDING",
+      "owner": "styayur",
+      "resume": "核对默认提交的 CodeQL 分析和原生门禁"
+    }
+  ],
+  "recovered_after_previous_snapshot": [
+    {
+      "repository": "rhizomaybor",
+      "failure": "https://github.com/styayur/rhizomaybor/actions/runs/52064237051",
+      "success": "https://github.com/styayur/rhizomaybor/actions/runs/52082678743",
+      "attribution": "产品仓库并行变更"
+    }
+  ],
+  "pending_by_trigger": {
+    "ON_DEMAND_RELEASE": 16,
+    "OPTIONAL": 11,
+    "ON_DEMAND_DEPLOYMENT": 2,
+    "SCHEDULED_GOVERNANCE": 1
+  }
 }
