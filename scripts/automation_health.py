@@ -2,6 +2,7 @@
 from datetime import datetime, timezone
 from schedule_health import evaluate
 from operations import dimensions
+from maintenance import sample
 import json
 import re
 from pathlib import Path
@@ -65,6 +66,12 @@ def classify(w, runs, head, source, now, inactive=False):
             issues.append("head_push_not_observed")
         elif matching[0].get("conclusion") != "success":
             issues.append("head_not_successful")
+    # Retain the older receipt but never assign a previous push failure to a new head.
+    stale = (required and not matching and head and last.get("head_sha") != head
+             and last.get("event") == "push" and result in {"failure", "timed_out", "startup_failure"})
+    if stale:
+        result = None
+        issues.append("prior_push_failure")
     if source.get("status") == "ABSENT":
         issues.append("definition_absent")
     if source.get("_error"):
@@ -182,6 +189,7 @@ def collect(folder):
     raw = json.loads((folder / "raw-github.json").read_text())
     now = datetime.now(timezone.utc)
     rows = []
+    samples = []
     sources = {}
     controls = {}
     errors = []
@@ -220,6 +228,7 @@ def collect(folder):
         if is_error(data) or (not inactive and not isinstance(data.get("workflow_runs"), list)):
             errors.append("workflow_runs")
         history = data.get("workflow_runs", [])
+        samples.append(sample(history, now))
         current = raw[name]["codeql_runs"].get("workflow_runs", [])
         # Exact-head collection can extend past the default branch window.
         seen = {r["id"] for r in history}
@@ -266,6 +275,9 @@ def collect(folder):
     (folder / "automation-health.json").write_text(json.dumps(rows, indent=2) + "\n")
     result = summarize(inventory, rows, controls, pages, sources, errors, now)
     result["reviews"] = reviews
+    if samples:
+        result["sample_runs"], result["sample_elapsed_seconds"], result["capped_repositories"] = map(
+            sum, zip(*samples))
     (folder / "autonomy.json").write_text(json.dumps(result, indent=2) + "\n")
     problems = [r for r in rows if problem(r)]
     with (folder / "audit-summary.md").open("a", encoding="utf-8") as out:

@@ -1,5 +1,9 @@
 """Reuse immutable public file metadata from a successful main audit only."""
 import hashlib
+from datetime import datetime, timezone, timedelta
+from functools import lru_cache
+from pathlib import Path
+import sys
 import io
 import json
 import os
@@ -11,6 +15,46 @@ from operations import POLICY
 
 CENTRAL = "styayur/portfolio-governance"
 LIMIT = POLICY["audit_artifact_bytes"]
+
+
+ROOT = Path(__file__).resolve().parents[1]
+REUSE = json.loads((ROOT / "policy/evidence-reuse-policy.json").read_text())
+EVENTS = set("push pull_request pull_request_target workflow_call workflow_run workflow_dispatch "
+             "pull_request_review merge_group issue_comment issues release create repository_dispatch".split())
+FLAGS = ("local_sarif", "push", "uses_codeql")
+
+
+@lru_cache(maxsize=1)
+def parser_version():
+    import yaml
+    files = ["scripts/audit_portfolio.py", "scripts/incremental.py", "requirements-dev.txt",
+             ".github/workflows/portfolio-audit.yml", "policy/evidence-reuse-policy.json",
+             "policy/disabled-workflows.json"]
+    return hashlib.sha256(json.dumps([
+        sys.version, sys.platform, yaml.__version__,
+        [hashlib.sha256((ROOT / f).read_bytes()).hexdigest() for f in files]
+    ]).encode()).hexdigest()
+
+
+def facts(source):
+    # Never export a path, branch, cron expression, input, script or raw YAML.
+    if (not isinstance(source, dict) or source.get("scheduled") is not False
+            or not isinstance(source.get("events"), list) or not source["events"]
+            or any(type(e) is not str or e not in EVENTS for e in source["events"])
+            or any(type(source.get(k)) is not bool for k in FLAGS)
+            or not isinstance(source.get("sha"), str) or not re.fullmatch("[a-f0-9]{40}", source["sha"])):
+        return None
+    return dict({k: source[k] for k in FLAGS}, events=source["events"], sha=source["sha"],
+                scheduled=False, schedule=[])
+
+
+def restored_sources(previous, repo, paths):
+    saved = previous.get(str(repo["id"])) or {}
+    if (not repo["default_branch_sha"] or saved.get("key") != binding(repo, paths)
+            or saved.get("parser") != parser_version() or not isinstance(saved.get("definitions"), dict)):
+        return {}
+    return {w["path"]: data for w in repo["workflows"]
+            if (data := facts(saved["definitions"].get(str(w["id"]))))}
 
 
 def binding(repo, paths):
@@ -35,7 +79,10 @@ def checkpoint(repo, paths, sources):
     absent = [w["id"] for w in repo["workflows"] if
               sources.get(w["path"], {}).get("status") == "ABSENT" and
               sources[w["path"]].get("commit_sha") == repo["default_branch_sha"]]
-    return {"key": binding(repo, paths), "documents": docs, "absent": absent}
+    definitions = {str(w["id"]): data for w in repo["workflows"] if type(w["id"]) is int
+                   and (data := facts(sources.get(w["path"])))}
+    return {"key": binding(repo, paths), "documents": docs, "absent": absent,
+            "parser": parser_version(), "definitions": definitions}
 
 
 def restore(previous, repo, paths):
@@ -71,7 +118,8 @@ def verified_archive(artifact):
             "sha256:" + hashlib.sha256(blob).hexdigest() != artifact["digest"]):
         raise ValueError("Audit artifact mismatch")
     archive = ZipFile(io.BytesIO(blob))
-    if sum(f.file_size for f in archive.infolist()) > LIMIT:
+    if len(set(archive.namelist())) != len(archive.namelist()) or sum(
+            f.file_size for f in archive.infolist()) > LIMIT:
         archive.close()
         raise ValueError("Oversize checkpoint")
     return archive
@@ -85,10 +133,13 @@ def previous_audit(read):
     try:
         runs = read([f"{base}/workflows/portfolio-audit.yml/runs?branch=main&status=success&per_page=10"])
         run = next((r for r in runs["workflow_runs"] if
-                    r["event"] in ("schedule", "workflow_dispatch") and r["head_branch"] == "main"
+                    r["event"] in REUSE["events"] and r["head_branch"] == "main"
                     and r["conclusion"] == "success" and r["head_repository"]["full_name"] == CENTRAL
                     and r["path"] == ".github/workflows/portfolio-audit.yml"), None)
-        if not run:
+        if not run or run.get("status") != "completed":
+            return {}
+        if not timedelta(0) <= datetime.now(timezone.utc) - datetime.fromisoformat(
+                run["created_at"].replace("Z", "+00:00")) <= timedelta(days=REUSE["max_age_days"]):
             return {}
         rid = run["id"]
         artifacts = read([f"{base}/runs/{rid}/artifacts"])["artifacts"]
@@ -102,9 +153,15 @@ def previous_audit(read):
                 return {}
             saved = json.loads(archive.read("checkpoint.json"))
             rows = json.loads(archive.read("automation-health.json"))
-            if type(saved) is not dict or type(rows) is not list:
+            if (type(saved) is not dict or type(rows) is not list
+                    or any(not isinstance(row, dict) or type(row.get("repository_id")) is not int
+                           or type(row.get("workflow_id")) is not int for row in rows)):
                 raise ValueError("Invalid audit snapshot")
-            return dict(run=rid, files=saved, rows=rows)
+            trend = json.loads(archive.read("maintenance.json")) if "maintenance.json" in archive.namelist() else {}
+            if (not isinstance(trend, dict) or not isinstance(trend.get("baseline", {}), dict)
+                    or not isinstance(trend.get("baseline", {}).get("active", []), list)):
+                trend = {}
+            return dict(run=rid, files=saved, rows=rows, trend=trend)
     except (KeyError, ValueError, TypeError, OSError, BadZipFile, subprocess.SubprocessError):
         print("::warning::Prior audit unavailable or invalid. Collecting fresh evidence.")
         return {}

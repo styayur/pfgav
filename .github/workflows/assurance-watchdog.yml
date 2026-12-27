@@ -10,12 +10,41 @@ jobs:
   observe:
     if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 12
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           persist-credentials: false
-      - name: Check scheduled runs and unexpired evidence
+      - name: Install the same workflow parser as the weekly audit
+        run: python3 -m pip install --quiet PyYAML==6.0.4
+      - name: Check approved public repository IDs
+        id: scope
         env:
           GH_TOKEN: ${{ github.token }}
-        run: python3 scripts/sentinel.py
+        run: python3 scripts/observation_scope.py
+      - id: app
+        uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc
+        with:
+          client-id: ${{ vars.PORTFOLIO_APP_CLIENT_ID }}
+          private-key: ${{ secrets.PORTFOLIO_APP_PRIVATE_KEY }}
+          owner: styayur
+          repositories: ${{ steps.scope.outputs.repositories }}
+          permission-metadata: read
+          permission-contents: read
+          permission-actions: read
+          permission-security-events: read
+          permission-vulnerability-alerts: read
+      - name: Verify installation and check public health changes
+        id: watch
+        env:
+          GH_TOKEN: ${{ steps.app.outputs.token }}
+        run: |
+          python3 scripts/observation_scope.py token
+          python3 scripts/daily.py
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: always() && steps.watch.outputs.changed == 'true'
+        with:
+          name: public-watch
+          path: ${{ runner.temp }}/watch.json
+          retention-days: 30
+          if-no-files-found: error

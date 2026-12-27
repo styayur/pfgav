@@ -9,7 +9,7 @@
 ## 日常维护
 
 - [主线验收](docs/automation.md#accepting-an-audit)分别核对治理、审计覆盖、产品健康和外部依赖。个人维护仓库适用[所有者豁免](docs/native-governance-lifecycle.md#individual-maintenance)，免去第二位维护者审批，保留原生检查和发行证据。
-- 新仓库准入或更名时，核对[公开仓库清单](policy/observation-scope.json)中的名称和数字 ID。每周审计一次，每天检查运行时间、结果和制品是否有效。
+- 新仓库准入或更名时，核对[公开仓库清单](policy/observation-scope.json)中的名称和数字 ID。每天检查主线、告警、定时义务和 Pages 变化。每周按[复用策略](policy/evidence-reuse-policy.json)审计，每月首份成功审计附带[健康复评](docs/automation.md#low-intervention-maintenance)。
 - 每天将公开仓库的开放事项同步到受限的 Portfolio 看板。手动触发时留空摘要可预览变更。App 令牌仅覆盖已审核的公开仓库，写入看板使用独立凭据。
 - 运行 `python -m pip install -r requirements-dev.txt` 和 `python -m pytest -q`。自检包含 Python、JavaScript 和 Actions 的 CodeQL 分析。Dependabot 维护工作流和 Python 依赖。
 

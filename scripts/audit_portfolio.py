@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Collect public portfolio evidence using read-only GitHub API requests."""
 
+from concurrent.futures import ThreadPoolExecutor
+from threading import Lock
 import argparse
 import time
 if __package__:
@@ -141,6 +143,7 @@ def run_gh(args):
         return api_error(f"Invalid GitHub JSON response: {exc}", "INVALID_RESPONSE")
 
 
+_retry_lock = Lock()
 _remaining_reads = POLICY["network"]["extra_reads_per_process"]
 
 
@@ -152,7 +155,10 @@ def gh_json(args, paginate=False, collection=None):
             and _remaining_reads > 0 and POLICY["network"]["retry_per_incident"] > 0
             and len(args) == 1 and args[0].startswith(("repos/", "users/", "search/"))
             and not paginate):
-        _remaining_reads -= 1
+        with _retry_lock:
+            if _remaining_reads <= 0:
+                return pages
+            _remaining_reads -= 1
         time.sleep(POLICY["network"]["cooldown_seconds"])
         pages = run_gh(command)
     if is_error(pages):
@@ -527,7 +533,7 @@ def frozen_alerts(app):
 
 
 def audit_repository(repository, *, frozen=False, previous=None):
-    from incremental import restore
+    from incremental import facts, restore, restored_sources
     import yaml
     name = repository["full_name"]
     branch = repository.get("default_branch") or "main"
@@ -623,7 +629,11 @@ def audit_repository(repository, *, frozen=False, previous=None):
         })
     key = dict(id=repository["id"], default_branch=branch, default_branch_sha=sha,
                workflows=workflows.get("workflows", []))
-    files, retired = restore(previous or {}, key, DOCUMENT_PATHS)
+    try:
+        files, retired = restore(previous or {}, key, DOCUMENT_PATHS)
+        cached = restored_sources(previous or {}, key, DOCUMENT_PATHS)
+    except (KeyError, TypeError, ValueError, AttributeError):
+        files, retired, cached = {}, set(), {}
     reused = len(files) + len(retired)
     for path in DOCUMENT_PATHS:
         if path in files:
@@ -640,6 +650,9 @@ def audit_repository(repository, *, frozen=False, previous=None):
             continue
         if workflow["id"] in retired:
             sources[path] = dict(status="ABSENT", reason="WORKFLOW_NOT_IN_DEFAULT_COMMIT", commit_sha=sha)
+            continue
+        if path in cached:
+            sources[path] = cached[path]
             continue
         source = gh_json([endpoint(name, f"/contents/{path}?{urlencode({'ref': sha})}")])
         if is_error(source) and source["_category"] == "NOT_FOUND":
@@ -732,6 +745,9 @@ def audit_repository(repository, *, frozen=False, previous=None):
                                 for result in (protection, rulesets) if is_error(result)),
         "upstream_pending": upstream_pending,
         "reused_files": reused,
+        "reused_definitions": len(cached),
+        "file_observations": len(files) + len(sources),
+        "workflow_facts": {k: v for k, src in sources.items() if (v := facts(src))},
         "classic_status_checks": protection.get("required_status_checks") if not is_error(protection) else None,
         "branch_protection": "present" if not is_error(protection) else (
             "absent" if protection["_category"] == "NOT_FOUND" and "Branch not protected" in protection["_error"] else "unknown"
@@ -811,6 +827,14 @@ def audit_repository(repository, *, frozen=False, previous=None):
     return item, evidence
 
 
+def read_repositories(repositories, frozen, previous):
+    # Keep deterministic ordering and the existing process-wide retry ceiling.
+    with ThreadPoolExecutor(max_workers=2) as pool:
+        tasks = [(r, pool.submit(audit_repository, r, frozen=frozen, previous=previous)) for r in repositories]
+        for repo, task in tasks:
+            yield repo, task.result()
+
+
 def collect_inventory(*, frozen=False, previous=None):
     repositories = gh_json([
         f"users/{OWNER}/repos?type=owner&per_page=100",
@@ -831,8 +855,8 @@ def collect_inventory(*, frozen=False, previous=None):
     if is_error(repositories):
         errors.append({"endpoint": "repositories", **count_or_error(repositories)})
     else:
-        for repository in sorted(filter(public_repository, repositories), key=lambda row: row["full_name"]):
-            item, evidence = audit_repository(repository, frozen=frozen, previous=previous)
+        ordered = sorted(filter(public_repository, repositories), key=lambda row: row["full_name"])
+        for repository, (item, evidence) in read_repositories(ordered, frozen, previous):
             inventory.append(item)
             raw[repository["full_name"]] = evidence
             for key, status in item["api_status"].items():
@@ -1050,7 +1074,7 @@ def main(argv=None):
     inventory, raw = collect_inventory(frozen=frozen_alerts(app), previous=previous.get("files"))
     if previous:
         (args.output_dir / "prior.json").write_text(json.dumps(dict(
-            run=previous["run"], rows=previous["rows"])))
+            run=previous["run"], rows=previous["rows"], trend=previous.get("trend", {}))))
     if proof.is_file():
         scope = installation_scope(inventory["repositories"])
         print("Installation public inventory match", scope)
