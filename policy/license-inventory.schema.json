@@ -182,7 +182,7 @@
               "minLength": 1
             }
           },
-          "reviewedCommit": {},
+          "reviewedCommit": {"type": "string", "pattern": "^[a-f0-9]{40}$"},
           "skipped": {
             "type": "integer",
             "minimum": 0

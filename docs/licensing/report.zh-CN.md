@@ -26,11 +26,26 @@
 
 ## 6　实际整改
 
-查看 [PR、精确提交和原生检查链接](../../evidence/licensing/changes.json)。应用 PR 以各自根 MIT 条款为授权依据，保留全文和版权，增加可机器读取的路径规则。PearLite727 网页 ZIP 随包提供授权和构建提交链接。Petite Grace 将来源和依赖正文带入用户脚本。chat-exportable 的应用与 SDK 各带相应许可，SDK 构建不再复制应用授权。V2Wpro 的网页应用、流式包、格式和 CLI 使用不同范围。OPin 修复公告数据集对软件许可的误用。具体合并状态以矩阵和链接为准。
+查看 [PR、精确提交和原生检查链接](../../evidence/licensing/changes.json)。四个 MIT 应用 PR 以各自根 MIT 条款为授权依据，保留全文和版权，增加可机器读取的路径规则。PearLite727 网页 ZIP 随包提供授权和构建提交链接。Petite Grace 将来源和依赖正文带入用户脚本。chat-exportable 的应用与 SDK 各带相应许可，SDK 构建不再复制应用授权。V2Wpro 的网页应用、流式包、格式和 CLI 使用不同范围。OPin 修复公告数据集对软件许可的误用。具体合并状态以矩阵和链接为准。
+
+### 按文件增加许可选项
+
+权利人确认可就本人原创、独占权利的应用代码增加 AGPL-3.0-only 选项。对候选文件核对来源提交、GitHub 作者映射、联署、生成信号和第三方标记。任何一项存疑即排除。实际条款由各 PR 的 APPLICATION-LICENSE.md 和 licensing.json 确定。[文件清单](../../evidence/licensing/file-grants.json)记录 101 个路径、对象和历史。未合并的条目仅记录提案。第三方内容、未来修改和未审清的部分没有获得新授权。所有原 MPL 与 GPL 后续版本权利继续有效，组合发行条款不变。
+
+| 项目 | 范围 | 边界 |
+|---|---|---|
+| [fitimart](https://github.com/styayur/fitimart/pull/75) | 商城界面 50 个 | 排除 app/storefront.css、components/feed/feed-manager.tsx 中涉及的生成线索，见 [a8d4591](https://github.com/styayur/fitimart/commit/a8d459166b765694d00dc7922aad31c6be3e7bfc) 和 [ae4f203](https://github.com/styayur/fitimart/commit/ae4f20306fceca7e6d08b2f1973bf4a037563720)。另需贡献来源及权利确认 |
+| [rhizomaybor](https://github.com/styayur/rhizomaybor/pull/80) | 编辑器 15 个 | 模板、运行时、Muya、7-Zip 和用户作品除外 |
+| [glyphibe](https://github.com/styayur/glyphibe/pull/79) | 桌面与扩展 10 个 | 引擎、CLI、知识条目和集成除外 |
+| [calligra](https://github.com/styayur/calligra/pull/112) | 网页控件 14 个 | apps/web/src/App.tsx 和 components/editor/Toolbar.tsx 等涉及 [00fb30a](https://github.com/styayur/calligra/commit/00fb30adb9ad094c8240aa4ca55e55773926ddb5) 或 [d82d4e2](https://github.com/styayur/calligra/commit/d82d4e27034282fb5c2403ebe34b84e7508ab2fa)，须取得作者归属与另授证明 |
+| [Caligura](https://github.com/styayur/Caligura/pull/9) | 网页与 CLI 4 个 | MuPDF、运行时、测试 PDF、历史扫描和字体除外 |
+| [ogleans](https://github.com/styayur/ogleans/pull/59) | 浏览器应用 8 个 | SDK 与通用包保留 MPL。授权正文使用现有小写 licenses 目录 |
+
+元数据修复分别覆盖 compoto 根包、LGXT-Assistant 前端、matsh 的 MIT 声明及 Nickspeare 的代码和语料组合。个人资料仓的历史登记页指向本中枢。见[合并与测试快照](verification.zh-CN.md)。
 
 ## 7　未迁移与隔离
 
-对 calligra、Caligura、fitimart、glyphibe 的权利疑问按矩阵列明路径和所需证明。rhizomaybor 的 lib/project/export.ts、模板、组件与实际导出代码应联合核验。导出网站带出的 MPL 文件仍需按原条款处理，另核验 Muya 和 7-Zip。ogleans 的浏览器应用与通用包维持既有边界。Nickspeare 的 Folger 材料保留非商业限制，不把语料合并为可自由再分发的软件授权。未批准任何自动放行例外。
+六个应用的额外选项仅覆盖下列清单。未核实部分继续隔离。rhizomaybor 的 lib/project/export.ts、模板、组件与实际导出代码应联合核验。导出网站带出的 MPL 文件仍需按原条款处理，另核验 Muya 和 7-Zip。ogleans 的浏览器应用与通用包维持既有边界。Nickspeare 的 Folger 材料保留非商业限制，不把语料合并为可自由再分发的软件授权。未批准任何自动放行例外。
 
 ## 8　依赖与分发
 
@@ -52,7 +67,7 @@ V2Wpro 的 sdk.js 直接重导出 src 实现，二者保留原许可。docs/worl
 | G4 | 阻塞 | 依赖图和锁文件仍有未知项，不据此准入发行 |
 | G5 | 部分完成 | 已抽验归档摘要。尚未完成所有安装器、离线包和对应源码验收 |
 | G6 | 部分完成 | 本地及远端检查分开记录。未完成全平台、升级与部署回归 |
-| G7 | 部分完成 | 清单重建、模式、合成漂移、未知项、上游保留、Issue 生命周期有测试。生产定时任务需回读 |
+| G7 | 部分完成 | 清单重建、模式、合成漂移、未知项、上游保留、Issue 生命周期有测试。首次主分支运行识别三处漂移，更新后的快照须继续跟踪 |
 | G8 | 部分完成 | 已独立探测 24 个 Pages 入口。HTTP 可访问不证明运行版本、免费源码及中英文入口一致 |
 
 本地 Node 测试通过数分别为 PearLite727 167、V2Wpro 176、chat-exportable 325 和 Petite Grace 45。前两者完成构建，V2Wpro 还运行评估与依赖检查。chat-exportable 的 SDK 构建与消费测试通过。Petite Grace 的 Playwright 测试在隔离端口 45173 通过 8 项、跳过 1 项。OPin 的 pytest、Ruff、评分门禁和 163 页校验通过。公开快照保存的是取证时点，新增检查以 PR 实时链接为准。
@@ -63,4 +78,4 @@ V2Wpro 的 sdk.js 直接重导出 src 实现，二者保留原许可。docs/worl
 
 ## 本轮抽验记录
 
-治理中枢在 Windows 上使用 Python 3.13 和 tzdata 2026.6，完整测试 424 项通过。附加的时区数据解决了本机缺少 IANA 数据库引起的三个失败，未修改断言。公开发行探针的 262 个条目中，79 个归档摘要一致，7 个未能核验，5 个超过本轮 125,000,000 字节上限，171 个格式未由归档探针处理。没有抓取音乐发行内容。探测范围、版本和附件名见各仓记录。该统计不代表全历史发行合规率。
+治理中枢在 Windows 上使用 Python 3.13 和 tzdata 2026.6，初版完整测试 424 项通过，加入文件变更与发行门禁用例后 426 项通过。附加的时区数据解决了本机缺少 IANA 数据库引起的三个失败，未修改断言。公开发行探针的 262 个条目中，79 个归档摘要一致，7 个未能核验，5 个超过本轮 125,000,000 字节上限，171 个格式未由归档探针处理。没有抓取音乐发行内容。探测范围、版本和附件名见各仓记录。该统计不代表全历史发行合规率。

@@ -39,6 +39,12 @@ The scanner reads raw Git blobs. It records notice paths and blob IDs, literal S
 
 ## Release review · 发行复核
 
-Use python scripts/license_gate.py REVIEW.json on a reviewed distribution manifest. Supply name, commit, builtFrom, sourceSha256 and the packages array. Each package must carry name, version, selectedLicense, use, evidence and a reviewed compatible flag. The test fixture in tests/test_license_governance.py shows the boolean attestations. A networked build also requires deployedCommit and sourceLinkVerified. The command fetches the public revision archive and compares the independently recorded digest. The operator must first verify the actual binary, notices, installation materials and running site. A matching Git archive alone cannot establish completeness.
+Use python scripts/license_gate.py REVIEW.json on a reviewed distribution manifest. Supply name, commit, builtFrom, sourceSha256 and the packages array. Each package must carry name, version, selectedLicense, use, evidence and a reviewed compatible flag. The test fixture in tests/test_license_governance.py shows the boolean attestations. A networked build also requires deployedCommit and sourceLinkVerified. Use a concrete selection for each OR choice. An empty package list needs noDependenciesVerified set to true. The command fetches the public revision archive and compares the independently recorded digest. The operator must first verify the actual binary, notices, installation materials and running site. A matching Git archive alone cannot establish completeness.
 
-发行复核使用独立审查的分发清单。每一包都须绑定版本、实际用途、所选许可和证据。运行时入口及安装资料由验收人员另行核对。脚本会重新下载固定提交的源码并比对摘要，不接受未确认的分发清单。
+发行复核使用独立审查的分发清单。每一包都须绑定版本、实际用途、所选许可和证据。存在 OR 时记录实际选项。空依赖表须另行确认并将 noDependenciesVerified 设为 true。运行时入口及安装资料由验收人员另行核对。脚本会重新下载固定提交的源码并比对摘要，不接受未确认的分发清单。
+
+## File-specific grants · 文件级另授
+
+For a root licensing.json listing exact Git blobs, FILE_GRANT_REVIEW blocks a changed, missing or unreadable scope. Review the new authors, content, histories and grant authority before proposing any replacement. A former grant remains scoped to the original bytes. Directory manifests have separate rules and still require human review.
+
+每次扫描重新比对文件路径和 Git 对象。清单所列文件发生变化、删除或被替换为符号链接时，暂停套用原另授范围。核验新增贡献和授权后才能调整清单。旧对象继续适用原条款。目录规则仍须人工复核。

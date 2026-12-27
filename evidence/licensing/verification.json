@@ -1,0 +1,192 @@
+{
+  "LGXT-Assistant": {
+    "archiveCommit": "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
+    "commit": "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 397,
+    "name": "LGXT-Assistant",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "17e785f0281b42005eefcd31052c11dfc69ea91b7b3666e7085cb1ef45e244e2",
+    "url": "https://github.com/styayur/LGXT-Assistant/archive/b69a845011b019a3a6d4f4d883c7c1384d12dd5a.zip"
+  },
+  "Nickspeare": {
+    "archiveCommit": "73b4a2150be3a7871c88ef939fefc524d51a2a76",
+    "commit": "73b4a2150be3a7871c88ef939fefc524d51a2a76",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 118,
+    "name": "Nickspeare",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "2ba23d643ed13fc860a4cfee2dd2e8a7b8944a5e1b4736ad87d9b1ef0444a826",
+    "url": "https://github.com/styayur/Nickspeare/archive/73b4a2150be3a7871c88ef939fefc524d51a2a76.zip"
+  },
+  "OPin": {
+    "archiveCommit": "6e6b1b952635cb4fe22755ab15c19c633679e2bb",
+    "commit": "6e6b1b952635cb4fe22755ab15c19c633679e2bb",
+    "datasetGrant": "NOASSERTION",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 447,
+    "name": "OPin",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "606eb3fe5597200b722027179a660fe90bf79b8ce371279cfcbaac1b3305b6b8",
+    "url": "https://github.com/styayur/OPin/archive/6e6b1b952635cb4fe22755ab15c19c633679e2bb.zip"
+  },
+  "chat-exportable": {
+    "archiveCommit": "a120baab99d2ae3ae5bb863ed6ac2157cf178e69",
+    "commit": "a120baab99d2ae3ae5bb863ed6ac2157cf178e69",
+    "filesVerified": 0,
+    "licenses": [
+      "LICENSE",
+      "LICENSES/MIT.txt"
+    ],
+    "members": 322,
+    "name": "chat-exportable",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "7bd135c5974472ef18ba58900ab6761919b693994869184d7918c7b99bdcc90c",
+    "url": "https://github.com/styayur/chat-exportable/archive/a120baab99d2ae3ae5bb863ed6ac2157cf178e69.zip"
+  },
+  "compoto": {
+    "archiveCommit": "c5edee4d5b442807fdcf52f595aedc292de5ae1e",
+    "commit": "c5edee4d5b442807fdcf52f595aedc292de5ae1e",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 366,
+    "name": "compoto",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "4bba13a93375e5a47e28027a96d139550192d63a32ddf1e046b158a5fa446543",
+    "url": "https://github.com/styayur/compoto/archive/c5edee4d5b442807fdcf52f595aedc292de5ae1e.zip"
+  },
+  "fitimart": {
+    "archiveCommit": "a47139e1e5430483a5ac46a3785adba93072ed36",
+    "commit": "a47139e1e5430483a5ac46a3785adba93072ed36",
+    "filesVerified": 50,
+    "licenses": [
+      "APPLICATION-LICENSE.md",
+      "LICENSE",
+      "LICENSES/AGPL-3.0-only.txt"
+    ],
+    "members": 283,
+    "name": "fitimart",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "b854891c241404e40b11246cd1255be7dd5ba44aef7c8603e47c110435dfa4fd",
+    "url": "https://github.com/styayur/fitimart/archive/a47139e1e5430483a5ac46a3785adba93072ed36.zip"
+  },
+  "matsh": {
+    "archiveCommit": "7b417d94116c1060a63976c7a433beb596e5acc2",
+    "commit": "7b417d94116c1060a63976c7a433beb596e5acc2",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 544,
+    "name": "matsh",
+    "readmes": [
+      "README.md"
+    ],
+    "sha256": "9c3765fd3eb810b1b0c3e0dd9737860dd06239343dddc9b632668bff71531c9e",
+    "url": "https://github.com/styayur/matsh/archive/7b417d94116c1060a63976c7a433beb596e5acc2.zip"
+  },
+  "pearlite727": {
+    "archiveCommit": "32990cfd595027239225daf22dad9599d6a5645a",
+    "commit": "32990cfd595027239225daf22dad9599d6a5645a",
+    "filesVerified": 0,
+    "licenses": [
+      "LICENSE",
+      "LICENSES/MIT.txt"
+    ],
+    "members": 166,
+    "name": "pearlite727",
+    "readmes": [
+      "README.md"
+    ],
+    "sha256": "16f2d07e121f08fb3ba0ce44b8a86ff1e00d4d15fa3fd4e58b5e862bc27aa508",
+    "url": "https://github.com/styayur/pearlite727/archive/32990cfd595027239225daf22dad9599d6a5645a.zip"
+  },
+  "petite-grace": {
+    "archiveCommit": "cab9fa812c3a0f6bb564375657a4ce5293bc7833",
+    "commit": "cab9fa812c3a0f6bb564375657a4ce5293bc7833",
+    "filesVerified": 0,
+    "licenses": [
+      "LICENSE",
+      "LICENSES/MIT.txt"
+    ],
+    "members": 136,
+    "name": "petite-grace",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "5d5fc49d7a6b1204d4d952501fe112274d2869140f34cfc795f6ff6a0511f078",
+    "url": "https://github.com/styayur/petite-grace/archive/cab9fa812c3a0f6bb564375657a4ce5293bc7833.zip"
+  },
+  "portfolio-governance": {
+    "archiveCommit": "19fd0e8a91ceca5bd75a31a397a26c6bc9516fda",
+    "commit": "19fd0e8a91ceca5bd75a31a397a26c6bc9516fda",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 387,
+    "name": "portfolio-governance",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "809de27fcee38a02ab00e809132551615bd7aca8ab3544087960cd5fe456f1ae",
+    "url": "https://github.com/styayur/portfolio-governance/archive/19fd0e8a91ceca5bd75a31a397a26c6bc9516fda.zip"
+  },
+  "rhizomaybor": {
+    "archiveCommit": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",
+    "commit": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",
+    "filesVerified": 15,
+    "licenses": [
+      "APPLICATION-LICENSE.md",
+      "LICENSE",
+      "LICENSES/AGPL-3.0-only.txt"
+    ],
+    "members": 1159,
+    "name": "rhizomaybor",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "20c0e3dc618246b0f39b4aa885c82f11d162bb90a8d99a239560dfec9e4139ee",
+    "url": "https://github.com/styayur/rhizomaybor/archive/8669e98babe0ecf26a3c243ee24222a3b47eb82b.zip"
+  },
+  "styayur": {
+    "archiveCommit": "910d469a30b54374491587d90734fea71384e313",
+    "commit": "910d469a30b54374491587d90734fea71384e313",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 46,
+    "name": "styayur",
+    "readmes": [
+      "README.md"
+    ],
+    "sha256": "e2d333a7327e99b26a70643edcebc3402fc35a637ab43b8e8006d1cb184356b2",
+    "url": "https://github.com/styayur/styayur/archive/910d469a30b54374491587d90734fea71384e313.zip"
+  }
+}
