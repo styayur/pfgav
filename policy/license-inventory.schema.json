@@ -1,0 +1,209 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "scope",
+    "repositories"
+  ],
+  "properties": {
+    "scope": {
+      "const": "reviewed-public"
+    },
+    "repositories": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "archived",
+          "assets",
+          "boundaries",
+          "decision",
+          "default_branch",
+          "default_branch_sha",
+          "evidencePath",
+          "files",
+          "fingerprints",
+          "fork",
+          "graphPackages",
+          "graphUnresolved",
+          "homepage",
+          "id",
+          "latestObserved",
+          "license",
+          "licenseHistory",
+          "lockedEntries",
+          "manifests",
+          "mirror",
+          "name",
+          "pages",
+          "parent",
+          "reason",
+          "releases",
+          "review",
+          "reviewedCommit",
+          "skipped",
+          "strategy",
+          "template",
+          "visibility"
+        ],
+        "properties": {
+          "archived": {
+            "type": "boolean"
+          },
+          "assets": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "integer",
+              "minimum": 0
+            }
+          },
+          "boundaries": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            }
+          },
+          "decision": {
+            "enum": [
+              "KEEP_EXISTING",
+              "READY_TO_MIGRATE",
+              "MIXED_LICENSE_REQUIRED",
+              "RIGHTS_REVIEW_REQUIRED",
+              "UPSTREAM_PRESERVE",
+              "NOT_APPLICABLE"
+            ]
+          },
+          "default_branch": {
+            "type": "string",
+            "minLength": 1
+          },
+          "default_branch_sha": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{40}$"
+          },
+          "evidencePath": {
+            "type": "string",
+            "minLength": 1
+          },
+          "files": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "fingerprints": {
+            "type": "object",
+            "additionalProperties": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "minProperties": 1
+          },
+          "fork": {
+            "type": "boolean"
+          },
+          "graphPackages": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "graphUnresolved": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "homepage": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "id": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "latestObserved": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "license": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "licenseHistory": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{40}$"
+            }
+          },
+          "lockedEntries": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "manifests": {
+            "type": "object"
+          },
+          "mirror": {
+            "type": "boolean"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "pages": {
+            "type": "boolean"
+          },
+          "parent": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "releases": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "review": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "reviewedCommit": {},
+          "skipped": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "strategy": {
+            "type": "string",
+            "minLength": 1
+          },
+          "template": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "visibility": {
+            "const": "PUBLIC"
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

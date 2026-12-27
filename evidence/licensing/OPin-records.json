@@ -1,0 +1,614 @@
+{
+  "head": "6e6b1b952635cb4fe22755ab15c19c633679e2bb",
+  "records": [
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "chinawriter-e6edd9ea6110980c",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0424/c403988-40708202.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-25ee9ef0d8ba50cd",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0416/c403988-40702628.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-f7bfbef5fe316a79",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0611/c403988-40738627.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-227c54e772c72a9d",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0525/c403988-40726903.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-7fbb49fe7136f114",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0810/c403988-40776857.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "bjp-astro-a624332918c2c4ba",
+      "source": "https://www.bjp.org.cn/kphd/sy/4028c136a0cfe3f301a0d276fa47000a.shtml",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "chinawriter-1846b59286acd17d",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0520/c403988-40723802.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "chinawriter-f0dcf0f1262e9c49",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0630/c403988-40750801.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-509b88311781d8d3",
+      "source": "https://www.chinawriter.com.cn/n1/2026/1026/c403988-40821768.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-c62b9e2d482963e4",
+      "source": "https://www.chinawriter.com.cn/n1/2026/1113/c403988-40833532.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-38dc73ba6dd18bba",
+      "source": "https://www.chinawriter.com.cn/n1/2026/1118/c403988-40836546.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-16b9d53142c153cf",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0821/c403988-40783999.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "esa-2e910add32beef5a",
+      "source": "https://education.esa.int/apply-for-the-space-weather-training-course-2027",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-0878dd3023195393",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0923/c403988-40804437.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "chinawriter-e6facdb04a4a4830",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0717/c403988-40762743.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "cie-7828eddade8b2a32",
+      "source": "https://www.cie.org.cn/list_43/17108.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "doe-8123d48396431274",
+      "source": "https://science.osti.gov/wdts/cci/Key-Dates",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "doe-87074c05f6c2410b",
+      "source": "https://science.osti.gov/wdts/suli/Key-Dates",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "cie-f35833a718634b53",
+      "source": "https://www.cie.org.cn/list_43/17107.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-16dd63d83502f19f",
+      "source": "https://careers.cern/jobs/cern-openlab-summer-student-programme-2027",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-30daccdf20b26f2e",
+      "source": "https://careers.cern/jobs/cern-summer-student-programme-2026-member-and-non-member-state",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "esa-148121b4c44a5c48",
+      "source": "https://education.esa.int/apply-for-the-first-edition-of-the-climate-action-training-course",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 4,
+      "id": "amgen-4a8cb4ba67e9d1a0",
+      "source": "https://amgenscholars.com/university/international-institution-of-information-technology-hyderabad",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 4,
+      "id": "amgen-6588440a3498f4ba",
+      "source": "https://amgenscholars.com/university/kyoto-university",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 4,
+      "id": "amgen-bf2e2650d31a4579",
+      "source": "https://amgenscholars.com/university/the-university-of-tokyo",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "cie-ea378b1e052b1d59",
+      "source": "https://www.cie.org.cn/list_43/17101.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "drivendata-d5a21b78fd043be0",
+      "source": "https://www.drivendata.org/competitions/314/data-to-discovery-propose",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "esa-af9b479c7aa5b31c",
+      "source": "https://education.esa.int/apply-for-the-space-standards-training-course-2027",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-5c663e4313a36f9d",
+      "source": "https://careers.cern/jobs/tsc-admin",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-732b3ebcde600732",
+      "source": "https://careers.cern/jobs/tsc-me",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-cd015f8a1f4c2dd3",
+      "source": "https://careers.cern/jobs/tsc-co",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "cie-b54ffff576d5d866",
+      "source": "https://www.cie.org.cn/list_43/17104.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "gsoc-41f4f8ba98405a8f",
+      "source": "https://developers.google.com/open-source/gsoc/timeline",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 10,
+      "id": "chinawriter-cc7f8781f8f55493",
+      "source": "https://www.chinawriter.com.cn/n1/2026/1117/c403988-40835261.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "cie-b94d031bb7005574",
+      "source": "https://www.cie.org.cn/list_43/17105.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 9,
+      "id": "cie-357d82a4ef642be4",
+      "source": "https://www.cie.org.cn/list_43/17086.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 8,
+      "id": "chinawriter-cb1b0229c3803367",
+      "source": "https://www.chinawriter.com.cn/n1/2026/1118/c403988-40836321.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-f84184bc14e5e57a",
+      "source": "https://careers.cern/jobs/short-term-internship-2027-data-science-ai-analytics",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "cern-fdef4d81d06c57e4",
+      "source": "https://careers.cern/jobs/short-term-internship-2027-mechanical-engineering",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-03191c9d2dde1594",
+      "source": "https://www.drivendata.org/competitions/297/whats-up-docs",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-cb6bd5f9bbbe86e1",
+      "source": "https://www.drivendata.org/competitions/66/flu-shot-learning",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-4e0e7da8b7f28ba8",
+      "source": "https://www.drivendata.org/competitions/57/nepal-earthquake",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-a781fc2c0793fa48",
+      "source": "https://www.drivendata.org/competitions/87/competition-image-classification-wildlife-conservation",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-c3b292fd42dffdf2",
+      "source": "https://www.drivendata.org/competitions/44/dengai-predicting-disease-spread",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-e6c9e5e1ce22c27f",
+      "source": "https://www.drivendata.org/competitions/7/pump-it-up-data-mining-the-water-table",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "chinawriter-fd015bcbf4ebe6f9",
+      "source": "https://www.chinawriter.com.cn/n1/2026/0410/c403988-40698949.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "cie-a0f46df45ee1d5f7",
+      "source": "https://www.cie.org.cn/list_43/17080.html",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 5,
+      "id": "drivendata-78ec621c09c24c38",
+      "source": "https://www.drivendata.org/competitions/group/competition-nasa-spacecraft",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-0293406e6bfdaf9a",
+      "source": "https://www.mlh.com/events/jamhacks-10.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-1d2d34d15b80e11c",
+      "source": "https://www.mlh.com/events/hackdavis-2026-hackathon.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-2aff81017aebcf19",
+      "source": "https://www.mlh.com/events/kenthackit.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-2d77a0a4bc305a44",
+      "source": "https://www.mlh.com/events/george-hacks-health-hackathon-2026.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-3a48961f61afa398",
+      "source": "https://www.mlh.com/events/hack-kosice-22.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-3b163d09c596f7b3",
+      "source": "https://www.mlh.com/events/hack4her.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-3b9a2e98f4fe4476",
+      "source": "https://www.mlh.com/events/uwb-hacks-26-the-future.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-42118df883a92b03",
+      "source": "https://www.mlh.com/events/victor-hacks-11.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-42da79510a8d6c7a",
+      "source": "https://www.mlh.com/events/conhacks-2026-a1.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-478d90752f31ae09",
+      "source": "https://www.mlh.com/events/la-hacks-b3.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-47fd5b82746e16f1",
+      "source": "https://www.mlh.com/events/datahacks.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-57efd65d05565405",
+      "source": "https://www.mlh.com/events/fullyhacks.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-60577a56d1e04b59",
+      "source": "https://www.mlh.com/events/quackhacks-3.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-69b7499fba5ef2c4",
+      "source": "https://www.mlh.com/events/bearhacks-2026.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-6b34e5a90b6800bd",
+      "source": "https://www.mlh.com/events/masseyhacks-c5.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-7c084731e147954d",
+      "source": "https://www.mlh.com/events/hook-em-hacks.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-81f339c5487bbf43",
+      "source": "https://www.mlh.com/events/citrus-hack-02.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-8a6e5bfb37161265",
+      "source": "https://www.mlh.com/events/hack-arizona-b3.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-8b798d7f7b2e01a4",
+      "source": "https://www.mlh.com/events/hackprinceton-spring-2026.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-8c2c68a8a902441c",
+      "source": "https://www.mlh.com/events/mpc-hacks.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-97263ec75599703d",
+      "source": "https://www.mlh.com/events/dragonhack-2026.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-a45b9540984bab23",
+      "source": "https://www.mlh.com/events/hackmesa-2-0.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-af36b3eaac857092",
+      "source": "https://www.mlh.com/events/hackhcc.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-b2c41bf74df58f94",
+      "source": "https://www.mlh.com/events/marihacks-c5.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-b4f59b6ecd6753c5",
+      "source": "https://www.mlh.com/events/hackabull-vii.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-d12a45d3c407ffc7",
+      "source": "https://www.mlh.com/events/broncohacks-2026.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-d446a75d71fb0307",
+      "source": "https://www.mlh.com/events/hacktech-7d.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-d91c96b725576f4a",
+      "source": "https://www.mlh.com/events/nmit-hacks-99.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-de60ee3b0b3ecba1",
+      "source": "https://www.mlh.com/events/lakerhacks.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-de7e1f807b976d66",
+      "source": "https://www.mlh.com/events/midnight-hackathon-88.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-dee189ab3417478c",
+      "source": "https://www.mlh.com/events/hackku-e5.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-df4498683615d6da",
+      "source": "https://www.mlh.com/events/designverse.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-e794606b66d1afd1",
+      "source": "https://www.mlh.com/events/keanuhackthis.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-ebe72c1c9b574f1f",
+      "source": "https://www.mlh.com/events/starkhacks.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-f8d9640078ce77f6",
+      "source": "https://www.mlh.com/events/interhack-bcn.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-fda8d5c49dcdad2f",
+      "source": "https://www.mlh.com/events/hackprix-season-3.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-fdb0f748a7717fae",
+      "source": "https://www.mlh.com/events/hackupc-31.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 7,
+      "id": "mlh-ff8ddd13ac767d93",
+      "source": "https://www.mlh.com/events/ai-hackfest-e3.md",
+      "terms": "NOASSERTION"
+    },
+    {
+      "disposition": "LINK_ONLY_PENDING_RIGHTS",
+      "evidenceFields": 6,
+      "id": "pku-iie-4bfdcf465463e0b3",
+      "source": "https://sie.pku.edu.cn/xwgg/tzgg/9be2e321938044d9b10611cee56d707a.htm",
+      "terms": "NOASSERTION"
+    }
+  ]
+}

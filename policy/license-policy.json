@@ -1,0 +1,315 @@
+{
+  "decisions": {
+    "AnamaAura": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "Cargo.toml",
+      "reason": "保留文件级互惠，WebView2 及打包库依 security/notices 核对。",
+      "strategy": "MPL-2.0"
+    },
+    "Caligura": {
+      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "evidencePath": "NOTICE.md",
+      "reason": "Node 运行时、MuPDF 与四套 OFL 字体分别保留。另授应用须取得原创权属证明和外部贡献同意，逐份核对测试 PDF 嵌入权。",
+      "strategy": "GPL-3.0-or-later"
+    },
+    "Entomarium": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "data/derived/media.jsonl",
+      "reason": "仅自编结构数据适用 LICENSE-DATA，原创文字按 LICENSE-CONTENT。照片逐条保留作者和版本，核实程序版本选项。",
+      "strategy": "AGPL v3 family + CC0-1.0 + CC-BY-4.0"
+    },
+    "Ergondesu": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "NOTICE",
+      "reason": "基础设施保留 Apache，分发时附桌面第三方许可。",
+      "strategy": "Apache-2.0"
+    },
+    "Jielliuq": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "package.json",
+      "reason": "SDK 引用引擎实现，未证实独立代码链，继续原许可。仅对新写且权属清楚的接口评估 Apache。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "LGXT-Assistant": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "NOTICE.md",
+      "reason": "核对移动端 Flet、Flutter 和编辑器声明。保留源码中的其他 GPL 授权。",
+      "strategy": "AGPL-3.0-only + third party"
+    },
+    "Nickspeare": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "nickspeare/data/provenance.json",
+      "reason": "Folger 缓存与衍生图谱受既有非商业条款约束，禁止当作自由软件数据再分发。发布代码包需隔离语料并核对授权范围。",
+      "strategy": "AGPL-3.0-or-later + CC-BY-NC-3.0"
+    },
+    "OPin": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "docs/data/opportunities.json",
+      "reason": "程序和公告权利分开。保留逐条来源、日期、引用及原始网址，未授权正文不进入开放数据包。",
+      "strategy": "AGPL-3.0-only + source-specific"
+    },
+    "OmniRoute-PS": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "NOTICE",
+      "reason": "路由与协议集成复用价值高，若演变为独立托管应用再评估。",
+      "strategy": "Apache-2.0"
+    },
+    "Skimmer-Scraper": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "docs/LICENSE-AUDIT.md",
+      "reason": "保留引擎、纹理编解码器声明与模型元数据。GLB 交换不改变用户世界授权。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "TinySTT": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY_NOTICES.md",
+      "reason": "已归档，只读审计。保留 sherpa 回移补丁声明。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "TinyTTS": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY_NOTICES.md",
+      "reason": "已归档，只读审计。保留后续版本选择。",
+      "strategy": "GPL-3.0-or-later"
+    },
+    "V2Wpro": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "sdk.js",
+      "reason": "网页应用依据原 MIT 再许可。SDK 共享源码、流式包、格式及 CLI 保留 MIT。世界素材按 examples/CREDITS.md 单列。",
+      "strategy": "AGPL-3.0-only + MIT"
+    },
+    "calligra": {
+      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "evidencePath": "apps/web/public/THIRD_PARTY_NOTICE.md",
+      "reason": "保留字形索引、OFL、文鼎和扫描件独立条款。查 ec72514d932d7cd88ec258f12cfdfbdff4eb5ad6 联署内容，区分依赖更新与代码贡献，取得必要同意。",
+      "strategy": "GPL-3.0-or-later"
+    },
+    "cdswitch": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "LICENSE",
+      "reason": "轻量脚本保留许可和版权。",
+      "strategy": "MIT"
+    },
+    "chat-exportable": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "scripts/build-sdk.mjs",
+      "reason": "应用分发按 MIT 再许可条款调整。共享核心、SDK、CEA 规范及原创向量保留 MIT，用户对话和媒体自行授权。核对嵌入字体及样式。",
+      "strategy": "AGPL-3.0-only + MIT"
+    },
+    "chat-exportable-beta": {
+      "decision": "NOT_APPLICABLE",
+      "evidencePath": "README.md",
+      "reason": "预览部署仓。按实际构建提交携带上游声明，空缺根文件不能推定为无权利。",
+      "strategy": "deployment"
+    },
+    "compoto": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "docs/licensing.md",
+      "reason": "应用遵从现有许可，测试样本和回归夹具按来源单独判断。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "fitimart": {
+      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "evidencePath": "package.json",
+      "reason": "需核对历史三次根授权和 Yur Stya 联署，另取原创程序再授权证明。外部行情与译文不随程序授权。",
+      "strategy": "MPL-2.0"
+    },
+    "gitpad-plus": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY_NOTICES.md",
+      "reason": "独立保留 Windows SDK、Win2D 及 KaTeX 字体条款。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "glyphibe": {
+      "decision": "RIGHTS_REVIEW_REQUIRED",
+      "evidencePath": "docs/adr/0001-license-and-clean-implementation.md",
+      "reason": "既有决议覆盖原创程序和知识条目。改变文件级复用承诺前须核验两类权利及应用与 CLI 边界。",
+      "strategy": "MPL-2.0"
+    },
+    "gtk-rs-core": {
+      "decision": "UPSTREAM_PRESERVE",
+      "evidencePath": "LICENSE",
+      "reason": "上游派生，保留各 crate 许可证。",
+      "strategy": "MIT"
+    },
+    "ipa-first-tts": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "apps/desktop/Cargo.toml",
+      "reason": "应用和核心分别治理，eSpeak 依赖及语音模型独立核验。",
+      "strategy": "GPL-3.0-or-later + MPL-2.0"
+    },
+    "matsh": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "NOTICE",
+      "reason": "原创交互和解说与 John Verzani 教材分开署名，保留上游 MIT，翻译、图表和引文逐项追源。",
+      "strategy": "MIT"
+    },
+    "musical-spinningtop": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "docs/data-provenance.md",
+      "reason": "百科摘录保留署名与相同方式共享。字体依 OFL，核实程序版本选项和媒体分发权。",
+      "strategy": "AGPL v3 family + CC-BY-SA-4.0"
+    },
+    "mzk": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY.md",
+      "reason": "轻量工具，保留第三方清单。",
+      "strategy": "MIT"
+    },
+    "mzkpi": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "Cargo.toml",
+      "reason": "轻量工具，按锁文件核对打包依赖。",
+      "strategy": "MIT"
+    },
+    "ogleans": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "docs/licensing.md",
+      "reason": "浏览器应用保留 GPL 后续版本选项，SDK 与公共组件保留 MPL。再许可前核实联署及所有相关文件。",
+      "strategy": "MPL-2.0 + GPL-3.0-or-later"
+    },
+    "pearlite727": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "docs/DATA-POLICY.md",
+      "reason": "MIT 允许应用再许可，原教材和测试授权保留。Rapier 0.19.3 为 Apache，历史 Three.js 声明不删除，外部实验数据须按来源引用。",
+      "strategy": "AGPL-3.0-only + MIT"
+    },
+    "petite-grace": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "THIRD_PARTY_NOTICES.md",
+      "reason": "按原 MIT 授权分发应用，保留直接运行依赖全文。课程材料及用户笔记独立。",
+      "strategy": "AGPL-3.0-only + MIT"
+    },
+    "portfolio-governance": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "LICENSE",
+      "reason": "治理工具可独立复用，不改变产品授权。",
+      "strategy": "MIT"
+    },
+    "publishing-workbench": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "LICENSE-CONTENT",
+      "reason": "保留出版内容与程序分离及 vendor 声明。",
+      "strategy": "AGPL-3.0-only + content"
+    },
+    "purqiek": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "tools/license-audit.mjs",
+      "reason": "扩展与网站均有应用属性，保留可复用公共集成接口的宽松许可。若独立服务分离再审。",
+      "strategy": "Apache-2.0"
+    },
+    "rhizomaybor": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "lib/project/export.ts",
+      "reason": "编辑器、模板和导出运行时须按实际带出文件核验 MPL。Muya、7-Zip 与 unRAR 条款单列。用户文字不自动改证，新宽松运行时需独立权属证明。",
+      "strategy": "MPL-2.0"
+    },
+    "ripple": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY_NOTICES.md",
+      "reason": "保持模块可组合及文件级互惠。",
+      "strategy": "MPL-2.0"
+    },
+    "sherpa-onnx": {
+      "decision": "UPSTREAM_PRESERVE",
+      "evidencePath": "LICENSE",
+      "reason": "上游派生，模型及样例独立追踪。",
+      "strategy": "Apache-2.0"
+    },
+    "siny": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "crates/tinytts/LICENSE",
+      "reason": "分别保留语音组件及模型条款，核对二进制组合。",
+      "strategy": "AGPL-3.0-only + GPL-3.0-or-later"
+    },
+    "styayur": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "scripts/LICENSE",
+      "reason": "个人资料与脚本、工作流分别治理。",
+      "strategy": "CC-BY-4.0 + MIT"
+    },
+    "styayur.github.io": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "LICENSE",
+      "reason": "仅维持跳转与现有 GPL。无明确版本选择前不补写 SPDX。",
+      "strategy": "GPL v3 family"
+    },
+    "terics": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "python/terics/ics.py",
+      "reason": "Python 日历转换、命令行和浏览器扩展复用同一连接器与 iCalendar 格式，保留跨系统嵌入能力与 MIT 许可。",
+      "strategy": "MIT"
+    },
+    "three-mesh-bvh": {
+      "decision": "UPSTREAM_PRESERVE",
+      "evidencePath": "LICENSE",
+      "reason": "上游派生，保留原始署名。",
+      "strategy": "MIT"
+    },
+    "trucli": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY_NOTICES.md",
+      "reason": "保留外部贡献者 damienadams 权利，扩展和本机程序分别核验。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "vextessera": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "licenses/README.md",
+      "reason": "仿真程序与知识内容、外部参考和图表分开。核验 FFmpeg 组合及其对应源码。",
+      "strategy": "AGPL-3.0-only + third party"
+    },
+    "whinset": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "LICENSE",
+      "reason": "轻量脚本保留 MIT。",
+      "strategy": "MIT"
+    },
+    "wumen": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "docs/THIRD_PARTY_LICENSES.md",
+      "reason": "分发各浏览器扩展时核对随附许可。",
+      "strategy": "AGPL-3.0-only"
+    },
+    "wutnet": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "THIRD_PARTY.md",
+      "reason": "保持工具复用与 Android 通知。",
+      "strategy": "MIT"
+    },
+    "zakruor": {
+      "decision": "KEEP_EXISTING",
+      "evidencePath": "tools/license-audit.mjs",
+      "reason": "CLI 与网页接口保留 Apache。",
+      "strategy": "Apache-2.0"
+    }
+  },
+  "defaults": {
+    "application": [
+      "AGPL-3.0-only"
+    ],
+    "component": [
+      "MPL-2.0",
+      "Apache-2.0"
+    ],
+    "data": [
+      "CC-BY-4.0",
+      "CC0-1.0"
+    ],
+    "documentation": [
+      "CC-BY-SA-4.0"
+    ],
+    "font": [
+      "OFL-1.1"
+    ],
+    "script": [
+      "MIT"
+    ],
+    "sdk": [
+      "Apache-2.0"
+    ],
+    "specification": [
+      "CC0-1.0"
+    ]
+  },
+  "version": 1
+}

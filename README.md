@@ -1,6 +1,6 @@
 # Portfolio Governance
 
-[简体中文](README.zh-CN.md) · [Admission](docs/repository-admission.md) · [Native controls](docs/native-governance-lifecycle.md) · [Operations](docs/automation.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE)
+[简体中文](README.zh-CN.md) · [Admission](docs/repository-admission.md) · [Native controls](docs/native-governance-lifecycle.md) · [Operations](docs/automation.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE) · [AGPL-first policy](LICENSE_POLICY.md) · [License operations](docs/licensing/decision-tree.md)
 
 This repository maintains policies, tests and public repository audits for [styayur](https://github.com/styayur). Each product owns its CI, security checks, releases and deployment. GitHub Rulesets enforce required checks on the current PR head. Eligible changes use repository-local native auto-merge where enabled. Maintainers review workflow and permission changes.
 
