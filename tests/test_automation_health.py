@@ -359,3 +359,23 @@ def test_classic_checks_bind_head_and_app(monkeypatch):
     assert health.control_status(repo, []) == "VERIFIED"
     check["head_sha"] = "old"
     assert health.control_status(repo, []) == "NO_EVIDENCE"
+
+
+def test_registration_limits_scheduled_slots_without_relaxing_push_or_grace():
+    w = dict(id=1, name="CodeQL", path="codeql.yml", state="active", created_at="2026-12-21T12:15:36+08:00")
+    now = datetime(2026, 12, 27, tzinfo=timezone.utc)
+    src = dict(push=True, scheduled=True, schedule=[dict(cron="17 3 * * 1")])
+    push = dict(workflow_id=1, id=4, event="push", created_at="2026-12-22T05:00:00Z",
+                head_sha="head", conclusion="success", html_url="url")
+    row = health.classify(w, [push], "head", src, now)
+    assert row["status"] == "HEALTHY" and row["schedule"] is None
+    assert health.classify(w, [], "head", src, now)["signals"] == ["head_push_not_observed"]
+    assert health.classify(w, [], "head", dict(src, push=False), now)["status"] == "NO_EVIDENCE"
+    later = datetime(2026, 12, 28, 9, 17, tzinfo=timezone.utc)
+    assert "schedule_overdue" in health.classify(w, [push], "head", src, later)["signals"]
+    for created in (None, "2026-12-21T03:17:00Z", "2026-12-20T12:00:00Z"):
+        sample = dict(w, created_at=created)
+        assert "schedule_overdue" in health.classify(sample, [push], "head", src, now)["signals"]
+    for created in ("bad", "2026-12-22", "2027-01-01T00:00:00Z"):
+        sample = dict(w, created_at=created)
+        assert "UNKNOWN_SCHEDULE" in health.classify(sample, [push], "head", src, now)["signals"]

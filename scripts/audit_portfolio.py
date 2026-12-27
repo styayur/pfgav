@@ -696,7 +696,7 @@ def audit_repository(repository, *, frozen=False):
         "open_prs": len(pulls) if isinstance(pulls, list) else None,
         "open_issues": len([issue for issue in issues if "pull_request" not in issue]) if isinstance(issues, list) else None,
         "workflows": [
-            {key: workflow.get(key) for key in ("id", "name", "path", "state")}
+            {key: workflow.get(key) for key in ("id", "name", "path", "state", "created_at")}
             for workflow in workflows.get("workflows", [])
         ],
         "rulesets": [
