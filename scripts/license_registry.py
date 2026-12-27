@@ -33,6 +33,14 @@ def build():
         if (row["visibility"] != "PUBLIC" or row["id"] != rid or row["name"] != name
                 or row["default_branch_sha"] != source["head"]):
             raise ValueError("snapshot mismatch")
+        # Approved input fingerprints can precede the merge of the hub PR.
+        if "reviewedInputs" in record:
+            if name != "portfolio-governance":
+                raise ValueError("unexpected override")
+            source = record["reviewedInputs"]
+            row["reviewedCommit"] = source["head"]
+        else:
+            row["reviewedCommit"] = row["default_branch_sha"]
         notices = source["notices"]
         releases = record["releases"]
         sbom = EVIDENCE / (name + ".spdx.json.gz")

@@ -29,7 +29,8 @@ def test_schemas_and_reproduction():
     assert inventory == load(POLICY / "license-inventory.json")
     for r in inventory["repositories"]:
         assert r["visibility"] == "PUBLIC"
-        source = read(EVIDENCE / (r["name"] + ".json.gz"))["source"]
+        record = read(EVIDENCE / (r["name"] + ".json.gz"))
+        source = record.get("reviewedInputs", record["source"])
         assert not drift(r, r, source)
         if r["fork"] or r["mirror"]:
             assert r["decision"] == "UPSTREAM_PRESERVE"
