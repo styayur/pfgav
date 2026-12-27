@@ -2,6 +2,8 @@
 
 每个仓库名链接到压缩 JSON。source.dependencies 按锁文件、包、版本、许可与用途记录。source.assets 为候选资产路径，source.notices 为通知路径和 Git 对象，history 提供提交与联署线索。releases 保存历次公开发行链接、附件和摘要。archiveChecks 对本次抽取的归档核对 SHA-256 并统计声明文件。siteCheck 为入口页探测。逐项查看 [待复核包和版本](../../evidence/licensing/dependency-review.json.gz)。
 
+[固定提交的 Actions 许可补证](../../evidence/licensing/actions-notices.json.gz)按项目、包名和实际引用映射到上游提交。records 内的 upstreamRoot 提供路径、Git 对象、SHA-256 和识别结果，utf8BySha256 按摘要保存原文。49 个固定版本对应 292 条记录。其中 280 条根文件识别为 MIT，5 条为 Apache-2.0。7 条仍为 NOASSERTION，涉及 Swatinem/rust-cache 与 taiki-e/install-action。来源为固定 ref 的 GitHub 许可接口，接口不可读时从相同提交读取原文并与已知条款正文比对。保留各自的版权头。没有推定传递依赖、组合包或运行时分发权。未固定版本及其他 152 条记录仍须另查。下表保留初始扫描数。
+
 锁文件条目可能重复。依赖图来自 GitHub SPDX 导出，含项目本身、工具、CI 和可选包。待核列计入无版本、无许可、旧式及无法解析表达式，同一个包可能在多处出现。另查锁文件中许可为空的记录。覆盖限制包括二进制指针、大文件及未支持的清单。归档列是核对成功数与探测列表条目数，0/0 表示无探测。安装、嵌入和许可义务仍需独立核验。
 
 | 仓库 | 锁条目 | 图中包 | 图待核 | 覆盖限制 | 发行数 | 附件摘要 | 站点 |

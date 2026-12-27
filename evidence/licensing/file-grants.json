@@ -772,7 +772,7 @@
       "scope": "Original application code exclusively owned by styayur in the listed Git blobs only",
       "spdxExpression": "AGPL-3.0-only OR MPL-2.0"
     },
-    "merged": false,
+    "merged": true,
     "pr": "https://github.com/styayur/glyphibe/pull/79",
     "reviewedHead": "7d63d741196405c0b83977cd51b23834d95da99b"
   },

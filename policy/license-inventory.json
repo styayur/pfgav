@@ -2351,9 +2351,12 @@
         "vendor": 753
       },
       "boundaries": {
+        "APPLICATION-LICENSE.md": "697f11be28041803775795f20cd711876b1596d8",
         "LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
+        "LICENSES/AGPL-3.0-only.txt": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "THIRD_PARTY_NOTICES": "c71d713e53ad44df77ee80984c41a11a6af7258f",
         "docs/adr/0001-license-and-clean-implementation.md": "33c469611bf62481aa4f1dd99e45bee350bfaa64",
+        "licensing.json": "85566a2ebddfd69e0280a8369f0df221beff9e05",
         "security/glib-regression/LICENSE": "8fc9b81b7396973e2342c8596a5ee8a6dfa1c7b3",
         "third-party/licenses/005fc765ddc5115da796cca915baa9557abae13ff35e0a47c47affc56f6c414d.txt": "a0f82a1f8ea9c0a5fd2707d7c9939778ba756b3e",
         "third-party/licenses/016d20f335060a70e79d9fcf8dfaa6201114d65d592211f4bdfb8ae9ca2bc1dc.txt": "180fc3b760b4858dd65ce372539e39794033206e",
@@ -2804,15 +2807,15 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "26aa12e5a3e35baa5881f8fba9c15e1aae695685",
+      "default_branch_sha": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
       "evidencePath": "docs/adr/0001-license-and-clean-implementation.md",
-      "files": 1262,
+      "files": 1265,
       "fingerprints": {
         "assets": "8cec970a700f07fd910e290245390f16739ec2362e816cb35ab6e55ebf6e5dfb",
         "dependencies": "6ad96af6700e565bb5e2a52f60b586ec8ef26bcbfe663d7d5e6bb025f04b876c",
         "locks": "83dfae62abaf177808fa09d5a0b085eb2ed728ccf5b8698c0229fcc36996c3c8",
         "manifests": "bf41a97a2789e4833bfff948be8765cffd4fe9711dce828c092b8ae8e0d8f042",
-        "notices": "64eb53c26daaafa38adb1b3886a701055704df176193af5fecf42f9048a9c78a",
+        "notices": "9a4eff621fb288e84e14cb4eb3355346ab86f1cdec31485fbbf18cebbe5e09ab",
         "readme": "00a795298f9d370161cc99f9c6b0ebad43aec08ddf911bca29ca61cd29064246",
         "spdx": "9082d908d49729e57e0182e62cedd24d50ddd6205b826261c6b060f11ac7eed7",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -2937,7 +2940,7 @@
         "MANIFEST_REVIEW",
         "SPDX_REVIEW"
       ],
-      "reviewedCommit": "26aa12e5a3e35baa5881f8fba9c15e1aae695685",
+      "reviewedCommit": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
       "skipped": 0,
       "strategy": "AGPL-3.0-only OR MPL-2.0 (listed owner code only)",
       "template": null,
@@ -4245,9 +4248,9 @@
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
+      "default_branch_sha": "912bc99c5adaa29e5de63308b8af3ba942286ad4",
       "evidencePath": "LICENSE",
-      "files": 392,
+      "files": 394,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -4279,7 +4282,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
+      "reviewedCommit": "912bc99c5adaa29e5de63308b8af3ba942286ad4",
       "skipped": 92,
       "strategy": "MIT",
       "template": null,

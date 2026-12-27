@@ -389,12 +389,12 @@
       "dependencies": "6ad96af6700e565bb5e2a52f60b586ec8ef26bcbfe663d7d5e6bb025f04b876c",
       "locks": "83dfae62abaf177808fa09d5a0b085eb2ed728ccf5b8698c0229fcc36996c3c8",
       "manifests": "bf41a97a2789e4833bfff948be8765cffd4fe9711dce828c092b8ae8e0d8f042",
-      "notices": "64eb53c26daaafa38adb1b3886a701055704df176193af5fecf42f9048a9c78a",
+      "notices": "9a4eff621fb288e84e14cb4eb3355346ab86f1cdec31485fbbf18cebbe5e09ab",
       "readme": "00a795298f9d370161cc99f9c6b0ebad43aec08ddf911bca29ca61cd29064246",
       "spdx": "9082d908d49729e57e0182e62cedd24d50ddd6205b826261c6b060f11ac7eed7",
       "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
-    "head": "26aa12e5a3e35baa5881f8fba9c15e1aae695685",
+    "head": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
     "id": 1435515075,
     "name": "glyphibe",
     "review": [
@@ -585,7 +585,7 @@
       "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
       "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
-    "head": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
+    "head": "912bc99c5adaa29e5de63308b8af3ba942286ad4",
     "id": 1449400406,
     "name": "portfolio-governance",
     "review": [

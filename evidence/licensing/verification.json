@@ -95,6 +95,24 @@
     "sha256": "b854891c241404e40b11246cd1255be7dd5ba44aef7c8603e47c110435dfa4fd",
     "url": "https://github.com/styayur/fitimart/archive/a47139e1e5430483a5ac46a3785adba93072ed36.zip"
   },
+  "glyphibe": {
+    "archiveCommit": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
+    "commit": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
+    "filesVerified": 10,
+    "licenses": [
+      "APPLICATION-LICENSE.md",
+      "LICENSE",
+      "LICENSES/AGPL-3.0-only.txt"
+    ],
+    "members": 1265,
+    "name": "glyphibe",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "8eaba00d03b544ebbfd788271ab8c6255f71d6dbfa4d63d324c85c2bffa4aded",
+    "url": "https://github.com/styayur/glyphibe/archive/5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2.zip"
+  },
   "matsh": {
     "archiveCommit": "7b417d94116c1060a63976c7a433beb596e5acc2",
     "commit": "7b417d94116c1060a63976c7a433beb596e5acc2",
@@ -174,6 +192,36 @@
     ],
     "sha256": "809de27fcee38a02ab00e809132551615bd7aca8ab3544087960cd5fe456f1ae",
     "url": "https://github.com/styayur/portfolio-governance/archive/19fd0e8a91ceca5bd75a31a397a26c6bc9516fda.zip"
+  },
+  "portfolio-governance-107": {
+    "archiveCommit": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
+    "commit": "97100ccdc0293b89b5c9a4eca67a07a42561b5d9",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 392,
+    "name": "portfolio-governance-107",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "1ff59080a49f0504d09ad165115f3e167e3a209946a1384723b74e673d1dca08",
+    "url": "https://github.com/styayur/portfolio-governance/archive/97100ccdc0293b89b5c9a4eca67a07a42561b5d9.zip"
+  },
+  "portfolio-governance-108": {
+    "archiveCommit": "912bc99c5adaa29e5de63308b8af3ba942286ad4",
+    "commit": "912bc99c5adaa29e5de63308b8af3ba942286ad4",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 394,
+    "name": "portfolio-governance-108",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "5cb6121c1efba4f7a16c0552eb0c09ddb535011dfa34c5e6be579fbd55c9e8be",
+    "url": "https://github.com/styayur/portfolio-governance/archive/912bc99c5adaa29e5de63308b8af3ba942286ad4.zip"
   },
   "rhizomaybor": {
     "archiveCommit": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",
