@@ -526,7 +526,8 @@ def frozen_alerts(app):
     )
 
 
-def audit_repository(repository, *, frozen=False):
+def audit_repository(repository, *, frozen=False, previous=None):
+    from incremental import restore
     import yaml
     name = repository["full_name"]
     branch = repository.get("default_branch") or "main"
@@ -583,6 +584,10 @@ def audit_repository(repository, *, frozen=False):
         is_error(code_scanning) and code_scanning.get("_http_status") == 404
         and code_scanning["_error"].casefold() == "no analysis found"
     )
+    upstream_pending = isinstance(dependabot, list) and any(
+        (alert.get("security_advisory") or {}).get("ghsa_id") == "GHSA-rr9w-vmjp-9cg9"
+        and not (alert.get("security_vulnerability") or {}).get("first_patched_version")
+        for alert in dependabot)
     # Never persist alert bodies, nested metadata or upstream error text.
     for key, result in (("secret_scanning", secret_scanning), ("dependabot", dependabot),
                         ("code_scanning", code_scanning)):
@@ -612,8 +617,13 @@ def audit_repository(repository, *, frozen=False):
             "created_at": str, "run_started_at": (str, type(None)),
             "conclusion": (str, type(None)),
         })
-    files = {}
+    key = dict(id=repository["id"], default_branch=branch, default_branch_sha=sha,
+               workflows=workflows.get("workflows", []))
+    files, retired = restore(previous or {}, key, DOCUMENT_PATHS)
+    reused = len(files) + len(retired)
     for path in DOCUMENT_PATHS:
+        if path in files:
+            continue
         files[path] = gh_json([endpoint(name, f"/contents/{path}?{urlencode({'ref': sha or branch})}")])
         if not is_error(files[path]) and not files[path].get("sha"):
             files[path] = api_error("Missing file metadata", "INVALID_RESPONSE")
@@ -623,6 +633,9 @@ def audit_repository(repository, *, frozen=False):
     for workflow in workflows.get("workflows", []):
         path = workflow["path"]
         if not path.startswith(".github/workflows/") or not sha:
+            continue
+        if workflow["id"] in retired:
+            sources[path] = dict(status="ABSENT", reason="WORKFLOW_NOT_IN_DEFAULT_COMMIT", commit_sha=sha)
             continue
         source = gh_json([endpoint(name, f"/contents/{path}?{urlencode({'ref': sha})}")])
         if is_error(source) and source["_category"] == "NOT_FOUND":
@@ -710,6 +723,11 @@ def audit_repository(repository, *, frozen=False):
             )}, "assets": len(release.get("assets", []))} for release in releases
         ] if isinstance(releases, list) else [],
         "tags": [tag.get("name") for tag in tags] if isinstance(tags, list) else [],
+        "classic_reviews": protection.get("required_pull_request_reviews"),
+        "restricted_rules": any(result.get("_category") == "PERMISSION" and result.get("_http_status") == 403
+                                for result in (protection, rulesets) if is_error(result)),
+        "upstream_pending": upstream_pending,
+        "reused_files": reused,
         "classic_status_checks": protection.get("required_status_checks") if not is_error(protection) else None,
         "branch_protection": "present" if not is_error(protection) else (
             "absent" if protection["_category"] == "NOT_FOUND" and "Branch not protected" in protection["_error"] else "unknown"
@@ -746,6 +764,10 @@ def audit_repository(repository, *, frozen=False):
             item["api_status"][key] = {"status": "OK"}
     for key, error in item["codeql_coverage"]["errors"].items():
         item["api_status"][key] = count_or_error(error)
+    for key in ("rulesets", "protection"):
+        status = item["api_status"][key]
+        if status.get("error_category") == "PERMISSION" and status.get("http_status") == 403:
+            status.update(expected_unavailable=True, reason="UNKNOWN_RESTRICTED")
     if frozen:
         item["api_status"]["secret_scanning"].update(expected_unavailable=True, reason="POLICY_FROZEN")
         item["secret_scanning_alerts"] = {"status": "POLICY_FROZEN", "count": None}
@@ -765,7 +787,7 @@ def audit_repository(repository, *, frozen=False):
     return item, evidence
 
 
-def collect_inventory(*, frozen=False):
+def collect_inventory(*, frozen=False, previous=None):
     repositories = gh_json([
         f"users/{OWNER}/repos?type=owner&per_page=100",
     ], paginate=True)
@@ -786,7 +808,7 @@ def collect_inventory(*, frozen=False):
         errors.append({"endpoint": "repositories", **count_or_error(repositories)})
     else:
         for repository in sorted(filter(public_repository, repositories), key=lambda row: row["full_name"]):
-            item, evidence = audit_repository(repository, frozen=frozen)
+            item, evidence = audit_repository(repository, frozen=frozen, previous=previous)
             inventory.append(item)
             raw[repository["full_name"]] = evidence
             for key, status in item["api_status"].items():
@@ -997,7 +1019,12 @@ def main(argv=None):
     args = parser.parse_args(argv)
     proof = args.output_dir / "app-permissions.json"
     app = json.loads(proof.read_text()) if proof.is_file() else {}
-    inventory, raw = collect_inventory(frozen=frozen_alerts(app))
+    from incremental import previous_audit
+    previous = previous_audit(gh_json) if proof.is_file() else {}
+    inventory, raw = collect_inventory(frozen=frozen_alerts(app), previous=previous.get("files"))
+    if previous:
+        (args.output_dir / "prior.json").write_text(json.dumps(dict(
+            run=previous["run"], rows=previous["rows"])))
     if proof.is_file():
         scope = installation_scope(inventory["repositories"])
         print("Installation public inventory match", scope)

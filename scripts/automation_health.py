@@ -9,13 +9,14 @@ import sys
 from urllib.parse import quote
 from http.client import HTTPSConnection
 
+from autonomy import classify_issue, review_policy, summarize
 from special_sources import observe
 from audit_portfolio import gh_json, public_repository, is_error
 
 
 def classify(w, runs, head, source, now, inactive=False):
     history = sorted((r for r in runs if r["workflow_id"] == w["id"]),
-                     key=lambda r: r["created_at"], reverse=True)
+                     key=lambda r: (r["created_at"], r.get("id", 0)), reverse=True)
     last = history[0] if history else {}
     result = last.get("conclusion") or last.get("status")
     def latest(key, value):
@@ -56,6 +57,7 @@ def classify(w, runs, head, source, now, inactive=False):
         expectation = "ON_DEMAND_DEPLOYMENT"
     else:
         expectation = "OPTIONAL"
+    matching = []
     if required and not inactive:
         matching = [r for r in history if r["head_sha"] == head and r["event"] in
                     ("push", "workflow_dispatch", "dynamic", "schedule")]
@@ -70,6 +72,7 @@ def classify(w, runs, head, source, now, inactive=False):
     if source.get("schedule") and not scheduled and "schedule_overdue" in issues:
         issues.append("schedule_not_observed")
     failures = []
+    failed_runs = []
     if w["path"] == "dynamic/dependabot/dependabot-updates":
         seen = set()
         for run in history:
@@ -77,6 +80,7 @@ def classify(w, runs, head, source, now, inactive=False):
             key = re.split(r" for | - Update", run["name"], maxsplit=1)[0].replace("/.", "/")
             if key not in seen and run["conclusion"] == "failure":
                 failures.append(run["html_url"])
+                failed_runs.append(run)
             seen.add(key)
         if failures:
             issues.append("dependabot_directory_failure")
@@ -94,6 +98,11 @@ def classify(w, runs, head, source, now, inactive=False):
     kind = next((k for k in ("dependabot", "deploy", "release", "security", "codeql", "sync", "audit", "merge")
                  if k in (w["name"] + w["path"]).lower()), "other")
     return dict(expectation=expectation, next_due=next_due, kind=kind, id=w["id"], name=w["name"], path=w["path"], state=w["state"],
+                failed_update_ids=[r["id"] for r in failed_runs if r.get("id")],
+                current_update_failure=any(r.get("head_sha") in (None, head) for r in failed_runs),
+                head_failed=bool(matching and matching[0].get("conclusion") in ("failure", "timed_out", "startup_failure")),
+                schedule_outcome=next((r.get("conclusion") for r in history if r["event"] == "schedule"), None),
+                schedule_id=next((r.get("id") for r in history if r["event"] == "schedule"), None),
                 status=status, failed_updates=failures, outcome=result, signals=issues, sha=last.get("head_sha"),
                 event=last.get("event"), observed=last.get("created_at"),
                 success=latest("conclusion", "success"), failure=latest("conclusion", "failure"),
@@ -175,6 +184,8 @@ def collect(folder):
     rows = []
     sources = {}
     controls = {}
+    errors = []
+    reviews = {}
     exceptions = json.loads((Path(__file__).resolve().parents[1] / "policy/disabled-workflows.json").read_text())
     pages = {}
     approvals = json.loads((Path(__file__).resolve().parents[1] / "policy/pages-revisions.json").read_text())
@@ -191,26 +202,42 @@ def collect(folder):
         base = f"repos/{name}/actions"
         if not inactive:
             rules = gh_json([f"repos/{name}/rules/branches/{branch}?per_page=100"], paginate=True)
+            if is_error(rules):
+                if rules.get("_category") == "PERMISSION" and rules.get("_http_status") == 403:
+                    repo["restricted_rules"] = True
+                else:
+                    errors.append("effective_rules")
+            reviews[name] = review_policy(repo, rules)
             controls[name] = control_status(repo, rules)
+            if controls[name] == "BLOCKED_PERMISSION" and not repo.get("restricted_rules"):
+                errors.append("checks")
         data = {} if inactive else gh_json([f"{base}/runs?branch={branch}&per_page=100"])
+        if is_error(data) or (not inactive and not isinstance(data.get("workflow_runs"), list)):
+            errors.append("workflow_runs")
         history = data.get("workflow_runs", [])
+        current = raw[name]["codeql_runs"].get("workflow_runs", [])
+        # Exact-head collection can extend past the default branch window.
+        seen = {r["id"] for r in history}
+        if not inactive:
+            history += [r for r in current if r["id"] not in seen and r.get("event") not in
+                        ("pull_request", "pull_request_target")]
         for w in repo["workflows"]:
             source = raw[name]["workflow_sources"].get(w["path"], {})
             source = dict(source, inactive="ARCHIVED" if repo["archived"] else "UPSTREAM_FORK",
                           intentional=w["path"] in exceptions.get(name, []))
             observations = history
-            if (not inactive and source.get("scheduled") and len(history) == 100
-                    and not any(r["workflow_id"] == w["id"] and r["event"] == "schedule" for r in history)):
+            if (not inactive and source.get("scheduled") and len(seen) == 100
+                    and not any(r["workflow_id"] == w["id"] and r["event"] == "schedule" for r in history[:100])):
                 scheduled = gh_json([f"{base}/workflows/{w['id']}/runs?branch={branch}&event=schedule&per_page=10"])
-                observations = history + scheduled.get("workflow_runs", [])
+                if not isinstance(scheduled.get("workflow_runs"), list):
+                    errors.append("scheduled_runs")
+                observations = history + [r for r in scheduled.get("workflow_runs", [])
+                                          if r["id"] not in {x["id"] for x in history}]
             row = classify(w, observations, repo["default_branch_sha"], source, now, inactive)
             row.update(repository=name, category="archived" if repo["archived"] else
                        "fork" if repo["fork"] else "governance" if name.endswith("/portfolio-governance") else "owned")
             row["controls"] = controls.get(name, "NOT_APPLICABLE")
-            row.update(dimensions(row, data["_category"] if is_error(data) else None))
-            if row["controls"] == "BLOCKED_PERMISSION" and row["status"] not in ("FAILED", "NOT_APPLICABLE"):
-                row["status"] = "BLOCKED_PERMISSION"
-            elif row["controls"] == "NO_EVIDENCE" and row["expectation"].startswith("REQUIRED_") and row["status"] == "HEALTHY":
+            if row["controls"] == "NO_EVIDENCE" and row["expectation"].startswith("REQUIRED_") and row["status"] == "HEALTHY":
                 row["status"] = "DEGRADED"
                 row["signals"].append("required_checks_unconfirmed")
             if is_error(data):
@@ -218,21 +245,28 @@ def collect(folder):
                 row["status"] = "BLOCKED_PERMISSION" if data["_category"] == "PERMISSION" else "DEGRADED"
             if row["outcome"] == "success" and w["path"].endswith(("/project-sync.yml", "/portfolio-audit.yml")) and name == "styayur/portfolio-governance":
                 artifacts = gh_json([f"{base}/runs/{row['run_id']}/artifacts"])
+                if not isinstance(artifacts.get("artifacts"), list):
+                    errors.append("artifacts")
                 if not any(not a["expired"] for a in artifacts.get("artifacts", [])):
                     row["signals"].append("missing_run_artifact")
                     row["status"] = "DEGRADED"
-            row["candidate"] = row["status"] in ("FAILED", "DEGRADED")
+            row.update(dimensions(row, data["_category"] if is_error(data) else None))
+            row["classification"] = classify_issue(row, repo)
+            row["candidate"] = row["classification"] == "ACTIVE_FAILURE"
+            if row["candidate"]:
+                row["remediation_state"] = "DIAGNOSED"
             rows.append(row)
     (folder / "pages-versions.json").write_text(json.dumps(pages, indent=2) + "\n")
     (folder / "special-sources.json").write_text(json.dumps(sources, indent=2) + "\n")
     (folder / "automation-health.json").write_text(json.dumps(rows, indent=2) + "\n")
+    result = summarize(inventory, rows, controls, pages, sources, errors, now)
+    result["reviews"] = reviews
+    (folder / "autonomy.json").write_text(json.dumps(result, indent=2) + "\n")
     problems = [r for r in rows if problem(r)]
     with (folder / "audit-summary.md").open("a", encoding="utf-8") as out:
         print(f"\n## Actions health\n\n{len(rows)} workflows, {len(problems)} need investigation. "
               "Window: last 100 default branch runs per repository. See automation-health.json.", file=out)
-    return int(any(v not in ("VERIFIED", "NOT_APPLICABLE") for v in controls.values()) or bool(problems) or not rows or len(sources) != 3
-               or any(v not in ("match", "not_configured") for v in pages.values())
-               or any(s["status"] != "verified" for s in sources.values()))
+    return int(result["governance"] == "BLOCKED")
 
 
 if __name__ == "__main__":

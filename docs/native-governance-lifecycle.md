@@ -41,6 +41,24 @@ closeout does not dispatch historical CI, automatically fix vulnerabilities, or
 automatically archive repositories.
 
 
+## Individual maintenance
+
+The owner waives independent human approval for personally maintained
+repositories. The same exception applies to a release checklist that only
+lacks a second maintainer. Record the exception as 'ACCEPTED_EXCEPTION' in
+the audit. Keep the exact revision, native CI, security, licensing, release,
+deployment and device evidence. Major upgrades still need a compatibility
+review and an explicit owner decision. Preserve draft intent, conflicts,
+unresolved conversations, workflow execution approvals and all enforced GitHub
+rules. If GitHub requires a reviewer, report 'NATIVE_REVIEW_REQUIRED'. When
+rule reads are restricted, record 'UNKNOWN_RESTRICTED' and leave permissions
+unchanged. A missing rule is distinct from an inaccessible one.
+
+The [shared lifecycle configuration](../policy/repository-lifecycle.json)
+controls this decision. The same policy applies locally to owner-maintained
+repositories outside the public observation scope. Never publish their names,
+configuration or receipts.
+
 ## New public repositories
 
 GitHub provides live repository discovery for portfolio audit and Project sync.

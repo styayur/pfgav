@@ -13,6 +13,11 @@
   },
   "classificationPurpose": "maintenance-priority-only",
   "sharedGovernance": {
+    "individualMaintenance": {
+      "authority": "repository-owner",
+      "waiveSecondReviewer": true,
+      "preserve": ["native-rules", "tests", "security-audits", "compatibility", "release-evidence"]
+    },
     "dependabotSchedule": {
       "interval": "cron",
       "cronjob": "0 9 1,15 * *",
