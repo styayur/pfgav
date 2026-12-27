@@ -1,0 +1,172 @@
+{
+  "AnamaAura": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "627cc492dd383217ca51fbdd33463009478eb7f0005e8d17179d5dc73438c89f",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/AnamaAura/"
+  },
+  "Caligura": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "078024310404417dfef8bb415bb7ba1d03c83dfea2869857c14e9367d55fddcf",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/Caligura/"
+  },
+  "Entomarium": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "cad633e44c3fd0c71f43468c4a43ae8af3a99f6926a435db1ec526af5b7b883f",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/Entomarium/"
+  },
+  "Jielliuq": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "b98f05094684ff09e559048e54563f82fb2e1d41584b805f74f46d8ad2c2c850",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/Jielliuq/"
+  },
+  "LGXT-Assistant": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "26d411d68515527008b404672b980ca67633b54e170e51ec11995a11ed9c9a80",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/LGXT-Assistant/"
+  },
+  "Nickspeare": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "144028ae3c616e0df738cc646dec7805b9f57534f68ab25b18284984c57f53f6",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/Nickspeare/"
+  },
+  "OPin": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "38c9a6f1ff22ce71240ce3e35d3352f4795bca32a3005a8ef82a62ddf3187baf",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/OPin/"
+  },
+  "Skimmer-Scraper": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "1c020d31426de518ffc9c1542494c1f5d7dd8360db51d0b51231e01cdf7ea4d4",
+    "sourceRevisions": [
+      "2de63391af87535e1068ff553feb0f05a7b8a67e"
+    ],
+    "url": "https://styayur.github.io/Skimmer-Scraper/"
+  },
+  "V2Wpro": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "37ead29b65087590b46f00c060bfd74ec3f487986a70fcbf18ee878c47df6ae0",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/V2Wpro/"
+  },
+  "calligra": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "92b874c1b62b46e88ee8f3f52b76de6136c690cd52f8265cbaa2b126d67d5f10",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/calligra/"
+  },
+  "chat-exportable": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "f59f755f1fda40df45ef52888bba636564d73a36bf6e3dc6a1d37ce56737b46b",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/chat-exportable/"
+  },
+  "chat-exportable-beta": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "df3f384e1c35dbfd94803a22a1f1c392fedbd2bb7ba0c2eb9c59dbbc359e5ca3",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/chat-exportable-beta/"
+  },
+  "compoto": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "7cb59b1ac680b7ede9738c5fa4fbc4c0d72905e5178947f8a06d80dc4a519d84",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/compoto/"
+  },
+  "fitimart": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "2956e2cf8eebec8a2b8f3b1c762f395cefccb76446a5eaaea1bf13a8c6777a35",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/fitimart/"
+  },
+  "matsh": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "aa19ac7d176fa803edd64f61d296078a3231337149f7221afd842fbf55767afb",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/matsh/"
+  },
+  "musical-spinningtop": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "2b30a8ba489eca5fc1aeef1d44677409afffb938faf68539fdca2350eec8bf54",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/musical-spinningtop/"
+  },
+  "pearlite727": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "a34cd5c351fb4a155c83be6f2913cf9faa662c2b633ea1f67368d20575ea920d",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/pearlite727/"
+  },
+  "purqiek": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "85593123aeb8b5143c598b9d93011a9c7d0eb3f2cebd0b1ca8ac3a4644282df4",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/purqiek/"
+  },
+  "rhizomaybor": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "c640b31e3ce3c4ac389a4751e0600abbc55b011265b0b6d2072f6825e7e62477",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/rhizomaybor/"
+  },
+  "styayur.github.io": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "e53069c83ce32d9cbebc56029038a522e4d135253419ecaed26ad86e6c4db8a8",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/"
+  },
+  "terics": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "8585740dcf40dc9ae61075c4e68b423cc978e9ac95b1766e3360634650390e4f",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/terics/"
+  },
+  "vextessera": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "5325005b91714d9bbd0e6da389094db992f040172e5f1a75864e59f5ccfb8b22",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/vextessera/"
+  },
+  "whinset": {
+    "licenseMention": false,
+    "read": true,
+    "sha256": "613d235af50615f157f5136568d683a33b8f82afd610dca0b63a1d81863bd818",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/whinset/"
+  },
+  "zakruor": {
+    "licenseMention": true,
+    "read": true,
+    "sha256": "b7e8d480ae2004c0ed05017908a9ae9a827f3b88c0327de320d9de817f4a6798",
+    "sourceRevisions": [],
+    "url": "https://styayur.github.io/zakruor/"
+  }
+}

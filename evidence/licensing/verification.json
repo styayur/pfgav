@@ -109,6 +109,24 @@
     "sha256": "9c3765fd3eb810b1b0c3e0dd9737860dd06239343dddc9b632668bff71531c9e",
     "url": "https://github.com/styayur/matsh/archive/7b417d94116c1060a63976c7a433beb596e5acc2.zip"
   },
+  "ogleans": {
+    "archiveCommit": "6cd078057b0e12e0ee334d3986b0cd8ad701667b",
+    "commit": "6cd078057b0e12e0ee334d3986b0cd8ad701667b",
+    "filesVerified": 8,
+    "licenses": [
+      "APPLICATION-LICENSE.md",
+      "LICENSE",
+      "licenses/AGPL-3.0-only.txt"
+    ],
+    "members": 136,
+    "name": "ogleans",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "c3eff273db3f05f2a2436e18fc6165b62bbe8a3319c94740271c3320fdafc248",
+    "url": "https://github.com/styayur/ogleans/archive/6cd078057b0e12e0ee334d3986b0cd8ad701667b.zip"
+  },
   "pearlite727": {
     "archiveCommit": "32990cfd595027239225daf22dad9599d6a5645a",
     "commit": "32990cfd595027239225daf22dad9599d6a5645a",
