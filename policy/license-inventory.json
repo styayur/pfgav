@@ -148,6 +148,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "741fc658ac1b69c9480676a6f0a05fc02706b508",
       "skipped": 3,
       "strategy": "MPL-2.0",
       "template": null,
@@ -244,6 +245,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
+      "reviewedCommit": "41b784d705fb9cbfa2ffa551f28c22b6a6b5f6b5",
       "skipped": 7,
       "strategy": "GPL-3.0-or-later",
       "template": null,
@@ -338,6 +340,7 @@
         "COVERAGE_REVIEW",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "ceebd580b13b396742fae366a9c69842ca84b0d9",
       "skipped": 1,
       "strategy": "AGPL v3 family + CC0-1.0 + CC-BY-4.0",
       "template": null,
@@ -528,6 +531,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "a2795f4cf7dc3b7330cfd996bffe1609fd22aebd",
       "skipped": 1,
       "strategy": "Apache-2.0",
       "template": null,
@@ -669,6 +673,7 @@
         "COVERAGE_REVIEW",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "d10d99554a4ac9ae22b29079eea27da3694d90a4",
       "skipped": 1,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -774,6 +779,7 @@
         "COVERAGE_REVIEW",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "36554988dac2f99129cee8740e6f429ac310304e",
       "skipped": 4,
       "strategy": "AGPL-3.0-only + third party",
       "template": null,
@@ -849,6 +855,7 @@
       "review": [
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "ef9c748864ff0f30deeb1c539b6b010aa4b48904",
       "skipped": 0,
       "strategy": "AGPL-3.0-or-later + CC-BY-NC-3.0",
       "template": null,
@@ -916,6 +923,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "6e6b1b952635cb4fe22755ab15c19c633679e2bb",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + source-specific",
       "template": null,
@@ -981,6 +989,7 @@
       "reason": "路由与协议集成复用价值高，若演变为独立托管应用再评估。",
       "releases": 2,
       "review": [],
+      "reviewedCommit": "73f0e291be08a9480850e648b1efeadebbad265c",
       "skipped": 0,
       "strategy": "Apache-2.0",
       "template": null,
@@ -1121,6 +1130,7 @@
         "COVERAGE_REVIEW",
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "2de63391af87535e1068ff553feb0f05a7b8a67e",
       "skipped": 67,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -1192,6 +1202,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "48e71a5b3724e8fafccc3f347e3f8b8c8130dce9",
       "skipped": 0,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -1248,6 +1259,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "8694a367cfe85fefdead5dba89ba1c4f1cc19f5c",
       "skipped": 0,
       "strategy": "GPL-3.0-or-later",
       "template": null,
@@ -1345,6 +1357,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
+      "reviewedCommit": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
       "skipped": 8,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -1597,6 +1610,7 @@
         "COVERAGE_REVIEW",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "4476bc1abf283c0f65a2494f8936622cff0730f4",
       "skipped": 28,
       "strategy": "GPL-3.0-or-later",
       "template": null,
@@ -1665,6 +1679,7 @@
       "reason": "轻量脚本保留许可和版权。",
       "releases": 5,
       "review": [],
+      "reviewedCommit": "a11c3a5755a74a9cbaa0cb8a877c08f61b88dcda",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,
@@ -1678,7 +1693,8 @@
       },
       "boundaries": {
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
-        "LICENSES/MIT.txt": "02a545a1ed1e229c8be5785d3cd32ef7766b4209"
+        "LICENSES/MIT.txt": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
+        "licensing.json": "f9385ebacfa22b7ad06d437f9dc97beeb0efea50"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
@@ -1690,7 +1706,7 @@
         "dependencies": "d22239181aeee4b28f5b657e1a0403d3760afb61519fb380a1175fbd03f2d1c0",
         "locks": "e5a48672e53d98f6772cf76e04417f2d66b695bc9868bff39f9ca0c2849aa5af",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
-        "notices": "83ab69479c936043d3143af0896337f6f940999ae380190c8e24312dbd242f39",
+        "notices": "5936f5e4e331db6a6f8ef93caeb38092e7a3b3bdc94c1436a30fb5b6b537e19d",
         "readme": "ef2ae81164da4c32df6a3863fbf71be3cc8dab90975160ab68a20fa2115df9c8",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -1833,6 +1849,7 @@
       "reason": "应用分发按 MIT 再许可条款调整。共享核心、SDK、CEA 规范及原创向量保留 MIT，用户对话和媒体自行授权。核对嵌入字体及样式。",
       "releases": 18,
       "review": [],
+      "reviewedCommit": "a120baab99d2ae3ae5bb863ed6ac2157cf178e69",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -1876,6 +1893,7 @@
       "review": [
         "ROOT_UNVERIFIED"
       ],
+      "reviewedCommit": "71b5c9965a1c1b3446fcb6ce1cd22edab92bf2c2",
       "skipped": 0,
       "strategy": "deployment",
       "template": null,
@@ -1970,6 +1988,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "08d01fc019c1c56c2d641f9ee2386389fa2b9a06",
       "skipped": 2,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -2039,6 +2058,7 @@
       "reason": "需核对历史三次根授权和 Yur Stya 联署，另取原创程序再授权证明。外部行情与译文不随程序授权。",
       "releases": 9,
       "review": [],
+      "reviewedCommit": "cd04ec639620d7d8f75792e46cefa64dc01123df",
       "skipped": 0,
       "strategy": "MPL-2.0",
       "template": null,
@@ -2316,6 +2336,7 @@
         "RESOLUTION_REQUIRED",
         "SPDX_REVIEW"
       ],
+      "reviewedCommit": "2310a35b0f2511d17e9bd725ec996eaf0edc6a54",
       "skipped": 18,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -2915,6 +2936,7 @@
         "MANIFEST_REVIEW",
         "SPDX_REVIEW"
       ],
+      "reviewedCommit": "26aa12e5a3e35baa5881f8fba9c15e1aae695685",
       "skipped": 0,
       "strategy": "MPL-2.0",
       "template": null,
@@ -3092,6 +3114,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "c50ff0666e594b3de7e3d505bed1e825db767823",
       "skipped": 43,
       "strategy": "MIT",
       "template": null,
@@ -3605,6 +3628,7 @@
         "DEPENDENCY_UNKNOWN",
         "SPDX_REVIEW"
       ],
+      "reviewedCommit": "4b0a33e92e2738c8a0f951d558c1a0b942d53eac",
       "skipped": 0,
       "strategy": "GPL-3.0-or-later + MPL-2.0",
       "template": null,
@@ -3685,6 +3709,7 @@
       "review": [
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "d58507d0aae8b40d6cf968f28fa3b0fa149f2eca",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,
@@ -3764,6 +3789,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
+      "reviewedCommit": "aafe3790a365095d6fdb558918abac82600d224d",
       "skipped": 3,
       "strategy": "AGPL v3 family + CC-BY-SA-4.0",
       "template": null,
@@ -3843,6 +3869,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "6cc0527d56744e8f3c13c88d9b0bf2e5cca0cba2",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,
@@ -3915,6 +3942,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "3f73495671e3a7ec9ed4748bd91f5772d7b66592",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,
@@ -4012,6 +4040,7 @@
         "MANIFEST_REVIEW",
         "RESOLUTION_REQUIRED"
       ],
+      "reviewedCommit": "c0570641251cc21a3bad503ee75452e7b446496d",
       "skipped": 1,
       "strategy": "MPL-2.0 + GPL-3.0-or-later",
       "template": null,
@@ -4028,7 +4057,8 @@
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "LICENSES/MIT.txt": "1c66b163627279553f7870f561fb9c0098670e35",
         "dist/vendor/THREE-LICENSE.txt": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
-        "dist/vendor/rapier/LICENSE": "e579674df63f86fde1903c3295a7125d15d83826"
+        "dist/vendor/rapier/LICENSE": "e579674df63f86fde1903c3295a7125d15d83826",
+        "licensing.json": "7b9728bf8b82d570e9d6f2421a0556379d47f157"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
@@ -4040,7 +4070,7 @@
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "75d14cf8589b957c554a9dcc0a87e99b484e7fb4b712a874d7811e4fa402c38b",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
-        "notices": "7df288a42e0770c1e47912ed2f94f2788c4bb653f59af1b6293326d05dbc4235",
+        "notices": "cab6a03a9d2a6ab25208d5fe11c256196cf56ffe4597a7005aa71a0dd8b7921f",
         "readme": "63c7a7bd66268854fde2626d08fff1cb4cb39d259a8ead3a013d3b0261495aef",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4094,6 +4124,7 @@
       "reason": "MIT 允许应用再许可，原教材和测试授权保留。Rapier 0.19.3 为 Apache，历史 Three.js 声明不删除，外部实验数据须按来源引用。",
       "releases": 17,
       "review": [],
+      "reviewedCommit": "4ef68c3a4ad068ae293745405d0ca310eb214550",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -4108,6 +4139,7 @@
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "LICENSES/MIT.txt": "815fc00be2c63d3f41475982378e253dd732b9b8",
         "THIRD_PARTY_NOTICES.md": "9d91637349a5e92800d2da131ae272052b2ca3a9",
+        "licensing.json": "eb10ee0258dcd1f62677d330cdcd259d576542f9",
         "scripts/check-licenses.mjs": "65ec0f1d1811dee63aad2a6d29164efbcb57f986"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
@@ -4120,7 +4152,7 @@
         "dependencies": "171dc6eb4e19567591491361243b9250bd863955df2b44207714a731c7f53b7b",
         "locks": "12a836f23106205849392c8c27254d02268b0a45dea5903a02419b510cfd2bf5",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
-        "notices": "4a433587061866bafd61a1031e6f5e1a7f1c16705185150ca2bb50b9ec41969f",
+        "notices": "b26c2ab6a6cc52718a894050a9b938fe2bb64e91c2b6118289b24661acc1e9e3",
         "readme": "caa0b203328421c5a375db15a51e7bea91dfd9957921fe759788aed44c5f377b",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4178,6 +4210,7 @@
       "reason": "按原 MIT 授权分发应用，保留直接运行依赖全文。课程材料及用户笔记独立。",
       "releases": 7,
       "review": [],
+      "reviewedCommit": "2ff660f73cec060bcaafc29313706b6580220007",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -4186,23 +4219,39 @@
     {
       "archived": false,
       "assets": {
-        "data": 3
+        "data": 5
       },
       "boundaries": {
         "LICENSE": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
-        "policy/evidence-reuse-policy.json": "8ab823355f1de3c3ca00668ac827b3cfa66a9ef8"
+        "LICENSE_POLICY.md": "fc45674888cefcd7cd31119267a7359f5d66d84a",
+        "policy/evidence-reuse-policy.json": "8ab823355f1de3c3ca00668ac827b3cfa66a9ef8",
+        "policy/license-compatibility.json": "64a433e2402997be8071faf2c6ff2cb260ad6c2a",
+        "policy/license-compatibility.schema.json": "6b4f717c3a9437f1abb710c28937bcaf2df3c1c7",
+        "policy/license-exemptions.json": "23f40f1128850cf050fca5a51b41675ffd65ca15",
+        "policy/license-exemptions.schema.json": "26e0ab6021ef6ab03d7e511c3e8af4e2bc5ad9bc",
+        "policy/license-inventory.schema.json": "9759e377af70b856d5c3544c704402fcc66b3909",
+        "policy/license-policy.json": "85a36d3b4e3a4553a06f303139ab529560b6e280",
+        "policy/license-policy.schema.json": "9110cac816b8aeffcce2e0d9a99004a015012aa0",
+        "scripts/license_audit.py": "a74df698903fdb20c518aa526439107cf48366c8",
+        "scripts/license_gate.py": "fcc015c31f7b90f36df42b2deef67d738f6032e0",
+        "scripts/license_issues.py": "e931e259ae51a9d3eba349916440200fcb8417b1",
+        "scripts/license_records.py": "477e9a78a3e7b50cba9051aefb467fba6150f24e",
+        "scripts/license_registry.py": "1409396c676abe631359d5dc3e753bc095ed1cb4",
+        "scripts/license_release.py": "582a6f9f107bf230da063c6413dccc978922b7a0",
+        "scripts/license_scan.py": "6502baae954e21e284bc2900ffa0b1a4be23f755",
+        "tests/test_license_governance.py": "7429d2fc5dd3edd9e5fb40fc65615318b9f23247"
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
       "default_branch_sha": "67ddf6c162310665fd155b636858cf2e3cc8323c",
       "evidencePath": "LICENSE",
-      "files": 270,
+      "files": 386,
       "fingerprints": {
-        "assets": "6f4f275975b2f85bcd15bfbadf25d5c82c841014f51e83b906303ad29ef8b362",
+        "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "notices": "7b6b64be754f86e79f8139b5c852692340e7c8bca9b0166ba672ea96ae5c2a6d",
+        "notices": "9ccaff15f5a9852640bfab15af460b80bd69d38129f338b30d1ef40b5a72c4e8",
         "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
         "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4225,8 +4274,11 @@
       "parent": null,
       "reason": "治理工具可独立复用，不改变产品授权。",
       "releases": 0,
-      "review": [],
-      "skipped": 0,
+      "review": [
+        "COVERAGE_REVIEW"
+      ],
+      "reviewedCommit": "e4e2e035a37e49cc195f86cec09ce2964217f2f8",
+      "skipped": 92,
       "strategy": "MIT",
       "template": null,
       "visibility": "PUBLIC"
@@ -4356,6 +4408,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "c1b1019dd97d4a9bc4d3793512e4052c1e5f5dc1",
       "skipped": 1,
       "strategy": "AGPL-3.0-only + content",
       "template": null,
@@ -4430,6 +4483,7 @@
       "reason": "扩展与网站均有应用属性，保留可复用公共集成接口的宽松许可。若独立服务分离再审。",
       "releases": 2,
       "review": [],
+      "reviewedCommit": "0e7b3aa0b929fb25b5496966f893aa090bc4989c",
       "skipped": 0,
       "strategy": "Apache-2.0",
       "template": null,
@@ -4572,6 +4626,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "1783782e18fb4b742df68125786a666499e1fd1f",
       "skipped": 2,
       "strategy": "MPL-2.0",
       "template": null,
@@ -4654,6 +4709,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
+      "reviewedCommit": "4cf6b3a8e10765703764ee613e2dc44aa6c6229f",
       "skipped": 1,
       "strategy": "MPL-2.0",
       "template": null,
@@ -4726,6 +4782,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "279a17d003a0676c6d6fdf121031b9856573068f",
       "skipped": 533,
       "strategy": "Apache-2.0",
       "template": null,
@@ -4847,6 +4904,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "75bc2312066896a983b3b90ce2eac8cd8799b625",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + GPL-3.0-or-later",
       "template": null,
@@ -4900,6 +4958,7 @@
       "reason": "个人资料与脚本、工作流分别治理。",
       "releases": 0,
       "review": [],
+      "reviewedCommit": "3fa4bd1df746afd51445f2f36e8266cdd4aa2294",
       "skipped": 0,
       "strategy": "CC-BY-4.0 + MIT",
       "template": null,
@@ -4945,6 +5004,7 @@
       "reason": "仅维持跳转与现有 GPL。无明确版本选择前不补写 SPDX。",
       "releases": 0,
       "review": [],
+      "reviewedCommit": "893016b8477e7158176c8b8d3a17fef82192e9a5",
       "skipped": 0,
       "strategy": "GPL v3 family",
       "template": null,
@@ -5028,6 +5088,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
+      "reviewedCommit": "1db34de11f32f05276e637b52ba8083eb4ce5e59",
       "skipped": 2,
       "strategy": "MIT",
       "template": null,
@@ -5082,6 +5143,7 @@
         "COVERAGE_REVIEW",
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "37ea8d772c9260e73df9f9731a4935d6b015836d",
       "skipped": 2,
       "strategy": "MIT",
       "template": null,
@@ -5162,6 +5224,7 @@
         "COVERAGE_REVIEW",
         "DEPENDENCY_UNKNOWN"
       ],
+      "reviewedCommit": "45c10f4b560eff62a0df903ff9a39cad2a2cbb8f",
       "skipped": 1,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -5268,6 +5331,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
+      "reviewedCommit": "68a5a8a938feb46b636a0aae9e8fd0f63380d907",
       "skipped": 2,
       "strategy": "AGPL-3.0-only + third party",
       "template": null,
@@ -5343,6 +5407,7 @@
       "reason": "轻量脚本保留 MIT。",
       "releases": 20,
       "review": [],
+      "reviewedCommit": "27b710fa225d21b111ff57e7e71b2312e80507c3",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,
@@ -5428,6 +5493,7 @@
         "COVERAGE_REVIEW",
         "RESOLUTION_REQUIRED"
       ],
+      "reviewedCommit": "e1cd90846db8713a690c71f6b428febb17f1fca5",
       "skipped": 1,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -5499,6 +5565,7 @@
       "reason": "保持工具复用与 Android 通知。",
       "releases": 5,
       "review": [],
+      "reviewedCommit": "1ef0e7345858ca82538837e2df449681aba7aa32",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,
@@ -5578,6 +5645,7 @@
       "reason": "CLI 与网页接口保留 Apache。",
       "releases": 2,
       "review": [],
+      "reviewedCommit": "dd65c34aa5207d2ff3d28856edcf3144d28a3385",
       "skipped": 0,
       "strategy": "Apache-2.0",
       "template": null,

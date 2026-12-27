@@ -40,6 +40,7 @@
           "reason",
           "releases",
           "review",
+          "reviewedCommit",
           "skipped",
           "strategy",
           "template",
@@ -181,6 +182,7 @@
               "minLength": 1
             }
           },
+          "reviewedCommit": {},
           "skipped": {
             "type": "integer",
             "minimum": 0
