@@ -39,7 +39,7 @@ def classify(w, runs, head, source, now, inactive=False):
     elif source.get("scheduled"):
         expectation = "SCHEDULED_SYNC" if "sync" in identity else "SCHEDULED_GOVERNANCE"
         try:
-            warnings, next_due = evaluate(source.get("schedule", []), history, now)
+            warnings, next_due = evaluate(source.get("schedule", []), history, now, registered=w.get("created_at"))
             issues.extend(warnings)
         except (KeyError, ValueError, TypeError, AttributeError, OverflowError):
             issues.append("UNKNOWN_SCHEDULE")
@@ -67,7 +67,7 @@ def classify(w, runs, head, source, now, inactive=False):
         issues.append("definition_absent")
     if source.get("_error"):
         issues.append("definition_unavailable")
-    if source.get("schedule") and not scheduled:
+    if source.get("schedule") and not scheduled and "schedule_overdue" in issues:
         issues.append("schedule_not_observed")
     failures = []
     if w["path"] == "dynamic/dependabot/dependabot-updates":
