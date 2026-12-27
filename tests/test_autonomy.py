@@ -104,6 +104,17 @@ def test_no_self_attestation(monkeypatch):
         finalize(receipt, result, HEAD, dict(artifact, expired=True))
 
 
+def test_prior_success_cannot_stand_in_for_current_audit(monkeypatch):
+    monkeypatch.setenv("GITHUB_RUN_ID", "999")
+    assert summarize(**sample())["governance"] == "BLOCKED"
+
+
+def test_restricted_rule_visibility_does_not_discard_failures():
+    row = dict(kind="other", controls="UNKNOWN_RESTRICTED", outcome="success", status="HEALTHY", signals=[])
+    assert classify_issue(row, {}) == "UNKNOWN_RESTRICTED"
+    assert classify_issue(dict(row, outcome="failure", status="FAILED"), {}) == "ACTIVE_FAILURE"
+
+
 def test_immutable_checkpoint_bounds_and_invalidation():
     repo = dict(id=1, default_branch="main", default_branch_sha=HEAD, files={
         "x": dict(type="file", size=5, sha="b"*40, content="PRIVATE_MARKER"), "y": dict(status="absent")},

@@ -104,7 +104,7 @@ def export(root):
                          remediation_state=enum(row.get("remediation_state"), REMEDIATION),
                          autonomy_state=enum(row.get("autonomy_state"), AUTONOMY),
                          status=enum(row["status"], STATES),
-                         controls=enum(row["controls"], STATES | {"VERIFIED"}),
+                         controls=enum(row["controls"], STATES | {"VERIFIED", "UNKNOWN_RESTRICTED"}),
                          expectation=enum(row["expectation"], {"REQUIRED_CI", "REQUIRED_SECURITY",
                              "SCHEDULED_GOVERNANCE", "SCHEDULED_SYNC", "ON_DEMAND_DEPLOYMENT",
                              "ON_DEMAND_RELEASE", "OPTIONAL", "INTENTIONALLY_DISABLED", "RETIRED", "EVENT_DRIVEN", "ARCHIVED", "UPSTREAM_FORK"})))
@@ -122,14 +122,19 @@ def export(root):
                for k, v in load("special-sources.json", {}).items()]
     pages = [{"repository_id": ids[k], "status": enum(v, {"unreachable","match","mismatch","unverified","not_configured"})}
              for k, v in load("pages-versions.json", {}).items()]
+    flags = load("pr-flags.json", {})
     result = dict(governance=enum(state.get("governance"), {"VERIFYING", "OPERATIONAL", "BLOCKED"}),
                   audit_coverage=enum(state.get("audit_coverage"), {"COMPLETE", "PARTIAL"}),
                   portfolio_health=enum(state.get("portfolio_health"), {"HEALTHY", "DEGRADED"}),
                   external_dependencies=enum(state.get("external_dependencies"), {"PENDING", "RESOLVED"}),
+                  pr_flags={k: count(flags.get(k, 0)) for k in
+                            ("HEAD_CHANGED", "JUSTIFY", "MANDATORY_REVIEW", "UNAVAILABLE", "UNTRACKED", "DOCUMENTED")},
                   run_id=int(os.environ.get("GITHUB_RUN_ID", "0")), prior_run=count(prior.get("run")),
                   reused_files=sum(r["reused_files"] for r in inventory),
                   collection_errors=count(state.get("collection_errors")),
                   faults=[enum(f, set(SERVICES) | {"CENTRAL_CONTROLS"}) for f in state.get("faults", [])],
+                  repository_classes={k: sum(k in (r["external"], r["review"]) for r in inventory)
+                                      for k in ("EXTERNAL_BLOCKER", "ACCEPTED_EXCEPTION", "UNKNOWN_RESTRICTED")},
                   workflow_classes={k: sum(r["classification"] == k for r in rows) for k in sorted(CLASSES)},
                   changes={k: sum(r["delta"] == k for r in rows) for k in ("NEW", "CHANGED", "UNCHANGED", "REVERIFIED")})
     if result["governance"] in {"VERIFYING", "OPERATIONAL"} and (
@@ -159,7 +164,8 @@ def export(root):
         f"Workflow observations {len(rows)}. See sanitized JSON for results.\n\n"
         f"Governance {result['governance']}, coverage {result['audit_coverage']}, "
         f"portfolio {result['portfolio_health']}, external dependencies {result['external_dependencies']}. "
-        f"Reused file observations {result['reused_files']}. Validate the completed run before acceptance.\n")
+        f"Reused file observations {result['reused_files']}. Validate the completed run before acceptance.\n\n"
+        f"PR follow-up counts: {result['pr_flags']}\n")
     if sum(f.stat().st_size for f in output.iterdir()) > POLICY["audit_artifact_bytes"]:
         raise ValueError("Audit export budget exceeded")
     return int(status in ("UNKNOWN", "FAILED") or not rows)

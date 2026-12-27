@@ -205,7 +205,10 @@ def test_export_rejects_untrusted_nested_fields(tmp_path):
     (tmp_path/"automation-health.json").write_text(json.dumps([
         dict(repository="styayur/public", id=2, status="DEGRADED", url=secret,
              controls="BLOCKED_PERMISSION", expectation=secret)]))
+    (tmp_path / "pr-flags.json").write_text(json.dumps({"JUSTIFY": 2, "UNAVAILABLE": secret, secret: 1}))
     assert export(tmp_path) == 0
+    summary = json.loads((tmp_path / "publish" / "autonomy.json").read_text())
+    assert summary["pr_flags"]["JUSTIFY"] == 2 and summary["pr_flags"]["UNAVAILABLE"] is None
     assert all(secret not in f.read_text() for f in (tmp_path/"publish").iterdir())
     assert not (tmp_path/"publish"/"raw-github.json").exists()
     repo["private"] = True

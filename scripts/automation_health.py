@@ -209,7 +209,9 @@ def collect(folder):
                     errors.append("effective_rules")
             reviews[name] = review_policy(repo, rules)
             controls[name] = control_status(repo, rules)
-            if controls[name] == "BLOCKED_PERMISSION" and not repo.get("restricted_rules"):
+            if repo.get("restricted_rules") and controls[name] == "BLOCKED_PERMISSION":
+                controls[name] = "UNKNOWN_RESTRICTED"
+            if controls[name] == "BLOCKED_PERMISSION":
                 errors.append("checks")
         data = {} if inactive else gh_json([f"{base}/runs?branch={branch}&per_page=100"])
         if is_error(data) or (not inactive and not isinstance(data.get("workflow_runs"), list)):

@@ -4,6 +4,8 @@
 
 这里维护 [styayur](https://github.com/styayur) 公开仓库的治理策略、测试与审计工具。各产品自行负责 CI、安全检查、发布和部署。GitHub 规则集约束当前 PR 提交的必需检查。各仓库可按自身条件启用原生自动合并。工作流和权限变更由维护者审核。
 
+[自治治理验收](docs/AUTONOMY.zh-CN.md)
+
 ## 日常维护
 
 - [主线验收](docs/automation.md#accepting-an-audit)分别核对治理、审计覆盖、产品健康和外部依赖。个人维护仓库适用[所有者豁免](docs/native-governance-lifecycle.md#individual-maintenance)，免去第二位维护者审批，保留原生检查和发行证据。

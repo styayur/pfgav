@@ -1,5 +1,7 @@
 # 公开治理整合验收
 
+本页保留历史快照。最新结论见[自治治理验收](AUTONOMY.zh-CN.md)。
+
 2026-12-27 UTC · **CONSOLIDATION_BLOCKED**
 
 公开采集恢复完整。fitimart 和 Terics 的指南 PR 已合并，Glyphibe 联网测试已在主线通过。未通过的项目包括工作流健康检查、Calligra 安全门禁和两篇旧文的公开终点。本文承接[上一轮验收](https://github.com/styayur/portfolio-governance/blob/9ac7a8825912943de0452efcdf924dbc203fe356/docs/PORTFOLIO-CONSOLIDATION.zh-CN.md)，受限资源的证据仅保存在本地。

@@ -1,0 +1,1335 @@
+{
+  "audit": 52064450480,
+  "baseline": 52051707927,
+  "reviewed": 55,
+  "counts": {
+    "EVIDENCE_PENDING": 30,
+    "HISTORICAL_FAILURE": 9,
+    "EVIDENCE_RECOVERED": 3,
+    "ACTIVE_FAILURE": 12,
+    "SERVICE_VERIFIED": 1
+  },
+  "grace_unit": "minutes",
+  "note": "observed 为原始状态。审计自身在运行结束后另行验证。其他分支或标签的记录不抵扣主线及定时义务。",
+  "items": [
+    {
+      "repository": "AnamaAura",
+      "workflow_id": 372011493,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 38396083419,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-10-13T12:16:26Z"
+      }
+    },
+    {
+      "repository": "AnamaAura",
+      "workflow_id": 372011585,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "FAILED",
+      "before_run": 49434958155,
+      "observed": "FAILED",
+      "run": 49434958155,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        49434958155
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "Entomarium",
+      "workflow_id": 469257757,
+      "path": ".github/workflows/ci.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": 52052434335,
+      "observed": "HEALTHY",
+      "run": 52052434335,
+      "classification": "HEALTHY",
+      "disposition": "EVIDENCE_RECOVERED",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "核对同提交原生成功回执，保留原采样记录"
+    },
+    {
+      "repository": "Entomarium",
+      "workflow_id": 469257758,
+      "path": ".github/workflows/codeql.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": 52052434355,
+      "observed": "HEALTHY",
+      "run": 52052434355,
+      "classification": "HEALTHY",
+      "disposition": "EVIDENCE_RECOVERED",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "核对同提交原生成功回执，保留原采样记录",
+      "schedule_windows": [
+        {
+          "cron": "30 4 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T04:30:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T04:30:00+00:00",
+          "registered": "2026-12-26T22:36:42.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "Ergondesu",
+      "workflow_id": 461045361,
+      "path": ".github/workflows/desktop-install.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 50660213905,
+        "event": "pull_request",
+        "conclusion": "success",
+        "created_at": "2026-12-20T18:00:36Z"
+      }
+    },
+    {
+      "repository": "Ergondesu",
+      "workflow_id": 372215554,
+      "path": ".github/workflows/security.yml",
+      "before": "DEGRADED",
+      "before_run": 50793671481,
+      "observed": "DEGRADED",
+      "run": 50793671481,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50793671481,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "17 4 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T04:17:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T04:17:00+00:00",
+          "registered": "2026-10-01T21:55:47.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "Ergondesu",
+      "workflow_id": 372215672,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "DEGRADED",
+      "before_run": 49994428449,
+      "observed": "FAILED",
+      "run": 49994430110,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        49994430110
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "Jielliuq",
+      "workflow_id": 435736417,
+      "path": "dynamic/pages/pages-build-deployment",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 50656920745,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-12-20T17:29:28Z"
+      }
+    },
+    {
+      "repository": "LGXT-Assistant",
+      "workflow_id": 394410974,
+      "path": ".github/workflows/finalize-release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 40003724789,
+        "event": "workflow_dispatch",
+        "conclusion": "success",
+        "created_at": "2026-10-23T18:29:37Z"
+      }
+    },
+    {
+      "repository": "LGXT-Assistant",
+      "workflow_id": 364822699,
+      "path": ".github/workflows/windows-release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 40001560971,
+        "event": "workflow_dispatch",
+        "conclusion": "failure",
+        "created_at": "2026-10-23T18:13:39Z"
+      }
+    },
+    {
+      "repository": "LGXT-Assistant",
+      "workflow_id": 394391931,
+      "path": ".github/workflows/windows-web-release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 40001566407,
+        "event": "workflow_dispatch",
+        "conclusion": "failure",
+        "created_at": "2026-10-23T18:13:41Z"
+      }
+    },
+    {
+      "repository": "Nickspeare",
+      "workflow_id": 411154352,
+      "path": ".github/workflows/extension-release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 42497135876,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-11-08T15:54:11Z"
+      }
+    },
+    {
+      "repository": "Nickspeare",
+      "workflow_id": 371472147,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景"
+    },
+    {
+      "repository": "OPin",
+      "workflow_id": 469830702,
+      "path": ".github/workflows/refresh.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "37 */6 * * *",
+          "timezone": "UTC",
+          "expected": "2026-12-27T00:37:00+00:00",
+          "grace": 180.0,
+          "next": "2026-12-27T06:37:00+00:00",
+          "registered": "2026-12-27T10:48:44.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "V2Wpro",
+      "workflow_id": 462026028,
+      "path": ".github/workflows/alpha-review.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 52047181202,
+        "event": "pull_request",
+        "conclusion": "success",
+        "created_at": "2026-12-27T02:54:42Z"
+      }
+    },
+    {
+      "repository": "calligra",
+      "workflow_id": 370716130,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "FAILED",
+      "before_run": 51283346373,
+      "observed": "FAILED",
+      "run": 51283346373,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        51283346373,
+        49434956046
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "保持安全门禁。上游修复后同步三份依赖，复验 #111、#110 和主线"
+    },
+    {
+      "repository": "chat-exportable",
+      "workflow_id": 461674762,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 51980234366,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-26T17:08:31Z"
+      }
+    },
+    {
+      "repository": "compoto",
+      "workflow_id": 368344311,
+      "path": ".github/workflows/dependencies.yml",
+      "before": "DEGRADED",
+      "before_run": 52051948727,
+      "observed": "DEGRADED",
+      "run": 52051948727,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50795657455,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "23 4 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T04:23:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T04:23:00+00:00",
+          "registered": "2026-09-27T21:41:55.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "compoto",
+      "workflow_id": 423383150,
+      "path": ".github/workflows/glib-security.yml",
+      "before": "DEGRADED",
+      "before_run": 52051941429,
+      "observed": "HEALTHY",
+      "run": 52051941429,
+      "classification": "HEALTHY",
+      "disposition": "EVIDENCE_RECOVERED",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "核对同提交原生成功回执，保留原采样记录"
+    },
+    {
+      "repository": "compoto",
+      "workflow_id": 371836951,
+      "path": "dynamic/agents/github-advanced-security",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 42602340502,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-11-09T10:38:40Z"
+      }
+    },
+    {
+      "repository": "compoto",
+      "workflow_id": 370331755,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "DEGRADED",
+      "before_run": 49434956307,
+      "observed": "FAILED",
+      "run": 49434956361,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        49434956361
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "compoto",
+      "workflow_id": 405159070,
+      "path": "dynamic/dependabot/update-graph",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 43367696296,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-11-13T04:46:40Z"
+      }
+    },
+    {
+      "repository": "compoto",
+      "workflow_id": 469189644,
+      "path": "dynamic/pages/pages-build-deployment",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 52045784523,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-12-27T02:40:54Z"
+      }
+    },
+    {
+      "repository": "fitimart",
+      "workflow_id": 410182503,
+      "path": ".github/workflows/live-feeds.yml",
+      "before": "DEGRADED",
+      "before_run": 51937026197,
+      "observed": "DEGRADED",
+      "run": 51937026197,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50784864881,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "23 3 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T03:23:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T03:23:00+00:00",
+          "registered": "2026-11-07T16:31:30.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "fitimart",
+      "workflow_id": 416917890,
+      "path": ".github/workflows/post-merge-dispatch.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": 52048860817,
+      "observed": "NO_EVIDENCE",
+      "run": 52048860817,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景"
+    },
+    {
+      "repository": "fitimart",
+      "workflow_id": 410182505,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 51937611101,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-26T10:55:27Z"
+      }
+    },
+    {
+      "repository": "fitimart",
+      "workflow_id": 370715687,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "FAILED",
+      "before_run": 49438459565,
+      "observed": "FAILED",
+      "run": 49438459565,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        49438459565
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "fitimart",
+      "workflow_id": 405324886,
+      "path": "dynamic/dependabot/update-graph",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 43364229536,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-11-13T04:14:39Z"
+      }
+    },
+    {
+      "repository": "gitpad-plus",
+      "workflow_id": 417494766,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "DEGRADED",
+      "before_run": 50288704814,
+      "observed": "DEGRADED",
+      "run": 50288706172,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        49435107800,
+        49435107775
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "musical-spinningtop",
+      "workflow_id": 366267709,
+      "path": ".github/workflows/pages.yml",
+      "before": "DEGRADED",
+      "before_run": 51975937816,
+      "observed": "DEGRADED",
+      "run": 51975937816,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50795641991,
+      "scheduled_outcome": "failure",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "23 4 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T04:23:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T04:23:00+00:00",
+          "registered": "2026-09-25T01:04:55.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "mzk",
+      "workflow_id": 417496558,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "FAILED",
+      "before_run": 49435108316,
+      "observed": "FAILED",
+      "run": 49435108316,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        49435108316
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "ogleans",
+      "workflow_id": 410169044,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 50469205306,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-19T09:10:53Z"
+      }
+    },
+    {
+      "repository": "petite-grace",
+      "workflow_id": 412357498,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 47142408425,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-03T15:45:34Z"
+      }
+    },
+    {
+      "repository": "petite-grace",
+      "workflow_id": 412357449,
+      "path": ".github/workflows/security.yml",
+      "before": "DEGRADED",
+      "before_run": 52049442074,
+      "observed": "DEGRADED",
+      "run": 52049442074,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50781754805,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "17 3 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T03:17:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T03:17:00+00:00",
+          "registered": "2026-11-10T01:14:38.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "portfolio-governance",
+      "workflow_id": 410408163,
+      "path": ".github/workflows/portfolio-audit.yml",
+      "before": "DEGRADED",
+      "before_run": 52051707927,
+      "observed": "DEGRADED",
+      "run": 52064450480,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "SERVICE_VERIFIED",
+      "signals": [
+        "scheduled_run_unverified"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50750572085,
+      "scheduled_outcome": "failure",
+      "owner": "styayur",
+      "recheck": "本次审计已完成并回读。保留上次定时失败，待下一次自然调度",
+      "schedule_windows": [
+        {
+          "cron": "23 1 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T01:23:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T01:23:00+00:00",
+          "registered": "2026-11-07T22:45:10.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "portfolio-governance",
+      "workflow_id": 410420653,
+      "path": ".github/workflows/project-sync.yml",
+      "before": "DEGRADED",
+      "before_run": 52051110306,
+      "observed": "DEGRADED",
+      "run": 52064455512,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 51917669442,
+      "scheduled_outcome": "failure",
+      "owner": "styayur",
+      "recheck": "同步预览通过，保留定时失败。核对下次定时写入与回读",
+      "schedule_windows": [
+        {
+          "cron": "43 1 * * *",
+          "timezone": "UTC",
+          "expected": "2026-12-26T01:43:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T01:43:00+00:00",
+          "registered": "2026-11-07T23:02:18.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "portfolio-governance",
+      "workflow_id": 417497448,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录",
+      "context_only": {
+        "id": 49737764013,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-12-16T06:46:18Z"
+      }
+    },
+    {
+      "repository": "portfolio-governance",
+      "workflow_id": 410532445,
+      "path": "dynamic/dependabot/update-graph",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 46554689203,
+        "event": "dynamic",
+        "conclusion": "success",
+        "created_at": "2026-12-01T01:36:34Z"
+      }
+    },
+    {
+      "repository": "purqiek",
+      "workflow_id": 450055162,
+      "path": ".github/workflows/codeql.yml",
+      "before": "DEGRADED",
+      "before_run": 52047617580,
+      "observed": "DEGRADED",
+      "run": 52047617580,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50784427862,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "17 3 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T03:17:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T03:17:00+00:00",
+          "registered": "2026-12-12T00:23:08.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "purqiek",
+      "workflow_id": 450055166,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 49773934852,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-16T10:21:24Z"
+      }
+    },
+    {
+      "repository": "rhizomaybor",
+      "workflow_id": 409314778,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 51964033877,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-26T14:52:52Z"
+      }
+    },
+    {
+      "repository": "rhizomaybor",
+      "workflow_id": 371838874,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "FAILED",
+      "before_run": 51610039216,
+      "observed": "FAILED",
+      "run": 51610039216,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        51610039216
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次同目录更新核验。历史失败和当前开放告警分开记录"
+    },
+    {
+      "repository": "siny",
+      "workflow_id": 423387801,
+      "path": ".github/workflows/native-security.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 44514178431,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-11-19T11:22:05Z"
+      }
+    },
+    {
+      "repository": "styayur",
+      "workflow_id": 392987760,
+      "path": ".github/workflows/portfolio-audit.yml",
+      "before": "DEGRADED",
+      "before_run": 50766290371,
+      "observed": "DEGRADED",
+      "run": 50766290371,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50766290371,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "17 2 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T02:17:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T02:17:00+00:00",
+          "registered": "2026-10-22T22:22:25.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "terics",
+      "workflow_id": 407673618,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 48711897720,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-11T04:15:45Z"
+      }
+    },
+    {
+      "repository": "trucli",
+      "workflow_id": 394319203,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 50729025893,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-21T04:34:24Z"
+      }
+    },
+    {
+      "repository": "trucli",
+      "workflow_id": 394319312,
+      "path": "dynamic/dependabot/dependabot-updates",
+      "before": "FAILED",
+      "before_run": 51496290915,
+      "observed": "FAILED",
+      "run": 51496290915,
+      "classification": "HISTORICAL_FAILURE",
+      "disposition": "HISTORICAL_FAILURE",
+      "signals": [
+        "dependabot_directory_failure"
+      ],
+      "failed_updates": [
+        51496290915
+      ],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "已合并 #26 且告警清零。下次同目录更新核验，保留失败记录"
+    },
+    {
+      "repository": "vextessera",
+      "workflow_id": 460171163,
+      "path": ".github/workflows/qualification-probe.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 50466260496,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-19T08:38:05Z"
+      }
+    },
+    {
+      "repository": "vextessera",
+      "workflow_id": 374480334,
+      "path": ".github/workflows/refresh-index.yml",
+      "before": "DEGRADED",
+      "before_run": 52047989790,
+      "observed": "DEGRADED",
+      "run": 52047989790,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50784109157,
+      "scheduled_outcome": "failure",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "23 3 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T03:23:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T03:23:00+00:00",
+          "registered": "2026-10-04T17:02:24.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "whinset",
+      "workflow_id": 409607690,
+      "path": ".github/workflows/disposable-integration.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 51938519155,
+        "event": "pull_request",
+        "conclusion": "success",
+        "created_at": "2026-12-26T11:03:50Z"
+      }
+    },
+    {
+      "repository": "whinset",
+      "workflow_id": 371469131,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 51938943137,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-26T11:07:40Z"
+      }
+    },
+    {
+      "repository": "wumen",
+      "workflow_id": 448011941,
+      "path": ".github/workflows/codeql.yml",
+      "before": "DEGRADED",
+      "before_run": 52049451621,
+      "observed": "DEGRADED",
+      "run": 52065067223,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50784857721,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "24 3 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T03:24:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T03:24:00+00:00",
+          "registered": "2026-12-10T14:28:26.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "wumen",
+      "workflow_id": 461278479,
+      "path": ".github/workflows/site-health.yml",
+      "before": "DEGRADED",
+      "before_run": 51579750155,
+      "observed": "DEGRADED",
+      "run": 52055714314,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 51579750155,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "17 19 * * 0,3",
+          "timezone": "UTC",
+          "expected": "2026-12-23T19:17:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-27T19:17:00+00:00",
+          "registered": "2026-12-20T19:17:38.000+08:00"
+        },
+        {
+          "cron": "43 4 * * 1,4",
+          "timezone": "UTC",
+          "expected": "2026-12-24T04:43:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T04:43:00+00:00",
+          "registered": "2026-12-20T19:17:38.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "zakruor",
+      "workflow_id": 450050314,
+      "path": ".github/workflows/codeql.yml",
+      "before": "DEGRADED",
+      "before_run": 52047617109,
+      "observed": "DEGRADED",
+      "run": 52047617109,
+      "classification": "ACTIVE_FAILURE",
+      "disposition": "ACTIVE_FAILURE",
+      "signals": [
+        "schedule_overdue"
+      ],
+      "failed_updates": [],
+      "scheduled_run": 50794977883,
+      "scheduled_outcome": "success",
+      "owner": "styayur",
+      "recheck": "在下一次自然调度核对时刻、结论和制品，保留原宽限。手动执行不抵扣",
+      "schedule_windows": [
+        {
+          "cron": "23 4 * * 1",
+          "timezone": "UTC",
+          "expected": "2026-12-21T04:23:00+00:00",
+          "grace": 360.0,
+          "next": "2026-12-28T04:23:00+00:00",
+          "registered": "2026-12-12T00:19:05.000+08:00"
+        }
+      ]
+    },
+    {
+      "repository": "zakruor",
+      "workflow_id": 450050316,
+      "path": ".github/workflows/release.yml",
+      "before": "NO_EVIDENCE",
+      "before_run": null,
+      "observed": "NO_EVIDENCE",
+      "run": null,
+      "classification": "EVIDENCE_PENDING",
+      "disposition": "EVIDENCE_PENDING",
+      "signals": [],
+      "failed_updates": [],
+      "scheduled_run": null,
+      "scheduled_outcome": null,
+      "owner": "styayur",
+      "recheck": "下次合法触发按提交、版本及制品核验。其他分支或标签记录仅作背景",
+      "context_only": {
+        "id": 49772129770,
+        "event": "push",
+        "conclusion": "success",
+        "created_at": "2026-12-16T10:11:45Z"
+      }
+    }
+  ]
+}

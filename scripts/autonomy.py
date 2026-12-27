@@ -58,6 +58,8 @@ def classify_issue(row, repo):
         return "HISTORICAL_FAILURE" if row["outcome"] == "success" else "EVIDENCE_PENDING"
     if row["outcome"] in FAILURES or row.get("head_failed") or "scheduled_run_unverified" in row["signals"]:
         return "ACTIVE_FAILURE"
+    if row.get("controls") == "UNKNOWN_RESTRICTED" and row["status"] == "HEALTHY":
+        return "UNKNOWN_RESTRICTED"
     if row["status"] == "HEALTHY":
         return None
     if row["status"] == "BLOCKED_PERMISSION" and repo.get("restricted_rules"):
@@ -97,6 +99,10 @@ def summarize(inventory, rows, controls, pages, sources, collection_errors, now)
             continue
         # This run can only be accepted after GitHub completes it and stores
         # the artifact. An in-flight audit must never certify itself.
+        if (path == "portfolio-audit.yml" and os.getenv("GITHUB_RUN_ID")
+                and str(row["run_id"]) != os.environ["GITHUB_RUN_ID"]):
+            faults.append(path)
+            continue
         if (path == "portfolio-audit.yml" and os.getenv("GITHUB_RUN_ID")
                 and str(row["run_id"]) == os.environ["GITHUB_RUN_ID"]
                 and central and row["outcome"] == "in_progress" and row["sha"] == central["default_branch_sha"]):
