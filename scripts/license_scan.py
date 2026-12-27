@@ -19,7 +19,7 @@ ASSET = {
     "bundle": "zip exe msi dmg tgz wasm jar dll so 7z",
 }
 EXT = {ext: group for group, exts in ASSET.items() for ext in exts.split()}
-SPDX = re.compile(r"SPDX-License-Identifier:\s*([^\r\n]{1,200})")
+SPDX = re.compile(r"SPDX-License-" r"Identifier:\s*([^\r\n]{1,200})")
 META = {"package.json", "package-lock.json", "cargo.toml", "cargo.lock", "pyproject.toml",
         "uv.lock", "requirements.txt", "go.mod", "go.sum", "pnpm-lock.yaml", "yarn.lock",
         "composer.lock", "bun.lock", "packages.lock.json", "poetry.lock", "pom.xml"}
@@ -124,7 +124,10 @@ def scan(root, sha):
         if kind == "commit":
             out["submodules"][path] = oid
             continue
-        if NOTICE.match(name) or "licenses" in (s.lower() for s in p.parts):
+        # The generated registry describes grants and otherwise hashes itself.
+        if path != "policy/license-inventory.json" and (
+                NOTICE.match(name) or name == "licensing.json"
+                or "licenses" in (part.lower() for part in p.parts)):
             out["notices"][path] = oid
         if name in META or name.endswith((".csproj", ".fsproj", ".gradle", ".gemspec")):
             out["locks"][path] = oid
@@ -149,7 +152,7 @@ def scan(root, sha):
         if name.startswith("readme"):
             out["readme"][path] = sorted(set(re.findall(
                 r"(?i)\b(?:MIT|(?:A?GPL|LGPL|MPL|Apache)[- v.]*\d(?:\.\d)?(?:-only|-or-later)?|CC-BY[-\w.]+)\b", text)))
-        if "SPDX-License-Identifier:" in text and not path.endswith((".json", ".jsonl")):
+        if "SPDX-License-" + "Identifier:" in text and not path.endswith((".json", ".jsonl")):
             found = [v.split("*/")[0].split("-->")[0].strip() for v in SPDX.findall(text)]
             if found:
                 out["spdx"][path] = sorted(set(found))
