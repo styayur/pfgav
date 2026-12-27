@@ -200,7 +200,10 @@ def collect(folder):
             pages[name] = pages_version(repo["name"], approvals.get(name))
         branch = quote(repo["default_branch"], safe="")
         base = f"repos/{name}/actions"
-        if not inactive:
+        if not inactive and repo.get("empty"):
+            controls[name] = "NO_EVIDENCE"
+            reviews[name] = "EVIDENCE_PENDING"
+        elif not inactive:
             rules = gh_json([f"repos/{name}/rules/branches/{branch}?per_page=100"], paginate=True)
             if is_error(rules):
                 if rules.get("_category") == "PERMISSION" and rules.get("_http_status") == 403:

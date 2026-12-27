@@ -13,6 +13,12 @@
 
 [同步预览](https://github.com/styayur/portfolio-governance/actions/runs/52064455512)中有 360 项无需变更，计划写入 0 项。保留[每日监控](https://github.com/styayur/portfolio-governance/actions/runs/52001593291)、每日同步、每周审计和自检。未增加工作流、权限、定时任务或审批层。监控任务成功只表示观察完成。
 
+## 主线增量复验与范围变化
+
+[#101](https://github.com/styayur/portfolio-governance/pull/101) 合并后，[主线自检](https://github.com/styayur/portfolio-governance/actions/runs/52065970156)和[第二次审计](https://github.com/styayur/portfolio-governance/actions/runs/52066160469)均成功。回读制品摘要并核对提交后，四个维度保持不变。复用 331 项文件观察，340 条工作流中 328 条不变、12 条发生变化，采集错误为零。[项目同步预览](https://github.com/styayur/portfolio-governance/actions/runs/52066164606)计划写入 0 项。
+
+随后新增公开仓库 [Caligura](https://github.com/styayur/Caligura)。纳入时 GitHub 返回空仓库且没有分支。依照[准入指引](repository-admission.md)核对名称和数字 ID，公开清单由 46 增至 47。首个提交前保留待证状态，首个提交后按现有流程采集分支、保护、测试和扫描结果。旧快照仅对应当时的清单。
+
 ## 所有者决策与合并
 
 - 两篇旧文永久撤稿。生产站点的两组路径分别以有、无尾斜杠验证，四次均为 404。覆盖 56 条站点地图路径、3 个订阅源及站点地图本身，未发现撤稿引用。匿名 Chromium 验证中英文归档导航，以及启用和禁用脚本的十个兼容入口用例。禁用脚本时兼容缺页仍有通用首页回退。[兼容入口 #21](https://github.com/styayur/styayur.github.io/pull/21) 改用示例路径，保留参数、片段和固定域断言。[Pages 已部署](https://github.com/styayur/styayur.github.io/actions/runs/52062953452)。

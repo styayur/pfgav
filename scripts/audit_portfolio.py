@@ -584,6 +584,10 @@ def audit_repository(repository, *, frozen=False, previous=None):
         is_error(code_scanning) and code_scanning.get("_http_status") == 404
         and code_scanning["_error"].casefold() == "no analysis found"
     )
+    no_alert_branch = (
+        is_error(code_scanning) and code_scanning.get("_http_status") == 404
+        and code_scanning["_error"].casefold() == "no default branch found"
+    )
     upstream_pending = isinstance(dependabot, list) and any(
         (alert.get("security_advisory") or {}).get("ghsa_id") == "GHSA-rr9w-vmjp-9cg9"
         and not (alert.get("security_vulnerability") or {}).get("first_patched_version")
@@ -690,7 +694,7 @@ def audit_repository(repository, *, frozen=False, previous=None):
     gql = gh_graphql("""
       query($owner:String!,$name:String!) {
         repository(owner:$owner,name:$name) {
-          id nameWithOwner isArchived visibility
+          id databaseId nameWithOwner isArchived visibility isEmpty defaultBranchRef { name }
           discussionCategories(first:50) { totalCount nodes { id name slug description isAnswerable } }
           discussions(first:20, orderBy:{field:UPDATED_AT,direction:DESC}) { totalCount nodes { id number title url createdAt updatedAt category {name} author {login} answer {id} } }
         }
@@ -776,6 +780,26 @@ def audit_repository(repository, *, frozen=False, previous=None):
         item["community_health"] = {"status": "NOT_APPLICABLE"}
     if item["fork"] and item["api_status"]["dependabot"].get("error_category") == "DISABLED":
         item["api_status"]["dependabot"].update(expected_unavailable=True, reason="UPSTREAM_FORK")
+    # A 404 or zero reported size alone cannot establish that a branch does not exist.
+    # Confirm the same public repository through a second API, after the branch read.
+    identity = {} if is_error(gql) else gql["data"]["repository"]
+    item["empty"] = (
+        sha is None and identity.get("isEmpty") is True and identity.get("defaultBranchRef", False) is None
+        and identity.get("databaseId") == item["id"] and identity.get("nameWithOwner") == name
+        and identity.get("visibility") == "PUBLIC" and not item["workflows"] and tags == []
+        and branch_data.get("_http_status") == 404 and branch_data.get("_error") == "Branch not found"
+    )
+    if item["empty"]:
+        for key in ("branch", "codeql_runs", "protection"):
+            status = item["api_status"][key]
+            if status.get("http_status") == 404 and status.get("error") == "Branch not found":
+                status.update(expected_unavailable=True, reason="EMPTY_REPOSITORY")
+        item["codeql_coverage"].update(status="PENDING", reason="AWAITING_FIRST_COMMIT")
+        analysis = item["api_status"]["codeql_analyses"]
+        if analysis.get("http_status") == 404 and analysis.get("error", "").casefold() == "no analysis found":
+            analysis.update(expected_unavailable=True, reason="EMPTY_REPOSITORY")
+        if no_alert_branch or no_alert_analysis:
+            item["api_status"]["code_scanning"].update(expected_unavailable=True, reason="EMPTY_REPOSITORY")
     if item["codeql_coverage"]["reason"] == "NO_ANALYSIS_REPORTED":
         item["api_status"]["codeql_analyses"].update(expected_unavailable=True, reason="NO_ANALYSIS_REPORTED")
         if no_alert_analysis:
