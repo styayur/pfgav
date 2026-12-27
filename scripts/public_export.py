@@ -66,7 +66,7 @@ def export(root):
         if r.get("default_branch_sha") and "files" in r:
             cache[str(rid)] = checkpoint(r, DOCUMENT_PATHS, r["api_status"])
         review = state.get("reviews", {}).get(r["full_name"], "NOT_APPLICABLE")
-        inventory.append(dict(repository_id=rid, alerts=alerts,
+        inventory.append(dict(repository_id=rid, alerts=alerts, empty=r.get("empty") is True,
                               external="EXTERNAL_BLOCKER" if r.get("upstream_pending") is True else None,
                               review=enum(review, CLASSES | {"NATIVE_REVIEW_REQUIRED"}),
                               reused_files=count(r.get("reused_files")) or 0,

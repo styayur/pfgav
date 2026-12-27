@@ -32,7 +32,7 @@
     "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
     "resume": "产品维护者确认兼容性与主版本迁移",
     "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
-    "head": "b6b721e73f0d4068b72b814edc569c017d7fe463",
+    "head": "4385c9d56ab8c1c622c154e8de2154a5165d9f42",
     "evidence": "https://github.com/styayur/Entomarium/pull/1"
   },
   "styayur/Entomarium#10": {
@@ -43,15 +43,6 @@
     "next": "同步解析器和插件后验证类型、静态检查、构建与浏览器",
     "head": "0a99837b84531c0ee3f0107fa5149b1f76ca2c10",
     "evidence": "https://github.com/styayur/Entomarium/pull/10"
-  },
-  "styayur/Entomarium#19": {
-    "category": "ACTIVE",
-    "reason": "验收 0.6.1 的范围练习和同一部署制品",
-    "blocker": "原端到端测试选择器匹配两个链接，当前提交已收窄，等待真实运行",
-    "resume": "当前提交的 CI、扫描及生产前检查通过",
-    "next": "核验练习与进度入口、归档和匿名 Pages，保持发行边界",
-    "head": "41ab957a053506b3de98245a4f286b2bfdd779e8",
-    "evidence": "https://github.com/styayur/Entomarium/pull/19"
   },
   "styayur/Entomarium#2": {
     "category": "DEFERRED",
@@ -77,7 +68,7 @@
     "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
     "resume": "产品维护者确认兼容性与主版本迁移",
     "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
-    "head": "45bec4f8f8f31ea3b4c21be0d270e480ed693adc",
+    "head": "e79e12e4126bcb5fa4219fb7563575f766a5c426",
     "evidence": "https://github.com/styayur/Entomarium/pull/4"
   },
   "styayur/Entomarium#6": {

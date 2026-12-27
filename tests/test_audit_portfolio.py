@@ -1093,3 +1093,37 @@ def test_only_fresh_matching_default_analysis_supersedes_upload():
     assert audit.codeql_coverage(HEAD, "main", data)["status"] == "SUCCESS"
     old["category"] = "/other"
     assert audit.codeql_coverage(HEAD, "main", data)["reason"] == "LATEST_RUN_ANALYSIS_MISSING"
+
+
+@pytest.mark.parametrize("change,expected", [
+    ({}, True), ({"isEmpty": False}, False), ({"defaultBranchRef": {"name": "main"}}, False),
+    ({"databaseId": 2}, False), ({"visibility": "PRIVATE"}, False),
+])
+def test_empty_public_repository_needs_independent_proof(monkeypatch, change, expected):
+    identity = dict(nameWithOwner="styayur/example", visibility="PUBLIC", databaseId=1,
+                    isEmpty=True, defaultBranchRef=None)
+    identity.update(change)
+    path = "repos/styayur/example/"
+    missing = audit.api_error("Branch not found", "NOT_FOUND", 1, 404)
+    scans = audit.api_error("no analysis found", "NOT_FOUND", 1, 404)
+    overrides = {
+        "graphql": {"data": {"repository": identity}},
+        path + "branches/main": missing,
+        path + "branches/main/protection": missing,
+        path + "actions/workflows": {"total_count": 0, "workflows": []},
+        path + "code-scanning/alerts": audit.api_error("no default branch found", "NOT_FOUND", 1, 404),
+        path + "code-scanning/analyses": scans,
+    }
+    mock_api(monkeypatch, overrides=overrides)
+    data, _ = audit.collect_inventory(frozen=True)
+    repo, = data["repositories"]
+    assert repo["empty"] is expected
+    assert (data["meta"]["status"] == "COMPLETE") is expected
+    assert repo["default_branch_sha"] is None
+    if expected:
+        assert repo["codeql_coverage"]["status"] == "PENDING"
+        assert repo["code_scanning_alerts"].get("count") is None
+        overrides[path + "code-scanning/analyses"] = audit.api_error("Bad credentials", "AUTHENTICATION", 1, 401)
+        assert audit.collect_inventory(frozen=True)[0]["meta"]["status"] == "PARTIAL"
+        overrides[path + "branches/main"] = {"commit": {"sha": HEAD}}
+        assert audit.collect_inventory(frozen=True)[0]["repositories"][0]["empty"] is False

@@ -26,3 +26,11 @@ Review the public name and numeric ID in [observation scope](../policy/observati
 Confirm the owner and visibility against GitHub. On renames preserve the ID
 and check lifecycle overrides, source checks and Pages paths. Audit and
 Project sync stop on inventory drift. Verify both on main after merging.
+
+An empty public repository still belongs in the reviewed inventory. Check
+the immutable ID, visibility, owner, GraphQL empty state and missing branch.
+Keep CodeQL and the review policy pending until the first commit. No history
+or checks can be credited for an absent commit. The next audit reads any new
+branch, applies normal protection and scanning requirements and records its
+own observations. Treat a missing branch on a populated repository as an
+error. Record a software profile and real checks once they exist.
