@@ -475,6 +475,19 @@ def codeql_coverage(sha, branch, evidence, *, archived=False):
     ) or any(
         analysis["analysis_key"].split(":", 1)[0] == run["path"].split("@", 1)[0]
         and analysis["created_at"] < (run.get("run_started_at") or run["created_at"])
+        # Default setup migrated from :upload to :analyze. A previous upload
+        # is superseded only by the same language/category on this SHA and run.
+        and not (
+            analysis["analysis_key"] == "dynamic/github-code-scanning/codeql:upload"
+            and analysis_language(analysis)
+            and any(
+                other["analysis_key"] == "dynamic/github-code-scanning/codeql:analyze"
+                and analysis_language(other) == analysis_language(analysis)
+                and other.get("category") == analysis.get("category")
+                and other["created_at"] >= (run.get("run_started_at") or run["created_at"])
+                and not other["error"] for other in current
+            )
+        )
         for analysis in current for run in current_runs
     ):
         result.update(reason="LATEST_RUN_ANALYSIS_MISSING")
@@ -554,7 +567,11 @@ def audit_repository(repository, *, frozen=False):
         type(size) is not int or size < 0 for size in languages.values()
     ):
         evidence["repository_languages"] = api_error("Invalid repository language data", "INVALID_RESPONSE")
-    community = read("community", "/community/profile", required={"health_percentage": int})
+    # GitHub does not provide community profiles for forks.
+    if repository.get("fork") is True:
+        community = evidence["community"] = api_error("Fork", "NOT_APPLICABLE")
+    else:
+        community = read("community", "/community/profile", required={"health_percentage": int})
     dependabot = read("dependabot", "/dependabot/alerts?state=open&per_page=100", True)
     if frozen:
         secret_scanning = evidence["secret_scanning"] = api_error(
@@ -562,6 +579,10 @@ def audit_repository(repository, *, frozen=False):
     else:
         secret_scanning = read("secret_scanning", "/secret-scanning/alerts?state=open&per_page=100", True)
     code_scanning = read("code_scanning", "/code-scanning/alerts?state=open&per_page=100", True)
+    no_alert_analysis = (
+        is_error(code_scanning) and code_scanning.get("_http_status") == 404
+        and code_scanning["_error"].casefold() == "no analysis found"
+    )
     # Never persist alert bodies, nested metadata or upstream error text.
     for key, result in (("secret_scanning", secret_scanning), ("dependabot", dependabot),
                         ("code_scanning", code_scanning)):
@@ -689,6 +710,7 @@ def audit_repository(repository, *, frozen=False):
             )}, "assets": len(release.get("assets", []))} for release in releases
         ] if isinstance(releases, list) else [],
         "tags": [tag.get("name") for tag in tags] if isinstance(tags, list) else [],
+        "classic_status_checks": protection.get("required_status_checks") if not is_error(protection) else None,
         "branch_protection": "present" if not is_error(protection) else (
             "absent" if protection["_category"] == "NOT_FOUND" and "Branch not protected" in protection["_error"] else "unknown"
         ),
@@ -727,10 +749,15 @@ def audit_repository(repository, *, frozen=False):
     if frozen:
         item["api_status"]["secret_scanning"].update(expected_unavailable=True, reason="POLICY_FROZEN")
         item["secret_scanning_alerts"] = {"status": "POLICY_FROZEN", "count": None}
+    if item["fork"] is True:
+        item["api_status"]["community"].update(expected_unavailable=True, reason="UPSTREAM_FORK")
+        item["community_health"] = {"status": "NOT_APPLICABLE"}
     if item["fork"] and item["api_status"]["dependabot"].get("error_category") == "DISABLED":
         item["api_status"]["dependabot"].update(expected_unavailable=True, reason="UPSTREAM_FORK")
     if item["codeql_coverage"]["reason"] == "NO_ANALYSIS_REPORTED":
         item["api_status"]["codeql_analyses"].update(expected_unavailable=True, reason="NO_ANALYSIS_REPORTED")
+        if no_alert_analysis:
+            item["api_status"]["code_scanning"].update(expected_unavailable=True, reason="NO_ANALYSIS_REPORTED")
     for key in ARCHIVED_SECURITY_ENDPOINTS:
         status = item["api_status"][key]
         if item["archived"] is True and status.get("error_category") in {"DISABLED", "NOT_APPLICABLE"}:

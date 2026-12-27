@@ -106,7 +106,8 @@ def export(root):
         (output / (filename + ".json")).write_text(json.dumps(payload, indent=2) + "\n")
     (output / "audit-summary.md").write_text(
         f"## Portfolio audit {status}\n\nPublic repositories {len(repos)}. "
-        f"Denied reads {counts['denied']}. Frozen {counts['policy_frozen']}. Unexpected {counts['unexpected_denials']}. "
+        f"Denied reads {counts['denied']}. Denied under freeze {counts['policy_frozen']}. Unexpected {counts['unexpected_denials']}. "
+        f"Frozen reads omitted {sum(r.get('secret_scanning_alerts', {}).get('status') == 'POLICY_FROZEN' for r in repos)}. "
         f"Workflow observations {len(rows)}. See sanitized JSON for results.\n")
     if sum(f.stat().st_size for f in output.iterdir()) > POLICY["audit_artifact_bytes"]:
         raise ValueError("Audit export budget exceeded")

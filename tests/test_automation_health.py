@@ -344,3 +344,18 @@ def test_retired_requires_exact_tree_and_event_only_is_not_main_ci():
     assert health.problem(health.classify(w, [], "head", dict(source, push=True), now))
     assert health.control_status({"branch_protection": "absent"}, []) == "NOT_APPLICABLE"
     assert health.control_status({"branch_protection": "unknown"}, []) == "BLOCKED_PERMISSION"
+
+
+def test_classic_checks_bind_head_and_app(monkeypatch):
+    repo = dict(full_name="owner/example", branch_protection="present", default_branch_sha="abc")
+    assert health.control_status(repo, []) == "NO_EVIDENCE"
+    repo["classic_status_checks"] = None
+    assert health.control_status(repo, []) == "NOT_APPLICABLE"
+    repo["classic_status_checks"] = dict(contexts=["windows"], checks=[dict(context="windows", app_id=15368)])
+    check = dict(head_sha="abc", name="windows", app={"id": 1}, conclusion="success")
+    monkeypatch.setattr(health, "gh_json", lambda *a, **kw: {"check_runs": [check]})
+    assert health.control_status(repo, []) == "NO_EVIDENCE"
+    check["app"]["id"] = 15368
+    assert health.control_status(repo, []) == "VERIFIED"
+    check["head_sha"] = "old"
+    assert health.control_status(repo, []) == "NO_EVIDENCE"

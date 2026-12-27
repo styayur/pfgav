@@ -1061,3 +1061,35 @@ def test_no_analysis_response_is_not_a_zero_or_generic_404():
         result = audit.codeql_coverage(HEAD, "main", data)
         assert result["status"] == status
         assert result["current_analysis_count"] is None
+
+
+@pytest.mark.parametrize("message, expected", [("no analysis found", True), ("Not Found", False)])
+def test_fork_absence_requires_corroboration(monkeypatch, message, expected):
+    calls = mock_api(monkeypatch, [repository(fork=True)], {
+        "repos/styayur/example/actions/workflows": {"total_count": 0, "workflows": []},
+        "repos/styayur/example/code-scanning/default-setup": {"state": "not-configured"},
+        "repos/styayur/example/code-scanning/analyses": audit.api_error("no analysis found", "NOT_FOUND", 1, 404),
+        "repos/styayur/example/code-scanning/alerts": audit.api_error(message, "NOT_FOUND", 1, 404),
+    })
+    inventory, _ = audit.collect_inventory()
+    row = inventory["repositories"][0]
+    assert not any(path.endswith("community/profile") for path, query in calls)
+    assert row["community_health"]["status"] == "NOT_APPLICABLE"
+    assert row["code_scanning_alerts"].get("count") is None
+    assert bool(row["api_status"]["code_scanning"].get("expected_unavailable")) is expected
+    assert (inventory["meta"]["status"] == "COMPLETE") is expected
+
+
+def test_only_fresh_matching_default_analysis_supersedes_upload():
+    data = evidence()
+    path = "dynamic/github-code-scanning/codeql"
+    data["workflows"]["workflows"][0].update(path=path, name="CodeQL")
+    data["workflow_sources"] = {}
+    data["codeql_runs"]["workflow_runs"][0]["path"] = path
+    for item in data["codeql_analyses"]:
+        item["analysis_key"] = path + ":analyze"
+    old = analysis(id=12, analysis_key=path + ":upload", created_at="2026-12-02T00:00:00Z")
+    data["codeql_analyses"].append(old)
+    assert audit.codeql_coverage(HEAD, "main", data)["status"] == "SUCCESS"
+    old["category"] = "/other"
+    assert audit.codeql_coverage(HEAD, "main", data)["reason"] == "LATEST_RUN_ANALYSIS_MISSING"
