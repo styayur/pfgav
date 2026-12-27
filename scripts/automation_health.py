@@ -135,12 +135,26 @@ def control_status(repo, rules):
         return "BLOCKED_PERMISSION"
     if not rules and repo.get("branch_protection") == "absent":
         return "NOT_APPLICABLE"
-    if not rules or not repo.get("default_branch_sha"):
+    if not repo.get("default_branch_sha"):
         return "NO_EVIDENCE"
     tasks = [c for rule in rules if rule.get("type") == "required_status_checks"
              for c in rule.get("parameters", {}).get("required_status_checks", [])]
+    if repo.get("branch_protection") == "present":
+        if "classic_status_checks" not in repo:
+            return "NO_EVIDENCE"
+        classic = repo["classic_status_checks"]
+        if classic is not None:
+            if not isinstance(classic, dict) or not isinstance(classic.get("checks"), list):
+                return "NO_EVIDENCE"
+            checks = classic["checks"]
+            if (not checks or any(not isinstance(c, dict) or not c.get("context") for c in checks)
+                    or set(classic.get("contexts", [])) != {c["context"] for c in checks}):
+                return "NO_EVIDENCE"
+            tasks.extend(dict(context=c["context"], integration_id=c.get("app_id")) for c in checks)
+    elif repo.get("branch_protection") != "absent":
+        return "NO_EVIDENCE"
     if not tasks:
-        return "NOT_APPLICABLE" if repo.get("branch_protection") == "absent" else "NO_EVIDENCE"
+        return "NOT_APPLICABLE"
     head = repo["default_branch_sha"]
     checks = gh_json([f"repos/{repo['full_name']}/commits/{head}/check-runs?per_page=100"],
                      paginate=True, collection="check_runs")
