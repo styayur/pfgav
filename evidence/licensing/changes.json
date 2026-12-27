@@ -3,39 +3,44 @@
     "base": "6fa594433c92d3fd45c9bb7df06132cd096e739c",
     "checks": [
       [
-        "CodeQL",
-        "success",
-        "https://github.com/styayur/Caligura/runs/161243843886"
-      ],
-      [
-        "CodeQL (javascript-typescript)",
-        "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317304"
-      ],
-      [
-        "CodeQL (python)",
-        "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317148"
-      ],
-      [
-        "test (macos-15-intel)",
-        "queued",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317095"
+        "pages",
+        "skipped",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161253045161"
       ],
       [
         "test (windows-latest)",
         "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317017"
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252647002"
       ],
       [
         "test (ubuntu-latest)",
         "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243316940"
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252646708"
+      ],
+      [
+        "CodeQL (javascript-typescript)",
+        "success",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252609661"
       ],
       [
         "CodeQL (actions)",
         "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243316602"
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252609337"
+      ],
+      [
+        "CodeQL (python)",
+        "success",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252608781"
+      ],
+      [
+        "test (macos-15-intel)",
+        "success",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252607633"
+      ],
+      [
+        "CodeQL",
+        "success",
+        "https://github.com/styayur/Caligura/runs/161243843886"
       ],
       [
         ".github/dependabot.yml",
@@ -44,10 +49,10 @@
       ]
     ],
     "head": "7b0dcd4cc82024abec9bceb4c5f212211c542174",
-    "merge": null,
-    "merged": false,
+    "merge": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
+    "merged": true,
     "pr": "https://github.com/styayur/Caligura/pull/9",
-    "state": "blocked"
+    "state": "unknown"
   },
   "LGXT-Assistant": {
     "base": "36554988dac2f99129cee8740e6f429ac310304e",
