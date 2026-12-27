@@ -1,0 +1,210 @@
+{
+  "run": 52064450480,
+  "scope": "reviewed-public-only",
+  "governance": "OPERATIONAL",
+  "audit_coverage": "COMPLETE",
+  "portfolio_health": "DEGRADED",
+  "external_dependencies": "PENDING",
+  "matrix": {
+    "A01": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "A02": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "A03": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "A04": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "A05": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "A06": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "B01": {
+      "previous": "FAIL",
+      "status": "PASS",
+      "basis": "治理主线审计成功，签入的规则与制品回读一致。产品异常独立保留"
+    },
+    "B02": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "核验真实主线 Project 预览，未重放旧写入"
+    },
+    "B03": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "B04": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "B05": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "B06": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "B07": {
+      "previous": "NOT_VERIFIED",
+      "status": "NOT_VERIFIED",
+      "basis": "保留历史限制，不能证明外部调度全集或所有问题的初始时点"
+    },
+    "C01": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "C02": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "C03": {
+      "previous": "PASS",
+      "status": "EVIDENCE_PENDING",
+      "basis": "按本次审计采样时的同提交 CodeQL 统计，后续证据单列"
+    },
+    "C04": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "C05": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "C06": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "C07": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "C08": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "D01": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "D02": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "D03": {
+      "previous": "NOT_VERIFIED",
+      "status": "NOT_VERIFIED",
+      "basis": "保留历史限制，不能证明外部调度全集或所有问题的初始时点"
+    },
+    "D04": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "D05": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "D06": {
+      "previous": "NOT_APPLICABLE",
+      "status": "NOT_APPLICABLE",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "E01": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "结合 #99 兼容性回归和本轮匿名浏览、双语导航及生产部署"
+    },
+    "E02": {
+      "previous": "FAIL",
+      "status": "PASS",
+      "basis": "按永久撤稿决定验证 404、双语归档、订阅源与站点地图"
+    },
+    "E03": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "结合 #99 兼容性回归和本轮匿名浏览、双语导航及生产部署"
+    },
+    "E04": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "结合 #99 兼容性回归和本轮匿名浏览、双语导航及生产部署"
+    },
+    "E05": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "结合 #99 兼容性回归和本轮匿名浏览、双语导航及生产部署"
+    },
+    "E06": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "结合 #99 兼容性回归和本轮匿名浏览、双语导航及生产部署"
+    },
+    "E07": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "结合 #99 兼容性回归和本轮匿名浏览、双语导航及生产部署"
+    },
+    "F01": {
+      "previous": "BLOCKED",
+      "status": "EXTERNAL_BLOCKER",
+      "basis": "Calligra 继续阻断，需 Pillow 修复及原生验证"
+    },
+    "F02": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "本轮治理与已合并产品主线运行见证据索引"
+    },
+    "F03": {
+      "previous": "NOT_VERIFIED",
+      "status": "NOT_VERIFIED",
+      "basis": "保留历史限制，不能证明外部调度全集或所有问题的初始时点"
+    },
+    "F04": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "F05": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    },
+    "F06": {
+      "previous": "PASS",
+      "status": "PASS",
+      "basis": "沿用 #99 对历史事项的判定，未重复历史演练"
+    }
+  }
+}

@@ -996,8 +996,10 @@ def write_evidence(output, inventory, raw):
         json.dumps(rows, ensure_ascii=False, indent=2) + "\n", encoding="utf-8",
     )
     counts = Counter(row["flag"] for row in rows)
+    # Raw notes and revision identifiers stay in the private runner directory.
+    (output / "pr-flags.json").write_text(json.dumps(counts))
     lines.extend(["", "## Pull request follow-up", "",
-                  "See pr-follow-up.json in the audit artifact for review flags.", ""])
+                  "See local pr-follow-up.json for the full records.", ""])
     lines.extend(f"- {key} {count}" for key, count in sorted(counts.items()))
     (output / "audit-summary.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 

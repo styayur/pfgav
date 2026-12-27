@@ -1,0 +1,311 @@
+{
+  "receipt": {
+    "governance": "OPERATIONAL",
+    "audit_coverage": "COMPLETE",
+    "portfolio_health": "DEGRADED",
+    "external_dependencies": "PENDING",
+    "run_id": 52064450480,
+    "prior_run": null,
+    "reused_files": 0,
+    "collection_errors": 0,
+    "faults": [],
+    "workflow_classes": {
+      "ACCEPTED_EXCEPTION": 0,
+      "ACTIVE_FAILURE": 12,
+      "EVIDENCE_PENDING": 37,
+      "EXTERNAL_BLOCKER": 0,
+      "HISTORICAL_FAILURE": 9,
+      "NOT_APPLICABLE": 118,
+      "UNKNOWN_RESTRICTED": 0
+    },
+    "changes": {
+      "NEW": 340,
+      "CHANGED": 0,
+      "UNCHANGED": 0,
+      "REVERIFIED": 0
+    },
+    "sha": "2e818ccd42d5280a62ec5720b53242381b52acd9",
+    "artifact_id": 17958287189,
+    "digest": "sha256:813a0331dbbe7480292c674b4f1221ff0c3b568a45db05e7351747425d22d28b",
+    "repositories": 46,
+    "workflows": 340
+  },
+  "changes": [
+    {
+      "pr": "https://github.com/styayur/portfolio-governance/pull/100",
+      "commit": "https://github.com/styayur/portfolio-governance/commit/2e818ccd42d5280a62ec5720b53242381b52acd9",
+      "runs": [
+        "https://github.com/styayur/portfolio-governance/actions/runs/52064178833",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52064307246",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52064450480",
+        "https://github.com/styayur/portfolio-governance/actions/runs/52064455512"
+      ]
+    },
+    {
+      "pr": "https://github.com/styayur/styayur.github.io/pull/21",
+      "commit": "https://github.com/styayur/styayur.github.io/commit/893016b8477e7158176c8b8d3a17fef82192e9a5",
+      "runs": [
+        "https://github.com/styayur/styayur.github.io/actions/runs/52062817126",
+        "https://github.com/styayur/styayur.github.io/actions/runs/52062954962",
+        "https://github.com/styayur/styayur.github.io/actions/runs/52062954231",
+        "https://github.com/styayur/styayur.github.io/actions/runs/52062953452"
+      ]
+    },
+    {
+      "pr": "https://github.com/styayur/trucli/pull/26",
+      "commit": "https://github.com/styayur/trucli/commit/f11c55042e527b2fa7b6da81745bf9a0287f9633",
+      "runs": [
+        "https://github.com/styayur/trucli/actions/runs/52048380282",
+        "https://github.com/styayur/trucli/actions/runs/52063374665",
+        "https://github.com/styayur/trucli/actions/runs/52063374557",
+        "https://github.com/styayur/trucli/actions/runs/52063374701"
+      ]
+    },
+    {
+      "pr": "https://github.com/styayur/vextessera/pull/105",
+      "commit": "https://github.com/styayur/vextessera/commit/68a5a8a938feb46b636a0aae9e8fd0f63380d907",
+      "runs": [
+        "https://github.com/styayur/vextessera/actions/runs/52063114680",
+        "https://github.com/styayur/vextessera/actions/runs/52048731133",
+        "https://github.com/styayur/vextessera/actions/runs/52064185830",
+        "https://github.com/styayur/vextessera/actions/runs/52064185842",
+        "https://github.com/styayur/vextessera/actions/runs/52064185820",
+        "https://github.com/styayur/vextessera/actions/runs/52064184985"
+      ]
+    },
+    {
+      "pr": "https://github.com/styayur/wumen/pull/15",
+      "commit": "https://github.com/styayur/wumen/commit/e1cd90846db8713a690c71f6b428febb17f1fca5",
+      "runs": [
+        "https://github.com/styayur/wumen/actions/runs/52064751275",
+        "https://github.com/styayur/wumen/actions/runs/52064751209",
+        "https://github.com/styayur/wumen/actions/runs/52065067242",
+        "https://github.com/styayur/wumen/actions/runs/52065067223"
+      ]
+    }
+  ],
+  "baseline": "https://github.com/styayur/portfolio-governance/actions/runs/52051707927",
+  "URLs": {
+    "workflow": "https://github.com/styayur/{repository}/actions/runs/{run}",
+    "PR": "https://github.com/styayur/{repository}/pull/{number}"
+  },
+  "production": {
+    "checked_at": "2026-12-27T05:35:33.974964+00:00",
+    "sitemap_routes": 56,
+    "resources": 60,
+    "anchor_targets_per_document": 1008,
+    "withdrawn": {
+      "/writing/architecture-of-memory/": [
+        404
+      ],
+      "/writing/architecture-of-memory": [
+        404
+      ],
+      "/writing/garden-log-001/": [
+        404
+      ],
+      "/writing/garden-log-001": [
+        404
+      ]
+    },
+    "browser_cases": 10
+  },
+  "pages": [
+    {
+      "repo": "styayur.github.io",
+      "id": 8875501048,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:12.799959+00:00"
+    },
+    {
+      "repo": "LGXT-Assistant",
+      "id": 8861536729,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:12.766362+00:00"
+    },
+    {
+      "repo": "fitimart",
+      "id": 8873794724,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:12.817977+00:00"
+    },
+    {
+      "repo": "calligra",
+      "id": 8731810862,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:12.787587+00:00"
+    },
+    {
+      "repo": "whinset",
+      "id": 8865110839,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:13.372695+00:00"
+    },
+    {
+      "repo": "musical-spinningtop",
+      "id": 8865404986,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:13.343829+00:00"
+    },
+    {
+      "repo": "Nickspeare",
+      "id": 8874038209,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:13.444160+00:00"
+    },
+    {
+      "repo": "compoto",
+      "id": 8873510374,
+      "status": 200,
+      "relation": "BRANCH",
+      "verified_at": "2026-12-27T05:52:13.389410+00:00"
+    },
+    {
+      "repo": "vextessera",
+      "id": 8875650731,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:13.922311+00:00"
+    },
+    {
+      "repo": "rhizomaybor",
+      "id": 8875657381,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:13.981398+00:00"
+    },
+    {
+      "repo": "AnamaAura",
+      "id": 8860836643,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:14.004986+00:00"
+    },
+    {
+      "repo": "terics",
+      "id": 8873717922,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:14.481942+00:00"
+    },
+    {
+      "repo": "Skimmer-Scraper",
+      "id": 8856848305,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:14.577543+00:00"
+    },
+    {
+      "repo": "V2Wpro",
+      "id": 8874138825,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:14.605655+00:00"
+    },
+    {
+      "repo": "Jielliuq",
+      "id": 8708481150,
+      "status": 200,
+      "relation": "BRANCH",
+      "verified_at": "2026-12-27T05:52:14.786917+00:00"
+    },
+    {
+      "repo": "pearlite727",
+      "id": 8707417485,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:15.050846+00:00"
+    },
+    {
+      "repo": "zakruor",
+      "id": 8873742048,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:15.202461+00:00"
+    },
+    {
+      "repo": "purqiek",
+      "id": 8635780919,
+      "status": 200,
+      "relation": "REVIEW",
+      "verified_at": "2026-12-27T05:52:15.199030+00:00"
+    },
+    {
+      "repo": "OPin",
+      "id": 8873999137,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:15.696261+00:00"
+    },
+    {
+      "repo": "chat-exportable",
+      "id": 8865927935,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:15.828596+00:00"
+    },
+    {
+      "repo": "matsh",
+      "id": 8873780859,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:15.880152+00:00"
+    },
+    {
+      "repo": "chat-exportable-beta",
+      "id": 8864088564,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:16.524887+00:00"
+    },
+    {
+      "repo": "Entomarium",
+      "id": 8874300332,
+      "status": 200,
+      "relation": "HEAD",
+      "verified_at": "2026-12-27T05:52:16.434163+00:00"
+    }
+  ],
+  "product_security": {
+    "advisory": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+    "pypi": "https://pypi.org/project/Pillow/",
+    "products": [
+      "Entomarium",
+      "LGXT-Assistant",
+      "Nickspeare",
+      "calligra",
+      "musical-spinningtop"
+    ],
+    "release_blockers": [
+      51972889105,
+      52047437304
+    ]
+  },
+  "repository_ids": "../../policy/observation-scope.json",
+  "counts": {
+    "coverage": {
+      "SUCCESS": 38,
+      "NOT_APPLICABLE": 2,
+      "DISABLED": 3,
+      "PENDING": 3
+    },
+    "workflows": {
+      "NOT_APPLICABLE": 118,
+      "HEALTHY": 164,
+      "NO_EVIDENCE": 30,
+      "FAILED": 8,
+      "DEGRADED": 20
+    },
+    "reviews": {
+      "ACCEPTED_EXCEPTION": 41,
+      "NOT_APPLICABLE": 5
+    }
+  }
+}

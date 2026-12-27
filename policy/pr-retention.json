@@ -1,362 +1,146 @@
 {
-  "styayur/Jielliuq#10": {
+  "styayur/AnamaAura#65": {
+    "category": "BLOCKED",
+    "reason": "保留历史升级、卸载、回滚与服务账户隔离验收",
+    "blocker": "指定语言下原版安装程序未呈现输入控件",
+    "resume": "在保留发布资产和原偏好样本的条件下修复升级路径",
+    "next": "验证干净安装及真实回滚，再与 #71 协调公共作业",
+    "head": "1a5249e651e9ce3e0357f4776066c945e3582592",
+    "evidence": "https://github.com/styayur/AnamaAura/pull/65"
+  },
+  "styayur/AnamaAura#70": {
+    "category": "DEFERRED",
+    "reason": "隔离认知实验",
+    "blocker": "大样本冷查询超时，原生界面待验",
+    "resume": "原样本满足时限且桌面界面通过",
+    "next": "复测 1944 文件首次查询与本地授权边界",
+    "head": "23530d34bf37e5d7c34b288ecd676364eb872692",
+    "evidence": "https://github.com/styayur/AnamaAura/pull/70"
+  },
+  "styayur/AnamaAura#71": {
+    "category": "BLOCKED",
+    "reason": "跟踪 Windows 服务与 WebView2 生命周期",
+    "blocker": "观测到非回环网络事件或跟踪不完整",
+    "resume": "具备受支持的离线运行方式并取得完整本机跟踪",
+    "next": "保留阳性对照及零目标流量要求，协调 #65",
+    "head": "f4fefcf6fb18648e68733acb4e1e458d814644fe",
+    "evidence": "https://github.com/styayur/AnamaAura/pull/71"
+  },
+  "styayur/Entomarium#1": {
+    "category": "DEFERRED",
+    "reason": "评估 setup-node 7",
+    "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
+    "resume": "产品维护者确认兼容性与主版本迁移",
+    "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
+    "head": "b6b721e73f0d4068b72b814edc569c017d7fe463",
+    "evidence": "https://github.com/styayur/Entomarium/pull/1"
+  },
+  "styayur/Entomarium#10": {
+    "category": "BLOCKED",
+    "reason": "评估 TypeScript 7",
+    "blocker": "typescript-eslint 8.77.0 要求 TypeScript 低于 6.1",
+    "resume": "工具链声明兼容且安装不再冲突",
+    "next": "同步解析器和插件后验证类型、静态检查、构建与浏览器",
+    "head": "0a99837b84531c0ee3f0107fa5149b1f76ca2c10",
+    "evidence": "https://github.com/styayur/Entomarium/pull/10"
+  },
+  "styayur/Entomarium#19": {
     "category": "ACTIVE",
-    "reason": "保留运动求解、覆盖探针及冻结失败证据",
-    "blocker": "内核复测不能代替 Skimmer 控制器与安装客户端验收",
-    "resume": "同包、同轨迹和真实客户端通过",
-    "next": "回放 #96、核验五航向、状态等值与原 p95 阈值",
-    "head": "bd5e2acda08452c635a0095d88233fcc51474dc2",
-    "evidence": "https://github.com/styayur/Jielliuq/pull/10"
+    "reason": "验收 0.6.1 的范围练习和同一部署制品",
+    "blocker": "原端到端测试选择器匹配两个链接，当前提交已收窄，等待真实运行",
+    "resume": "当前提交的 CI、扫描及生产前检查通过",
+    "next": "核验练习与进度入口、归档和匿名 Pages，保持发行边界",
+    "head": "41ab957a053506b3de98245a4f286b2bfdd779e8",
+    "evidence": "https://github.com/styayur/Entomarium/pull/19"
   },
-  "styayur/Jielliuq#8": {
-    "category": "BLOCKED",
-    "reason": "更新 npm 依赖",
-    "blocker": "打包产物不匹配冻结的 0.6.0-alpha.1 SHA-256",
-    "resume": "查清字节变化并验证原有冻结样本",
-    "next": "分离构建链变化，禁止改写历史校验和",
-    "head": "cdfd2249e377e4565ff14860a10642932cb990f7",
-    "evidence": "https://github.com/styayur/Jielliuq/actions/runs/49435733029/job/152172068469"
-  },
-  "styayur/Nickspeare#46": {
-    "category": "BLOCKED",
-    "reason": "更新 setup-node 和两个发布工作流",
-    "blocker": "缺 CodeQL 配置且 main/docs 是 Pages 来源",
-    "resume": "补齐扫描并核实部署范围",
-    "next": "更新基线后复测浏览器、扩展及 Python 矩阵",
-    "head": "7d72a874650987182f5e432d35ec9594305b4f54",
-    "evidence": "https://github.com/styayur/Nickspeare/pull/46"
-  },
-  "styayur/OPin#2": {
+  "styayur/Entomarium#2": {
     "category": "DEFERRED",
-    "reason": "保留 HTTPX 0.29 兼容范围，当前分支已同步",
-    "blocker": "双版本基线测试已通过，0.x 网络行为和 main/docs 发布仍需复核",
-    "resume": "代理、超时与异常边界复核完成并取得授权",
-    "next": "比较主线 0.28.1 作业 153208183466 与当前锁定 0.29 的回归结果",
-    "head": "fd744585e30d702680decdf8b3d94fcbd86dd398",
-    "evidence": "https://github.com/styayur/OPin/pull/2"
+    "reason": "评估 setup-python 7",
+    "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
+    "resume": "产品维护者确认兼容性与主版本迁移",
+    "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
+    "head": "b2652173b45b68e0b3c1950cce7e06a7b7aaebc0",
+    "evidence": "https://github.com/styayur/Entomarium/pull/2"
   },
-  "styayur/Skimmer-Scraper#121": {
-    "category": "RESEARCH",
-    "reason": "保留 Morphogenesis 的跨世界实验与失败证据",
-    "blocker": "主线 f00079fe 下仍有 29 处文件冲突，涉及输入、飞行、渲染和地形逻辑",
-    "resume": "独立回放能复现实验结论，已发布功能、性能和跨仓包身份保持兼容",
-    "next": "先对照 #125 的通道和图鉴，按独立功能移植缺失部分，保留原始提交、回放及 v0.16.0 的基线",
-    "head": "60bb8a0366fa4685911db4e665a35b777b5b5797",
-    "evidence": "https://github.com/styayur/Skimmer-Scraper/pull/121"
-  },
-  "styayur/Skimmer-Scraper#124": {
-    "category": "BLOCKED",
-    "reason": "完整保留 #119 的更新，已在 #125 合并后的主线上重建 125 条依赖记录，并验证 V2Wpro RC6 的归档完整性",
-    "blocker": "三个 Jielliuq 包仍各锁 BVH 0.10.0，顶层改用 0.10.1。多实例场景与实际设备输入仍缺组合验收",
-    "resume": "新提交的 CI、完整扫描、Windows 安装及跨仓回放通过，且图形与实际输入证据齐备",
-    "next": "保留六条历史安装路径及十个分片的通过证据。以 f00079fe 复测黑屏回放、控制器与 BVH 互操作",
-    "head": "6e97066e1d2c508da3c9e0f67e993271c0e7d45e",
-    "evidence": "https://github.com/styayur/Skimmer-Scraper/actions/runs/49980418410"
-  },
-  "styayur/V2Wpro#18": {
-    "category": "ACTIVE",
-    "reason": "保留流式世界、五种生成策略及失败样本",
-    "blocker": "0.7 RC 与 Skimmer 当前打包版本需逐项比对",
-    "resume": "双种子、接缝复现及主机联测通过",
-    "next": "比较 2c20e96 与 RC 的库身份并重放 16838",
-    "head": "026a924bce9fa4560ad7454dbaa5f6091351c9d9",
-    "evidence": "https://github.com/styayur/V2Wpro/pull/18"
-  },
-  "styayur/calligra#101": {
+  "styayur/Entomarium#3": {
     "category": "DEFERRED",
-    "reason": "保留 #99 的 39 项更新及 54 个组件和 55 份许可文件",
-    "blocker": "已通过 API、Web、Windows、Android 与 CodeQL，主线推送会发布 Pages",
-    "resume": "复核真实设备及获得部署授权",
-    "next": "在部署窗口复查原生 Capacitor 兼容性及字体和素材声明",
-    "head": "a0bdb2a43f04d92ba9aea44e75919a1d28ec723a",
-    "evidence": "https://github.com/styayur/calligra/pull/101"
+    "reason": "评估 upload-pages-artifact 5",
+    "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
+    "resume": "产品维护者确认兼容性与主版本迁移",
+    "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
+    "head": "947335a05907f8cffe70adfad09a61f908f8b9ce",
+    "evidence": "https://github.com/styayur/Entomarium/pull/3"
   },
-  "styayur/Ergondesu#89": {
-    "category": "ACTIVE",
-    "reason": "继续 Genesis G1 的安全整改、MCP、取消及快照时间戳迁移",
-    "blocker": "外部客户端 diagnostics_run、完整场景、中断和真实平台证据未齐",
-    "resume": "外部调用、取消、跨平台安装与新 Timestamp 兼容性全部验证",
-    "next": "保留 Genesis 分支。#95 所涉三文件试合并无冲突，接入时复跑 Rust 1.90 和外部 Agent 场景",
-    "head": "dd02394af4374edca378e84a24ef8b7507852b19",
-    "evidence": "https://github.com/styayur/Ergondesu/pull/89"
-  },
-  "styayur/Ergondesu#96": {
-    "evidence": "https://github.com/styayur/Ergondesu/actions/runs/49995060882/job/154107613404",
-    "head": "4d5223e40466507495aa5b51d197ef905bf833d8",
-    "category": "BLOCKED",
-    "reason": "评估 #95 之外的 Rust 更新",
-    "blocker": "41 个包要求更高 Rust 版本。tauri 2.13.1 要求 1.92，tauri-plugin-dialog 2.9.0 要求 1.94",
-    "resume": "Rust 1.90、双平台构建和原生绑定回归通过",
-    "next": "与 #97 联测 Tauri 迁移。保留 GLib 回补及 1.90 下限，单独验证与桌面无关的依赖"
-  },
-  "styayur/Ergondesu#97": {
-    "evidence": "https://github.com/styayur/Ergondesu/pull/97",
-    "head": "ab3106c3ef3e6014ec6b14b8af43684ff40d50fe",
-    "category": "BLOCKED",
-    "reason": "评估 #95 之外的桌面组件更新",
-    "blocker": "Tauri API 2.13、dialog 2.9 需与原生端配套核验，#95 已拆出非 Tauri 变更",
-    "resume": "前后端次版本配对，双平台桌面构建和审计通过",
-    "next": "将 lucide-react 与桌面迁移分开。原生端 #96 未通过 Rust 1.90，保留现有 API、CLI 和插件组合"
-  },
-  "styayur/fitimart#54": {
+  "styayur/Entomarium#4": {
     "category": "DEFERRED",
-    "reason": "覆盖 minimatch 告警 #18，锁定 11.0.12，并隔离构建与发布权限",
-    "blocker": "main 推送会部署 Pages，另有合并后调度器",
-    "resume": "授权部署并复核默认分支 SHA",
-    "next": "保留 d954ddb 的锁文件，按发布窗口处理",
-    "head": "d954ddb955b82265d9a11449ac033d192b921729",
-    "evidence": "https://github.com/styayur/fitimart/pull/54"
+    "reason": "评估 deploy-pages 5",
+    "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
+    "resume": "产品维护者确认兼容性与主版本迁移",
+    "next": "核对固定提交、运行器、权限与 Pages 制品契约，在更新后的提交验证 CI 和 CodeQL",
+    "head": "45bec4f8f8f31ea3b4c21be0d270e480ed693adc",
+    "evidence": "https://github.com/styayur/Entomarium/pull/4"
   },
-  "styayur/fitimart#55": {
-    "category": "BLOCKED",
-    "reason": "更新 release action 至 3.0.5",
-    "blocker": "#54 将移除该调用，当前主线尚未移除且合并会部署",
-    "resume": "#54 落地后确认不再引用",
-    "next": "届时关闭，若 #54 放弃则重新验证补丁",
-    "head": "145fcaf93c97fc2adb8a266f0b53402a48188328",
-    "evidence": "https://github.com/styayur/fitimart/pull/55"
-  },
-  "styayur/gitpad-plus#28": {
-    "category": "BLOCKED",
-    "reason": "保留 .NET 11 与 MAUI 11 迁移验证",
-    "blocker": "六处冲突，基于 alpha.2 的证据未覆盖 alpha.3，缺真机 ARM64 和 Windows 10",
-    "resume": "新基线升级、签名与真实平台验证齐全",
-    "next": "以 alpha.3 的启动、Bridge 和移动布局为准迁移 SDK，重建锁图",
-    "head": "c483f1cebd8283ef7b71159da395ff05ded4ac14",
-    "evidence": "https://github.com/styayur/gitpad-plus/pull/28"
-  },
-  "styayur/glyphibe#64": {
-    "category": "BLOCKED",
-    "reason": "复核桌面依赖升级",
-    "blocker": "原生 rebase 已解除冲突。JS API 2.13.0 与原生端 2.12.5 次版本错配。CLI 2.13.1 需要重做 Windows 打包证据，库存也未同步",
-    "resume": "库存、打包及 macOS 通过",
-    "next": "将 Tauri API、CLI、原生库和插件配套迁移，避开 #71 的许可清单改动，再完整生成并核对清单",
-    "head": "6ebe9907a9d882a82dce499226c969ce73d9ce0d",
-    "evidence": "https://github.com/styayur/glyphibe/actions/runs/49979831074/job/154058012386"
-  },
-  "styayur/glyphibe#69": {
-    "category": "BLOCKED",
-    "reason": "复核 #60 关闭后新建的 Cargo 组合更新，保留 tree-sitter 0.27.3 及桌面端升级线索",
-    "blocker": "Dependabot 已解决锁文件冲突，三份改动文件未变。新提交仍报 E0425，宏要求 reject_cursor 而 rmcp 3.9.0 不提供。GLib 本地补丁未使用，许可库存待重建",
-    "resume": "独立验证回补或等效上游修复、宏接口、Tauri 双端及库存，完整 CI 通过",
-    "next": "先验证 #71 的宏版本约束。随后单独审查 SDK 和宏的配套升级，保留本地补丁及失败证据",
-    "head": "1df04de32b4f8b471b865df3ade9f7f9b5c9badf",
-    "evidence": "https://github.com/styayur/glyphibe/actions/runs/49982230492/job/154065770748"
-  },
-  "styayur/glyphibe#70": {
-    "category": "BLOCKED",
-    "reason": "记录 #68 在 R4 授权完成前由原生自动合并的事件，冻结 Assurance II 发布",
-    "blocker": "已退出草稿，自动合并防护仍待维护者复核，#68 的提前合并事件仍未完成处置",
-    "resume": "维护者决定如何重新审查 #68，R4 授权和全部发行验收独立完成",
-    "next": "先审核分支防护修改，再按恢复记录分开处理 #68 的回退及重提，保持发布冻结",
-    "head": "3612d197e770a9540da9472b5916611918257058",
-    "evidence": "https://github.com/styayur/glyphibe/pull/70"
-  },
-  "styayur/glyphibe#71": {
-    "evidence": "https://github.com/styayur/glyphibe/pull/71",
-    "head": "7e60598c783de27ca6469bb9e08942a98e0a31ef",
-    "category": "BLOCKED",
-    "reason": "将 RMCP 3.9.0 适配的宏固定在 3.12.0，阻止间接升级至需要 reject_cursor 的版本",
-    "blocker": "手动清单任务的令牌使用范围及宏约束待独立复核，#70 的恢复工作尚未完成",
-    "resume": "复核只读令牌边界及完整生成物，跨平台 CI、实际 MCP 调用与扫描通过，协调 #70 的恢复顺序",
-    "next": "核对运行 49992730284 的 789 项清单和六份审计，保留失败运行 49992109512。此修复不授权发布"
-  },
-  "styayur/musical-spinningtop#33": {
+  "styayur/Entomarium#6": {
     "category": "DEFERRED",
-    "reason": "保留 Python 3.9 的 0.3.0，3.10 起采用 resvg-py 0.5.0",
-    "blocker": "浏览器和三版本单测不能代替人工图像验收，主线 CI 成功后将发布 Pages",
-    "resume": "确认字体、分享卡片及授权部署",
-    "next": "对照原图逐项核对不同渲染器输出",
-    "head": "b43c6b497b1649fbcf171141ce2a489f37b2ea3f",
-    "evidence": "https://github.com/styayur/musical-spinningtop/pull/33"
+    "reason": "评估 Node 26 类型",
+    "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
+    "resume": "产品维护者确认兼容性与主版本迁移",
+    "next": "核对实际 Node 运行时与插件兼容范围，在更新后的提交验证 CI 和 CodeQL",
+    "head": "74799142b0a6a5f0a04fe1a6eb5bc72c0b292c48",
+    "evidence": "https://github.com/styayur/Entomarium/pull/6"
   },
-  "styayur/publishing-workbench#33": {
-    "evidence": "https://github.com/styayur/publishing-workbench/pull/33",
-    "head": "671c3c1bf96469ba4e37b9341163ef3ad445210a",
-    "category": "ACTIVE",
-    "reason": "保留 Atelier 的编辑、授权来源、修订及导出审阅开发",
-    "blocker": "Garden 环境与人工体验验收仍待补齐",
-    "resume": "当前版本通过 Windows、Garden 及人工验收",
-    "next": "核对 Windows 上的文件锁回归，验证授权来源、版本绑定和导出脱敏"
-  },
-  "styayur/purqiek#3": {
-    "category": "RESEARCH",
-    "reason": "保留同源稳定版未接纳的可选跨域授权实验",
-    "blocker": "RC2 与 v1.0.0 的零主机权限策略不同",
-    "resume": "明确批准权限边界并验证真实授权、拒绝及撤销",
-    "next": "仅提取剩余功能，保留 RC1 基线供历史测试",
-    "head": "9ce7be08abbe6cb6b1f046ba6bfce3ac0d3703e7",
-    "evidence": "https://github.com/styayur/purqiek/pull/3"
-  },
-  "styayur/purqiek#6": {
-    "category": "BLOCKED",
-    "reason": "评估 configure-pages v6",
-    "blocker": "更改 pages.yml 会触发发布，涉及主版本迁移",
-    "resume": "授权部署并核验路径及权限",
-    "next": "在单独部署窗口验证",
-    "head": "8487a516ce6c8e3186109b5b6ace2cb0a7f6a654",
-    "evidence": "https://github.com/styayur/purqiek/pull/6"
-  },
-  "styayur/purqiek#8": {
+  "styayur/Entomarium#9": {
     "category": "DEFERRED",
-    "reason": "统一 CodeQL 的 init、autobuild 和 analyze 固定提交，并合并后续更新分组",
-    "blocker": "四项检查通过，Pages 路径不匹配。按治理策略，CodeQL 从 v3 升到 v4 还需维护者作主版本决策",
-    "resume": "维护者确认主版本兼容性且当前提交仍满足所有检查",
-    "next": "核对同一补丁版本的运行时差异及 SARIF 结果，保持两条 RC 开发线独立",
-    "head": "aa49c57761d20b625238fdee5b2ed2d61b1fd46a",
-    "evidence": "https://github.com/styayur/purqiek/runs/153557591853"
+    "reason": "评估 ESLint 10",
+    "blocker": "主版本升级超出本轮指定的 trucli 升级授权",
+    "resume": "产品维护者确认兼容性与主版本迁移",
+    "next": "核对实际 Node 运行时与插件兼容范围，在更新后的提交验证 CI 和 CodeQL",
+    "head": "f35bb27a41fbd7af9fc1a0c86c7a829ef9837f45",
+    "evidence": "https://github.com/styayur/Entomarium/pull/9"
   },
-  "styayur/rhizomaybor#58": {
-    "category": "BLOCKED",
-    "reason": "更新渲染器和编辑器依赖",
-    "blocker": "渲染器预期 11.16.1 实得 11.17.2，Tauri API 与原生端错配",
-    "resume": "渲染安全回归及 Windows 构建都通过",
-    "next": "扣除 #59 后单独复核渲染器，配对升级桌面 API 和 dialog",
-    "head": "166838c7610aff87f99409d473621e9708912ead",
-    "evidence": "https://github.com/styayur/rhizomaybor/actions/runs/49738186972/job/153220260590"
-  },
-  "styayur/rhizomaybor#59": {
-    "evidence": "https://github.com/styayur/rhizomaybor/pull/59",
-    "head": "c2f9e01f8d40bdedc749591b5ab03664091263c8",
+  "styayur/V2Wpro#27": {
     "category": "DEFERRED",
-    "reason": "从 #58 拆出 Node、React 类型和 tsx 补丁，保持渲染器和 Tauri 版本",
-    "blocker": "PR 检查通过，合并到主线将触发 Pages 发布",
-    "resume": "取得部署授权，重新确认必要检查和主线差异",
-    "next": "合入后重算 #58，单独验证 Muya 及渲染器约束"
+    "reason": "保留预发行集成轨道",
+    "blocker": "与稳定主线冲突，尚未进入稳定版晋升",
+    "resume": "候选晋升时完成冲突处理与跨仓兼容验收",
+    "next": "保留稳定主线，复查发布和真实主机记录",
+    "head": "77ba47a9f5c0da75d0ed2611c6e33bb92132b39c",
+    "evidence": "https://github.com/styayur/V2Wpro/pull/27"
   },
-  "styayur/siny#22": {
+  "styayur/calligra#110": {
     "category": "BLOCKED",
-    "reason": "评估 eframe 0.38",
-    "blocker": "0.x 次版本跨兼容边界且缺扫描",
-    "resume": "窗口、输入、辅助功能与扫描通过",
-    "next": "隔离 GUI 升级测试，保留旧配置",
-    "head": "b201a83340d788e91cf2340749041027424124a5",
-    "evidence": "https://github.com/styayur/siny/pull/22"
+    "reason": "更新原生治理指南",
+    "blocker": "Web 与 API 审计失败",
+    "resume": "安全修复合并并同步主线",
+    "next": "复测两项依赖审计及 Windows、Android 和 Web",
+    "head": "baba54ae35c93ce41ff11a260cf1190064ca07f5",
+    "evidence": "https://github.com/styayur/calligra/pull/110"
   },
-  "styayur/siny#23": {
+  "styayur/calligra#111": {
     "category": "BLOCKED",
-    "reason": "评估 sherpa-onnx 2.0",
-    "blocker": "跨主版本，原生归档身份检查失败",
-    "resume": "新归档来源及 ABI 验证通过",
-    "next": "核验校验和并运行实际合成回归",
-    "head": "5462ac5d0d5beee747f0b1ade03aadbf5a25444d",
-    "evidence": "https://github.com/styayur/siny/actions/runs/49436109823/job/152173380804"
+    "reason": "修复 Web 选择器依赖",
+    "blocker": "API 的 Pillow 尚无修复发行版",
+    "resume": "上游发布修复且 API 和伴随程序都有兼容的 Windows 包",
+    "next": "同时更新三份依赖声明，执行 pip-audit、Web 审计、API 测试及跨平台构建",
+    "head": "4accb7f24cae5927570bf79cdff752be1a32ae39",
+    "evidence": "https://github.com/styayur/calligra/pull/111"
   },
-  "styayur/siny#24": {
-    "category": "BLOCKED",
-    "reason": "保留 #21 的剪贴板和 serde 更新，补充代理对及终止符边界测试",
-    "blocker": "自动测试未覆盖真实 Windows 交互",
-    "resume": "仅在获准的隔离桌面用公开样本通过剪贴板往返",
-    "next": "运行交互探针并保留人工记录，不访问用户剪贴板",
-    "head": "6c7684a3bf396aa18ec5ba3dcc0a111f3a9afaf7",
-    "evidence": "https://github.com/styayur/siny/pull/24"
-  },
-  "styayur/styayur.github.io#17": {
+  "styayur/compoto#82": {
     "category": "DEFERRED",
-    "reason": "固定 checkout、setup-node v4.4.0",
-    "blocker": "Pages 从 main 根目录直接发布",
-    "resume": "获得部署授权且 HEAD 检查仍通过",
-    "next": "在批准的发布窗口合并并核对站点",
-    "head": "d1f367be8706c1e557c0b875206c9f1161c3d6f0",
-    "evidence": "https://github.com/styayur/styayur.github.io/pull/17"
+    "reason": "验证跨桌面、CLI、MCP 的修订证据",
+    "blocker": "10 万规模性能、Windows 连续有效时长及原生发行证据待验",
+    "resume": "量化阈值和 24 小时连续运行通过",
+    "next": "排除中断实验，再核对桌面、CLI 和协议行为",
+    "head": "879a0e4f4ddc35cdbfb41c82884f4c8659fdd17f",
+    "evidence": "https://github.com/styayur/compoto/pull/82"
   },
-  "styayur/terics#40": {
-    "category": "DEFERRED",
-    "reason": "固定四个工作流的 22 处 Actions 引用",
-    "blocker": "main 推送将部署 Pages",
-    "resume": "部署获授权且分支仍满足严格更新要求",
-    "next": "在发布窗口先合并本项，再逐一更新依赖分支",
-    "head": "a16817378b674d6981feaf9a50534c8375f96f78",
-    "evidence": "https://github.com/styayur/terics/pull/40"
-  },
-  "styayur/terics#45": {
-    "category": "DEFERRED",
-    "reason": "在同一环境校验三个 Python 下限，不改变上限",
-    "blocker": "主线推送触发 Pages，且与 #40 共用严格基线",
-    "resume": "解析、工作簿、日历及浏览器回归通过，部署获授权",
-    "next": "按发布窗口合并 #40 后同步并重验",
-    "head": "dccba7f4482b1bfc9cc6781e2425037014543932",
-    "evidence": "https://github.com/styayur/terics/pull/45"
-  },
-  "styayur/vextessera#92": {
+  "styayur/rhizomaybor#73": {
     "category": "BLOCKED",
-    "reason": "保留自动生成的检索索引和质量基准",
-    "blocker": "独立调度的八项作业已通过。PR 视图仍缺 Rust、前端和 Windows 三项必需状态，合并还会触发 Pages",
-    "resume": "检索快照复核完成，三项必需状态在 PR 上通过，部署获得授权",
-    "next": "对照检索基准和原始数据，验证后续索引生成是否能触发 PR 检查，保留现行门禁",
-    "head": "1b1f728cc87b81b0e4a55eec9fa3f65d06388b7f",
-    "evidence": "https://github.com/styayur/vextessera/actions/runs/49973159593"
-  },
-  "styayur/vextessera#96": {
-    "category": "BLOCKED",
-    "reason": "评估 Rust 依赖升级",
-    "blocker": "glib 从带回补的 0.18.5 跳到 0.22.11，优化回归断言失败",
-    "resume": "回补及来源验证通过、补跑取消项",
-    "next": "扣除 #98 拆出的 25 项补丁，隔离 GTK 依赖图变动，配套核对 Tauri 版本",
-    "head": "dc1cb20f844be4b1cba1257af05815ea9a5fd342",
-    "evidence": "https://github.com/styayur/vextessera/actions/runs/49564617476/job/152613301866"
-  },
-  "styayur/vextessera#97": {
-    "category": "BLOCKED",
-    "reason": "评估前端依赖升级",
-    "blocker": "JSXGraph 显式安全评审未完成，构建失败",
-    "resume": "安全复核通过且前端及 Windows 构建通过",
-    "next": "扣除 #98 中 fflate 和 Prettier 后独立复核 JSXGraph 安全约束及 Tauri 前后端",
-    "head": "33ebcb81a72cd3a7680fa9b0b7240889d9a9c499",
-    "evidence": "https://github.com/styayur/vextessera/actions/runs/49564776223/job/152613857269"
-  },
-  "styayur/vextessera#98": {
-    "evidence": "https://github.com/styayur/vextessera/pull/98",
-    "head": "34c5e75fb4c6783b9a20513d5946e5d38d47443d",
-    "category": "DEFERRED",
-    "reason": "拆出 #96 和 #97 的兼容更新，保留 GLib 回补、JSXGraph 及 Tauri 版本",
-    "blocker": "PR 检查通过，合并到主线将触发 Pages 发布",
-    "resume": "取得部署授权，确认最新主线和必要检查",
-    "next": "授权后合入并让 Dependabot 重算两个原分组，复核优化模式回归"
-  },
-  "styayur/whinset#32": {
-    "category": "DEFERRED",
-    "reason": "合并固定 GitHub Actions 和 #34 的发布 Action 3.0.5",
-    "blocker": "main 为 Pages 源，尚无部署授权",
-    "resume": "新提交双构建、扫描及部署窗口就绪",
-    "next": "核对可复现证据，仅在授权窗口合并，不触碰旧 RC 资产",
-    "head": "989ed38dcfc0b8d70778fd5db7e08f06f49b18ef",
-    "evidence": "https://github.com/styayur/whinset/pull/32"
-  },
-  "styayur/wumen#4": {
-    "category": "DEFERRED",
-    "reason": "保留已发布 alpha.3 的预发布验收线",
-    "blocker": "六站 24 入口有 17 项受阻，缺登录往返、PageDown 及原生权限弹窗",
-    "resume": "受权人工验收补齐",
-    "next": "复测登录及权限矩阵，保持预发布隔离",
-    "head": "28ac174fde8ad140c241a16cc9ae8cdc945a681e",
-    "evidence": "https://github.com/styayur/wumen/pull/4"
-  },
-  "styayur/zakruor#4": {
-    "category": "BLOCKED",
-    "reason": "评估下载制品 Action v4 到 v8",
-    "blocker": "跨主版且 main 推送部署 Pages",
-    "resume": "同运行制品布局验证和部署批准",
-    "next": "用非发布制品演练下载与校验",
-    "head": "30772be998137cbda640e74cb792df8dd614f18b",
-    "evidence": "https://github.com/styayur/zakruor/pull/4"
-  },
-  "styayur/zakruor#5": {
-    "category": "BLOCKED",
-    "reason": "评估四个工作流的 checkout v4 到 v7",
-    "blocker": "跨主版且 main 推送部署 Pages",
-    "resume": "凭据行为、运行器及部署许可核实",
-    "next": "验证子目录检出与无持久凭据模式",
-    "head": "14602235cf2d55cdfbf6c41329c64b135e01d21f",
-    "evidence": "https://github.com/styayur/zakruor/pull/5"
-  },
-  "styayur/zakruor#6": {
-    "category": "BLOCKED",
-    "reason": "评估 configure-pages v5 到 v6",
-    "blocker": "跨主版并直接涉及生产站点",
-    "resume": "构建路径、最小权限与部署许可核实",
-    "next": "只做离线工件验证，待授权再部署",
-    "head": "4b56ef37a66ad3bff407286c6a362169fb814854",
-    "evidence": "https://github.com/styayur/zakruor/pull/6"
+    "reason": "隔离 0.9 组合编辑草稿",
+    "blocker": "存在合并冲突，选区性能未达标，真实重启待验",
+    "resume": "前置 0.8.2 发布后以其安装包验证升级",
+    "next": "同步主线，复测选择时限、Windows 重启和扫描",
+    "head": "88be2252a01e07aa559743e5e33eecde4a45936c",
+    "evidence": "https://github.com/styayur/rhizomaybor/pull/73"
   }
 }

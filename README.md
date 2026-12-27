@@ -4,6 +4,8 @@
 
 This repository maintains policies, tests and public repository audits for [styayur](https://github.com/styayur). Each product owns its CI, security checks, releases and deployment. GitHub Rulesets enforce required checks on the current PR head. Eligible changes use repository-local native auto-merge where enabled. Maintainers review workflow and permission changes.
 
+[Autonomy acceptance in Chinese](docs/AUTONOMY.zh-CN.md)
+
 ## Operations
 
 - [Accept the latest main audit](docs/automation.md#accepting-an-audit) separately from portfolio health. The [owner waiver](docs/native-governance-lifecycle.md#individual-maintenance) removes the second-maintainer requirement while retaining native checks and release evidence.
