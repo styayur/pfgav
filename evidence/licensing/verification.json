@@ -1,4 +1,22 @@
 {
+  "Caligura": {
+    "archiveCommit": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
+    "commit": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
+    "filesVerified": 4,
+    "licenses": [
+      "APPLICATION-LICENSE.md",
+      "LICENSE",
+      "LICENSES/AGPL-3.0-only.txt"
+    ],
+    "members": 284,
+    "name": "Caligura",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "bd5b25f2e7075e18a136aef7bf1a22c2ed5c1fc2d63c75dd6395c742e2742ad0",
+    "url": "https://github.com/styayur/Caligura/archive/6e236b1ea5b06fdca0f2baa09960494450ffcf31.zip"
+  },
   "LGXT-Assistant": {
     "archiveCommit": "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
     "commit": "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
@@ -44,6 +62,23 @@
     ],
     "sha256": "606eb3fe5597200b722027179a660fe90bf79b8ce371279cfcbaac1b3305b6b8",
     "url": "https://github.com/styayur/OPin/archive/6e6b1b952635cb4fe22755ab15c19c633679e2bb.zip"
+  },
+  "V2Wpro": {
+    "archiveCommit": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
+    "commit": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
+    "filesVerified": 0,
+    "licenses": [
+      "LICENSE",
+      "web/LICENSE"
+    ],
+    "members": 872,
+    "name": "V2Wpro",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "486f474e15a70b80f7f38190a548db13306d5b702433eee2c44da0356e8ff18e",
+    "url": "https://github.com/styayur/V2Wpro/archive/22ec83495029ce003d21f418f1e6cee56a8be0b0.zip"
   },
   "chat-exportable": {
     "archiveCommit": "a120baab99d2ae3ae5bb863ed6ac2157cf178e69",
@@ -222,6 +257,21 @@
     ],
     "sha256": "5cb6121c1efba4f7a16c0552eb0c09ddb535011dfa34c5e6be579fbd55c9e8be",
     "url": "https://github.com/styayur/portfolio-governance/archive/912bc99c5adaa29e5de63308b8af3ba942286ad4.zip"
+  },
+  "portfolio-governance-109": {
+    "archiveCommit": "78db42bb5063804dd74d3a70545081deb4539865",
+    "commit": "78db42bb5063804dd74d3a70545081deb4539865",
+    "licenses": [
+      "LICENSE"
+    ],
+    "members": 396,
+    "name": "portfolio-governance-109",
+    "readmes": [
+      "README.md",
+      "README.zh-CN.md"
+    ],
+    "sha256": "d25104b7ba88b3f37a07884b9406d8db1545ad2d79c12fbb90824d621d56b0fd",
+    "url": "https://github.com/styayur/portfolio-governance/archive/78db42bb5063804dd74d3a70545081deb4539865.zip"
   },
   "rhizomaybor": {
     "archiveCommit": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",

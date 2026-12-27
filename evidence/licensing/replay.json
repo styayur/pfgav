@@ -27,12 +27,12 @@
       "dependencies": "49bdec7cd544c6b35bd61d167c502526954e145ec82702d6d59e1e3f77a84c10",
       "locks": "f621011a2af610bb7aca269c3854e6d4132b19ad6305b7fae5254612ff58e5b7",
       "manifests": "cbda509e3e33481420ba7667341928dbeb49f1f9d5439fa3a6a3c3e5dd80463f",
-      "notices": "577096da0f8640b37ad621a78ab9d80f256ff9c1f749792345ceb14c05bead21",
+      "notices": "7b729fe2af96ce36d6940008e8e202aa1a5e35c56de44b39baeeef48d3878f8f",
       "readme": "4cab8c32652c6374f682236552946f0b466b870dcc5fa201b00321753948fe81",
       "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
-    "head": "6fa594433c92d3fd45c9bb7df06132cd096e739c",
+    "head": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
     "id": 1513516684,
     "name": "Caligura",
     "review": [
@@ -236,14 +236,14 @@
     "fingerprints": {
       "assets": "e7b8c4581a7be79b77d82f666cdc2b936979e99a947b514292aba0d88739140e",
       "dependencies": "3bc38282a672588f210759c79560d7e7efc9646b2cc9646a5dada43aeb613599",
-      "locks": "67c47d128bc5a16bbc0d4aa882f6c4106a12d65e615a1583569673e2a40949d9",
-      "manifests": "4971f34c35416209e417b9e5d680acc19741bdc67d661be16d04b718900a2393",
-      "notices": "ddca00c9096dc2f9775e096b25470bf1be5331b80787b03d5cb44d6928a41521",
-      "readme": "2f4501dd85198c852c24d193c4ed8873e12993e30d88edb3f158b97ed06070d9",
+      "locks": "ed08414a23b9e0cd7cd6603e9dabf164f9277ece00ebbb676e3711c58f083efe",
+      "manifests": "4f9afd86ff859ac201d093042f1eb83886fae9e5906ea16e298c64c575104b49",
+      "notices": "12c35221359de8a346ae19088b25bc2642b03013e5defae8bb4205c38f21dd64",
+      "readme": "4bf5bacb83346090afd5fee64ae452e8aa5ab9b12db808c90c685e37959c5e07",
       "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
       "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
-    "head": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
+    "head": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
     "id": 1473960218,
     "name": "V2Wpro",
     "review": [
@@ -585,7 +585,7 @@
       "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
       "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
     },
-    "head": "912bc99c5adaa29e5de63308b8af3ba942286ad4",
+    "head": "78db42bb5063804dd74d3a70545081deb4539865",
     "id": 1449400406,
     "name": "portfolio-governance",
     "review": [

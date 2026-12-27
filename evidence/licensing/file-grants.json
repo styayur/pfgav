@@ -60,7 +60,7 @@
       "scope": "Original application code exclusively owned by styayur in the listed Git blobs only",
       "spdxExpression": "AGPL-3.0-only OR GPL-3.0-or-later"
     },
-    "merged": false,
+    "merged": true,
     "pr": "https://github.com/styayur/Caligura/pull/9",
     "reviewedHead": "7b0dcd4cc82024abec9bceb4c5f212211c542174"
   },

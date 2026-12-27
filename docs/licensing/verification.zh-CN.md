@@ -4,11 +4,11 @@
 
 | 项目 | PR | 合并提交或候选 | 检查成功 | 重新下载源码 |
 |---|---|---|---:|---|
-| Caligura | [#9](https://github.com/styayur/Caligura/pull/9) | 候选 [7b0dcd4c](https://github.com/styayur/Caligura/commit/7b0dcd4cc82024abec9bceb4c5f212211c542174) | 7/8 | — |
+| Caligura | [#9](https://github.com/styayur/Caligura/pull/9) | 已合并 [6e236b1e](https://github.com/styayur/Caligura/commit/6e236b1ea5b06fdca0f2baa09960494450ffcf31) | 8/9 | [ZIP](https://github.com/styayur/Caligura/archive/6e236b1ea5b06fdca0f2baa09960494450ffcf31.zip) |
 | LGXT-Assistant | [#98](https://github.com/styayur/LGXT-Assistant/pull/98) | 已合并 [b69a8450](https://github.com/styayur/LGXT-Assistant/commit/b69a845011b019a3a6d4f4d883c7c1384d12dd5a) | 12/13 | [ZIP](https://github.com/styayur/LGXT-Assistant/archive/b69a845011b019a3a6d4f4d883c7c1384d12dd5a.zip) |
 | Nickspeare | [#52](https://github.com/styayur/Nickspeare/pull/52) | 已合并 [73b4a215](https://github.com/styayur/Nickspeare/commit/73b4a2150be3a7871c88ef939fefc524d51a2a76) | 11/12 | [ZIP](https://github.com/styayur/Nickspeare/archive/73b4a2150be3a7871c88ef939fefc524d51a2a76.zip) |
 | OPin | [#12](https://github.com/styayur/OPin/pull/12) | 已合并 [6e6b1b95](https://github.com/styayur/OPin/commit/6e6b1b952635cb4fe22755ab15c19c633679e2bb) | 8/9 | [ZIP](https://github.com/styayur/OPin/archive/6e6b1b952635cb4fe22755ab15c19c633679e2bb.zip) |
-| V2Wpro | [#38](https://github.com/styayur/V2Wpro/pull/38) | 候选 [dd4de0c4](https://github.com/styayur/V2Wpro/commit/dd4de0c421a721c2d39ebe2e3aac9320490b4006) | 11/13 | — |
+| V2Wpro | [#38](https://github.com/styayur/V2Wpro/pull/38) | 已合并 [22ec8349](https://github.com/styayur/V2Wpro/commit/22ec83495029ce003d21f418f1e6cee56a8be0b0) | 12/14 | [ZIP](https://github.com/styayur/V2Wpro/archive/22ec83495029ce003d21f418f1e6cee56a8be0b0.zip) |
 | calligra | [#112](https://github.com/styayur/calligra/pull/112) | 候选 [4cc1531a](https://github.com/styayur/calligra/commit/4cc1531a9ab54d2f2735fcb4ea461c4d133787c6) | 8/10 | — |
 | chat-exportable | [#17](https://github.com/styayur/chat-exportable/pull/17) | 已合并 [a120baab](https://github.com/styayur/chat-exportable/commit/a120baab99d2ae3ae5bb863ed6ac2157cf178e69) | 4/4 | [ZIP](https://github.com/styayur/chat-exportable/archive/a120baab99d2ae3ae5bb863ed6ac2157cf178e69.zip) |
 | compoto | [#83](https://github.com/styayur/compoto/pull/83) | 已合并 [c5edee4d](https://github.com/styayur/compoto/commit/c5edee4d5b442807fdcf52f595aedc292de5ae1e) | 9/12 | [ZIP](https://github.com/styayur/compoto/archive/c5edee4d5b442807fdcf52f595aedc292de5ae1e.zip) |
@@ -47,6 +47,10 @@
 
 ## 固定版本与最终抽验
 
-[中枢 #108](https://github.com/styayur/portfolio-governance/pull/108) 已通过六项检查并合并。[两次复核记录](../../evidence/licensing/hub-updates.json)保留提交与作业。表内快照之后，glyphibe 原生 macOS、Windows、Linux 及依赖审计均已通过，合并树与候选树一致，已回读全部 10 个对象。六仓中已合并的范围以[清单](../../evidence/licensing/file-grants.json)的 merged 字段为准。
+[中枢 #108](https://github.com/styayur/portfolio-governance/pull/108) 已通过六项检查并合并。[中枢复核记录](../../evidence/licensing/hub-updates.json)保留提交与作业。表内快照之后，glyphibe 原生 macOS、Windows、Linux 及依赖审计均已通过，合并树与候选树一致，已回读全部 10 个对象。六仓中已合并的范围以[清单](../../evidence/licensing/file-grants.json)的 merged 字段为准。
 
 [依赖报告](dependencies.zh-CN.md)新增 49 个固定版本的工作流工具许可原文及摘要。原始图中的 444 条待核项不作静默豁免，分发验收继续阻塞。
+
+## 合并后补录
+
+[中枢 #109](https://github.com/styayur/portfolio-governance/pull/109) 已完成检查和合并。Caligura 的原生 macOS 重试成功，[合并版本](https://github.com/styayur/Caligura/commit/6e236b1ea5b06fdca0f2baa09960494450ffcf31)与候选树相同，归档内 4 项全部匹配。六个文件级提案中五项已合并，合计核对 87 个对象。calligra 的 14 项仍为候选。[V2Wpro 合并提交](https://github.com/styayur/V2Wpro/commit/22ec83495029ce003d21f418f1e6cee56a8be0b0)的 macOS、Windows 等原生检查已通过，源码归档保留 MIT 根文件和网页授权。所有后续合并均保留旧版授权。是否发行仍取决于依赖、实际制品和部署验收。

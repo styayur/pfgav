@@ -3,39 +3,44 @@
     "base": "6fa594433c92d3fd45c9bb7df06132cd096e739c",
     "checks": [
       [
-        "CodeQL",
-        "success",
-        "https://github.com/styayur/Caligura/runs/161243843886"
-      ],
-      [
-        "CodeQL (javascript-typescript)",
-        "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317304"
-      ],
-      [
-        "CodeQL (python)",
-        "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317148"
-      ],
-      [
-        "test (macos-15-intel)",
-        "queued",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317095"
+        "pages",
+        "skipped",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161253045161"
       ],
       [
         "test (windows-latest)",
         "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243317017"
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252647002"
       ],
       [
         "test (ubuntu-latest)",
         "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243316940"
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252646708"
+      ],
+      [
+        "CodeQL (javascript-typescript)",
+        "success",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252609661"
       ],
       [
         "CodeQL (actions)",
         "success",
-        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161243316602"
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252609337"
+      ],
+      [
+        "CodeQL (python)",
+        "success",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252608781"
+      ],
+      [
+        "test (macos-15-intel)",
+        "success",
+        "https://github.com/styayur/Caligura/actions/runs/52145262908/job/161252607633"
+      ],
+      [
+        "CodeQL",
+        "success",
+        "https://github.com/styayur/Caligura/runs/161243843886"
       ],
       [
         ".github/dependabot.yml",
@@ -44,10 +49,10 @@
       ]
     ],
     "head": "7b0dcd4cc82024abec9bceb4c5f212211c542174",
-    "merge": null,
-    "merged": false,
+    "merge": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
+    "merged": true,
     "pr": "https://github.com/styayur/Caligura/pull/9",
-    "state": "blocked"
+    "state": "unknown"
   },
   "LGXT-Assistant": {
     "base": "36554988dac2f99129cee8740e6f429ac310304e",
@@ -253,6 +258,11 @@
     "base": "ecaf48fe345df6ff258a4e9492bb9b301c014081",
     "checks": [
       [
+        "deploy",
+        "skipped",
+        "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161254423058"
+      ],
+      [
         "endurance",
         "success",
         "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250106713"
@@ -269,7 +279,7 @@
       ],
       [
         "compatibility (macos-latest)",
-        "queued",
+        "success",
         "https://github.com/styayur/V2Wpro/actions/runs/52139860602/job/161250071551"
       ],
       [
@@ -319,10 +329,10 @@
       ]
     ],
     "head": "dd4de0c421a721c2d39ebe2e3aac9320490b4006",
-    "merge": null,
-    "merged": false,
+    "merge": "22ec83495029ce003d21f418f1e6cee56a8be0b0",
+    "merged": true,
     "pr": "https://github.com/styayur/V2Wpro/pull/38",
-    "state": "blocked"
+    "state": "unknown"
   },
   "calligra": {
     "base": "4476bc1abf283c0f65a2494f8936622cff0730f4",
