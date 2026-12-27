@@ -6,6 +6,7 @@ This repository maintains policies, tests and public repository audits for [stya
 
 ## Operations
 
+- [Accept the latest main audit](docs/automation.md#accepting-an-audit) separately from portfolio health. The [owner waiver](docs/native-governance-lifecycle.md#individual-maintenance) removes the second-maintainer requirement while retaining native checks and release evidence.
 - Review public names and numeric IDs in [the inventory](policy/observation-scope.json) when admitting or renaming a repository. The audit runs weekly. The daily watchdog checks run age, outcomes and artifacts.
 - Project sync mirrors open public work into the restricted Portfolio board daily. A manual dispatch without a digest previews changes. App tokens are scoped to reviewed public repositories. Project writes use a separate credential.
 - Run `python -m pip install -r requirements-dev.txt` and `python -m pytest -q`. Self-checks include CodeQL for Python, JavaScript and Actions. Dependabot maintains the workflow and Python dependencies.

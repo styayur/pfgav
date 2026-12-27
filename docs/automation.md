@@ -11,6 +11,53 @@
 
 See the [consolidation verification](PORTFOLIO-CONSOLIDATION.zh-CN.md) for the migration snapshot and rollback steps.
 
+## Accepting an audit
+
+Run the existing Portfolio audit on main after self-checks finish. For a
+completed run use
+`python scripts/accept_audit.py RUN_ID`
+from a current main checkout with GitHub CLI read access. The hosted audit
+records VERIFYING until GitHub returns success. Read-back verifies the run,
+attempt, current main SHA, artifact digest, scope and workflow identities.
+Preserve that receipt before a later commit changes main.
+
+The four fields in autonomy.json have independent meanings.
+
+- Governance requires live self-checks, CodeQL, native controls, collection
+  and the current audit, sync and watchdog services. A missing or expired
+  artifact, failed service or incomplete collection blocks acceptance.
+- Audit coverage measures collection across all reviewed public IDs.
+  Explicit 403 restrictions on rules or protection are UNKNOWN_RESTRICTED.
+  Authentication errors, ambiguous responses and failed run reads stay visible.
+- Portfolio health includes product checks, open alerts, scheduled slots,
+  sources and Pages observations. A product failure keeps its own release
+  blocked. A late or failed scheduled slot remains in the evidence even if
+  a later dispatch restores service. Manual runs cannot satisfy a cron slot.
+- External dependencies track unfixed Pillow advisory GHSA-rr9w-vmjp-9cg9
+  on live manifests. A published fix moves the work to product remediation.
+  Each product owner must verify the updated lock, audit and native builds.
+
+Workflow records retain outcomes and schedule IDs. ACTIVE_FAILURE calls for
+diagnosis and repair in the owning repository. HISTORICAL_FAILURE preserves
+the failed receipt. Only individually reviewed Dependabot attempts on older
+commits with no open dependency alerts qualify under
+[the reviewed list](../policy/reviewed-update-failures.json). A new failed
+directory reopens the incident. EVIDENCE_PENDING awaits the next legitimate
+event. NOT_APPLICABLE requires an inactive scope, a proven removed definition
+or a matching event policy. Repository records carry EXTERNAL_BLOCKER and
+the [owner waiver](native-governance-lifecycle.md#individual-maintenance).
+
+The previous successful main artifact provides a typed checkpoint of public
+document metadata and proven absent registrations. Reuse requires the same
+repository ID, branch, commit, document list and registered workflow paths and
+IDs. A missing checkpoint triggers fresh reads. Always refresh the live checks,
+effective rules, workflow definitions, alerts, open work and schedule windows.
+Compare observations by repository and workflow ID. CHANGED retains a new
+outcome or signal. REVERIFIED requires a distinct successful receipt and
+confirmed controls. Preserve prior artifacts to investigate removed rows.
+Product maintainers remediate through their own PRs and verify on main.
+No central write token, additional schedule or approval is needed.
+
 ## Audit evidence
 
 Run `python scripts/audit_portfolio.py --output-dir evidence/current` for a public
@@ -60,7 +107,7 @@ Archived repositories have coverage `NOT_APPLICABLE` with reason
 `REPOSITORY_ARCHIVED`. Explicit disabled or archival-unavailable responses from
 security endpoints remain in raw evidence and `api_status`, and appear in
 `meta.expected_unavailable_endpoints`. Other failures, including permission
-errors and ambiguous 404 responses, still make collection `PARTIAL`. A missing
+errors outside the explicit rules restriction and ambiguous 404 responses, still make collection `PARTIAL`. A missing
 workflow file is classified `ABSENT` only when a complete tree at the sampled
 default SHA confirms its absence.
 
