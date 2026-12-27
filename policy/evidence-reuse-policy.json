@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "origin": "styayur/portfolio-governance/.github/workflows/portfolio-audit.yml@refs/heads/main",
+  "events": ["schedule", "workflow_dispatch"],
+  "max_age_days": 30,
+  "integrity": ["successful_run", "attempt", "artifact_name", "unexpired", "size", "sha256"],
+  "reuse": ["document_blob_metadata", "confirmed_absent_definition", "non_scheduled_workflow_facts"],
+  "binding": ["repository_id", "default_branch", "commit_sha", "document_paths", "workflow_ids_and_paths"],
+  "parser_binding": ["source_blob_sha", "collector", "parser", "governance_policy", "audit_workflow", "requirements", "python", "pyyaml", "platform"],
+  "always_refresh": ["identity", "rules", "alerts", "security_advisory_status", "analysis_ids_and_languages", "runs", "schedule_windows", "pages", "open_work"],
+  "never_substitute": ["test_result", "security_scan", "release_gate", "production_check", "natural_schedule"],
+  "incompatible": ["source", "lockfile", "toolchain", "platform", "command", "configuration", "coverage", "artifact_digest", "advisory_database"],
+  "revalidate_scope": ["changed_inputs", "admission", "expiry", "integrity_error", "release_candidate", "production_degradation", "incident"]
+}

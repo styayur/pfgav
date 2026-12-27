@@ -139,7 +139,8 @@ def test_artifact_origin_and_integrity(monkeypatch):
     blob = buffer.getvalue()
     monkeypatch.setattr(incremental.subprocess, "check_output", lambda *args, **kwargs: blob)
     run = dict(id=1, run_attempt=1, head_branch="main", head_repository=dict(full_name=CENTRAL),
-               path=".github/workflows/portfolio-audit.yml", event="schedule", conclusion="success")
+               path=".github/workflows/portfolio-audit.yml", event="schedule", conclusion="success",
+               created_at=datetime.now(timezone.utc).isoformat(), status="completed")
     artifact = dict(id=2, name="portfolio-audit-1-1", expired=False, size_in_bytes=len(blob),
                     digest="sha256:" + hashlib.sha256(blob).hexdigest())
     def read(path):

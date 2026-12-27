@@ -5,6 +5,7 @@ from pathlib import Path
 from audit_portfolio import DOCUMENT_PATHS
 from autonomy import CLASSES, SERVICES
 from incremental import checkpoint
+from maintenance import trend
 import sys
 from datetime import datetime, timezone
 from operations import ledger, RUNTIME, EVIDENCE, REMEDIATION, AUTONOMY, POLICY
@@ -64,12 +65,14 @@ def export(root):
                   for key in ALERTS if isinstance(r.get(key), dict)}
         coverage = r.get("codeql_coverage", {})
         if r.get("default_branch_sha") and "files" in r:
-            cache[str(rid)] = checkpoint(r, DOCUMENT_PATHS, r["api_status"])
+            cache[str(rid)] = checkpoint(r, DOCUMENT_PATHS, {**r["api_status"], **r.get("workflow_facts", {})})
         review = state.get("reviews", {}).get(r["full_name"], "NOT_APPLICABLE")
         inventory.append(dict(repository_id=rid, alerts=alerts, empty=r.get("empty") is True,
                               external="EXTERNAL_BLOCKER" if r.get("upstream_pending") is True else None,
                               review=enum(review, CLASSES | {"NATIVE_REVIEW_REQUIRED"}),
                               reused_files=count(r.get("reused_files")) or 0,
+                              reused_definitions=count(r.get("reused_definitions")) or 0,
+                              file_observations=count(r.get("file_observations")) or 0,
                               secret_frozen=r.get("secret_scanning_alerts", {}).get("status") == "POLICY_FROZEN",
                               coverage=enum(coverage.get("status"), {
                                   "SUCCESS", "FAILED", "MISSING", "PENDING", "DISABLED",
@@ -96,7 +99,7 @@ def export(root):
                          failed_update_ids=[count(i) for i in row.get("failed_update_ids", [])],
                          signals=[enum(s, {"definition_unavailable", "definition_absent", "schedule_not_observed",
                              "dependabot_directory_failure", "scheduled_run_unverified", "UNKNOWN_SCHEDULE",
-                             "schedule_overdue", "head_push_not_observed", "head_not_successful",
+                             "schedule_overdue", "prior_push_failure", "head_push_not_observed", "head_not_successful",
                              "required_checks_unconfirmed", "missing_run_artifact", "disabled_manually",
                              "disabled_inactivity", "disabled_fork"}) for s in row.get("signals", [])],
                          runtime_health=enum(row.get("runtime_health"), RUNTIME),
@@ -131,6 +134,8 @@ def export(root):
                             ("HEAD_CHANGED", "JUSTIFY", "MANDATORY_REVIEW", "UNAVAILABLE", "UNTRACKED", "DOCUMENTED")},
                   run_id=int(os.environ.get("GITHUB_RUN_ID", "0")), prior_run=count(prior.get("run")),
                   reused_files=sum(r["reused_files"] for r in inventory),
+                  reused_definitions=sum(r["reused_definitions"] for r in inventory),
+                  file_observations=sum(r["file_observations"] for r in inventory),
                   collection_errors=count(state.get("collection_errors")),
                   faults=[enum(f, set(SERVICES) | {"CENTRAL_CONTROLS"}) for f in state.get("faults", [])],
                   repository_classes={k: sum(k in (r["external"], r["review"]) for r in inventory)
@@ -147,7 +152,10 @@ def export(root):
     (root / "incidents.json").write_text(json.dumps(incidents, indent=2))
     output = root / "publish"
     output.mkdir()
+    summary = trend(rows, dict(state, faults=result["faults"]), prior, datetime.now(timezone.utc),
+                    result["pr_flags"], inventory)
     for filename, payload in [
+        ("maintenance", summary),
         ("portfolio-inventory", dict(schema=2, status=status, repositories=inventory, **counts)),
         ("audit-scope", dict(selection=enum(evidence.get("selection"), {"all", "selected"}),
                              reads={key: [enum(evidence[field].get(key, "none"), {"read", "write", "none"})
@@ -166,6 +174,10 @@ def export(root):
         f"portfolio {result['portfolio_health']}, external dependencies {result['external_dependencies']}. "
         f"Reused file observations {result['reused_files']}. Validate the completed run before acceptance.\n\n"
         f"PR follow-up counts: {result['pr_flags']}\n")
+    if "review" in summary:
+        with (output / "audit-summary.md").open("a") as out:
+            print("\nMonthly review in maintenance.json. Seven-day default branch sample, "
+                  "up to 100 runs per repository. Elapsed seconds exclude billing adjustments.", file=out)
     if sum(f.stat().st_size for f in output.iterdir()) > POLICY["audit_artifact_bytes"]:
         raise ValueError("Audit export budget exceeded")
     return int(status in ("UNKNOWN", "FAILED") or not rows)

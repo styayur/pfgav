@@ -2,7 +2,7 @@
 
 ## Workflows
 
-- `assurance-watchdog.yml` checks the latest scheduled runs and artifacts daily with read-only access.
+- `assurance-watchdog.yml` checks public health and scheduled receipts daily with read-only access.
 - `portfolio-audit.yml` runs weekly and uploads live public-repository evidence.
 - `project-sync.yml` runs daily and mirrors open public issues and pull requests into the user-owned **Styayur Portfolio** Project V2.
 - `self-governance.yml` runs the central policy tests.
@@ -47,11 +47,40 @@ event. NOT_APPLICABLE requires an inactive scope, a proven removed definition
 or a matching event policy. Repository records carry EXTERNAL_BLOCKER and
 the [owner waiver](native-governance-lifecycle.md#individual-maintenance).
 
-The previous successful main artifact provides a typed checkpoint of public
-document metadata and proven absent registrations. Reuse requires the same
-repository ID, branch, commit, document list and registered workflow paths and
-IDs. A missing checkpoint triggers fresh reads. Always refresh the live checks,
-effective rules, workflow definitions, alerts, open work and schedule windows.
+## Low-intervention maintenance
+
+The [reuse policy](../policy/evidence-reuse-policy.json) limits the checkpoint to
+document metadata, proven absent registrations and typed facts from unscheduled
+workflow definitions. Require the same repository ID, branch, commit, document
+list, workflow IDs and paths. Parser facts also bind the blob and parser
+environment. Expired or invalid evidence triggers fresh reads. Two repository
+readers share one retry budget. Refresh controls, security alerts and patch
+status, analysis coverage, open work, schedule windows and production on each
+weekly audit. A source, lockfile, platform, toolchain, command, configuration,
+coverage, advisory database or artifact change requires fresh evidence for
+that scope. No cached observation satisfies a product test or release gate.
+
+Daily observation uses the same reviewed public IDs and a smaller read subset
+of the existing App grants. It checks default branch runs, alert identities,
+Pages and the schedule obligations from the last verified weekly inventory.
+The next weekly audit discovers new workflow registrations. A scope mismatch
+or missing inventory blocks complete observation. Read failures stay local
+and visible. Only a changed snapshot or expired baseline creates a small
+`public-watch` artifact. The first snapshot establishes the baseline.
+No issues, reruns or Project mutations are issued by the monitor.
+The existing sync still plans, applies and reads back only changed fields.
+
+The first successful weekly audit in each UTC month carries a review in
+`maintenance.json`. Later audits carry the baseline. Compare active workflow
+IDs, confirmed recoveries, unresolved and unconfirmed rows, governance faults,
+review flags and external blockers. Report elapsed seconds from completed
+default branch runs starting in the last seven days, capped at the latest
+100 runs per repository. This sample excludes PR costs and cannot establish
+billed minutes. Missing comparison data remains null. Keep the previous
+artifact when investigating a failure. A manual dispatch cannot repair a
+missed cron slot. Check only affected repositories, preserve release and
+platform checks, then verify the current main run. Revert via a normal PR.
+
 Compare observations by repository and workflow ID. CHANGED retains a new
 outcome or signal. REVERIFIED requires a distinct successful receipt and
 confirmed controls. Preserve prior artifacts to investigate removed rows.
