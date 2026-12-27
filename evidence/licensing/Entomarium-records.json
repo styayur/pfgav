@@ -1,0 +1,2728 @@
+{
+  "head": "ceebd580b13b396742fae366a9c69842ca84b0d9",
+  "records": [
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777993806",
+      "source": "https://www.inaturalist.org/observations/421888019",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777984524",
+      "source": "https://www.inaturalist.org/observations/421884300",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978839",
+      "source": "https://www.inaturalist.org/observations/421881634",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978675",
+      "source": "https://www.inaturalist.org/observations/421881626",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978589",
+      "source": "https://www.inaturalist.org/observations/421881624",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978388",
+      "source": "https://www.inaturalist.org/observations/421881613",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777976521",
+      "source": "https://www.inaturalist.org/observations/421880343",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777976436",
+      "source": "https://www.inaturalist.org/observations/421880335",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777974676",
+      "source": "https://www.inaturalist.org/observations/421879191",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777962990",
+      "source": "https://www.inaturalist.org/observations/421873177",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777961851",
+      "source": "https://www.inaturalist.org/observations/421873105",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777955493",
+      "source": "https://www.inaturalist.org/observations/421869335",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777955350",
+      "source": "https://www.inaturalist.org/observations/421869259",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777955171",
+      "source": "https://www.inaturalist.org/observations/421869171",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777954517",
+      "source": "https://www.inaturalist.org/observations/421868907",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777954252",
+      "source": "https://www.inaturalist.org/observations/421868723",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777954229",
+      "source": "https://www.inaturalist.org/observations/421868679",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777949483",
+      "source": "https://www.inaturalist.org/observations/421868493",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777952332",
+      "source": "https://www.inaturalist.org/observations/421868128",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777951842",
+      "source": "https://www.inaturalist.org/observations/421867353",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946393",
+      "source": "https://www.inaturalist.org/observations/421864500",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777939133",
+      "source": "https://www.inaturalist.org/observations/421861422",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777934754",
+      "source": "https://www.inaturalist.org/observations/421860401",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777935456",
+      "source": "https://www.inaturalist.org/observations/421859749",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777935915",
+      "source": "https://www.inaturalist.org/observations/421859653",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777933219",
+      "source": "https://www.inaturalist.org/observations/421858858",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777926963",
+      "source": "https://www.inaturalist.org/observations/421857141",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777927741",
+      "source": "https://www.inaturalist.org/observations/421855857",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777911290",
+      "source": "https://www.inaturalist.org/observations/421853449",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777911142",
+      "source": "https://www.inaturalist.org/observations/421853424",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777910811",
+      "source": "https://www.inaturalist.org/observations/421853360",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777910657",
+      "source": "https://www.inaturalist.org/observations/421853339",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777910542",
+      "source": "https://www.inaturalist.org/observations/421853323",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777921865",
+      "source": "https://www.inaturalist.org/observations/421852892",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777916690",
+      "source": "https://www.inaturalist.org/observations/421852891",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777985210",
+      "source": "https://www.inaturalist.org/observations/421884140",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777981078",
+      "source": "https://www.inaturalist.org/observations/421881947",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777979068",
+      "source": "https://www.inaturalist.org/observations/421880872",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978146",
+      "source": "https://www.inaturalist.org/observations/421880306",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777971834",
+      "source": "https://www.inaturalist.org/observations/421879180",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777956274",
+      "source": "https://www.inaturalist.org/observations/421871952",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777938522",
+      "source": "https://www.inaturalist.org/observations/421865026",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777947277",
+      "source": "https://www.inaturalist.org/observations/421864832",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946469",
+      "source": "https://www.inaturalist.org/observations/421864529",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777941188",
+      "source": "https://www.inaturalist.org/observations/421862709",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777927874",
+      "source": "https://www.inaturalist.org/observations/421855921",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777927634",
+      "source": "https://www.inaturalist.org/observations/421855814",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923833",
+      "source": "https://www.inaturalist.org/observations/421854033",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777917881",
+      "source": "https://www.inaturalist.org/observations/421850876",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777916211",
+      "source": "https://www.inaturalist.org/observations/421850185",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777897259",
+      "source": "https://www.inaturalist.org/observations/421843667",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777897856",
+      "source": "https://www.inaturalist.org/observations/421841358",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777888174",
+      "source": "https://www.inaturalist.org/observations/421836668",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777888579",
+      "source": "https://www.inaturalist.org/observations/421836554",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777883180",
+      "source": "https://www.inaturalist.org/observations/421835471",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777884573",
+      "source": "https://www.inaturalist.org/observations/421834517",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777870344",
+      "source": "https://www.inaturalist.org/observations/421829462",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777863487",
+      "source": "https://www.inaturalist.org/observations/421826998",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777864994",
+      "source": "https://www.inaturalist.org/observations/421824322",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777857742",
+      "source": "https://www.inaturalist.org/observations/421820770",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777854793",
+      "source": "https://www.inaturalist.org/observations/421819766",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777849427",
+      "source": "https://www.inaturalist.org/observations/421817380",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777836588",
+      "source": "https://www.inaturalist.org/observations/421817141",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777847759",
+      "source": "https://www.inaturalist.org/observations/421816484",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777832931",
+      "source": "https://www.inaturalist.org/observations/421810573",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777830432",
+      "source": "https://www.inaturalist.org/observations/421809108",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777821745",
+      "source": "https://www.inaturalist.org/observations/421805743",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777823497",
+      "source": "https://www.inaturalist.org/observations/421805519",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777822709",
+      "source": "https://www.inaturalist.org/observations/421805206",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777810517",
+      "source": "https://www.inaturalist.org/observations/421798738",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777807331",
+      "source": "https://www.inaturalist.org/observations/421797026",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777780412",
+      "source": "https://www.inaturalist.org/observations/421783996",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777778412",
+      "source": "https://www.inaturalist.org/observations/421783259",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777777956",
+      "source": "https://www.inaturalist.org/observations/421783258",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777771213",
+      "source": "https://www.inaturalist.org/observations/421780771",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777768272",
+      "source": "https://www.inaturalist.org/observations/421778704",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777760978",
+      "source": "https://www.inaturalist.org/observations/421775186",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777759173",
+      "source": "https://www.inaturalist.org/observations/421774934",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777983242",
+      "source": "https://www.inaturalist.org/observations/421884237",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978710",
+      "source": "https://www.inaturalist.org/observations/421880654",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777976531",
+      "source": "https://www.inaturalist.org/observations/421880345",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777951548",
+      "source": "https://www.inaturalist.org/observations/421868503",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777949050",
+      "source": "https://www.inaturalist.org/observations/421865735",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777935076",
+      "source": "https://www.inaturalist.org/observations/421859441",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777922097",
+      "source": "https://www.inaturalist.org/observations/421855211",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923176",
+      "source": "https://www.inaturalist.org/observations/421854723",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923102",
+      "source": "https://www.inaturalist.org/observations/421854720",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923092",
+      "source": "https://www.inaturalist.org/observations/421854717",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777911481",
+      "source": "https://www.inaturalist.org/observations/421847837",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777903252",
+      "source": "https://www.inaturalist.org/observations/421843913",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777903105",
+      "source": "https://www.inaturalist.org/observations/421843895",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777901900",
+      "source": "https://www.inaturalist.org/observations/421843347",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777890342",
+      "source": "https://www.inaturalist.org/observations/421837272",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777851724",
+      "source": "https://www.inaturalist.org/observations/421831547",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777879326",
+      "source": "https://www.inaturalist.org/observations/421831441",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777865890",
+      "source": "https://www.inaturalist.org/observations/421824485",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777848152",
+      "source": "https://www.inaturalist.org/observations/421816629",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777821460",
+      "source": "https://www.inaturalist.org/observations/421804577",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777647610",
+      "source": "https://www.inaturalist.org/observations/421720000",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777978740",
+      "source": "https://www.inaturalist.org/observations/421881629",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777971136",
+      "source": "https://www.inaturalist.org/observations/421877207",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777971014",
+      "source": "https://www.inaturalist.org/observations/421877193",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777972623",
+      "source": "https://www.inaturalist.org/observations/421877179",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777950610",
+      "source": "https://www.inaturalist.org/observations/421866588",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777948807",
+      "source": "https://www.inaturalist.org/observations/421865567",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777948352",
+      "source": "https://www.inaturalist.org/observations/421865377",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946518",
+      "source": "https://www.inaturalist.org/observations/421864554",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777935885",
+      "source": "https://www.inaturalist.org/observations/421859820",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923367",
+      "source": "https://www.inaturalist.org/observations/421854746",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923245",
+      "source": "https://www.inaturalist.org/observations/421854731",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777923207",
+      "source": "https://www.inaturalist.org/observations/421854727",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777915411",
+      "source": "https://www.inaturalist.org/observations/421852730",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777903091",
+      "source": "https://www.inaturalist.org/observations/421843432",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777888394",
+      "source": "https://www.inaturalist.org/observations/421836671",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777868879",
+      "source": "https://www.inaturalist.org/observations/421825756",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777858922",
+      "source": "https://www.inaturalist.org/observations/421822213",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777849119",
+      "source": "https://www.inaturalist.org/observations/421817535",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777848030",
+      "source": "https://www.inaturalist.org/observations/421816577",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777725316",
+      "source": "https://www.inaturalist.org/observations/421758812",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777432894",
+      "source": "https://www.inaturalist.org/observations/421693832",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777489687",
+      "source": "https://www.inaturalist.org/observations/421644864",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777461382",
+      "source": "https://www.inaturalist.org/observations/421629197",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777977912",
+      "source": "https://www.inaturalist.org/observations/421880181",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777971999",
+      "source": "https://www.inaturalist.org/observations/421877407",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777971630",
+      "source": "https://www.inaturalist.org/observations/421877150",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777971382",
+      "source": "https://www.inaturalist.org/observations/421876945",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777952198",
+      "source": "https://www.inaturalist.org/observations/421868506",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777952011",
+      "source": "https://www.inaturalist.org/observations/421868504",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777951207",
+      "source": "https://www.inaturalist.org/observations/421868499",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777951109",
+      "source": "https://www.inaturalist.org/observations/421868498",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777949000",
+      "source": "https://www.inaturalist.org/observations/421868489",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777948836",
+      "source": "https://www.inaturalist.org/observations/421868488",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777947683",
+      "source": "https://www.inaturalist.org/observations/421865069",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777947559",
+      "source": "https://www.inaturalist.org/observations/421865068",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777947383",
+      "source": "https://www.inaturalist.org/observations/421865067",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777947305",
+      "source": "https://www.inaturalist.org/observations/421865066",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946982",
+      "source": "https://www.inaturalist.org/observations/421865065",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946880",
+      "source": "https://www.inaturalist.org/observations/421865064",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946700",
+      "source": "https://www.inaturalist.org/observations/421865061",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946557",
+      "source": "https://www.inaturalist.org/observations/421865060",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946412",
+      "source": "https://www.inaturalist.org/observations/421865059",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946222",
+      "source": "https://www.inaturalist.org/observations/421865057",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777945250",
+      "source": "https://www.inaturalist.org/observations/421865053",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777944666",
+      "source": "https://www.inaturalist.org/observations/421865048",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777941809",
+      "source": "https://www.inaturalist.org/observations/421865037",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777934242",
+      "source": "https://www.inaturalist.org/observations/421860398",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777934087",
+      "source": "https://www.inaturalist.org/observations/421860397",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777933941",
+      "source": "https://www.inaturalist.org/observations/421860393",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777753530",
+      "source": "https://www.inaturalist.org/observations/421772266",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777735305",
+      "source": "https://www.inaturalist.org/observations/421763053",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777362803",
+      "source": "https://www.inaturalist.org/observations/421581044",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777359852",
+      "source": "https://www.inaturalist.org/observations/421581038",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777316643",
+      "source": "https://www.inaturalist.org/observations/421556682",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777074744",
+      "source": "https://www.inaturalist.org/observations/421441958",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946099",
+      "source": "https://www.inaturalist.org/observations/421864393",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777884671",
+      "source": "https://www.inaturalist.org/observations/421834360",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777882261",
+      "source": "https://www.inaturalist.org/observations/421833146",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777853417",
+      "source": "https://www.inaturalist.org/observations/421819021",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777850779",
+      "source": "https://www.inaturalist.org/observations/421818041",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777823296",
+      "source": "https://www.inaturalist.org/observations/421805405",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777753615",
+      "source": "https://www.inaturalist.org/observations/421771721",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777693358",
+      "source": "https://www.inaturalist.org/observations/421769289",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777745084",
+      "source": "https://www.inaturalist.org/observations/421767600",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777725280",
+      "source": "https://www.inaturalist.org/observations/421758806",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777725279",
+      "source": "https://www.inaturalist.org/observations/421758805",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777724150",
+      "source": "https://www.inaturalist.org/observations/421757919",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777705737",
+      "source": "https://www.inaturalist.org/observations/421748890",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777675454",
+      "source": "https://www.inaturalist.org/observations/421734181",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777675371",
+      "source": "https://www.inaturalist.org/observations/421734143",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777633648",
+      "source": "https://www.inaturalist.org/observations/421725019",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777633164",
+      "source": "https://www.inaturalist.org/observations/421725007",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777623106",
+      "source": "https://www.inaturalist.org/observations/421707811",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777613561",
+      "source": "https://www.inaturalist.org/observations/421703178",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777411766",
+      "source": "https://www.inaturalist.org/observations/421604767",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777086434",
+      "source": "https://www.inaturalist.org/observations/421446325",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776697887",
+      "source": "https://www.inaturalist.org/observations/421258679",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776532424",
+      "source": "https://www.inaturalist.org/observations/421180484",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775953722",
+      "source": "https://www.inaturalist.org/observations/420896312",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775741470",
+      "source": "https://www.inaturalist.org/observations/420793094",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775574006",
+      "source": "https://www.inaturalist.org/observations/420711831",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775481355",
+      "source": "https://www.inaturalist.org/observations/420669086",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774852552",
+      "source": "https://www.inaturalist.org/observations/420350924",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774280374",
+      "source": "https://www.inaturalist.org/observations/420070937",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774177097",
+      "source": "https://www.inaturalist.org/observations/420030343",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777968673",
+      "source": "https://www.inaturalist.org/observations/421878545",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777968557",
+      "source": "https://www.inaturalist.org/observations/421875596",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777950514",
+      "source": "https://www.inaturalist.org/observations/421868495",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946952",
+      "source": "https://www.inaturalist.org/observations/421864703",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777945973",
+      "source": "https://www.inaturalist.org/observations/421864363",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777933406",
+      "source": "https://www.inaturalist.org/observations/421860392",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777916383",
+      "source": "https://www.inaturalist.org/observations/421850231",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777911367",
+      "source": "https://www.inaturalist.org/observations/421847773",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777884874",
+      "source": "https://www.inaturalist.org/observations/421834465",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777877282",
+      "source": "https://www.inaturalist.org/observations/421830850",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777872661",
+      "source": "https://www.inaturalist.org/observations/421828094",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777872541",
+      "source": "https://www.inaturalist.org/observations/421828041",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777866185",
+      "source": "https://www.inaturalist.org/observations/421824518",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777866033",
+      "source": "https://www.inaturalist.org/observations/421824470",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777865714",
+      "source": "https://www.inaturalist.org/observations/421824384",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777864977",
+      "source": "https://www.inaturalist.org/observations/421824185",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777863125",
+      "source": "https://www.inaturalist.org/observations/421824183",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777865308",
+      "source": "https://www.inaturalist.org/observations/421824166",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777865293",
+      "source": "https://www.inaturalist.org/observations/421824159",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777862120",
+      "source": "https://www.inaturalist.org/observations/421822686",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777102038",
+      "source": "https://www.inaturalist.org/observations/421453705",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777092276",
+      "source": "https://www.inaturalist.org/observations/421446476",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777053427",
+      "source": "https://www.inaturalist.org/observations/421430411",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777975039",
+      "source": "https://www.inaturalist.org/observations/421879688",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777932639",
+      "source": "https://www.inaturalist.org/observations/421858491",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777852712",
+      "source": "https://www.inaturalist.org/observations/421818788",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777826162",
+      "source": "https://www.inaturalist.org/observations/421809600",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777760035",
+      "source": "https://www.inaturalist.org/observations/421775036",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777758545",
+      "source": "https://www.inaturalist.org/observations/421774103",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777711343",
+      "source": "https://www.inaturalist.org/observations/421751493",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777597290",
+      "source": "https://www.inaturalist.org/observations/421695584",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777495174",
+      "source": "https://www.inaturalist.org/observations/421645062",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777476054",
+      "source": "https://www.inaturalist.org/observations/421635659",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777392127",
+      "source": "https://www.inaturalist.org/observations/421595040",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777351892",
+      "source": "https://www.inaturalist.org/observations/421574391",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777351629",
+      "source": "https://www.inaturalist.org/observations/421574255",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777336690",
+      "source": "https://www.inaturalist.org/observations/421566899",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777266647",
+      "source": "https://www.inaturalist.org/observations/421532452",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777260432",
+      "source": "https://www.inaturalist.org/observations/421529622",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777186949",
+      "source": "https://www.inaturalist.org/observations/421494518",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777186058",
+      "source": "https://www.inaturalist.org/observations/421494041",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777111313",
+      "source": "https://www.inaturalist.org/observations/421458287",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777077655",
+      "source": "https://www.inaturalist.org/observations/421442298",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777074067",
+      "source": "https://www.inaturalist.org/observations/421440460",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776896726",
+      "source": "https://www.inaturalist.org/observations/421354563",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776713992",
+      "source": "https://www.inaturalist.org/observations/421266913",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776621699",
+      "source": "https://www.inaturalist.org/observations/421223347",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776351927",
+      "source": "https://www.inaturalist.org/observations/421095888",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776179042",
+      "source": "https://www.inaturalist.org/observations/421010164",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775886622",
+      "source": "https://www.inaturalist.org/observations/420862932",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775323957",
+      "source": "https://www.inaturalist.org/observations/420592832",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:773220886",
+      "source": "https://www.inaturalist.org/observations/419549752",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777927283",
+      "source": "https://www.inaturalist.org/observations/421855671",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777895211",
+      "source": "https://www.inaturalist.org/observations/421840057",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777841999",
+      "source": "https://www.inaturalist.org/observations/421813566",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777794088",
+      "source": "https://www.inaturalist.org/observations/421790087",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777691133",
+      "source": "https://www.inaturalist.org/observations/421742543",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777675319",
+      "source": "https://www.inaturalist.org/observations/421734053",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777521127",
+      "source": "https://www.inaturalist.org/observations/421657864",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777331376",
+      "source": "https://www.inaturalist.org/observations/421564516",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777321061",
+      "source": "https://www.inaturalist.org/observations/421558762",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777152112",
+      "source": "https://www.inaturalist.org/observations/421477736",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776907487",
+      "source": "https://www.inaturalist.org/observations/421360896",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776757679",
+      "source": "https://www.inaturalist.org/observations/421287995",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776673306",
+      "source": "https://www.inaturalist.org/observations/421247263",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776633549",
+      "source": "https://www.inaturalist.org/observations/421200572",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776327480",
+      "source": "https://www.inaturalist.org/observations/421088360",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776327454",
+      "source": "https://www.inaturalist.org/observations/421088359",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776318757",
+      "source": "https://www.inaturalist.org/observations/421079331",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776292027",
+      "source": "https://www.inaturalist.org/observations/421067248",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776108687",
+      "source": "https://www.inaturalist.org/observations/420976032",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776010552",
+      "source": "https://www.inaturalist.org/observations/420929413",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775995314",
+      "source": "https://www.inaturalist.org/observations/420916752",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774966150",
+      "source": "https://www.inaturalist.org/observations/420418076",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774070346",
+      "source": "https://www.inaturalist.org/observations/419968489",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774006813",
+      "source": "https://www.inaturalist.org/observations/419936848",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:773267252",
+      "source": "https://www.inaturalist.org/observations/419574818",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772703741",
+      "source": "https://www.inaturalist.org/observations/419315794",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:770836213",
+      "source": "https://www.inaturalist.org/observations/418385011",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:768769753",
+      "source": "https://www.inaturalist.org/observations/417351768",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777913374",
+      "source": "https://www.inaturalist.org/observations/421848847",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777879893",
+      "source": "https://www.inaturalist.org/observations/421831963",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777597793",
+      "source": "https://www.inaturalist.org/observations/421695864",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777595664",
+      "source": "https://www.inaturalist.org/observations/421694701",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777390309",
+      "source": "https://www.inaturalist.org/observations/421594175",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777136372",
+      "source": "https://www.inaturalist.org/observations/421470316",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777135057",
+      "source": "https://www.inaturalist.org/observations/421469456",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777131121",
+      "source": "https://www.inaturalist.org/observations/421467585",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776977427",
+      "source": "https://www.inaturalist.org/observations/421393068",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776925396",
+      "source": "https://www.inaturalist.org/observations/421368066",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776882102",
+      "source": "https://www.inaturalist.org/observations/421348602",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776883945",
+      "source": "https://www.inaturalist.org/observations/421348414",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776834495",
+      "source": "https://www.inaturalist.org/observations/421324981",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776832239",
+      "source": "https://www.inaturalist.org/observations/421324222",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776832016",
+      "source": "https://www.inaturalist.org/observations/421324136",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776728679",
+      "source": "https://www.inaturalist.org/observations/421274016",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776719044",
+      "source": "https://www.inaturalist.org/observations/421269532",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776711040",
+      "source": "https://www.inaturalist.org/observations/421266122",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776265824",
+      "source": "https://www.inaturalist.org/observations/421054827",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776181085",
+      "source": "https://www.inaturalist.org/observations/421011661",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775812483",
+      "source": "https://www.inaturalist.org/observations/420826909",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775587415",
+      "source": "https://www.inaturalist.org/observations/420718827",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775519274",
+      "source": "https://www.inaturalist.org/observations/420686584",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775475620",
+      "source": "https://www.inaturalist.org/observations/420666536",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775279650",
+      "source": "https://www.inaturalist.org/observations/420566069",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774464391",
+      "source": "https://www.inaturalist.org/observations/420160802",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774002260",
+      "source": "https://www.inaturalist.org/observations/419934876",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:773217302",
+      "source": "https://www.inaturalist.org/observations/419549486",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772405296",
+      "source": "https://www.inaturalist.org/observations/419155909",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772330029",
+      "source": "https://www.inaturalist.org/observations/419119817",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:770845075",
+      "source": "https://www.inaturalist.org/observations/418389727",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:760325872",
+      "source": "https://www.inaturalist.org/observations/413139379",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777875641",
+      "source": "https://www.inaturalist.org/observations/421829480",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777783253",
+      "source": "https://www.inaturalist.org/observations/421785032",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777690393",
+      "source": "https://www.inaturalist.org/observations/421741240",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777672777",
+      "source": "https://www.inaturalist.org/observations/421732927",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777597343",
+      "source": "https://www.inaturalist.org/observations/421695610",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777566270",
+      "source": "https://www.inaturalist.org/observations/421680454",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777559308",
+      "source": "https://www.inaturalist.org/observations/421675858",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777437891",
+      "source": "https://www.inaturalist.org/observations/421632166",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777420237",
+      "source": "https://www.inaturalist.org/observations/421614456",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777423970",
+      "source": "https://www.inaturalist.org/observations/421611044",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777283407",
+      "source": "https://www.inaturalist.org/observations/421540101",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777180216",
+      "source": "https://www.inaturalist.org/observations/421491484",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777144082",
+      "source": "https://www.inaturalist.org/observations/421473757",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777119567",
+      "source": "https://www.inaturalist.org/observations/421464247",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777007817",
+      "source": "https://www.inaturalist.org/observations/421408485",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776917265",
+      "source": "https://www.inaturalist.org/observations/421364785",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776832622",
+      "source": "https://www.inaturalist.org/observations/421324336",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776592945",
+      "source": "https://www.inaturalist.org/observations/421209724",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776561377",
+      "source": "https://www.inaturalist.org/observations/421193709",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776387205",
+      "source": "https://www.inaturalist.org/observations/421111308",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775556342",
+      "source": "https://www.inaturalist.org/observations/420703676",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:773147799",
+      "source": "https://www.inaturalist.org/observations/419515038",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772025667",
+      "source": "https://www.inaturalist.org/observations/418974439",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:771734837",
+      "source": "https://www.inaturalist.org/observations/418831848",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777700796",
+      "source": "https://www.inaturalist.org/observations/421746465",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777331946",
+      "source": "https://www.inaturalist.org/observations/421565859",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777331918",
+      "source": "https://www.inaturalist.org/observations/421565857",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777236825",
+      "source": "https://www.inaturalist.org/observations/421518669",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777119630",
+      "source": "https://www.inaturalist.org/observations/421464259",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777026302",
+      "source": "https://www.inaturalist.org/observations/421417469",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777026245",
+      "source": "https://www.inaturalist.org/observations/421417468",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776641604",
+      "source": "https://www.inaturalist.org/observations/421232738",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776461993",
+      "source": "https://www.inaturalist.org/observations/421145945",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776338417",
+      "source": "https://www.inaturalist.org/observations/421088502",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776287871",
+      "source": "https://www.inaturalist.org/observations/421065811",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776012907",
+      "source": "https://www.inaturalist.org/observations/420930532",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775717819",
+      "source": "https://www.inaturalist.org/observations/420782876",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775632028",
+      "source": "https://www.inaturalist.org/observations/420739994",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775500407",
+      "source": "https://www.inaturalist.org/observations/420677693",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775431677",
+      "source": "https://www.inaturalist.org/observations/420644930",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775121559",
+      "source": "https://www.inaturalist.org/observations/420493179",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774967075",
+      "source": "https://www.inaturalist.org/observations/420418404",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774781243",
+      "source": "https://www.inaturalist.org/observations/420320990",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774495693",
+      "source": "https://www.inaturalist.org/observations/420176079",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774488926",
+      "source": "https://www.inaturalist.org/observations/420172974",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:774397606",
+      "source": "https://www.inaturalist.org/observations/420128724",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:773432564",
+      "source": "https://www.inaturalist.org/observations/419656481",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772788386",
+      "source": "https://www.inaturalist.org/observations/419343967",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772374633",
+      "source": "https://www.inaturalist.org/observations/419140631",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:772224194",
+      "source": "https://www.inaturalist.org/observations/418848711",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:769826031",
+      "source": "https://www.inaturalist.org/observations/417904600",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:766631262",
+      "source": "https://www.inaturalist.org/observations/416284683",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:766307324",
+      "source": "https://www.inaturalist.org/observations/416126637",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946246",
+      "source": "https://www.inaturalist.org/observations/421864462",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777879037",
+      "source": "https://www.inaturalist.org/observations/421831266",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777780534",
+      "source": "https://www.inaturalist.org/observations/421784023",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777759580",
+      "source": "https://www.inaturalist.org/observations/421774343",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777775709",
+      "source": "https://www.inaturalist.org/observations/421781597",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777417605",
+      "source": "https://www.inaturalist.org/observations/421607695",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777177061",
+      "source": "https://www.inaturalist.org/observations/421494941",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775003097",
+      "source": "https://www.inaturalist.org/observations/420442247",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777945425",
+      "source": "https://www.inaturalist.org/observations/421865055",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777945173",
+      "source": "https://www.inaturalist.org/observations/421865051",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776296148",
+      "source": "https://www.inaturalist.org/observations/421072805",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776296043",
+      "source": "https://www.inaturalist.org/observations/421072802",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777861233",
+      "source": "https://www.inaturalist.org/observations/421821505",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777835768",
+      "source": "https://www.inaturalist.org/observations/421811073",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777984641",
+      "source": "https://www.inaturalist.org/observations/421884320",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777946270",
+      "source": "https://www.inaturalist.org/observations/421864473",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777898425",
+      "source": "https://www.inaturalist.org/observations/421841770",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777868701",
+      "source": "https://www.inaturalist.org/observations/421825667",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777890077",
+      "source": "https://www.inaturalist.org/observations/421838504",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777855362",
+      "source": "https://www.inaturalist.org/observations/421820489",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:670064009",
+      "source": "https://www.inaturalist.org/observations/366941381",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:644756307",
+      "source": "https://www.inaturalist.org/observations/353358071",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777840068",
+      "source": "https://www.inaturalist.org/observations/421812702",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777767382",
+      "source": "https://www.inaturalist.org/observations/421778035",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777237630",
+      "source": "https://www.inaturalist.org/observations/421518771",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777756114",
+      "source": "https://www.inaturalist.org/observations/421773099",
+      "terms": "https://creativecommons.org/publicdomain/zero/1.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777222195",
+      "source": "https://www.inaturalist.org/observations/421511784",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776903443",
+      "source": "https://www.inaturalist.org/observations/421357447",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:775848564",
+      "source": "https://www.inaturalist.org/observations/420845350",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777270900",
+      "source": "https://www.inaturalist.org/observations/421534412",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777058962",
+      "source": "https://www.inaturalist.org/observations/421433199",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777625388",
+      "source": "https://www.inaturalist.org/observations/421709933",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777547259",
+      "source": "https://www.inaturalist.org/observations/421670124",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777689872",
+      "source": "https://www.inaturalist.org/observations/421741852",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777605696",
+      "source": "https://www.inaturalist.org/observations/421699501",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776511867",
+      "source": "https://www.inaturalist.org/observations/421170817",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777540160",
+      "source": "https://www.inaturalist.org/observations/421674179",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:776202186",
+      "source": "https://www.inaturalist.org/observations/421033303",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777720925",
+      "source": "https://www.inaturalist.org/observations/421756576",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "attributionPresent": true,
+      "disposition": "VERIFY_SOURCE",
+      "id": "med:777707310",
+      "source": "https://www.inaturalist.org/observations/421749635",
+      "terms": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ]
+}

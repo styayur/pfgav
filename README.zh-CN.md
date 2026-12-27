@@ -1,6 +1,6 @@
 # Portfolio Governance
 
-[English](README.md) · [仓库准入](docs/repository-admission.md) · [原生治理](docs/native-governance-lifecycle.md) · [运维](docs/automation.md) · [贡献指南](CONTRIBUTING.md) · [安全](SECURITY.md) · [MIT](LICENSE)
+[English](README.md) · [仓库准入](docs/repository-admission.md) · [原生治理](docs/native-governance-lifecycle.md) · [运维](docs/automation.md) · [贡献指南](CONTRIBUTING.md) · [安全](SECURITY.md) · [MIT](LICENSE) · [AGPL 优先治理](LICENSE_POLICY.md) · [许可审计与迁移](docs/licensing/decision-tree.md)
 
 这里维护 [styayur](https://github.com/styayur) 公开仓库的治理策略、测试与审计工具。各产品自行负责 CI、安全检查、发布和部署。GitHub 规则集约束当前 PR 提交的必需检查。各仓库可按自身条件启用原生自动合并。工作流和权限变更由维护者审核。
 

@@ -24,7 +24,7 @@ jobs:
         with:
           persist-credentials: false
       - name: Install workflow parser
-        run: python3 -m pip install --quiet PyYAML==6.0.4
+        run: python3 -m pip install --quiet PyYAML==6.0.4 packaging==26.4
       - name: Verify reviewed repository IDs before issuing installation tokens
         id: scope
         env:
@@ -80,10 +80,17 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: python3 scripts/automation_health.py "$AUDIT_OUTPUT_DIR" 2>"$AUDIT_OUTPUT_DIR/health.stderr"
+      - name: Observe public license drift at collected commits
+        if: always() && steps.collect.outcome == 'success'
+        id: licenses
+        run: python3 scripts/license_audit.py "$AUDIT_OUTPUT_DIR"
       - name: Build allowlisted public evidence
         id: export
         if: always()
         run: python3 scripts/public_export.py "$AUDIT_OUTPUT_DIR"
+      - name: Include typed public license observations
+        if: always() && steps.export.outcome == 'success' && steps.licenses.outcome != 'skipped'
+        run: cp "$AUDIT_OUTPUT_DIR/license-observations.json" "$AUDIT_OUTPUT_DIR/publish/"
       - name: Publish audit summary
         if: always()
         run: |

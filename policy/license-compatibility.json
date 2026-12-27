@@ -1,0 +1,26 @@
+{
+  "disposition": {
+    "Apache-2.0": "retain license, changes, applicable NOTICE and patent terms",
+    "BSD-3-Clause": "retain notices and non-endorsement",
+    "CC-BY-SA-4.0": "content and adaptations only, preserve attribution and share alike",
+    "GPL-2.0-only": "block combined distribution pending separate permission",
+    "GPL-3.0-or-later": "combination review under section 13, retain grant",
+    "MIT": "retain copyright and permission",
+    "MPL-2.0": "file obligations and secondary license eligibility review",
+    "unlisted": "manual review of exact version and distribution"
+  },
+  "restricted": [
+    "GPL-2.0-only",
+    "CC-BY-NC-3.0",
+    "CC-BY-NC-4.0",
+    "BUSL-1.1",
+    "SSPL-1.0"
+  ],
+  "review": [
+    "UNKNOWN",
+    "INVALID",
+    "AMBIGUOUS",
+    "CUSTOM"
+  ],
+  "target": "AGPL-3.0-only"
+}
