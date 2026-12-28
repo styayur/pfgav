@@ -11,6 +11,9 @@ import time
 ROOT = Path(__file__).resolve().parents[1]
 # Every supported edit is a reviewed (repository, input blob, policy blob, literal) tuple.
 RECIPES = {
+    "ripple": ("33576bc4226c403768317315b556f63c4395fc7d",
+               "e778c570e49f724aecce9ccaae698fc38738ea65",
+               "For vulnerabilities, [report privately](SECURITY.md) and use a synthetic vault for examples."),
     "pearlite727": ("ac22130ce5f9bb7408c52877e222a118ca9ae824",
                      "673e74e1cb9096f4cf356b8ffcc502cc6ac0f559",
                      "如发现安全漏洞，请按[安全报告指引](SECURITY.md)私下提交，避免公开个人存档。"),
@@ -102,7 +105,8 @@ def reconcile(name, mode, receipt, call=api):
     required = {(c["context"], c["integration_id"]) for r in rules if r["type"] == "required_status_checks"
                 and r["parameters"]["strict_required_status_checks_policy"]
                 for c in r["parameters"]["required_status_checks"]}
-    require(required and any(r["type"] == "pull_request" for r in rules), "CONTROL_CHANGED")
+    require(required and all(type(app) is int and app > 0 for _, app in required)
+            and any(r["type"] == "pull_request" for r in rules), "CONTROL_CHANGED")
     key = "maintenance/security-link-" + RECIPES[name][0][:12]
     receipt["branch"] = key
     existing = request("/pulls?state=all&head=styayur:" + key + "&per_page=2")

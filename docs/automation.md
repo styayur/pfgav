@@ -18,13 +18,18 @@ package and affected range. A change to the first patched version changes the
 receipt even if the alert ID stays the same. Check the native Dependabot PR and
 product tests before acting. A registry release alone cannot clear a gate.
 The daily collector reuses a complete branch history page for schedule evidence.
-It queries the specific workflow when the page is full.
+It queries the specific workflow when the page is full. A manual success leaves
+the latest natural failure visible. Repeated failures with the same workflow,
+head and outcome share one signal. A lost default-branch protection flag
+triggers a daily warning. The weekly audit still checks the underlying rules.
+Review the latest job logs on GitHub before acting on any signal.
 
 The owner can run the following command from a trusted checkout with GitHub CLI.
 Use a local journal outside the repository. Never run this with code from a PR.
 
 ```sh
 python scripts/controlled_repair.py pearlite727 --mode plan --journal ../repairs.jsonl
+python scripts/controlled_repair.py ripple --mode plan --journal ../repairs.jsonl
 ```
 
 Use `propose` to reconcile one reviewed README edit. Run again to observe its

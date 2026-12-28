@@ -34,3 +34,24 @@ are shipped to users. Tie its digest to the binary or platform variant.
 Consider independent rebuilds for small CLIs with pinned toolchains and
 deterministic packaging. Record differing digests and known non-determinism.
 Keep genuine release-specific device and human waiver evidence.
+
+## Examples for the next product release
+
+- [Trucli](https://github.com/styayur/trucli/blob/1ad2811ccd0048c9b6f2f3bd24e15e7230b66af8/.github/workflows/ci.yml)
+  records the build inputs, CycloneDX document and output digests. Compare
+  independent builds of the same inputs using the same toolchain. Check the
+  final ZIP bytes for both the extension and native host. State the tested
+  platform and any differences before making a reproducibility claim.
+- [Ergondesu](https://github.com/styayur/Ergondesu/blob/a2795f4cf7dc3b7330cfd996bffe1609fd22aebd/.github/workflows/release.yml)
+  tests the extracted MCP binary, validates the payload set and generates
+  SPDX and source.json. Check the release tag, commit and run attempt.
+  Verify provenance separately for each downloaded subject against the
+  expected repository and workflow. Metadata alone cannot establish identity.
+- [Rhizomaybor](https://github.com/styayur/rhizomaybor/blob/8669e98babe0ecf26a3c243ee24222a3b47eb82b/.github/workflows/release.yml)
+  validates each archive, compares extracted ZIP and 7z file digests and
+  checks manifests separately after excluding only the creation time.
+  Include the final installer, inventories and checksum file in verification.
+
+Use the checks relevant to the product during its normal release. Compare the
+published filenames, sizes and digests with the validated set after upload.
+Stop distribution on mismatch and preserve the original evidence.
