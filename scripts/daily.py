@@ -12,6 +12,7 @@ import yaml
 from audit_portfolio import gh_json, is_error
 from automation_health import pages_version
 from autonomy import FAILURES
+from closure import fixes, schedule_runs
 from incremental import CENTRAL, previous_audit, verified_archive
 from observation_scope import verify
 from schedule_health import evaluate
@@ -48,6 +49,8 @@ def signals(repo, rows, now, approved):
         if is_error(alerts):
             raise ValueError("Alert evidence unavailable")
         if alerts:
+            if service == "dependabot":
+                result["fixes"] = fixes(alerts)
             ids = sorted((a["number"], a.get("updated_at")) for a in alerts)
             result[service] = [len(ids), hashlib.sha256(json.dumps(ids).encode()).hexdigest()]
     if repo["has_pages"]:
@@ -55,7 +58,8 @@ def signals(repo, rows, now, approved):
         if status not in ("match", "not_configured"):
             result["pages"] = status
     actions = base + "actions/"
-    history = gh_json([actions + f"runs?branch={branch}&per_page=100"])["workflow_runs"]
+    page = gh_json([actions + f"runs?branch={branch}&per_page=100"])
+    history = page["workflow_runs"]
     for row in rows:
         wid = row["workflow_id"]
         key = str(wid)
@@ -85,8 +89,9 @@ def signals(repo, rows, now, approved):
         path = quote(wf["path"], safe="/")
         blob = gh_json([base + f"contents/{path}?ref={sha}"])
         cron = yaml.load(base64.b64decode(blob["content"]), Loader=yaml.BaseLoader)["on"]["schedule"]
-        natural = gh_json([actions + f"workflows/{wid}/runs?event=schedule&branch={branch}&per_page=20"])
-        warnings, _ = evaluate(cron, natural["workflow_runs"], now, registered=wf["created_at"])
+        natural = schedule_runs(history, wid, lambda: gh_json([
+            actions + f"workflows/{wid}/runs?event=schedule&branch={branch}&per_page=20"]))
+        warnings, _ = evaluate(cron, natural, now, registered=wf["created_at"])
         if warnings:
             result.setdefault(key, []).extend(sorted(set(warnings)))
     return result
@@ -123,7 +128,10 @@ def publish(old, new, folder):
         (folder / "watch.json").write_text(json.dumps(new, sort_keys=True))
         print("Observation changed for public repository IDs", changed)
         for rid in changed:
-            if new["repositories"][str(rid)]:
+            current = new["repositories"][str(rid)]
+            if current.get("fixes", {}).get("patch_available"):
+                print(f"::warning::Patched dependency available for repository {rid}. Verify native update PRs.")
+            if current:
                 print(f"::warning::Inspect changed public signals for repository {rid}.")
         if any(v != "OK" for v in new["services"].values()):
             print("::warning::Scheduled governance evidence incomplete.")
