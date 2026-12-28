@@ -42,3 +42,11 @@ sidecars.json.gz 索引 462 个已核摘要的发布元数据、物料和校验�
 `python scripts/archive_gate.py review.json` 用于已审核的公开 ZIP。输入须来自独立复核，沿用 license_gate 的提交、源码摘要和发行审查字段。另填 tag、workflow、asset、sha256、created（UTC 时间）、licenseSha256、reviewedMembers（成员路径到 SHA-256）和 texts（摘要到 UTF-8 正文）。每个捆绑或链接的 packages 条目用 noticeSha256 绑定含署名的全文。构建时调用 archive_gate.notices 生成 THIRD_PARTY_NOTICES.txt。校验会匿名下载、逐件核对、验证根 LICENSE 和通知，并用 gh 限定仓库、签发工作流、源提交及 SLSA v1 签名对象。保留输出中的 CycloneDX 文件清单和验证回执。文件层清单不确认组件完整性，仍须提供组件级物料和原生安全审计。
 
 每周巡检按仓库 ID 对应的排序轮换抽查，记录最近 20 次发行中最新稳定版的一个附件。公开观察与强制发行检查分开，摘要、归档候选文件和证明存在性均不等同签名核验。缺失、不可用和媒体范围在 release-watch.json 分列。保留此前冻结记录，不追补历史签名。
+
+### 对象与生成代码复核
+
+[主线取样](https://github.com/styayur/portfolio-governance/actions/runs/52211941177) 报告四组输入变化。分别复核 compoto #86 的随包通知、rhizomaybor #81 的 7-Zip 组件条款、chat-exportable #25 的 remark-math 正文，以及 chat-exportable-beta #5 的版本边界。各仓扫描指纹均与该次观察逐项比对。beta 根目录仍缺独立授权，保留 ROOT_UNVERIFIED。
+
+[对象清单](../../policy/component-objects.json) 将 Entomarium 署名、照片元数据及两组衍生图，Skimmer-Scraper 内嵌包和 rhizomaybor 的 7z 运行时绑定到 Git 对象。巡检比较实际文件及整棵目录树。新增、删除或同路径替换均需复核。更新前应检查上游许可、衍生关系、实际分发及源码义务。对象相同只说明内容未变。
+
+gitpad-plus、glyphibe 与 ipa-first-tts 的三个文件同时包含源码头和生成模板。扫描器识别模板注释中的转义换行。三项生成内容的标识与各自文件头相同。保留无效标识的检查和原始审计快照。

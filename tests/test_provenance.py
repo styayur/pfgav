@@ -78,3 +78,22 @@ def test_notice_hash():
     assert notices(rows, {sha: "terms"}).endswith(b"\nterms")
     with pytest.raises(ValueError):
         notices(rows, {sha: "edited"})
+
+
+@pytest.mark.parametrize("prefix", ['"# ', '`// ', "'@echo off\\nrem "])
+def test_embedded(prefix):
+    from license_scan import expression, SPDX
+    marker = "SPDX-License-" + "Identifier: "
+    assert expression(SPDX.search(prefix + marker + r"MIT\ncode")) == "MIT"
+    assert expression(SPDX.search(prefix + marker + r"bad\ncode")) == "bad"
+    assert expression(SPDX.search("# " + marker + r"MIT\nbad")) == r"MIT\nbad"
+
+
+def test_components(monkeypatch):
+    from license_audit import changed_components, POLICY, load
+    import subprocess
+    assert set(load(POLICY / "component-objects.json")) <= set(load(POLICY / "observation-scope.json"))
+    monkeypatch.setattr(subprocess, "check_output", lambda *a, **kw: b"040000 tree abc\tvendor\0")
+    assert not changed_components(".", "x", {"vendor": "abc"})
+    assert changed_components(".", "x", {"vendor": "def"})
+    assert changed_components(".", "x", {"vendor": "abc", "lost": "xyz"})
