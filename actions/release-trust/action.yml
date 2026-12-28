@@ -1,0 +1,25 @@
+name: Release trust
+description: Check closed checksums, signed build identity and public release bytes
+inputs:
+  directory:
+    description: Flat workspace-relative release directory
+    required: true
+  checksums:
+    description: Complete sha256sum list excluding itself
+    default: SHA256SUMS.txt
+  phase:
+    description: candidate, preflight or published
+    required: true
+  workflow:
+    description: Expected producer workflow filename
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        PAYLOAD: ${{ inputs.directory }}
+        PHASE: ${{ inputs.phase }}
+        SUMS: ${{ inputs.checksums }}
+        PRODUCER: ${{ inputs.workflow }}
+      run: python3 -I -B "$GITHUB_ACTION_PATH/../../scripts/producer.py"

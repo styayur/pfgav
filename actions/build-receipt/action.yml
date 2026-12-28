@@ -1,0 +1,22 @@
+name: Build receipt
+description: Retain tested bytes, lock identities and partial input inventory outside the payload
+inputs:
+  directory:
+    required: true
+    description: Workspace-relative staging directory
+  inputs:
+    required: true
+    description: One build input path per line
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        PAYLOAD: ${{ inputs.directory }}
+        LOCKS: ${{ inputs.inputs }}
+      run: python -I -B "$GITHUB_ACTION_PATH/../../scripts/build_receipt.py"
+    - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+      with:
+        name: receipt-${{ github.job }}-${{ github.run_id }}-${{ github.run_attempt }}
+        path: ${{ runner.temp }}/build-receipt.json
+        if-no-files-found: error

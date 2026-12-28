@@ -311,5 +311,52 @@
     "size": 691251
    }
   ]
+ },
+ {
+  "repo": "compoto",
+  "repositoryId": 1388710049,
+  "tag": "v0.5.0",
+  "commit": "d4d5829182d0b3a5d3147dcc4509940ab6056022",
+  "workflow": ".github/workflows/release.yml",
+  "run": 52263181125,
+  "attempt": 1,
+  "subjects": [
+   {
+    "id": 957417986,
+    "name": "compoto-cli.exe",
+    "size": 2819952,
+    "sha256": "c071074d385a7ee12bc1e4f79bd3a4a704deb8a0dad9279dcb56ddd79ab8db35"
+   },
+   {
+    "id": 957417993,
+    "name": "Compoto_0.5.0_x64-setup.exe",
+    "size": 6556008,
+    "sha256": "c916ef908ad2fb5734d1f23362929bda1c7640aaac1d8cff0947943f98baa3e1"
+   },
+   {
+    "id": 957417984,
+    "name": "DSW-self-signed.cer",
+    "size": 1102,
+    "sha256": "7fa0b415b533dd41f5460ef1e834c2237d2112acdbb606b40834e9d216ffb9d8"
+   },
+   {
+    "id": 957418039,
+    "name": "LICENSE",
+    "size": 34255,
+    "sha256": "79735a75d0274d2a5dcc240d11a0f81e34cfc3533939b7fce8e84e35a150a238"
+   },
+   {
+    "id": 957417989,
+    "name": "SHA256SUMS.txt",
+    "size": 431,
+    "sha256": "f882d56a3edcb104e1cdcbc10b19070c7007a36309884965e13c91a69d65b4f4"
+   },
+   {
+    "id": 957417991,
+    "name": "THIRD_PARTY_NOTICES.txt",
+    "size": 691251,
+    "sha256": "406dce5d7bcec31f10d32eeca08961815e59eb51ad8b3a0bad72bba38b6d253f"
+   }
+  ]
  }
 ]
