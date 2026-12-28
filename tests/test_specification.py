@@ -118,7 +118,7 @@ def test_entry_points_match_and_link_existing_material():
                   for file in ("README.md", "README.zh-CN.md")]
         assert re.findall(r"```sh\n(.*?)```", en, re.S) == re.findall(r"```sh\n(.*?)```", zh, re.S)
         for doc in (en, zh):
-            assert f"SPDX-License-Identifier: {LICENSE}" in doc
+            assert ("SPDX-License-" + f"Identifier: {LICENSE}") in doc
             assert "LICENSE_POLICY.md" in doc
             for target in re.findall(r"\]\(([^)]+)\)", doc):
                 if "://" not in target:

@@ -6,6 +6,7 @@ from hashlib import sha256
 import json
 from pathlib import Path
 import re
+import shutil
 import subprocess
 import sys
 import tarfile
@@ -60,8 +61,11 @@ def build(output):
             blobs[name] = git("show", f"{commit}:{name}")
             dest.write_bytes(blobs[name])
         tool = subprocess.check_output(["uv", "--version"], text=True).strip()
-        subprocess.run(["uv", "build", "--no-sources", "--out-dir", str(output)],
+        subprocess.run(["uv", "build", "--no-sources", "--out-dir", str(source / "dist")],
                        cwd=source, check=True)
+        for artifact in (source / "dist").iterdir():
+            if artifact.name.endswith((".whl", ".tar.gz")):
+                shutil.copyfile(artifact, output / artifact.name)
     prefix = "pfgav-" + version
     wheel = output / (prefix + "-py3-none-any.whl")
     source_dist = output / (prefix + ".tar.gz")
