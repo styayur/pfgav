@@ -1,0 +1,221 @@
+[
+ {
+  "repo": "Ergondesu",
+  "repositoryId": 1400085574,
+  "tag": "v2.0.0",
+  "commit": "1162c39113372141e5a3a458a0f4bbb5f2d120df",
+  "workflow": ".github/workflows/release.yml",
+  "run": 50666457151,
+  "attempt": 1,
+  "subjects": [
+   {
+    "id": 912167943,
+    "name": "checksums.txt",
+    "sha256": "562717e3892564de4a44fd3ea942b5edd55ebff9b15408755954677a7dba6612",
+    "size": 1100
+   },
+   {
+    "id": 912167944,
+    "name": "ergondesu-cli-v2.0.0-x86_64-pc-windows-msvc.zip",
+    "sha256": "04fb48f7ec9eab2226158524f35a2d9ffdad48970a84f4cae1c25bdbe939b4e5",
+    "size": 4366586
+   },
+   {
+    "id": 912167947,
+    "name": "ergondesu-cli-v2.0.0-x86_64-unknown-linux-gnu.tar.gz",
+    "sha256": "9315870e3bbc8650f128b3aa7a2670b6af347727a5a227b7653a30a9f24035b2",
+    "size": 4269376
+   },
+   {
+    "id": 912167941,
+    "name": "ergondesu-mcp-v2.0.0-x86_64-pc-windows-msvc.zip",
+    "sha256": "a3bb178d74117bf91c1ded622c71c507cb7859131a9e5ffcc68a39bd7202c8f0",
+    "size": 3575573
+   },
+   {
+    "id": 912167949,
+    "name": "ergondesu-mcp-v2.0.0-x86_64-unknown-linux-gnu.tar.gz",
+    "sha256": "808bd9a10be350e488f68d5223c7c7769944b0b33843643de567ef5fc182e876",
+    "size": 3546319
+   },
+   {
+    "id": 912167986,
+    "name": "ergondesu-sdk-v2.0.0.tar.gz",
+    "sha256": "a8ca8ef6c1664de8f8b7a42969fcccfd255564593e623c67f4227b6cff4b2a3c",
+    "size": 1462491
+   },
+   {
+    "id": 912168004,
+    "name": "ergondesu_2.0.0_amd64.AppImage",
+    "sha256": "82a9e3e24b0ed175493838fe0bd29f87c7b1e5a90faa7d2f85464ffbe0998452",
+    "size": 86772216
+   },
+   {
+    "id": 912168006,
+    "name": "ergondesu_2.0.0_amd64.deb",
+    "sha256": "fbc7d7a10513545441673e339712a97fc75e4246e21ad181b7284c5a3c407e39",
+    "size": 7204804
+   },
+   {
+    "id": 912168011,
+    "name": "ergondesu_2.0.0_x64-setup.exe",
+    "sha256": "91d83888c4d4c2cdab8d6eb74a607d1206001eec46a5882cb0bdb89e5550f4dc",
+    "size": 7108851
+   },
+   {
+    "id": 912168029,
+    "name": "ergondesu_2.0.0_x64_en-US.msi",
+    "sha256": "dcf0d25cd9b04b4f885a8690fc49b0b26f53ee376b64f774dda7e38992493c11",
+    "size": 9138176
+   },
+   {
+    "id": 912168043,
+    "name": "sbom.spdx.json",
+    "sha256": "c47ea5d2b331d917da4700cf1f3ece910c7758a0c24ef62a73300549a612a6ef",
+    "size": 1836360
+   },
+   {
+    "id": 912168083,
+    "name": "source.json",
+    "sha256": "8a76118152e4f9d19e6321e8fe3138bd4405fed2f798231f007f5f0db64ae7ed",
+    "size": 190
+   }
+  ]
+ },
+ {
+  "repo": "rhizomaybor",
+  "repositoryId": 1399208491,
+  "tag": "v0.15.0",
+  "commit": "1783782e18fb4b742df68125786a666499e1fd1f",
+  "workflow": ".github/workflows/release.yml",
+  "run": 52106794574,
+  "attempt": 1,
+  "subjects": [
+   {
+    "id": 952114443,
+    "name": "cargo-sbom.json",
+    "sha256": "8b1a4d942f859ae797b41909b06c9922927805cc80516b7ee148d48c6585369a",
+    "size": 112800
+   },
+   {
+    "id": 952114434,
+    "name": "npm-sbom.json",
+    "sha256": "f121226449eb9ae1f65f78e4c8dff25dc93deb86fd2f3ddc9a28d08df1d64197",
+    "size": 700717
+   },
+   {
+    "id": 952114442,
+    "name": "rhizomaybor-0.15.0-sha256sums.txt",
+    "sha256": "affaebc7612a19f2c718ce1982cdc14c1e26707fc7dad0c6ddb2ccfcecc01f94",
+    "size": 1358
+   },
+   {
+    "id": 952114438,
+    "name": "rhizomaybor-project-manifest.json",
+    "sha256": "994835e3e951c5e92b2af8f3ea848029ae085c820ef5ef3eb9c2fa0d66092203",
+    "size": 785
+   },
+   {
+    "id": 952114431,
+    "name": "rhizomaybor-rhizomaybor-demo-project-2026-12-27T12-15-02-079Z.7z",
+    "sha256": "40db53b29c63f140ee5ee8256a7da6eb784f66214f124f3e6c9c4f97324af963",
+    "size": 5494
+   },
+   {
+    "id": 952114433,
+    "name": "rhizomaybor-rhizomaybor-demo-project-2026-12-27T12-15-02-079Z.7z.sha256",
+    "sha256": "488c007fe2bc41f645a8d77e7a67da67a8e4ac94fa5b0ff06fd02f88e580c555",
+    "size": 131
+   },
+   {
+    "id": 952114425,
+    "name": "rhizomaybor-rhizomaybor-demo-website-2026-12-27T12-15-02-613Z.7z",
+    "sha256": "e50ba4fea571833cff8e052ecb617821d743625fa66919cc0bcbe2ce1d76f567",
+    "size": 6392
+   },
+   {
+    "id": 952114429,
+    "name": "rhizomaybor-rhizomaybor-demo-website-2026-12-27T12-15-02-613Z.7z.sha256",
+    "sha256": "294bc42c19f89a5f9156e2c8e5caafa2777a004ad6af4c953c0940063d4bb611",
+    "size": 131
+   },
+   {
+    "id": 952114430,
+    "name": "rhizomaybor-rhizomaybor-demo-website-2026-12-27T12-15-03-158Z.zip",
+    "sha256": "c4d6553f9bd7e5a158cf603dad9c57203325c801430a82677426dfec105c8c42",
+    "size": 38263
+   },
+   {
+    "id": 952114424,
+    "name": "rhizomaybor-rhizomaybor-demo-website-2026-12-27T12-15-03-158Z.zip.sha256",
+    "sha256": "0951d3560a2cd743999af1942dbf722e931946378907143c6ec7b46519d4bce5",
+    "size": 132
+   },
+   {
+    "id": 952114426,
+    "name": "rhizomaybor-website-manifest.json",
+    "sha256": "bd3bbc2ab0186add76df1096f0042a0d13d59b75100fb1bc9bebfaa455140a94",
+    "size": 3014
+   },
+   {
+    "id": 952114441,
+    "name": "Rhizomaybor_0.15.0_x64-setup.exe",
+    "sha256": "d70655070f56400c62dcb0ff75dc9d2ae825860414e1ede148ff25b9ce76c5ff",
+    "size": 9179158
+   },
+   {
+    "id": 952114432,
+    "name": "windows-manifest.json",
+    "sha256": "e3382d1104ef5a620bd92d67e20aa435718f32f60252b4bc600e305603009bea",
+    "size": 467
+   }
+  ]
+ },
+ {
+  "repo": "compoto",
+  "repositoryId": 1388710049,
+  "tag": "v0.2.1",
+  "commit": "d8a2ee694c43f29f46ed70fee8a45a93717219aa",
+  "workflow": ".github/workflows/release.yml",
+  "run": 52213325328,
+  "attempt": 1,
+  "subjects": [
+   {
+    "id": 955871706,
+    "name": "compoto-cli.exe",
+    "sha256": "d29d1aa18c0294d4fd3281300952a8129a6e185571eda5dcbb420bb78e60b8de",
+    "size": 2543472
+   },
+   {
+    "id": 955871678,
+    "name": "Compoto_0.2.1_x64-setup.exe",
+    "sha256": "ad3efb7396961f656d3bbb83858b524981d217e4f56890075ad78a7281620b2c",
+    "size": 6169264
+   },
+   {
+    "id": 955871676,
+    "name": "DSW-self-signed.cer",
+    "sha256": "7fa0b415b533dd41f5460ef1e834c2237d2112acdbb606b40834e9d216ffb9d8",
+    "size": 1102
+   },
+   {
+    "id": 955871752,
+    "name": "LICENSE",
+    "sha256": "79735a75d0274d2a5dcc240d11a0f81e34cfc3533939b7fce8e84e35a150a238",
+    "size": 34255
+   },
+   {
+    "id": 955871675,
+    "name": "SHA256SUMS.txt",
+    "sha256": "d529954f1b4c5a8a67eb7ff377b3dec3b5d119b2d68ef10066bc7f089bbcd264",
+    "size": 431
+   },
+   {
+    "id": 955871673,
+    "name": "THIRD_PARTY_NOTICES.txt",
+    "sha256": "406dce5d7bcec31f10d32eeca08961815e59eb51ad8b3a0bad72bba38b6d253f",
+    "size": 691251
+   }
+  ]
+ }
+]

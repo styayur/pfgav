@@ -166,7 +166,7 @@
         "APPLICATION-LICENSE.md": "e07b943ec3ae8730b3d3d9491b68369f5d94084a",
         "LICENSE": "f288702d2fa16d3cdf0035b15a9fcbc552cd88e7",
         "LICENSES/AGPL-3.0-only.txt": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
-        "NOTICE.md": "5d51d8048170a62e152c16b91eeaee8dad27e03d",
+        "NOTICE.md": "7ab529a76fb4ba24775850b13e0866da3923d337",
         "assets/OFL-SourceSerif4.md": "5871e1f3d1b3362453b3a1f6c493fbefdbd3dcf3",
         "assets/OFL-klee-one.txt": "831abc0b62ce73c1562ff85f21967b6ca6c707ef",
         "assets/OFL-ma-shan-zheng.txt": "9e252e1997092670936a7f1d38560973d919f6b0",
@@ -175,15 +175,15 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
+      "default_branch_sha": "d07ac1b5eb85b583117e0855a576933ca4d43205",
       "evidencePath": "NOTICE.md",
-      "files": 284,
+      "files": 285,
       "fingerprints": {
         "assets": "b99f1b4858246403d64e01610e01f78b28269b520a2fbc1ad3210d82fb337e2e",
         "dependencies": "49bdec7cd544c6b35bd61d167c502526954e145ec82702d6d59e1e3f77a84c10",
         "locks": "f621011a2af610bb7aca269c3854e6d4132b19ad6305b7fae5254612ff58e5b7",
         "manifests": "cbda509e3e33481420ba7667341928dbeb49f1f9d5439fa3a6a3c3e5dd80463f",
-        "notices": "7b729fe2af96ce36d6940008e8e202aa1a5e35c56de44b39baeeef48d3878f8f",
+        "notices": "b21febd1d1db8b14e162ba35467618e42d4d063ab080a0e4011a2ac0fa935f93",
         "readme": "4cab8c32652c6374f682236552946f0b466b870dcc5fa201b00321753948fe81",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -248,7 +248,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "6e236b1ea5b06fdca0f2baa09960494450ffcf31",
+      "reviewedCommit": "d07ac1b5eb85b583117e0855a576933ca4d43205",
       "skipped": 7,
       "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only)",
       "template": null,
