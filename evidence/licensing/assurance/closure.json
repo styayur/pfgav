@@ -29,8 +29,8 @@
    "reason": "站点授权与精确版本入口未全数证实"
   },
   "G7": {
-   "status": "REVIEW",
-   "reason": "320 项 Release 均已登记，历史附件证据有缺口。未用历史限制免除仍在分发的义务。"
+   "status": "BLOCKED",
+   "reason": "LGXT-Assistant v3.2.0 与 v3.2.1 的历史 APK 同版校验清单失配，已复验，保留原件并暂停认可。"
   },
   "G8": {
    "status": "PASSED",
@@ -83,5 +83,55 @@
  "centralTests": 454,
  "publicInputDrift": 0,
  "privateEvidence": "separate",
- "recheckedDownloads": 8
+ "recheckedDownloads": 8,
+ "historicalChecksumConflicts": [
+  {
+   "manifest": {
+    "id": "576954365",
+    "version": "v3.2.1",
+    "expected": "sha256:a3acd9ece36f42240ae911850e9cd3c63e56030499d82cf76765025676f91bf3",
+    "sha256": "a3acd9ece36f42240ae911850e9cd3c63e56030499d82cf76765025676f91bf3",
+    "bytes": 471,
+    "url": "https://github.com/styayur/LGXT-Assistant/releases/download/v3.2.1/SHA256SUMS.txt",
+    "observed": "2026-12-28T01:22:35.834122+00:00"
+   },
+   "asset": {
+    "id": "576964320",
+    "version": "v3.2.1",
+    "expected": "sha256:6a9ec5a4113a1a24a4bfad29068158544aa526f892ffa972b590d53a7e29487d",
+    "sha256": "6a9ec5a4113a1a24a4bfad29068158544aa526f892ffa972b590d53a7e29487d",
+    "bytes": 66882942,
+    "url": "https://github.com/styayur/LGXT-Assistant/releases/download/v3.2.1/LGXT-Assistant-3.2.1-android.apk",
+    "observed": "2026-12-28T01:26:30.759684+00:00"
+   },
+   "declared": "01097478d3e3a807e55494c23d617f11ce237af2ed24312e4a4677a08b169db1",
+   "policy": "hold",
+   "cause": "undetermined",
+   "source": "https://github.com/styayur/LGXT-Assistant/tree/80dd433b832274e1c5fd2e1736d4a2f85d5cd241"
+  },
+  {
+   "manifest": {
+    "id": "576165645",
+    "version": "v3.2.0",
+    "expected": "sha256:f6e36cf55ade7a71e25403ab19889136139aa881b89418f825e40d755951e354",
+    "sha256": "f6e36cf55ade7a71e25403ab19889136139aa881b89418f825e40d755951e354",
+    "bytes": 471,
+    "url": "https://github.com/styayur/LGXT-Assistant/releases/download/v3.2.0/SHA256SUMS.txt",
+    "observed": "2026-12-28T01:22:52.000723+00:00"
+   },
+   "asset": {
+    "id": "576175746",
+    "version": "v3.2.0",
+    "expected": "sha256:20d6d66416386be5e062c38d4d8725d802e3967b274e9b15af31a79425c8757d",
+    "sha256": "20d6d66416386be5e062c38d4d8725d802e3967b274e9b15af31a79425c8757d",
+    "bytes": 66882629,
+    "url": "https://github.com/styayur/LGXT-Assistant/releases/download/v3.2.0/LGXT-Assistant-3.2.0-android.apk",
+    "observed": "2026-12-28T01:22:51.138165+00:00"
+   },
+   "declared": "dfd711c7f3938cf22129a1a75f5cbdf4568522568f763c1d555070344b4c4a2b",
+   "policy": "hold",
+   "cause": "undetermined",
+   "source": "https://github.com/styayur/LGXT-Assistant/tree/9db4666f12d46297388873716d9e59c47f701786"
+  }
+ ]
 }
