@@ -3739,13 +3739,13 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "aafe3790a365095d6fdb558918abac82600d224d",
+      "default_branch_sha": "d411246718c7f3865b133960d8e9e8af684ffa9f",
       "evidencePath": "docs/data-provenance.md",
-      "files": 171,
+      "files": 172,
       "fingerprints": {
         "assets": "91d6ca92a4fb1cebffaeafb7551712cbf45907ff18052931f9558c2d77772b74",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "locks": "2277b3bb957e334fea1bc63b1f34721f3f188d008b6f91101bdb561bf55db8ac",
+        "locks": "45029cd3d349377538ec318a2394b7e1fe0faaed199c987e20870216e3fc5068",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "notices": "9d09817f92120214b876745b73cb2ade86e76c8800b22bfd985e14fc23552bc4",
         "readme": "bf63fa0c39b663beea92b78c50cf454f884b8c53f5bcf0a7e9dca5921466f21d",
@@ -3800,7 +3800,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "aafe3790a365095d6fdb558918abac82600d224d",
+      "reviewedCommit": "d411246718c7f3865b133960d8e9e8af684ffa9f",
       "skipped": 3,
       "strategy": "AGPL v3 family + CC-BY-SA-4.0",
       "template": null,

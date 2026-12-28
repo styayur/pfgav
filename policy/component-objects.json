@@ -1,4 +1,8 @@
 {
+  "Caligura": {
+    "assets/KleeOne-Regular.ttf": "a8d1fb83ab703597032b50ace882488916150692",
+    "assets/MaShanZheng-Regular.ttf": "11bbfb9867d70612158229d037e7a5f622bd0e38"
+  },
   "Entomarium": {
     "ATTRIBUTIONS.json": "b226460fc542ef0374f7399d3216469958654410",
     "app/public/assets/full": "2c8be69dc0bd8f56d28d8791bbd5e5c6a926a1b6",
@@ -7,6 +11,40 @@
   },
   "Skimmer-Scraper": {
     "vendor": "88c8699f921a2c0ba9529457f77cba4b892beacd"
+  },
+  "calligra": {
+    "apps/web/public/fonts/jp-coverage-serif.otf.gzip": "2e950b0fbba69341eeb60a1fddbe5a9013b99d51",
+    "apps/web/public/fonts/klee-one.ttf.gzip": "c640d652bd0f499f6fe2ca6aca3b55d1e7bcfe57",
+    "apps/web/public/fonts/kr-coverage-serif.otf.gzip": "fdb450f3c3aeb2d5b3ca70f5bb3e956d2c5a4123",
+    "apps/web/public/fonts/liu-jian-mao-cao.ttf.gzip": "91b535eeff0ec7b262372aa6a30013746dd7babb",
+    "apps/web/public/fonts/ma-shan-zheng.ttf.gzip": "5d8f452d291b5f982c63d1a5a4720653f5f2c5a2",
+    "apps/web/public/fonts/nanum-brush.ttf.gzip": "e8c9c6618413ad56b244afc7e0d513ac66b649e0",
+    "apps/web/public/fonts/nanum-pen.ttf.gzip": "323f5437171e0344bfc46e807594b1828437e402",
+    "apps/web/public/fonts/yuji-akari.ttf.gzip": "19a799fc6e07d607257a8b976444d3d29ff4962e",
+    "apps/web/public/fonts/yuji-akebono.ttf.gzip": "1581d48aff92444c4ce35dd2402d287a7454f2f0",
+    "apps/web/public/fonts/yuji-boku.ttf.gzip": "3ce8087985b840c3fe26a9e28181fb37edfa1399",
+    "apps/web/public/fonts/yuji-mai.ttf.gzip": "2f3740bf9f4d62f55781806ff6cbb8e5a47d4fb1",
+    "apps/web/public/fonts/yuji-syuku.ttf.gzip": "cf9be22bd1e708a5688995d6af44feb859f3365a",
+    "apps/web/public/fonts/zhi-mang-xing.ttf.gzip": "a5f7543dc25a51227b4379524b5096303b7eb362",
+    "samples/fonts/japanese/coverage/CalligraphyJPCoverageSerif-Regular.otf": "10bfb7d1c79e5b13b06c1e6feaf4a00147ae08d6",
+    "samples/fonts/japanese/klee/KleeOne-Regular.ttf": "a8d1fb83ab703597032b50ace882488916150692",
+    "samples/fonts/japanese/yuji/YujiBoku-Regular.ttf": "3a8cb821f00c7c03ac2eb90915898749b9bce4df",
+    "samples/fonts/japanese/yuji/YujiHentaiganaAkari-Regular.ttf": "d5b14d207db99702e30f15f6637107e2cdc6e6d7",
+    "samples/fonts/japanese/yuji/YujiHentaiganaAkebono-Regular.ttf": "400d2238b1833987177fa20ace99ed54eaa876d8",
+    "samples/fonts/japanese/yuji/YujiMai-Regular.ttf": "5d1d1e6899c3c1483f8ed774551e324d9785ca03",
+    "samples/fonts/japanese/yuji/YujiSyuku-Regular.ttf": "8a7db48fbf431ea97f14bedf6a4f5472347ab8a0",
+    "samples/fonts/korean/NanumBrushScript-Regular.ttf": "ddebf3ab673d384dad7fa09475887e750563f52f",
+    "samples/fonts/korean/NanumPenScript-Regular.ttf": "565747d0573126bb057d0675151c894bf019d7a5",
+    "samples/fonts/korean/SourceHanSerifKR-Regular.otf": "086ff74178a9ca02b86d36d4ef5c50c9fa281b61",
+    "samples/fonts/ofl/liujianmaocao/LiuJianMaoCao-Regular.ttf": "f380deef04a5ee6d5af2c6fba60d1613d831c1aa",
+    "samples/fonts/ofl/mashanzheng/MaShanZheng-Regular.ttf": "11bbfb9867d70612158229d037e7a5f622bd0e38",
+    "samples/fonts/ofl/zhimangxing/ZhiMangXing-Regular.ttf": "d037d1f00395175de01de33e62957c30a008a1b1"
+  },
+  "compoto": {
+    "site/installer-notices.txt": "0d9658f00d5975ad685d300211dcd0529fc2efc6"
+  },
+  "musical-spinningtop": {
+    "assets/fonts/NotoSerifCJKsc-Regular.otf": "cba8a4783cc38574ac7cda52cae7d9b4241c07a5"
   },
   "rhizomaybor": {
     "public/vendor/7z": "e472eceafd4cad675235e3fe71e4f83f5b399032"

@@ -56,3 +56,9 @@ gitpad-plus、glyphibe 与 ipa-first-tts 的三个文件同时包含源码头和
 将 actions/verify-release 固定到中枢的完整提交。调用方在可信 main 分支通过 workflow_dispatch 运行，使用全新 Ubuntu 作业，检出同一提交并关闭凭据持久化。仅需 contents、actions 和 attestations 的读取权限。先安装 requirements-dev.txt 指定的 packaging 版本，使用 Python 3.11 以上及 GitHub CLI。输入 review 指向已提交且经过审查的 JSON，禁止直接传入 PR、发行附件或用户上传的记录。
 
 在 archive_gate.py 所需的发行记录之外，securityJob 记录原生依赖审计的 id、工作流文件路径 workflow、作业名 name 和实际审计步骤名 step。复核人应核对工作流和依赖范围。检查要求作业及运行均绑定发行提交，重跑次数一致，审计步骤实际成功。通过后在 RUNNER_TEMP 下生成 release-receipt.json，含安全作业、文件级清单和签名验证结果。组件识别仍需人工证据。适配器只接受具有逐文件审查清单、根授权和统一通知的公开 ZIP。安装器、平台信任及部署回读沿用项目原生门禁。
+
+### 字体与渲染依赖
+
+组件监控增加 calligra 的 13 对样本与压缩字体，以及 Caligura 的 Klee One、Ma Shan Zheng 和 musical-spinningtop 的 Noto Serif CJK SC。前三类以上游字体和 OFL 原文为据，后者核对 [Serif2.003](https://github.com/notofonts/noto-cjk/tree/Serif2.003/Serif) 的原始字形文件与许可。更新时要重新核对字体、署名、压缩关系和随包告知。
+
+[分享卡渲染调整](https://github.com/styayur/musical-spinningtop/pull/38) 删除 Pillow，分别核对三种 Python 环境实际使用的 fonttools 和 pypng 包内正文。fonttools 的外部组件条款单独保留。数据与素材的复核继续开放。
