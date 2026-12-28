@@ -91,6 +91,11 @@ jobs:
       - name: Include typed public license observations
         if: always() && steps.export.outcome == 'success' && steps.licenses.outcome != 'skipped'
         run: cp "$AUDIT_OUTPUT_DIR/license-observations.json" "$AUDIT_OUTPUT_DIR/publish/"
+      - name: Sample public release archives and observe attestation availability
+        if: always() && steps.export.outcome == 'success' && steps.scope.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/release_watch.py "$AUDIT_OUTPUT_DIR/publish/release-watch.json"
       - name: Publish audit summary
         if: always()
         run: |

@@ -1,0 +1,77 @@
+import hashlib
+import json
+from pathlib import Path
+import sys
+import pytest
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from pages_info import stage
+import release_watch as watch
+
+
+def test_site_binding(tmp_path):
+    index = tmp_path / "index.html"
+    index.write_bytes(b"<body>OK</BODY>\r\n")
+    stage(tmp_path, "styayur/demo", "b"*40, ["LICENSE", "THIRD-PARTY-NOTICES.md", "secret", "licensing.json"])
+    page = (tmp_path / "source-info.html").read_text(encoding="utf8")
+    result = json.loads((tmp_path / "source-info.json").read_bytes())
+    assert result["indexSha256"] == hashlib.sha256(index.read_bytes()).hexdigest()
+    assert f'/tree/{"b"*40}/LICENSE' in page
+    assert "THIRD-PARTY-NOTICES.md" in page and "secret" not in page
+    assert b"source-info.html" in index.read_bytes()
+    with pytest.raises(ValueError):
+        stage(tmp_path, "styayur/demo", "b"*40, [])
+
+
+@pytest.mark.parametrize("repo,sha", [("example/demo", "a"*40), ("styayur/demo", "main")])
+def test_unsafe_site(tmp_path, repo, sha):
+    with pytest.raises(ValueError):
+        stage(tmp_path, repo, sha, [])
+
+
+def test_unadmitted_sample(monkeypatch):
+    monkeypatch.setattr(watch, "api", lambda url: dict(id=1, private=True))
+    with pytest.raises(ValueError):
+        watch.observe("demo", 1, 0)
+
+
+@pytest.mark.parametrize("items,expected", [([], "MISSING"), ([{}], "PRESENT_UNVERIFIED")])
+def test_observe_only(monkeypatch, items, expected):
+    values = iter([dict(id=1, private=False, visibility="public", full_name="styayur/demo"),
+                   [dict(id=2, draft=False, prerelease=False, published_at="now", tag_name="v1",
+                         assets=[dict(name="app.zip", id=3, size=12, download_count=4,
+                                      digest="sha256:"+"a"*64)])], dict(attestations=items)])
+    monkeypatch.setattr(watch, "api", lambda url: next(values))
+    monkeypatch.setattr(watch, "probe", lambda *args: {"app.zip": "UNVERIFIED"})
+    result = watch.observe("demo", 1, 0)
+    assert result["origin"] == expected and result["archive"] == "UNVERIFIED"
+from archive_gate import bill, notices
+from zipfile import ZipFile
+
+
+@pytest.mark.parametrize("path", ["../notice", "/abs", "C:/note", "app\\exe", "a/../b"])
+def test_bad_members(tmp_path, path):
+    archive = tmp_path / "app"
+    with ZipFile(archive, "w") as z:
+        z.writestr(path, "s")
+    with pytest.raises(ValueError):
+        bill(archive, hashlib.sha256(archive.read_bytes()).hexdigest(), "a.zip", "now")
+
+
+def test_coverage_unknown(tmp_path):
+    archive = tmp_path / "app"
+    with ZipFile(archive, "w") as z:
+        z.writestr("file", "s")
+    data = bill(archive, hashlib.sha256(archive.read_bytes()).hexdigest(), "a.zip", "now")
+    assert data["components"][0]["hashes"][0]["content"] == hashlib.sha256(b"s").hexdigest()
+    assert data["metadata"]["component"]["properties"][0]["value"] == "UNKNOWN"
+    with pytest.raises(ValueError):
+        bill(archive, "wrong", "a.zip", "now")
+
+
+def test_notice_hash():
+    sha = hashlib.sha256(b"terms").hexdigest()
+    rows = [dict(name="x", version="1", use="bundled", selectedLicense="MIT", noticeSha256=sha)]
+    assert notices(rows, {sha: "terms"}).endswith(b"\nterms")
+    with pytest.raises(ValueError):
+        notices(rows, {sha: "edited"})

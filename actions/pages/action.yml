@@ -1,0 +1,15 @@
+name: Publish source and usage information
+description: Bind the staged public Pages root to its checked-out commit
+inputs:
+  directory:
+    description: Staged site directory containing index.html
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        SITE_DIR: ${{ inputs.directory }}
+        REPO_ID: ${{ github.repository_id }}
+        VISIBILITY: ${{ github.event.repository.visibility }}
+      run: python3 -I "$GITHUB_ACTION_PATH/../../scripts/pages_info.py"
