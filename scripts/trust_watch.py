@@ -8,6 +8,7 @@ import subprocess
 import sys
 import time
 
+from release_intake import intake
 from trust import fingerprint, VERSION
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -85,7 +86,12 @@ def collect(name, rid, old, fetch=pages):
     changes = delta(old, current)
     status = ("BLOCKED" if changes["removed"] or changes["changed"] else
               "DEGRADED" if changes["added"] else "UNCHANGED")
-    return dict(status=status, changes=changes, identities=current)
+    result = dict(status=status, changes=changes, identities=current)
+    try:
+        result["intake"] = intake(name, rid, releases, tags, changes)
+    except (ValueError, OSError, subprocess.SubprocessError) as error:
+        result.update(status="BLOCKED", intakeError=type(error).__name__)
+    return result
 
 
 def main(dest):
