@@ -94,7 +94,7 @@ def classify(w, runs, head, source, now, inactive=False):
     status = "NO_EVIDENCE"
     if inactive or expectation in ("INTENTIONALLY_DISABLED", "EVENT_DRIVEN"):
         status = "NOT_APPLICABLE"
-    elif result in ("failure", "timed_out", "startup_failure", "cancelled"):
+    elif result in ("failure", "timed_out", "startup_failure") or (result == "cancelled" and required):
         status = "FAILED"
     elif result in ("action_required", "waiting"):
         status = "BLOCKED_MANUAL"
