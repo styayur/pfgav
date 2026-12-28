@@ -58,3 +58,44 @@ def test_weekly_window_and_no_recovery_by_removal():
     assert "review" not in trend(rows, state, {"trend": old}, NOW, {}, [])
     future = trend([], state, {"trend": old}, NOW.replace(year=2027, month=1), {}, [])
     assert future["review"]["unconfirmed"] == ["1/3"] and not future["review"]["recovered"]
+
+def test_watch_keeps_natural_failure_and_detects_control_loss(monkeypatch):
+    import base64
+    run = dict(workflow_id=9, event="schedule", created_at="2026-12-21T00:00:00Z",
+               conclusion="failure", head_sha="old", id=7)
+    latest = dict(run, event="workflow_dispatch", head_sha="main", conclusion="success",
+                  created_at="2026-12-27T01:00:00Z", id=8)
+    branch = {"commit": {"sha": "main"}, "protected": False}
+    payload = {"branches/main": branch, "actions/runs": {"workflow_runs": [latest, run]},
+               "actions/workflows/9": dict(id=9, path=".github/workflows/x.yml", state="active",
+                                           created_at="2026-12-01T00:00:00Z"),
+               "contents/.github/workflows/x.yml": dict(content=base64.b64encode(
+                   b'on: {schedule: [{cron: "0 0 * * 1"}]}'))}
+
+    def read(paths, paginate=False):
+        key = paths[0].split("repos/styayur/example/")[1].split("?")[0]
+        return [] if paginate else payload[key]
+
+    monkeypatch.setattr(daily, "gh_json", read)
+    repo = dict(name="example", full_name="styayur/example", has_pages=False, default_branch="main")
+    rows = [dict(workflow_id=9, expectation="SCHEDULED_GOVERNANCE")]
+    assert daily.signals(repo, rows, NOW, {}) == {
+        "branch": "unprotected", "9": ["natural_failure", "scheduled_run_unverified"]}
+    branch["protected"] = True
+    run["conclusion"] = "success"
+    assert daily.signals(repo, rows, NOW, {}) == {}
+    rows[0]["expectation"] = "REQUIRED_CI"
+    latest["conclusion"] = "failure"
+    first = daily.signals(repo, rows, NOW, {})
+    latest["id"] += 1
+    assert first and daily.signals(repo, rows, NOW, {}) == first
+    branch["commit"]["sha"] = latest["head_sha"] = "next"
+    assert daily.signals(repo, rows, NOW, {}) != first
+
+
+def test_repeat_patch_not_announced_for_unrelated_drift(tmp_path, monkeypatch, capsys):
+    monkeypatch.setenv("GITHUB_OUTPUT", str(tmp_path / "output"))
+    old = {"repositories": {"1": {"fixes": {"patch_available": 1}}}, "services": {}}
+    new = {"repositories": {"1": dict(old["repositories"]["1"], branch="unprotected")}, "services": {}}
+    daily.publish(old, new, tmp_path)
+    assert "Patched dependency" not in capsys.readouterr().out

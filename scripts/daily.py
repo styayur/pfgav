@@ -43,7 +43,10 @@ def signals(repo, rows, now, approved):
     branch = quote(repo["default_branch"], safe="")
     base = f"repos/{name}/"
     result = {}
-    sha = gh_json([base + "branches/" + branch])["commit"]["sha"]
+    default = gh_json([base + "branches/" + branch])
+    sha = default["commit"]["sha"]
+    if repo["name"] != "styayur" and default.get("protected") is not True:
+        result["branch"] = "unprotected" if default.get("protected") is False else "unverified"
     for service in ("code-scanning", "dependabot"):
         alerts = gh_json([base + service + "/alerts?state=open&per_page=100"], paginate=True)
         if is_error(alerts):
@@ -69,14 +72,14 @@ def signals(repo, rows, now, approved):
                        and r["event"] not in ("pull_request", "pull_request_target")),
                       key=lambda r: (r["created_at"], r["id"]), reverse=True)
         if runs and runs[0]["conclusion"] in FAILURES:
-            result[key] = ["failure", runs[0]["id"]]
+            result[key] = ["failure", sha, runs[0]["conclusion"]]
         if row["expectation"].startswith("REQUIRED_"):
             if not runs and len(history) == 100:
                 runs = gh_json([actions + f"workflows/{wid}/runs?branch={branch}&head_sha={sha}&per_page=5"])[
                     "workflow_runs"]
                 runs = [r for r in runs if r["event"] not in ("pull_request", "pull_request_target")]
             if not runs or runs[0]["conclusion"] != "success":
-                result[key] = ["head_unverified", runs[0]["id"] if runs else None,
+                result[key] = ["head_unverified", sha,
                                (runs[0]["conclusion"] or runs[0]["status"]) if runs else None]
         if not row["expectation"].startswith("SCHEDULED_"):
             continue
@@ -92,6 +95,8 @@ def signals(repo, rows, now, approved):
         natural = schedule_runs(history, wid, lambda: gh_json([
             actions + f"workflows/{wid}/runs?event=schedule&branch={branch}&per_page=20"]))
         warnings, _ = evaluate(cron, natural, now, registered=wf["created_at"])
+        if natural and natural[0].get("conclusion") in FAILURES:
+            warnings.append("natural_" + natural[0]["conclusion"])
         if warnings:
             result.setdefault(key, []).extend(sorted(set(warnings)))
     return result
@@ -129,7 +134,9 @@ def publish(old, new, folder):
         print("Observation changed for public repository IDs", changed)
         for rid in changed:
             current = new["repositories"][str(rid)]
-            if current.get("fixes", {}).get("patch_available"):
+            prior = old.get("repositories", {}).get(str(rid), {})
+            if (current.get("fixes", {}).get("patch_available")
+                    and current["fixes"] != prior.get("fixes")):
                 print(f"::warning::Patched dependency available for repository {rid}. Verify native update PRs.")
             if current:
                 print(f"::warning::Inspect changed public signals for repository {rid}.")
