@@ -25,7 +25,18 @@ def _receipt(record, repository_id, run_id, attempt, sha):
             or not isinstance(record["currency"], str) or not re.fullmatch("[A-Z]{3}", record["currency"])
             or not isinstance(record["receipt_sha256"], str) or not core.HEX.fullmatch(record["receipt_sha256"])):
         raise ValueError("invalid billing receipt")
-    return dict(record, source="LOCAL_RECEIPT")
+    # The charge, receipt fingerprint and billing metadata remain in the local file.
+    # CLI and CI logs carry only the result of matching it to this attempt.
+    return "LOCAL_RECEIPT_MATCHED"
+
+
+def local_charge(observation, billing):
+    """Return the observed charge in memory only, without exposing receipt contents to logs."""
+    if observation["status"] != "PASS" or billing is None:
+        return None
+    _receipt(billing, observation["repository_id"], observation["run_id"],
+             observation["attempt"], observation["sha"])
+    return {"currency": billing["currency"], "amount_micros": billing["amount_micros"]}
 
 
 def measure_run(client, target, run_id, *, billing=None):

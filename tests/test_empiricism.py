@@ -42,11 +42,17 @@ def test_actions_measurement_keeps_failures_and_economics_separate(monkeypatch, 
     result = costs.measure_run(actions(), "Ada/repo1", 7)
     assert result["status"] == "PASS" and result["requests"] == 4
     assert result["observed_job_seconds"] == 303 and result["billed"] is None
+    assert costs.local_charge(result, None) is None
+    assert costs.local_charge(result, RECEIPT) == {"currency": "USD", "amount_micros": 100000}
+    with pytest.raises(ValueError):
+        costs.local_charge(result, dict(RECEIPT, attempt=4))
     path = tmp_path / "bill.json"
     path.write_text(json.dumps(RECEIPT))
     monkeypatch.setattr(cli, "GitHub", lambda _: actions())
     assert cli.main(["costs", "Ada/repo1", "7", "--billing", str(path), "--json"]) == 0
-    assert json.loads(capsys.readouterr().out)["billed"] == dict(RECEIPT, source="LOCAL_RECEIPT")
+    output = capsys.readouterr().out
+    assert json.loads(output)["billed"] == "LOCAL_RECEIPT_MATCHED"
+    assert all(s not in output for s in ("amount_micros", "USD", "receipt_sha256", "100000", "1" * 64))
     for change in ({"sha": "f" * 40}, {"run_id": 9}, {"attempt": 1}, {"repository_id": True},
                    {"amount_micros": -1}, {"currency": "$"}, {"receipt_sha256": "x"}, {"extra": 0}):
         with pytest.raises(ValueError):
@@ -153,12 +159,12 @@ def test_knowledge_frozen_at_foundation():
     assert {p.name: hashlib.sha256(p.read_bytes()).hexdigest() for p in root.iterdir()} == frozen["sha256"]
 
 
-def test_publication_template_is_isolated_and_pinned():
+def test_publication_workflow_is_isolated_and_pinned():
     import re
     import yaml
 
     root = Path(__file__).resolve().parents[1]
-    template = root / "automation/release/publish-pypi.yml"
+    template = root / ".github/workflows/publish-pypi.yml"
     flow = yaml.load(template.read_text(), Loader=yaml.BaseLoader)
     assert list(flow["on"]) == ["workflow_dispatch"] and flow["permissions"] == {}
     assert set(flow["jobs"]) == {"verify", "publish"}

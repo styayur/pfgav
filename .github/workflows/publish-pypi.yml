@@ -1,4 +1,4 @@
-# Dormant template. Activation requires explicit approval of the pypi environment and OIDC grant.
+# Only the isolated publisher can obtain an OIDC token for the main-only pypi environment.
 name: Publish verified PFGAV distributions to PyPI
 on:
   workflow_dispatch:
