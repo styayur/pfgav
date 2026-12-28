@@ -1906,7 +1906,7 @@
     {
       "archived": false,
       "assets": {
-        "data": 17,
+        "data": 19,
         "media": 11,
         "vendor": 146
       },
@@ -1917,7 +1917,7 @@
         "THIRD_PARTY_LICENSES.md": "ec6309470644b372ea47a81de94488cc421d920d",
         "THIRD_PARTY_NOTICES.txt": "2fa4377ea055d4001d57c461a0c97b82fda2fe24",
         "security/glib-regression/LICENSE-APACHE-2.0": "16e96a57b9891bac5f8cdfae39b33bd100c258a5",
-        "security/notice-inputs.json": "ae9a4cc543a14e79882ec8278245b0ba0bbef3c1",
+        "security/notice-inputs.json": "d26daa30314f4ed019233f044da1db36e86bf5cb",
         "src-tauri/src/licenses/mod.rs": "ab173e9cc270c01a40711dc84c49385fa1277115",
         "vendor/glib/COPYRIGHT": "aabc43fe2c90345b52634bd0c73c7fd423eb4848",
         "vendor/glib/LICENSE": "64a801a7baf36086abdeef709e60b2c062d584d1",
@@ -1927,15 +1927,15 @@
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "9b5271a5c46d36c9de6fd13aa1ba49a5e8fba142",
+      "default_branch_sha": "d4d5829182d0b3a5d3147dcc4509940ab6056022",
       "evidencePath": "docs/licensing.md",
-      "files": 449,
+      "files": 469,
       "fingerprints": {
-        "assets": "05d7fb4feefbcce55572dde89059045e4167a72b8cf7b289a256d66f8efb4289",
+        "assets": "fa5f2f0577041ef360d0353537922dba389f4c73a90e8fe6a55b330fc5c6e6e9",
         "dependencies": "8b6f1afadfd5b14273497d3c9802dc23534e521406c8a1dce84df17ad53c9bf6",
-        "locks": "15f84f0adbaaa398848c9274be58de188e86a298f25468b02f9891eb62eb4e34",
+        "locks": "829132c6423521ad68c96d863e2ee71e492d4dcbb045f7ee19b1f228be49ec3d",
         "manifests": "e04a2352852eb8aa4c4d6b1045c01e50b23352e4aea1b322630f50c6edafc067",
-        "notices": "10d978f0c03501bf7938cdfe761b8a3f5efce1e4b7bf49af9dfd72c086f0e9dd",
+        "notices": "80f10bc447fab5793d6c113214a51072b62223a87b7a031a59cd9ed05940771b",
         "readme": "ecdc86b1f162d581b1f96e24598f795cf7925849d629b2d0a0be23dd381cb2de",
         "spdx": "7ce206f2fb1fcde400a592e7730cbb3e6a69f32abfd3f10df6b1860364fb7c18",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -1999,7 +1999,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "9b5271a5c46d36c9de6fd13aa1ba49a5e8fba142",
+      "reviewedCommit": "d4d5829182d0b3a5d3147dcc4509940ab6056022",
       "skipped": 3,
       "strategy": "AGPL-3.0-only",
       "template": null,
