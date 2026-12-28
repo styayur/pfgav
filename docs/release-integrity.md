@@ -55,3 +55,24 @@ Keep genuine release-specific device and human waiver evidence.
 Use the checks relevant to the product during its normal release. Compare the
 published filenames, sizes and digests with the validated set after upload.
 Stop distribution on mismatch and preserve the original evidence.
+
+## Assurance IV
+
+The weekly and manually dispatched Portfolio audit compares every published release
+and prerelease in the reviewed public scope to policy/release-identities.json.
+Each r ID binds the tag, dereferenced commit, publication instant and prerelease
+flag. Each a ID binds the release ID, tag, commit, filename, length, update time,
+download URL and GitHub SHA-256. See scripts/trust_watch.py for the canonical
+JSON representation. Changes, missing records and unreadable scopes fail the
+observation job. New IDs need independent anonymous download and evidence review
+before a separate baseline update. Never auto-accept a replacement. Preserve the
+prior record and investigate missing or changed identities, including tag moves.
+
+The comparison reports metadata continuity only. Use the native security jobs,
+archive gate and independent signature verification for byte-level evidence.
+scripts/trust.py reads III receipts, plans downstream rechecks and evaluates
+verified adapter outputs against iv.1. Keep the evaluator behind the verifiers.
+Do not import untrusted JSON as facts. Unknown, expired, revoked or conflicting
+evidence prevents promotion. File inventories alone cannot resolve components.
+Keep production and supported-release coverage separate from historical holds.
+The effective date for strict new formal releases is 2026-12-28 04:15 UTC.

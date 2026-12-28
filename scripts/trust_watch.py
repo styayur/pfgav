@@ -1,0 +1,116 @@
+"""Compare all public release identities against an independently frozen inventory."""
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+import time
+
+from trust import fingerprint, VERSION
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def pages(path):
+    for attempt in range(4):
+        try:
+            result = subprocess.run(["gh", "api", "--paginate", "--slurp", path + "?per_page=100"],
+                                    capture_output=True, timeout=90)
+            if result.returncode == 0:
+                chunks = json.loads(result.stdout)
+                if not chunks or any(not isinstance(c, list) for c in chunks):
+                    raise ValueError("invalid pages")
+                if any(len(c) != 100 for c in chunks[:-1]):
+                    raise ValueError("partial page")
+                return [v for part in chunks for v in part]
+            if b"HTTP 403" in result.stderr and b"rate limit" not in result.stderr.lower():
+                raise PermissionError("read access unavailable")
+        except subprocess.TimeoutExpired:
+            pass
+        if attempt < 3:
+            time.sleep(2 ** attempt)
+    raise RuntimeError("API unavailable")
+
+
+def snapshot(releases, tags):
+    receipts = {}
+    seen = set()
+    for r in releases:
+        if r["draft"]:
+            continue
+        tag = r["tag_name"]
+        commit = tags.get(tag)
+        if not commit or not re.fullmatch("[a-f0-9]{40}", commit):
+            raise ValueError("missing tag")
+        key = "r" + str(int(r["id"]))
+        if key in receipts or tag in seen:
+            raise ValueError("duplicate release")
+        seen.add(tag)
+        receipts[key] = fingerprint([tag, commit, r["published_at"], r["prerelease"]])
+        for a in r["assets"]:
+            aid = "a" + str(int(a["id"]))
+            if aid in receipts:
+                raise ValueError("duplicate asset")
+            if not re.fullmatch("sha256:[a-f0-9]{64}", a.get("digest") or ""):
+                raise ValueError("missing digest")
+            receipts[aid] = fingerprint([key, tag, commit, a["name"], a["size"],
+                                         a["updated_at"], a["browser_download_url"], a["digest"]])
+    return receipts
+
+
+def delta(old, current):
+    return dict(added=sorted(current.keys() - old.keys()), removed=sorted(old.keys() - current.keys()),
+                changed=sorted(k for k in old.keys() & current.keys() if old[k] != current[k]))
+
+
+def collect(name, rid, old, fetch=pages):
+    # Public metadata only. Never write remote names, URLs, errors, or source content to the export.
+    root = "repos/styayur/" + name
+    meta = json.loads(subprocess.check_output(["gh", "api", root], stderr=subprocess.DEVNULL, timeout=30))
+    if meta["id"] != rid or meta["visibility"] != "public" or meta["full_name"] != "styayur/" + name:
+        raise PermissionError("scope")
+    releases = [r for r in fetch(root + "/releases") if not r["draft"]]
+    tags = {}
+    if releases:
+        for t in fetch(root + "/tags"):
+            if t["name"] in tags:
+                raise ValueError("duplicate tag")
+            tags[t["name"]] = t["commit"]["sha"]
+    for r in releases:
+        if len(r["assets"]) >= 30:
+            r["assets"] = fetch(root + "/releases/" + str(int(r["id"])) + "/assets")
+    current = snapshot(releases, tags)
+    changes = delta(old, current)
+    status = ("BLOCKED" if changes["removed"] or changes["changed"] else
+              "DEGRADED" if changes["added"] else "UNCHANGED")
+    return dict(status=status, changes=changes, identities=current)
+
+
+def main(dest):
+    scope = json.loads((ROOT / "policy/observation-scope.json").read_bytes())
+    frozen = json.loads((ROOT / "policy/release-identities.json").read_bytes())
+    if set(frozen) != {str(rid) for rid in scope.values()}:
+        raise ValueError("inventory scope changed")
+
+    def observe(item):
+        name, rid = item
+        try:
+            result = collect(name, rid, frozen[str(rid)])
+        except (KeyError, ValueError, TypeError, OSError, RuntimeError, subprocess.SubprocessError) as error:
+            result = dict(status="UNKNOWN", reason=type(error).__name__)
+        return str(rid), result
+
+    with ThreadPoolExecutor(max_workers=3) as pool:
+        reports = dict(pool.map(observe, scope.items()))
+    dest.write_text(json.dumps(dict(version=VERSION, observed=datetime.now(timezone.utc).isoformat(),
+                                    repositories=reports), sort_keys=True), encoding="utf8")
+    for rid, report in reports.items():
+        if report["status"] != "UNCHANGED":
+            print(f"::warning::Release metadata {rid} {report['status']}")
+    return int(any(r["status"] in {"BLOCKED", "UNKNOWN"} for r in reports.values()))
+
+
+if __name__ == "__main__":
+    sys.exit(main(Path(sys.argv[1])))

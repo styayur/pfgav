@@ -68,7 +68,7 @@ def classify(w, runs, head, source, now, inactive=False):
             issues.append("head_not_successful")
     # Retain the older receipt but never assign a previous push failure to a new head.
     stale = (required and not matching and head and last.get("head_sha") != head
-             and last.get("event") == "push" and result in {"failure", "timed_out", "startup_failure"})
+             and last.get("event") == "push" and result in {"failure", "timed_out", "startup_failure", "cancelled"})
     if stale:
         result = None
         issues.append("prior_push_failure")
@@ -94,7 +94,7 @@ def classify(w, runs, head, source, now, inactive=False):
     status = "NO_EVIDENCE"
     if inactive or expectation in ("INTENTIONALLY_DISABLED", "EVENT_DRIVEN"):
         status = "NOT_APPLICABLE"
-    elif result in ("failure", "timed_out", "startup_failure"):
+    elif result in ("failure", "timed_out", "startup_failure") or (result == "cancelled" and required):
         status = "FAILED"
     elif result in ("action_required", "waiting"):
         status = "BLOCKED_MANUAL"
@@ -107,7 +107,7 @@ def classify(w, runs, head, source, now, inactive=False):
     return dict(expectation=expectation, next_due=next_due, kind=kind, id=w["id"], name=w["name"], path=w["path"], state=w["state"],
                 failed_update_ids=[r["id"] for r in failed_runs if r.get("id")],
                 current_update_failure=any(r.get("head_sha") in (None, head) for r in failed_runs),
-                head_failed=bool(matching and matching[0].get("conclusion") in ("failure", "timed_out", "startup_failure")),
+                head_failed=bool(matching and matching[0].get("conclusion") in ("failure", "timed_out", "startup_failure", "cancelled")),
                 schedule_outcome=next((r.get("conclusion") for r in history if r["event"] == "schedule"), None),
                 schedule_id=next((r.get("id") for r in history if r["event"] == "schedule"), None),
                 status=status, failed_updates=failures, outcome=result, signals=issues, sha=last.get("head_sha"),
