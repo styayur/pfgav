@@ -4827,13 +4827,13 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "75bc2312066896a983b3b90ce2eac8cd8799b625",
+      "default_branch_sha": "60a6b97d5293b6f266cfac1db1055a6e371b2f97",
       "evidencePath": "crates/tinytts/LICENSE",
-      "files": 212,
+      "files": 214,
       "fingerprints": {
         "assets": "a519ceea1450ec6ba028da1fde0c5457a6d40be8694380ee01176a2305e95ff7",
-        "dependencies": "d8574004953288e3cfd7604eb1e40e6751dfc5674e5c0023d9f8a520752d6e9d",
-        "locks": "3ef4990d97118c1f094f020b7f384dd92c7071cedb9eb74295cc0d274c0a99aa",
+        "dependencies": "7c82544b3b348d97ebd71e92ffe80e1ec423c47598a46402d11b1ae3eebc1f06",
+        "locks": "a2913dcb41a2ddbe2bf6a02bed6d3823a41b70ebda965b154731a2bdf4a36d81",
         "manifests": "e02ab95c2c6b5c0c3a099c4730aa24570178e096317fe3bd333898d193149daf",
         "notices": "f86a7a628ca34427dcf68eddff2d2143f08adc2a4dfb5a708103173bca9ecf1c",
         "readme": "ba9bf634d40a44c278bab7938bb8ef7c3ce42bfc656e01086ab3bae93b70e010",
@@ -4923,7 +4923,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
-      "reviewedCommit": "75bc2312066896a983b3b90ce2eac8cd8799b625",
+      "reviewedCommit": "60a6b97d5293b6f266cfac1db1055a6e371b2f97",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + GPL-3.0-or-later",
       "template": null,
