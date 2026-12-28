@@ -1,0 +1,103 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "baseline": "9d72785a5ceb53b85fc0fe7852491342ab72ffeb",
+  "frozen_at": {
+    "V": "2026-12-28T13:01:36Z",
+    "VI": "2026-12-28T14:01:54Z"
+  },
+  "assurance_vi": {
+    "G1": "PASS",
+    "G2": "WARN",
+    "G3": "WARN",
+    "G4": "PASS",
+    "G5": "PASS",
+    "G6": "PASS",
+    "G7": "BLOCKED",
+    "G8": "WARN",
+    "G9": "PASS",
+    "overall": "BLOCKED"
+  },
+  "observations": [
+    {
+      "id": "O01",
+      "source": "V · 工程报告.zh-CN.md, VI · 九项门禁.md G4",
+      "reference": "https://github.com/styayur/pfgav/actions/runs/52310518577",
+      "fact": {
+        "en": "Of 196 Latest assets in VI, 186 used prior anonymous download evidence from V and ten were newly retrieved.",
+        "zh": "VI 的 196 件 Latest 附件中，186 件复用 V 的匿名下载证据，10 件重新获取。"
+      }
+    },
+    {
+      "id": "O02",
+      "source": "V · migration-report.md",
+      "reference": "https://github.com/styayur/pfgav/blob/9d72785a5ceb53b85fc0fe7852491342ab72ffeb/docs/PORTFOLIO-CONSOLIDATION.zh-CN.md",
+      "fact": {
+        "en": "The V workflow inventory distinguished shared action references, paired release stages and observed runs. Those sets differed.",
+        "zh": "V 的流程清单分别记录共享 Action 引用、两阶段发布与实际运行，三者覆盖不同。"
+      }
+    },
+    {
+      "id": "O03",
+      "source": "VI · 工程报告.md, governance baseline 9d72785a",
+      "reference": "https://github.com/styayur/pfgav/blob/9d72785a5ceb53b85fc0fe7852491342ab72ffeb/docs/automation.md",
+      "fact": {
+        "en": "At the VI governance commit the former reusable portfolio gate was archived outside the active workflow directory.",
+        "zh": "VI 治理提交中旧组合门禁已归档到活动工作流目录之外。"
+      }
+    },
+    {
+      "id": "O04",
+      "source": "V · 工程报告.zh-CN.md, VI · 九项门禁.md G7",
+      "reference": "https://github.com/styayur/calligra/actions/runs/52289773284/job/161710174695",
+      "fact": {
+        "en": "The required calligra API job rejected the Pillow dependency. VI recorded G7 and overall assurance as BLOCKED despite successful governance collection.",
+        "zh": "calligra 必需 API 作业拒绝 Pillow 依赖。尽管治理采集成功，VI 的 G7 和总判定仍为 BLOCKED。"
+      }
+    },
+    {
+      "id": "O05",
+      "source": "V · architecture.md, VI · governance baseline 9d72785a",
+      "reference": "https://github.com/styayur/pfgav/blob/9d72785a5ceb53b85fc0fe7852491342ab72ffeb/.github/workflows/project-sync.yml",
+      "fact": {
+        "en": "The reviewed installation token read public repository data. A different credential handled Project writes.",
+        "zh": "已审安装令牌读取公开仓库数据，另一个凭据承担 Project 写入。"
+      }
+    },
+    {
+      "id": "O06",
+      "source": "V · 工程报告.zh-CN.md, VI · 九项门禁.md G5",
+      "reference": "https://github.com/styayur/V2Wpro/releases/tag/v0.13.0",
+      "fact": {
+        "en": "V matched seven V2Wpro v0.13.0 downloads to digests. Attestation lookups for those subjects returned 404.",
+        "zh": "V 的 V2Wpro v0.13.0 七个下载件均匹配摘要，对应证明查询返回 404。"
+      }
+    },
+    {
+      "id": "O07",
+      "source": "V · 工程报告.zh-CN.md, VI · 九项门禁.md G8",
+      "reference": "https://github.com/styayur/LGXT-Assistant/blob/main/SECURITY.md",
+      "fact": {
+        "en": "VI retained warnings for the three historical LGXT APKs. The G8 verdict was WARN.",
+        "zh": "VI 保留三件历史 LGXT APK 的禁装警告，G8 为 WARN。"
+      }
+    },
+    {
+      "id": "O08",
+      "source": "V · architecture.md, VI · 工程报告.md",
+      "reference": "https://github.com/styayur/pfgav/blob/9d72785a5ceb53b85fc0fe7852491342ab72ffeb/policy/observation-scope.json",
+      "fact": {
+        "en": "The hosted public audit used a reviewed inventory of 47 public repositories at VI. Restricted evidence remained outside that audit.",
+        "zh": "VI 云端公开审计采用经核对的 47 个公开仓库清单，受限证据保留在公开审计之外。"
+      }
+    },
+    {
+      "id": "O09",
+      "source": "VI · 实际变更.md",
+      "reference": "https://github.com/styayur/pfgav/pull/136",
+      "fact": {
+        "en": "License input drift led to failed audits. The scoped registry updates were followed by successful public audit 52310518577.",
+        "zh": "许可输入漂移导致审计失败。定向维护登记后，公开审计 52310518577 成功。"
+      }
+    }
+  ]
+}

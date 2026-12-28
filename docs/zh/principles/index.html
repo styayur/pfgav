@@ -1,0 +1,112 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PFGAV 原则 v1.0 · PFGAV</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="../../principles/" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>PFGAV 原则 v1.0</h1>
+        <nav aria-label="规范目录"><a href="./" aria-current="page">原则</a><a href="../specification/">规范</a><a href="../architecture/">架构</a><a href="../quickstart/">快速开始</a><a href="../measurement/">度量</a><a href="../experience/">经验库</a></nav>
+
+
+    <article id="P01">
+      <h2><a href="#P01"><code>P01</code> 原生</a></h2>
+      <p>优先采用平台已有能力。在 GitHub 按需使用规则集、Actions、Dependabot、CodeQL、Releases 和 Projects。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>治理措施选型</dd><dt>验证</dt><dd>核对每项必需检查的原生提供方及当前提交。</dd><dt>例外</dt><dd>增加自定义检查前说明缺口，保留原生等效控制。</dd></dl>
+      </details>
+    </article>
+    <article id="P02">
+      <h2><a href="#P02"><code>P02</code> 自治</a></h2>
+      <p>每个项目自主负责构建、测试、安全、版本、发行和部署。PFGAV 中断时产品仍应运行。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>产品仓库</dd><dt>验证</dt><dd>在隔离环境中去掉观察凭据后运行原生流程。</dd><dt>例外</dt><dd>若流程引用共享 Action，移除前先保留独立的等效能力。</dd></dl>
+      </details>
+    </article>
+    <article id="P03">
+      <h2><a href="#P03"><code>P03</code> 分权</a></h2>
+      <p>即使只有一个人类账户，也要分离观察、决策、执行、权限变更和知识认可。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>人员、Agent 与凭据</dd><dt>验证</dt><dd>逐项比对作业权限、令牌范围与操作。</dd><dt>例外</dt><dd>一位维护者可承担多个角色。不得向只读凭据授予写权限。</dd></dl>
+      </details>
+    </article>
+    <article id="P04">
+      <h2><a href="#P04"><code>P04</code> 最小证据</a></h2>
+      <p>只采集足以影响决策的证据。输入匹配且适用时复用观测。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>采集与验证</dd><dt>验证</dt><dd>为每项采信事实记录来源、绑定、时效与复用决定。</dd><dt>例外</dt><dd>发生漂移、过期、事件或完整性错误时复验受影响范围。</dd></dl>
+      </details>
+    </article>
+    <article id="P05">
+      <h2><a href="#P05"><code>P05</code> 诚实的不确定性宽容</a></h2>
+      <p>分别记录成功、失败、未知、不适用、权限受限与退化，保留未决证据。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>所有判定</dd><dt>验证</dt><dd>模拟拒绝与缺失响应，均不得得到已验证通过。</dd><dt>例外</dt><dd>关键未知阻塞其依赖决策，非关键缺口单列。</dd></dl>
+      </details>
+    </article>
+    <article id="P06">
+      <h2><a href="#P06"><code>P06</code> 默认全自动化</a></h2>
+      <p>在已声明范围和重试预算内自主完成已授权常规事务。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>常规操作</dd><dt>验证</dt><dd>核对预期变更、当前输入、有效授权与结果回执。</dd><dt>例外</dt><dd>新增授权、重大制度变更或无法处理的例外须停止相关动作。</dd></dl>
+      </details>
+    </article>
+    <article id="P07">
+      <h2><a href="#P07"><code>P07</code> 最低成本</a></h2>
+      <p>约束 API 调用与计算量。评估价值时计入人工、Agent Token、CI 分钟、维护和等待成本。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>每项新增措施</dd><dt>验证</dt><dd>将成本与改善的具体风险或决策对应。未计量成本标记未知。</dd><dt>例外</dt><dd>不得为满足预算跳过安全要求。保留未完成结果，按需恢复。</dd></dl>
+      </details>
+    </article>
+    <article id="P08">
+      <h2><a href="#P08"><code>P08</code> 支持退化</a></h2>
+      <p>隔离局部故障，保持无关检查和仓库原生服务运行。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>局部服务与依赖故障</dd><dt>验证</dt><dd>在夹具中模拟中断，分别核对成功项、缺口和重试界限。</dd><dt>例外</dt><dd>依赖失败仍阻塞相关决策，旧结果不能放行。</dd></dl>
+      </details>
+    </article>
+    <article id="P09">
+      <h2><a href="#P09"><code>P09</code> 人类主权</a></h2>
+      <p>主人保有规则修改、知识认可、停止自动化及撤销权限的权利。Agent 必须保全事实并遵守授权边界。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>所有委托工作</dd><dt>验证</dt><dd>追溯具体变更及认可内容，在需要时核对主人明确决定。</dd><dt>例外</dt><dd>沉默、等待时间、绿灯和 Agent 声明均不能产生新增授权。</dd></dl>
+      </details>
+    </article>
+    <article id="P10">
+      <h2><a href="#P10"><code>P10</code> 可去除</a></h2>
+      <p>项目应能移除 PFGAV 并保留原生验证、发行、部署与安全能力。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>集成与退出</dd><dt>验证</dt><dd>比对断开集成前后的必需检查项和隔离运行。</dd><dt>例外</dt><dd>若保护措施依赖共享 Action，退出前先提供并测试本地替代实现。</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

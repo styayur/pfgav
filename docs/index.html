@@ -1,0 +1,40 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PFGAV · Portfolio Framework for Governance, Assurance &amp; Verification</title>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./copy.js" defer></script>
+</head>
+<body class="home">
+  <header>
+
+    <div class="language"><a href="./" lang="en" hreflang="en" aria-current="page">EN</a> / <a href="zh/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>pfgav<span>.</span></h1>
+        <p class="position">Governance without centralization.</p>
+
+    <div class="command">
+      <code id="command">uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init</code>
+      <button hidden data-copy="Copy" data-copied="Copied"
+        data-manual="Copy manually" aria-live="polite"></button>
+    </div>
+    <details class="hint"><summary><i aria-hidden="true">i</i>Before you run</summary>
+      <p>Requires uv and Git. Runs the CLI from main to prepare a local plan and configuration.</p>
+    </details>
+        <nav aria-label="Guide"><a href="principles/">Principles</a><a href="specification/">Specification</a><a href="architecture/">Architecture</a><a href="quickstart/">Quickstart</a><a href="measurement/">Measurement</a><a href="experience/">Experience</a></nav></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only
+      <span>Text · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

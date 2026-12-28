@@ -1,0 +1,115 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+"""Optional interaction checks. Install Playwright and its Chromium browser to run them."""
+
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import json
+from threading import Thread
+
+import pytest
+
+from scripts.build_site import COMMAND, LINKS, build
+from test_gui import observed, viewer
+
+playwright = pytest.importorskip("playwright.sync_api")
+
+
+@pytest.fixture(scope="module")
+def browser():
+    with playwright.sync_playwright() as pw, pw.chromium.launch() as chromium:
+        yield chromium
+
+
+def fits(page):
+    assert page.evaluate("document.documentElement.scrollWidth <= innerWidth")
+
+
+def test_workbench(browser, viewer, tmp_path):
+    page = browser.new_page(viewport={"width": 375, "height": 812})
+    page.set_default_timeout(4000)
+    errors, calls = [], []
+    page.on("pageerror", errors.append)
+    page.on("request", lambda request: calls.append((request.method, request.url)))
+    url = f"http://127.0.0.1:{viewer.server_port}/"
+    page.goto(url)
+    page.get_by_text("No snapshot yet", exact=False).wait_for()
+    fits(page)
+    source = tmp_path / "local.json"
+    source.write_text("invalid")
+    page.click("#reload")
+    page.get_by_text("Cannot verify", exact=False).wait_for()
+    source.write_text(json.dumps(observed()))
+    page.click("#reload")
+    page.locator("#scope h1", has_text="example").wait_for()
+    assert "Restricted" in page.locator("#scope").inner_text()
+    fits(page)
+    page.click('a[href="#repositories"]')
+    page.fill("#query", "PUBLIC")
+    assert page.locator("#results details").count() == 1
+    page.select_option("#status", "RESTRICTED")
+    assert page.locator("#results details").count() == 0
+    page.fill("#query", "")
+    page.click("#results summary")
+    assert "https://api.github.com/repos/example/limited" in page.locator("#results").inner_text()
+    fits(page)
+    page.click('a[href="#evidence"]')
+    assert "Snapshot digest" in page.locator("#evidence").inner_text()
+    page.click('a[href="#policies"]')
+    page.locator("#policies summary").first.click()
+    assert "Verification" in page.locator("#policies").inner_text()
+    page.click('a[href="#pgi"]')
+    assert page.locator("#pgi .row").count() == 10
+    fits(page)
+    page.click("#info")
+    page.locator("dialog").wait_for()
+    page.keyboard.press("Escape")
+    assert not page.locator("dialog").is_visible()
+    page.route("**/policies", lambda route: route.fulfill(json={"invalid": True}))
+    page.click("#reload")
+    page.locator("#scope h1", has_text="example").wait_for()
+    assert page.locator("#pgi .row").count() == 10
+    page.route("**/snapshot", lambda route: route.abort())
+    page.click("#reload")
+    page.get_by_text("Could not load", exact=False).wait_for()
+    assert not page.locator("#pgi").is_visible()
+    assert page.locator("#results details").count() == 0
+    assert not errors and all(method == "GET" and link.startswith(url) for method, link in calls)
+    page.close()
+
+
+def test_site_navigation_and_copy(browser, tmp_path):
+    build(tmp_path / "pfgav", "a" * 40)
+    with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=tmp_path)) as web:
+        thread = Thread(target=web.serve_forever, daemon=True)
+        thread.start()
+        try:
+            errors = []
+            page = browser.new_page()
+            page.on("pageerror", errors.append)
+            page.set_default_timeout(4000)
+            page.context.grant_permissions(["clipboard-read", "clipboard-write"])
+            url = f"http://127.0.0.1:{web.server_port}/pfgav/"
+            for width in [320, 1280]:
+                page.set_viewport_size({"width": width, "height": 800})
+                for locale in ["", "zh/"]:
+                    page.goto(url + locale)
+                    fits(page)
+                    page.click("[data-copy]")
+                    assert page.evaluate("navigator.clipboard.readText()") == COMMAND
+                    page.keyboard.press("Tab")
+                    assert page.evaluate("document.activeElement.tagName") == "SUMMARY"
+                    page.keyboard.press("Enter")
+                    assert page.locator(".hint[open]").count() == 1
+                    for slug in LINKS:
+                        page.click(f'nav a[href="{slug}/"]')
+                        assert page.url == url + locale + slug + "/"
+                        page.locator("article summary").first.click()
+                        fits(page)
+                        page.click(".language a:not([aria-current])")
+                        assert page.url == url + ("" if locale else "zh/") + slug + "/"
+                        page.goto(url + locale)
+            assert not errors
+            page.close()
+        finally:
+            web.shutdown()
+            thread.join()

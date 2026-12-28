@@ -4,7 +4,7 @@ import subprocess
 from datetime import datetime, timezone
 import sys
 
-REPOS = ("portfolio-governance", "ogleans", "whinset", "gitpad-plus")
+REPOS = ("pfgav", "ogleans", "whinset", "gitpad-plus")
 
 
 def measure(start, end, fetch):

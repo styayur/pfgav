@@ -1,18 +1,40 @@
-# Portfolio Governance
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-[English](README.md) · [仓库准入](docs/repository-admission.md) · [原生治理](docs/native-governance-lifecycle.md) · [运维](docs/automation.md) · [贡献指南](CONTRIBUTING.md) · [安全](SECURITY.md) · [MIT](LICENSE) · [AGPL 优先治理](LICENSE_POLICY.md) · [许可审计与迁移](docs/licensing/decision-tree.md)
+# PFGAV
 
-这里维护 [styayur](https://github.com/styayur) 公开仓库的治理策略、测试与审计工具。各产品自行负责 CI、安全检查、发布和部署。GitHub 规则集约束当前 PR 提交的必需检查。各仓库可按自身条件启用原生自动合并。工作流和权限变更由维护者审核。
+[English](README.md) · [原则与规范](https://styayur.github.io/pfgav/zh/) · [架构与接入](docs/foundation/README.zh-CN.md) · [CLI](pfgav/USAGE.md) · [发行记录](https://github.com/styayur/pfgav/releases)
 
-[当前验收标准 · Minimal Assurance Policy v1](docs/automation.md#minimal-assurance-policy-v1) · [仓库健康与准入记录](docs/INTEGRITY.zh-CN.md) · [自治治理验收](docs/AUTONOMY.zh-CN.md)
+**Portfolio Framework for Governance, Assurance & Verification** 帮助个人维护者与 Agent 观察 GitHub 公开仓库。每个项目保留自己的检查、发行和部署流程，人类主人掌握权限与规则。
 
-## 日常维护
+## 本地体验
 
-- [主线验收](docs/automation.md#accepting-an-audit)分别核对治理、审计覆盖、产品健康和外部依赖。个人维护仓库适用[所有者豁免](docs/native-governance-lifecycle.md#individual-maintenance)，免去第二位维护者审批，保留原生检查和发行证据。
-- 新仓库准入或更名时，核对[公开仓库清单](policy/observation-scope.json)中的名称和数字 ID。每天检查主线、告警、定时义务和 Pages 变化。每周按[复用策略](policy/evidence-reuse-policy.json)审计，每月首份成功审计附带[健康复评](docs/automation.md#low-intervention-maintenance)。
-- 每天将公开仓库的开放事项同步到受限的 Portfolio 看板。手动触发时留空摘要可预览变更。App 令牌仅覆盖已审核的公开仓库，写入看板使用独立凭据。
-- 运行 `python -m pip install -r requirements-dev.txt` 和 `python -m pytest -q`。自检包含 Python、JavaScript 和 Actions 的 CodeQL 分析。Dependabot 维护工作流和 Python 依赖。
+安装 uv 和 Git 后，在新的工作目录中生成可审阅的配置。此命令运行当前 main 分支。
 
-## 历史边界
+```sh
+uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init
+```
 
-Evidence Gate、强制 AI 审核、CodeForge 检查和中央自动修复实验均已退役。[归档工作流](evidence/retired/)、自动化目录和历次 Assurance 报告仅供追溯。私有状态、凭据及原始审计数据不得进入本仓库。
+如需本地安装，在可信源码检出目录的根目录中使用 Python 3.11+ 虚拟环境。
+
+```sh
+python -m pip install .
+pfgav audit styayur/pfgav --contract docs/foundation/pfgav.json
+pfgav verify
+pfgav gui
+```
+
+审计无需令牌，读取公开仓库身份、默认分支提交和保护状态，并在本地写入 `.pfgav/audit.json`。查看器绑定到 `http://127.0.0.1:8765/`，按 Ctrl+C 退出。观测成功仅覆盖这些输入。参阅[度量局限与退出码](docs/foundation/README.zh-CN.md#解读结果)。
+
+## 参考部署
+
+[styayur](https://github.com/styayur) 使用已审[公开清单](policy/observation-scope.json)、[仓库准入配置](docs/repository-admission.md)和[原生治理](docs/native-governance-lifecycle.md)。每日 Watchdog 和每周审计采用只读访问，Project 同步另用独立写凭据。[运维指南](docs/automation.md)将采集服务验收与[组合最低保障政策](docs/automation.md#minimal-assurance-policy-v1)分开处理。
+
+[仓库健康](docs/INTEGRITY.zh-CN.md) · [自治治理](docs/AUTONOMY.zh-CN.md) · [经验库](docs/foundation/README.zh-CN.md#经验库) · [归档工作流](evidence/retired/)
+
+## 贡献
+
+运行 `python -m pip install -r requirements-dev.txt` 和 `python -m pytest -q`。私有数据、凭据和受限证据保留在仓库之外。
+
+[贡献指南](CONTRIBUTING.md) · [安全](SECURITY.md) · [许可政策](LICENSE_POLICY.md) · [许可审计与迁移](docs/licensing/decision-tree.md)
+
+Foundation 原创软件采用 AGPL-3.0-only，原创文档、治理规范和 PGI 方法采用 CC-BY-SA-4.0。历史 MIT 授权与第三方条款继续有效。接入治理不改变产品自身许可。

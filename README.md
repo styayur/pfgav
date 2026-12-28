@@ -1,18 +1,40 @@
-# Portfolio Governance
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-[简体中文](README.zh-CN.md) · [Admission](docs/repository-admission.md) · [Native controls](docs/native-governance-lifecycle.md) · [Operations](docs/automation.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [MIT](LICENSE) · [AGPL-first policy](LICENSE_POLICY.md) · [License operations](docs/licensing/decision-tree.md)
+# PFGAV
 
-This repository maintains policies, tests and public repository audits for [styayur](https://github.com/styayur). Each product owns its CI, security checks, releases and deployment. GitHub Rulesets enforce required checks on the current PR head. Eligible changes use repository-local native auto-merge where enabled. Maintainers review workflow and permission changes.
+[简体中文](README.zh-CN.md) · [Principles & specification](https://styayur.github.io/pfgav/) · [Architecture & adoption](docs/foundation/README.md) · [CLI](pfgav/USAGE.md) · [Releases](https://github.com/styayur/pfgav/releases)
 
-[Minimal Assurance Policy v1](docs/automation.md#minimal-assurance-policy-v1) · [Repository health and admission records](docs/INTEGRITY.zh-CN.md) · [Autonomy acceptance](docs/AUTONOMY.zh-CN.md)
+**Portfolio Framework for Governance, Assurance & Verification** helps individual maintainers and agents inspect public GitHub repositories while each project keeps its own checks, releases and deployment. The human owner controls permissions and policy.
 
-## Operations
+## Try it locally
 
-- [Accept the latest main audit](docs/automation.md#accepting-an-audit) separately from portfolio health. The [owner waiver](docs/native-governance-lifecycle.md#individual-maintenance) removes the second-maintainer requirement while retaining native checks and release evidence.
-- Review public names and numeric IDs in [the inventory](policy/observation-scope.json) when admitting or renaming a repository. The daily watchdog checks main, alerts, scheduled runs and Pages. Weekly audits follow the [reuse policy](policy/evidence-reuse-policy.json). The first successful audit each month includes a [health review](docs/automation.md#low-intervention-maintenance).
-- Project sync mirrors open public work into the restricted Portfolio board daily. A manual dispatch without a digest previews changes. App tokens are scoped to reviewed public repositories. Project writes use a separate credential.
-- Run `python -m pip install -r requirements-dev.txt` and `python -m pytest -q`. Self-checks include CodeQL for Python, JavaScript and Actions. Dependabot maintains the workflow and Python dependencies.
+With uv and Git, create a configuration for review in a new working directory. This command runs the current main branch.
 
-## History
+```sh
+uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init
+```
 
-Evidence Gate, mandatory AI review, CodeForge checks and central repair experiments are retired. [Archived workflows](evidence/retired/), the automation catalog and dated Assurance reports preserve earlier decisions. They are not admission instructions. Keep private state, credentials and raw audit data out of this repository.
+For a local install, use Python 3.11+ in a virtual environment at the root of a trusted checkout.
+
+```sh
+python -m pip install .
+pfgav audit styayur/pfgav --contract docs/foundation/pfgav.json
+pfgav verify
+pfgav gui
+```
+
+The audit reads public identity, default head and branch protection without a token. It writes `.pfgav/audit.json` locally. The viewer binds to `http://127.0.0.1:8765/` until Ctrl+C. A successful observation covers those inputs only. See [measurement limits and exit codes](docs/foundation/README.md#reading-a-result).
+
+## Reference deployment
+
+[styayur](https://github.com/styayur) uses a reviewed [public inventory](policy/observation-scope.json), [admission profiles](docs/repository-admission.md) and [native controls](docs/native-governance-lifecycle.md). The daily watchdog and weekly audit use read-only access. Project sync uses a separate write credential. The [operations guide](docs/automation.md) separates collector acceptance from [portfolio assurance](docs/automation.md#minimal-assurance-policy-v1).
+
+[Repository health](docs/INTEGRITY.zh-CN.md) · [Autonomy](docs/AUTONOMY.zh-CN.md) · [Experience library](docs/foundation/README.md#experience-library) · [Retired workflows](evidence/retired/)
+
+## Contribute
+
+Run `python -m pip install -r requirements-dev.txt` and `python -m pytest -q`. Keep private data, credentials and restricted evidence outside this repository.
+
+[Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Licensing](LICENSE_POLICY.md) · [License operations](docs/licensing/decision-tree.md)
+
+Foundation original software uses AGPL-3.0-only. Original documentation, governance specifications and PGI methodology use CC-BY-SA-4.0. Historical MIT grants and third-party terms remain in effect. Adoption leaves each product’s own license in place.

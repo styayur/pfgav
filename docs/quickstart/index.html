@@ -1,0 +1,64 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>Quickstart · PFGAV</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="./" lang="en" hreflang="en" aria-current="page">EN</a> / <a href="../zh/quickstart/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>Quickstart</h1>
+        <nav aria-label="Guide"><a href="../principles/">Principles</a><a href="../specification/">Specification</a><a href="../architecture/">Architecture</a><a href="./" aria-current="page">Quickstart</a><a href="../measurement/">Measurement</a><a href="../experience/">Experience</a></nav>
+
+    <div class="command">
+      <code id="command">uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init</code>
+      <button hidden data-copy="Copy" data-copied="Copied"
+        data-manual="Copy manually" aria-live="polite"></button>
+    </div>
+    <details class="hint"><summary><i aria-hidden="true">i</i>Before you run</summary>
+      <p>Requires uv and Git. Runs the CLI from main to prepare a local plan and configuration.</p>
+    </details>
+
+    <article id="Q01">
+      <h2><a href="#Q01"><code>Q01</code> Start locally</a></h2>
+      <p>From a trusted checkout with Python 3.11 or later, run python -m pip install . then pfgav init in a fresh working directory.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Local installation and configuration</dd><dt>Verification</dt><dd>Run pfgav --version and review .pfgav/config.json before selecting a scope.</dd><dt>Exceptions</dt><dd>An empty configuration grants no access. Keep existing configurations until you have reviewed a change.</dd></dl>
+      </details>
+    </article>
+    <article id="Q02">
+      <h2><a href="#Q02"><code>Q02</code> Inspect a public repository</a></h2>
+      <p>Run pfgav audit styayur/pfgav --output .pfgav/audit.json and then pfgav gui .pfgav/audit.json to inspect the snapshot locally.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Public identity, default head and branch protection</dd><dt>Verification</dt><dd>Use pfgav verify .pfgav/audit.json and inspect the time, gaps and exit code. The snapshot covers only these observations.</dd><dt>Exceptions</dt><dd>If a request is denied or rate limited, preserve the partial result and retry later. Keep G1–G9 separate.</dd></dl>
+      </details>
+    </article>
+    <article id="Q03">
+      <h2><a href="#Q03"><code>Q03</code> Detach and recover</a></h2>
+      <p>Stop the GUI. Preserve needed evidence, remove local configuration and uninstall PFGAV. For hosted integrations, disable only the approved connections and revoke their dedicated grants.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Authorized integration owners</dd><dt>Verification</dt><dd>Rehearse native checks, a candidate build and deployment validation in isolation. Reconnect read-only first and verify current IDs, checks and receipts.</dd><dt>Exceptions</dt><dd>If equivalence fails, stop the cutover. Restore the last reviewed configuration through an ordinary PR and recheck live evidence.</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only
+      <span>Text · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,120 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PGI 度量规范 · PFGAV</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="../../measurement/" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>PGI 度量规范</h1>
+        <nav aria-label="规范目录"><a href="../principles/">原则</a><a href="../specification/">规范</a><a href="../architecture/">架构</a><a href="../quickstart/">快速开始</a><a href="./" aria-current="page">度量</a><a href="../experience/">经验库</a></nav>
+
+
+    <article id="M00">
+      <h2><a href="#M00"><code>M00</code> PFGAV 治理指数 0.1</a></h2>
+      <p>十个等权维度对应十项原则。仅原生保护和 API 预算有已实现的代理指标。已验证得分高时，覆盖率仍可能很低。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>单份公开审计快照。P、F、U 分别为通过、失败、未知数，P + F + U = 10。</dd><dt>验证</dt><dd>已验证得分 = 100P/(P+F)，无已验证项为 null。覆盖率 = 10(P+F)%。总分可能区间为 [10P, 10(P+U)]%。保留两位小数。</dd><dt>例外</dt><dd>权重为探索性设定。PGI 不得覆盖风险、成为合并门禁、用于项目排名或账户分级。</dd></dl>
+      </details>
+    </article>
+    <article id="M01">
+      <h2><a href="#M01"><code>M01</code> 原生保护</a></h2>
+      <p>默认分支是否受保护？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>活跃软件和静态站点</dd><dt>验证</dt><dd>范围内任一适用分支证实未保护即失败。仅清单完整、至少一个适用分支且所有适用分支均受保护才通过。</dd><dt>例外</dt><dd>其余为 UNKNOWN。保护标志不能证明具体检查已运行。</dd></dl>
+      </details>
+    </article>
+    <article id="M02">
+      <h2><a href="#M02"><code>M02</code> 自治</a></h2>
+      <p>产品能否独立发行？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>原生发行路径</dd><dt>验证</dt><dd>比较隔离环境中成功的候选运行与所有声明路径。</dd><dt>例外</dt><dd>未实现，UNKNOWN。工作流文件无法证明运行独立性。</dd></dl>
+      </details>
+    </article>
+    <article id="M03">
+      <h2><a href="#M03"><code>M03</code> 分权</a></h2>
+      <p>写能力与观察是否分离？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>有效凭据与作业</dd><dt>验证</dt><dd>依据已审授权矩阵统计符合要求的操作占比。</dd><dt>例外</dt><dd>未实现，UNKNOWN。公开元数据无法证明实际授权。</dd></dl>
+      </details>
+    </article>
+    <article id="M04">
+      <h2><a href="#M04"><code>M04</code> 证据效率</a></h2>
+      <p>适用事实中复用了哪些？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>符合复用条件的事实</dd><dt>验证</dt><dd>按输入与时效核对，以已验证命中数除以可复用事实数。</dd><dt>例外</dt><dd>未实现，UNKNOWN。摘要相同也可能需要实时观测。</dd></dl>
+      </details>
+    </article>
+    <article id="M05">
+      <h2><a href="#M05"><code>M05</code> 不确定性处理</a></h2>
+      <p>是否保留未知项？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>故障夹具中的已知缺口</dd><dt>验证</dt><dd>统计正确报告的缺口占注入缺口的比例。</dd><dt>例外</dt><dd>未实现，UNKNOWN。夹具无法覆盖全部真实故障。</dd></dl>
+      </details>
+    </article>
+    <article id="M06">
+      <h2><a href="#M06"><code>M06</code> 自动化程度</a></h2>
+      <p>常规任务能否自动运行？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>已授权定时任务</dd><dt>验证</dt><dd>按调度回执计算无人干预成功次数占预期次数的比例。</dd><dt>例外</dt><dd>未实现，UNKNOWN。手动重试无法证明调度可靠性。</dd></dl>
+      </details>
+    </article>
+    <article id="M07">
+      <h2><a href="#M07"><code>M07</code> API 预算</a></h2>
+      <p>观测是否在请求限额内完成？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>单次有界公开审计</dd><dt>验证</dt><dd>GET 预算导致采集提前结束即失败。仅清单完整非空且限额内取得全部预期公开仓 ID 与提交 SHA 才通过。</dd><dt>例外</dt><dd>其余为 UNKNOWN。API 请求数未计入人工、Agent Token 与 CI 分钟。</dd></dl>
+      </details>
+    </article>
+    <article id="M08">
+      <h2><a href="#M08"><code>M08</code> 退化韧性</a></h2>
+      <p>中断时独立检查能否继续？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>隔离中断演练</dd><dt>验证</dt><dd>输入相同时，比对无关检查成功数与健康基线。</dd><dt>例外</dt><dd>未实现，UNKNOWN。无法推断未测服务健康。</dd></dl>
+      </details>
+    </article>
+    <article id="M09">
+      <h2><a href="#M09"><code>M09</code> 人类主权</a></h2>
+      <p>主人能否停止委托操作？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>已授权停止演练</dd><dt>验证</dt><dd>统计约定窗口内成功停止的操作占尝试次数的比例。</dd><dt>例外</dt><dd>未实现，UNKNOWN。书面制度无法证明撤权生效。</dd></dl>
+      </details>
+    </article>
+    <article id="M10">
+      <h2><a href="#M10"><code>M10</code> 可去除性</a></h2>
+      <p>退出后保留哪些原生能力？</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>隔离集成</dd><dt>验证</dt><dd>比对移除后已验证的原生能力与移除前清单。</dd><dt>例外</dt><dd>未实现，UNKNOWN。局部演练无法证明全部部署。</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

@@ -250,7 +250,7 @@ def collect(folder):
                                           if r["id"] not in {x["id"] for x in history}]
             row = classify(w, observations, repo["default_branch_sha"], source, now, inactive)
             row.update(repository=name, category="archived" if repo["archived"] else
-                       "fork" if repo["fork"] else "governance" if name.endswith("/portfolio-governance") else "owned")
+                       "fork" if repo["fork"] else "governance" if name.endswith("/pfgav") else "owned")
             row["controls"] = controls.get(name, "NOT_APPLICABLE")
             if row["controls"] == "NO_EVIDENCE" and row["expectation"].startswith("REQUIRED_") and row["status"] == "HEALTHY":
                 row["status"] = "DEGRADED"
@@ -258,7 +258,7 @@ def collect(folder):
             if is_error(data):
                 row["signals"].append(data["_category"])
                 row["status"] = "BLOCKED_PERMISSION" if data["_category"] == "PERMISSION" else "DEGRADED"
-            if row["outcome"] == "success" and w["path"].endswith(("/project-sync.yml", "/portfolio-audit.yml")) and name == "styayur/portfolio-governance":
+            if row["outcome"] == "success" and w["path"].endswith(("/project-sync.yml", "/portfolio-audit.yml")) and name == "styayur/pfgav":
                 artifacts = gh_json([f"{base}/runs/{row['run_id']}/artifacts"])
                 if not isinstance(artifacts.get("artifacts"), list):
                     errors.append("artifacts")

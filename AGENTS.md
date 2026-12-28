@@ -2,7 +2,7 @@
 
 ## Project Intent
 
-Maintain a small, auditable governance layer for all public `styayur` repositories. Interactive governance starts in GitHub Codespaces; durable execution belongs to GitHub Actions, the GitHub App, and the Styayur Portfolio Project.
+Maintain PFGAV, an optional framework for independent repositories. Keep the reusable, anonymous client under `pfgav/` separate from the `styayur` reference deployment under `scripts/`, `policy/` and GitHub Actions. The original repository ID is 1449400406. Consult [the contract](docs/foundation/pfgav.json), [operating guide](docs/foundation/README.md) and [license boundaries](LICENSE_POLICY.md). Only the owner may approve experience for the official corpus.
 
 ## Architecture & Stable Contracts
 

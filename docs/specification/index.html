@@ -1,0 +1,80 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PFGAV Specification · PFGAV</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="./" lang="en" hreflang="en" aria-current="page">EN</a> / <a href="../zh/specification/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>PFGAV Specification</h1>
+        <nav aria-label="Guide"><a href="../principles/">Principles</a><a href="./" aria-current="page">Specification</a><a href="../architecture/">Architecture</a><a href="../quickstart/">Quickstart</a><a href="../measurement/">Measurement</a><a href="../experience/">Experience</a></nav>
+
+
+    <article id="S01">
+      <h2><a href="#S01"><code>S01</code> Repository Governance Contract</a></h2>
+      <p>Choose a version scheme first. Declare compatibility, lifecycle, security, release channels, verification, automation grants and cost limits in proportion to the product.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Software, static sites, documentation, experiments and archives</dd><dt>Verification</dt><dd>Check the contract against actual controls. The example schema is optional. Use the project’s own README, CI and release process.</dd><dt>Exceptions</dt><dd>Record any exception with rule ID, object, reason, owner, evidence and review date. It cannot override rights or security restrictions.</dd></dl>
+      </details>
+    </article>
+    <article id="S02">
+      <h2><a href="#S02"><code>S02</code> Versioning Policy</a></h2>
+      <p>Support SemVer, ZeroVer, CalVer, rolling releases, revisions, unversioned projects and custom schemes. PFGAV always uses ZeroVer with major zero. Stable describes release acceptance.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Source, public artifacts and release channels</dd><dt>Verification</dt><dd>Resolve each release to the contract’s source identity. For PFGAV match v0.MINOR.PATCH to package 0.MINOR.PATCH.</dd><dt>Exceptions</dt><dd>Use immutable commit or deployment identities for unversioned work. Never infer maturity from a zero major version.</dd></dl>
+      </details>
+    </article>
+    <article id="S03">
+      <h2><a href="#S03"><code>S03</code> Minimal Assurance Policy v1</a></h2>
+      <p>Apply G1–G9 to service and scope, licensing, download safety, retrieval and checksums, source consistency, deployment, core automation, historical risks and reproducibility respectively.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Portfolio acceptance under the operations guide</dd><dt>Verification</dt><dd>Require evidence for each minimum. Record ACCEPTED only when all pass without warnings. Use ACCEPTED_WITH_WARNINGS for noncritical gaps alone.</dd><dt>Exceptions</dt><dd>A failed minimum or missing decisive evidence yields BLOCKED. Preserve earlier verdicts. Neither PGI nor a public CLI snapshot grants acceptance.</dd></dl>
+      </details>
+    </article>
+    <article id="S04">
+      <h2><a href="#S04"><code>S04</code> Evidence and Uncertainty Model</a></h2>
+      <p>Bind each fact to the applicable repository ID, commit, inputs, toolchain, environment, run and attempt, digest, policy version, time and validity conditions.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Reusable evidence and current checks</dd><dt>Verification</dt><dd>Revalidate changed dependencies, advisories, builds, deployments, environments and identities. Confirm a downloaded artifact independently of a build candidate.</dd><dt>Exceptions</dt><dd>Expired, conflicting or restricted evidence cannot prove success. Preserve original failures and state which decision needs fresh evidence.</dd></dl>
+      </details>
+    </article>
+    <article id="S05">
+      <h2><a href="#S05"><code>S05</code> Automation Policy</a></h2>
+      <p>Keep observation read-only. Authorize writes by target and operation. Pin third-party actions to full commit SHAs and isolate credentials from untrusted code.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Agents, workflows and repair recipes</dd><dt>Verification</dt><dd>Check native rules and current head before a merge. Compare intended and observed changes after any authorized write.</dd><dt>Exceptions</dt><dd>Never execute untrusted PR code through pull_request_target. Stop on permission drift, conflicting changes or an ambiguous write.</dd></dl>
+      </details>
+    </article>
+    <article id="S06">
+      <h2><a href="#S06"><code>S06</code> Licensing Policy</a></h2>
+      <p>PFGAV original Foundation software uses AGPL-3.0-only. Original specifications, documentation, PGI methodology and experience use CC-BY-SA-4.0.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Rights-cleared original work in the licensing policy</dd><dt>Verification</dt><dd>Check each path, grant, notice and distributed copy against LICENSE_POLICY.md. Adopting governance does not change a product’s license.</dd><dt>Exceptions</dt><dd>Retain historical MIT grants, third-party terms and unresolved files under their existing terms. Withhold distribution if required rights are missing.</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only
+      <span>Text · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

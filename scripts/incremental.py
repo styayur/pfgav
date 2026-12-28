@@ -13,7 +13,7 @@ from zipfile import ZipFile, BadZipFile
 
 from operations import POLICY
 
-CENTRAL = "styayur/portfolio-governance"
+CENTRAL = "styayur/pfgav"
 LIMIT = POLICY["audit_artifact_bytes"]
 
 

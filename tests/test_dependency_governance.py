@@ -14,7 +14,7 @@ import dependency_change as change
 import dependency_governance as policy
 from dependency_governance import assess, classify, required_checks
 
-REPO = "styayur/portfolio-governance"
+REPO = "styayur/pfgav"
 PILOTS = json.loads((ROOT / "policy/dependency-governance.json").read_text())["pilots"]
 PILOT = PILOTS[REPO]
 RUST = PILOTS["styayur/trucli"]

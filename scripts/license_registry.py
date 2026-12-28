@@ -35,7 +35,7 @@ def build():
             raise ValueError("snapshot mismatch")
         # Approved input fingerprints can precede the merge of the hub PR.
         if "reviewedInputs" in record:
-            if name != "portfolio-governance":
+            if name != "pfgav":
                 raise ValueError("unexpected override")
             source = record["reviewedInputs"]
             row["reviewedCommit"] = source["head"]

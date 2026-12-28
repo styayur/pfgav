@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "origin": "styayur/portfolio-governance/.github/workflows/portfolio-audit.yml@refs/heads/main",
+  "origin": "styayur/pfgav/.github/workflows/portfolio-audit.yml@refs/heads/main",
   "events": ["schedule", "workflow_dispatch"],
   "max_age_days": 30,
   "integrity": ["successful_run", "attempt", "artifact_name", "unexpired", "size", "sha256"],

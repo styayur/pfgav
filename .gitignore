@@ -7,3 +7,8 @@ coverage.xml
 trials/
 .github/aw/updates/
 evidence/current/
+.pfgav/
+_site/
+dist/
+build/
+*.egg-info/

@@ -1,0 +1,56 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>架构与信任边界 · PFGAV</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="../../architecture/" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>架构与信任边界</h1>
+        <nav aria-label="规范目录"><a href="../principles/">原则</a><a href="../specification/">规范</a><a href="./" aria-current="page">架构</a><a href="../quickstart/">快速开始</a><a href="../measurement/">度量</a><a href="../experience/">经验库</a></nav>
+
+
+    <article id="A01">
+      <h2><a href="#A01"><code>A01</code> 公开观测</a></h2>
+      <p>Core 读取公开元数据并生成本地快照。CLI 与回环 GUI 共用事实。公开输出排除令牌、私有内容与受限原始数据。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>公开仓库发现与审计</dd><dt>验证</dt><dd>对照已审范围核对所有者、公开性、当前名称及不可变 ID。记录分页缺口。</dd><dt>例外</dt><dd>发现仓库不扩大云端范围。身份漂移时隔离，等待主人复核。</dd></dl>
+      </details>
+    </article>
+    <article id="A02">
+      <h2><a href="#A02"><code>A02</code> 六项独立判定</a></h2>
+      <p>分别评估治理服务健康、观测覆盖、仓库健康、组合验收、外部阻塞和 PFGAV 发行资格。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>所有报告与发行决策</dd><dt>验证</dt><dd>将结论绑定到对象和所需证据。采集成功时产品仍可能失败。</dd><dt>例外</dt><dd>产品阻塞只有确实影响 PFGAV 自身验收条件时才阻塞其发行。</dd></dl>
+      </details>
+    </article>
+    <article id="A03">
+      <h2><a href="#A03"><code>A03</code> 参考部署</a></h2>
+      <p>参考 App 观察已审公开仓库。每日 Watchdog 和每周审计读取数据。独立凭据将公开开放事项同步到受限 Project。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>仅限 styayur 参考部署</dd><dt>验证</dt><dd>对比实际范围与已审 ID。手动同步时留空计划摘要预览，核对回执。</dd><dt>例外</dt><dd>有限修复走独立可信路径。不得引入中央合并门禁、高权限机器人或强制 AI 审核。</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

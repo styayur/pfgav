@@ -1,0 +1,930 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "version": "1.0",
+  "sections": [
+    {
+      "id": "principles",
+      "title": {
+        "en": "PFGAV Principles v1.0",
+        "zh": "PFGAV 原则 v1.0"
+      },
+      "rules": [
+        {
+          "id": "P01",
+          "title": {
+            "en": "Nativeness",
+            "zh": "原生"
+          },
+          "text": {
+            "en": "Use existing platform controls first. On GitHub, start with Rulesets, Actions, Dependabot, CodeQL, Releases and Projects where applicable.",
+            "zh": "优先采用平台已有能力。在 GitHub 按需使用规则集、Actions、Dependabot、CodeQL、Releases 和 Projects。"
+          },
+          "scope": {
+            "en": "Control selection",
+            "zh": "治理措施选型"
+          },
+          "verify": {
+            "en": "Map each required check to its native provider and current commit.",
+            "zh": "核对每项必需检查的原生提供方及当前提交。"
+          },
+          "exception": {
+            "en": "Document gaps before adding a custom check. Keep equivalent native controls intact.",
+            "zh": "增加自定义检查前说明缺口，保留原生等效控制。"
+          }
+        },
+        {
+          "id": "P02",
+          "title": {
+            "en": "Autonomy",
+            "zh": "自治"
+          },
+          "text": {
+            "en": "Each project owns its build, tests, security, versioning, release and deployment. Products must keep operating during a PFGAV outage.",
+            "zh": "每个项目自主负责构建、测试、安全、版本、发行和部署。PFGAV 中断时产品仍应运行。"
+          },
+          "scope": {
+            "en": "Product repositories",
+            "zh": "产品仓库"
+          },
+          "verify": {
+            "en": "Exercise the native path in isolation without observer credentials.",
+            "zh": "在隔离环境中去掉观察凭据后运行原生流程。"
+          },
+          "exception": {
+            "en": "If a workflow imports a shared action, preserve an independent equivalent before removing the import.",
+            "zh": "若流程引用共享 Action，移除前先保留独立的等效能力。"
+          }
+        },
+        {
+          "id": "P03",
+          "title": {
+            "en": "Decentralization",
+            "zh": "分权"
+          },
+          "text": {
+            "en": "Separate observation, decisions, execution, permission changes and knowledge approval, even under one human account.",
+            "zh": "即使只有一个人类账户，也要分离观察、决策、执行、权限变更和知识认可。"
+          },
+          "scope": {
+            "en": "People, agents and credentials",
+            "zh": "人员、Agent 与凭据"
+          },
+          "verify": {
+            "en": "Compare job permissions and token scope with each operation.",
+            "zh": "逐项比对作业权限、令牌范围与操作。"
+          },
+          "exception": {
+            "en": "One maintainer may hold multiple roles. A read credential must never acquire write authority.",
+            "zh": "一位维护者可承担多个角色。不得向只读凭据授予写权限。"
+          }
+        },
+        {
+          "id": "P04",
+          "title": {
+            "en": "Minimal Evidence",
+            "zh": "最小证据"
+          },
+          "text": {
+            "en": "Collect only evidence that can change a decision. Reuse applicable observations when their inputs match.",
+            "zh": "只采集足以影响决策的证据。输入匹配且适用时复用观测。"
+          },
+          "scope": {
+            "en": "Collection and verification",
+            "zh": "采集与验证"
+          },
+          "verify": {
+            "en": "Record the source, binding, freshness and reuse decision for each relied-on fact.",
+            "zh": "为每项采信事实记录来源、绑定、时效与复用决定。"
+          },
+          "exception": {
+            "en": "Refresh the affected scope on drift, expiry, incident or integrity failure.",
+            "zh": "发生漂移、过期、事件或完整性错误时复验受影响范围。"
+          }
+        },
+        {
+          "id": "P05",
+          "title": {
+            "en": "Epistemic Tolerance",
+            "zh": "诚实的不确定性宽容"
+          },
+          "text": {
+            "en": "Distinguish success, failure, unknown, inapplicable, restricted and degraded observations. Keep unresolved evidence visible.",
+            "zh": "分别记录成功、失败、未知、不适用、权限受限与退化，保留未决证据。"
+          },
+          "scope": {
+            "en": "All verdicts",
+            "zh": "所有判定"
+          },
+          "verify": {
+            "en": "Inject denied and missing responses. Neither may yield a verified pass.",
+            "zh": "模拟拒绝与缺失响应，均不得得到已验证通过。"
+          },
+          "exception": {
+            "en": "Block the dependent decision for a critical unknown. Report incidental gaps separately.",
+            "zh": "关键未知阻塞其依赖决策，非关键缺口单列。"
+          }
+        },
+        {
+          "id": "P06",
+          "title": {
+            "en": "Automation by Default",
+            "zh": "默认全自动化"
+          },
+          "text": {
+            "en": "Run authorized routine work automatically within its declared scope and retry budget.",
+            "zh": "在已声明范围和重试预算内自主完成已授权常规事务。"
+          },
+          "scope": {
+            "en": "Routine operations",
+            "zh": "常规操作"
+          },
+          "verify": {
+            "en": "Compare the intended change, current inputs, effective grant and resulting receipt.",
+            "zh": "核对预期变更、当前输入、有效授权与结果回执。"
+          },
+          "exception": {
+            "en": "Stop the affected action for new authority, material policy changes or an unresolved exception.",
+            "zh": "新增授权、重大制度变更或无法处理的例外须停止相关动作。"
+          }
+        },
+        {
+          "id": "P07",
+          "title": {
+            "en": "Minimal Cost",
+            "zh": "最低成本"
+          },
+          "text": {
+            "en": "Bound API calls and compute. Count human time, agent tokens, CI minutes, maintenance and waiting when assessing value.",
+            "zh": "约束 API 调用与计算量。评估价值时计入人工、Agent Token、CI 分钟、维护和等待成本。"
+          },
+          "scope": {
+            "en": "Every additional control",
+            "zh": "每项新增措施"
+          },
+          "verify": {
+            "en": "Compare cost with a specific risk or decision improved. Mark unmeasured costs unknown.",
+            "zh": "将成本与改善的具体风险或决策对应。未计量成本标记未知。"
+          },
+          "exception": {
+            "en": "Do not skip required safety checks to fit a budget. Preserve incomplete results and resume selectively.",
+            "zh": "不得为满足预算跳过安全要求。保留未完成结果，按需恢复。"
+          }
+        },
+        {
+          "id": "P08",
+          "title": {
+            "en": "Graceful Degradation",
+            "zh": "支持退化"
+          },
+          "text": {
+            "en": "Isolate local failures. Keep unrelated checks and repository-native services running.",
+            "zh": "隔离局部故障，保持无关检查和仓库原生服务运行。"
+          },
+          "scope": {
+            "en": "Partial service and dependency failures",
+            "zh": "局部服务与依赖故障"
+          },
+          "verify": {
+            "en": "Simulate an outage in fixtures and inspect successes, gaps and retry bounds separately.",
+            "zh": "在夹具中模拟中断，分别核对成功项、缺口和重试界限。"
+          },
+          "exception": {
+            "en": "A failed dependency still blocks decisions that require it. A stale result cannot clear it.",
+            "zh": "依赖失败仍阻塞相关决策，旧结果不能放行。"
+          }
+        },
+        {
+          "id": "P09",
+          "title": {
+            "en": "Human Sovereignty",
+            "zh": "人类主权"
+          },
+          "text": {
+            "en": "The owner can change rules, approve knowledge, stop automation and revoke access. Agents must preserve facts and authority limits.",
+            "zh": "主人保有规则修改、知识认可、停止自动化及撤销权限的权利。Agent 必须保全事实并遵守授权边界。"
+          },
+          "scope": {
+            "en": "All delegated work",
+            "zh": "所有委托工作"
+          },
+          "verify": {
+            "en": "Trace changes and approvals to the exact content and an explicit owner decision where required.",
+            "zh": "追溯具体变更及认可内容，在需要时核对主人明确决定。"
+          },
+          "exception": {
+            "en": "Silence, elapsed time, a green run and an agent assertion never grant new authority.",
+            "zh": "沉默、等待时间、绿灯和 Agent 声明均不能产生新增授权。"
+          }
+        },
+        {
+          "id": "P10",
+          "title": {
+            "en": "Removability",
+            "zh": "可去除"
+          },
+          "text": {
+            "en": "A project must be able to remove PFGAV while retaining native verification, release, deployment and security.",
+            "zh": "项目应能移除 PFGAV 并保留原生验证、发行、部署与安全能力。"
+          },
+          "scope": {
+            "en": "Integrations and offboarding",
+            "zh": "集成与退出"
+          },
+          "verify": {
+            "en": "Compare required contexts and an isolated run before and after disconnecting the integration.",
+            "zh": "比对断开集成前后的必需检查项和隔离运行。"
+          },
+          "exception": {
+            "en": "If a safeguard depends on a shared action, provide and test a local replacement before detachment.",
+            "zh": "若保护措施依赖共享 Action，退出前先提供并测试本地替代实现。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "specification",
+      "title": {
+        "en": "PFGAV Specification",
+        "zh": "PFGAV 规范"
+      },
+      "rules": [
+        {
+          "id": "S01",
+          "title": {
+            "en": "Repository Governance Contract",
+            "zh": "仓库治理契约"
+          },
+          "text": {
+            "en": "Choose a version scheme first. Declare compatibility, lifecycle, security, release channels, verification, automation grants and cost limits in proportion to the product.",
+            "zh": "先选版本制度，再按产品性质声明兼容性、生命周期、安全、发行渠道、验证、自动化授权与成本上限。"
+          },
+          "scope": {
+            "en": "Software, static sites, documentation, experiments and archives",
+            "zh": "软件、静态站点、文档、实验和归档"
+          },
+          "verify": {
+            "en": "Check the contract against actual controls. The example schema is optional. Use the project’s own README, CI and release process.",
+            "zh": "对照实际措施检查契约。示例模式可选，沿用项目自己的 README、CI 和发布流程。"
+          },
+          "exception": {
+            "en": "Record any exception with rule ID, object, reason, owner, evidence and review date. It cannot override rights or security restrictions.",
+            "zh": "例外须登记规则 ID、对象、原因、责任人、证据和复核日期，不得越过权利或安全边界。"
+          }
+        },
+        {
+          "id": "S02",
+          "title": {
+            "en": "Versioning Policy",
+            "zh": "版本政策"
+          },
+          "text": {
+            "en": "Support SemVer, ZeroVer, CalVer, rolling releases, revisions, unversioned projects and custom schemes. PFGAV always uses ZeroVer with major zero. Stable describes release acceptance.",
+            "zh": "支持 SemVer、ZeroVer、CalVer、滚动发行、修订号、无版本及自定义制度。PFGAV 永久保持零主版本，Stable 表示发行验收状态。"
+          },
+          "scope": {
+            "en": "Source, public artifacts and release channels",
+            "zh": "源码、公开制品及发行渠道"
+          },
+          "verify": {
+            "en": "Resolve each release to the contract’s source identity. For PFGAV match v0.MINOR.PATCH to package 0.MINOR.PATCH.",
+            "zh": "按契约将发行映射到源码身份。PFGAV 的 v0.MINOR.PATCH 标签与 0.MINOR.PATCH 包版本对应。"
+          },
+          "exception": {
+            "en": "Use immutable commit or deployment identities for unversioned work. Never infer maturity from a zero major version.",
+            "zh": "无版本项目使用不可变提交或部署身份。不得按零主版本推断成熟度。"
+          }
+        },
+        {
+          "id": "S03",
+          "title": {
+            "en": "Minimal Assurance Policy v1",
+            "zh": "最低保障政策 v1"
+          },
+          "text": {
+            "en": "Apply G1–G9 to service and scope, licensing, download safety, retrieval and checksums, source consistency, deployment, core automation, historical risks and reproducibility respectively.",
+            "zh": "G1 至 G9 依次验证服务与范围、许可、下载安全、下载与摘要、源码一致性、部署、核心自动化、历史风险、可复现性。"
+          },
+          "scope": {
+            "en": "Portfolio acceptance under the operations guide",
+            "zh": "按运维指南进行的组合验收"
+          },
+          "verify": {
+            "en": "Require evidence for each minimum. Record ACCEPTED only when all pass without warnings. Use ACCEPTED_WITH_WARNINGS for noncritical gaps alone.",
+            "zh": "各项最低要求均须有证据。全部通过且无警告才为 ACCEPTED，只有非关键缺口时为 ACCEPTED_WITH_WARNINGS。"
+          },
+          "exception": {
+            "en": "A failed minimum or missing decisive evidence yields BLOCKED. Preserve earlier verdicts. Neither PGI nor a public CLI snapshot grants acceptance.",
+            "zh": "最低要求失败或缺少决定性证据即 BLOCKED。保留原判。PGI 和公开 CLI 快照都不授予验收通过。"
+          },
+          "gates": [
+            "G1",
+            "G2",
+            "G3",
+            "G4",
+            "G5",
+            "G6",
+            "G7",
+            "G8",
+            "G9"
+          ]
+        },
+        {
+          "id": "S04",
+          "title": {
+            "en": "Evidence and Uncertainty Model",
+            "zh": "证据与不确定性模型"
+          },
+          "text": {
+            "en": "Bind each fact to the applicable repository ID, commit, inputs, toolchain, environment, run and attempt, digest, policy version, time and validity conditions.",
+            "zh": "每项事实按适用性绑定仓库 ID、提交、输入、工具链、环境、运行及尝试、摘要、策略版本、时间与有效条件。"
+          },
+          "scope": {
+            "en": "Reusable evidence and current checks",
+            "zh": "可复用证据与当前检查"
+          },
+          "verify": {
+            "en": "Revalidate changed dependencies, advisories, builds, deployments, environments and identities. Confirm a downloaded artifact independently of a build candidate.",
+            "zh": "对变化的依赖、公告、构建、部署、环境和身份重新验证。下载制品须独立于构建候选核验。"
+          },
+          "exception": {
+            "en": "Expired, conflicting or restricted evidence cannot prove success. Preserve original failures and state which decision needs fresh evidence.",
+            "zh": "过期、冲突或受限证据不能证明成功。保留原始失败，指出需要新证据的决策。"
+          }
+        },
+        {
+          "id": "S05",
+          "title": {
+            "en": "Automation Policy",
+            "zh": "自动化政策"
+          },
+          "text": {
+            "en": "Keep observation read-only. Authorize writes by target and operation. Pin third-party actions to full commit SHAs and isolate credentials from untrusted code.",
+            "zh": "保持观察只读。按目标和操作授权写入。第三方 Action 固定到完整提交 SHA，凭据与不可信代码隔离。"
+          },
+          "scope": {
+            "en": "Agents, workflows and repair recipes",
+            "zh": "Agent、工作流与修复配方"
+          },
+          "verify": {
+            "en": "Check native rules and current head before a merge. Compare intended and observed changes after any authorized write.",
+            "zh": "合并前检查原生规则与当前提交。已授权写入后比对预期和实际变更。"
+          },
+          "exception": {
+            "en": "Never execute untrusted PR code through pull_request_target. Stop on permission drift, conflicting changes or an ambiguous write.",
+            "zh": "严禁通过 pull_request_target 执行不可信 PR 代码。权限漂移、变更冲突或写入结果不明时停止。"
+          }
+        },
+        {
+          "id": "S06",
+          "title": {
+            "en": "Licensing Policy",
+            "zh": "许可政策"
+          },
+          "text": {
+            "en": "PFGAV original Foundation software uses AGPL-3.0-only. Original specifications, documentation, PGI methodology and experience use CC-BY-SA-4.0.",
+            "zh": "PFGAV Foundation 原创软件采用 AGPL-3.0-only。原创新规范、文档、PGI 方法与经验采用 CC-BY-SA-4.0。"
+          },
+          "scope": {
+            "en": "Rights-cleared original work in the licensing policy",
+            "zh": "许可政策划定的权属明确的原创作品"
+          },
+          "verify": {
+            "en": "Check each path, grant, notice and distributed copy against LICENSE_POLICY.md. Adopting governance does not change a product’s license.",
+            "zh": "根据 LICENSE_POLICY.md 核对路径、授权、通知与分发副本。接入治理不改变产品许可。"
+          },
+          "exception": {
+            "en": "Retain historical MIT grants, third-party terms and unresolved files under their existing terms. Withhold distribution if required rights are missing.",
+            "zh": "保留历史 MIT 授权、第三方条款和权属未定文件原有许可。缺少必要权利时暂停相关分发。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "architecture",
+      "title": {
+        "en": "Architecture and trust boundaries",
+        "zh": "架构与信任边界"
+      },
+      "rules": [
+        {
+          "id": "A01",
+          "title": {
+            "en": "Public observation",
+            "zh": "公开观测"
+          },
+          "text": {
+            "en": "Core reads public metadata and produces a local snapshot. The CLI and loopback GUI use the same facts. Keep tokens, private content and raw restricted results out of public outputs.",
+            "zh": "Core 读取公开元数据并生成本地快照。CLI 与回环 GUI 共用事实。公开输出排除令牌、私有内容与受限原始数据。"
+          },
+          "scope": {
+            "en": "Public repository discovery and audit",
+            "zh": "公开仓库发现与审计"
+          },
+          "verify": {
+            "en": "Compare the owner, public visibility, current name and immutable ID to the reviewed scope. Preserve pagination gaps.",
+            "zh": "对照已审范围核对所有者、公开性、当前名称及不可变 ID。记录分页缺口。"
+          },
+          "exception": {
+            "en": "Discovery cannot expand hosted scope. Quarantine identity drift until the owner reviews it.",
+            "zh": "发现仓库不扩大云端范围。身份漂移时隔离，等待主人复核。"
+          }
+        },
+        {
+          "id": "A02",
+          "title": {
+            "en": "Six independent decisions",
+            "zh": "六项独立判定"
+          },
+          "text": {
+            "en": "Separate Governance Health, Observation Coverage, Repository Health, Portfolio Assurance, External Blockers and PFGAV Release Eligibility.",
+            "zh": "分别评估治理服务健康、观测覆盖、仓库健康、组合验收、外部阻塞和 PFGAV 发行资格。"
+          },
+          "scope": {
+            "en": "All reports and release decisions",
+            "zh": "所有报告与发行决策"
+          },
+          "verify": {
+            "en": "Tie each outcome to its subject and required evidence. A successful collector can report a failed product.",
+            "zh": "将结论绑定到对象和所需证据。采集成功时产品仍可能失败。"
+          },
+          "exception": {
+            "en": "A product blocker affects PFGAV release only through a demonstrated dependency on its own acceptance criteria.",
+            "zh": "产品阻塞只有确实影响 PFGAV 自身验收条件时才阻塞其发行。"
+          }
+        },
+        {
+          "id": "A03",
+          "title": {
+            "en": "Reference deployment",
+            "zh": "参考部署"
+          },
+          "text": {
+            "en": "The reference App observes reviewed public repositories. The daily watchdog and weekly audit read data. A separate credential mirrors open public work into the restricted Project.",
+            "zh": "参考 App 观察已审公开仓库。每日 Watchdog 和每周审计读取数据。独立凭据将公开开放事项同步到受限 Project。"
+          },
+          "scope": {
+            "en": "The styayur deployment only",
+            "zh": "仅限 styayur 参考部署"
+          },
+          "verify": {
+            "en": "Compare effective scope with the reviewed IDs. Preview manual Project changes with an empty plan digest and verify the receipt.",
+            "zh": "对比实际范围与已审 ID。手动同步时留空计划摘要预览，核对回执。"
+          },
+          "exception": {
+            "en": "Keep limited repairs on their own trusted path. Do not add a central merge gate, privileged bot or mandatory AI review.",
+            "zh": "有限修复走独立可信路径。不得引入中央合并门禁、高权限机器人或强制 AI 审核。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "quickstart",
+      "title": {
+        "en": "Quickstart",
+        "zh": "快速开始"
+      },
+      "rules": [
+        {
+          "id": "Q01",
+          "title": {
+            "en": "Start locally",
+            "zh": "本地开始"
+          },
+          "text": {
+            "en": "From a trusted checkout with Python 3.11 or later, run python -m pip install . then pfgav init in a fresh working directory.",
+            "zh": "在可信检出目录用 Python 3.11 或更高版本运行 python -m pip install .，再到空工作目录运行 pfgav init。"
+          },
+          "scope": {
+            "en": "Local installation and configuration",
+            "zh": "本地安装与配置"
+          },
+          "verify": {
+            "en": "Run pfgav --version and review .pfgav/config.json before selecting a scope.",
+            "zh": "运行 pfgav --version，选定范围前检查 .pfgav/config.json。"
+          },
+          "exception": {
+            "en": "An empty configuration grants no access. Keep existing configurations until you have reviewed a change.",
+            "zh": "空配置不授予权限。保留已有配置直至变更经过复核。"
+          }
+        },
+        {
+          "id": "Q02",
+          "title": {
+            "en": "Inspect a public repository",
+            "zh": "查看公开仓库"
+          },
+          "text": {
+            "en": "Run pfgav audit styayur/pfgav --output .pfgav/audit.json and then pfgav gui .pfgav/audit.json to inspect the snapshot locally.",
+            "zh": "运行 pfgav audit styayur/pfgav --output .pfgav/audit.json，再运行 pfgav gui .pfgav/audit.json 在本地查看快照。"
+          },
+          "scope": {
+            "en": "Public identity, default head and branch protection",
+            "zh": "公开身份、默认分支提交与保护状态"
+          },
+          "verify": {
+            "en": "Use pfgav verify .pfgav/audit.json and inspect the time, gaps and exit code. The snapshot covers only these observations.",
+            "zh": "运行 pfgav verify .pfgav/audit.json，查看时间、缺口和退出码。快照只覆盖这些观测。"
+          },
+          "exception": {
+            "en": "If a request is denied or rate limited, preserve the partial result and retry later. Keep G1–G9 separate.",
+            "zh": "请求被拒或遇到限流时保留部分结果并稍后重试。G1 至 G9 独立验收。"
+          }
+        },
+        {
+          "id": "Q03",
+          "title": {
+            "en": "Detach and recover",
+            "zh": "退出与恢复"
+          },
+          "text": {
+            "en": "Stop the GUI. Preserve needed evidence, remove local configuration and uninstall PFGAV. For hosted integrations, disable only the approved connections and revoke their dedicated grants.",
+            "zh": "停止 GUI，保留所需证据，移除本地配置并卸载 PFGAV。云端集成仅停用已授权的连接并撤销专用授权。"
+          },
+          "scope": {
+            "en": "Authorized integration owners",
+            "zh": "获得授权的集成负责人"
+          },
+          "verify": {
+            "en": "Rehearse native checks, a candidate build and deployment validation in isolation. Reconnect read-only first and verify current IDs, checks and receipts.",
+            "zh": "隔离演练原生检查、候选构建和部署验证。先恢复只读连接，核对当前 ID、检查与回执。"
+          },
+          "exception": {
+            "en": "If equivalence fails, stop the cutover. Restore the last reviewed configuration through an ordinary PR and recheck live evidence.",
+            "zh": "能力不等效时暂停切换。通过正常 PR 恢复上次已审配置，复核实时证据。"
+          }
+        }
+      ]
+    },
+    {
+      "id": "measurement",
+      "title": {
+        "en": "PGI measurement specification",
+        "zh": "PGI 度量规范"
+      },
+      "rules": [
+        {
+          "id": "M00",
+          "title": {
+            "en": "PFGAV Governance Index 0.1",
+            "zh": "PFGAV 治理指数 0.1"
+          },
+          "text": {
+            "en": "Ten equal-weight dimensions map to the ten principles. Only native protection and API budget have implemented proxies. A high verified score can coexist with low coverage.",
+            "zh": "十个等权维度对应十项原则。仅原生保护和 API 预算有已实现的代理指标。已验证得分高时，覆盖率仍可能很低。"
+          },
+          "scope": {
+            "en": "One public audit snapshot. P, F and U count passes, failures and unknowns. P + F + U = 10.",
+            "zh": "单份公开审计快照。P、F、U 分别为通过、失败、未知数，P + F + U = 10。"
+          },
+          "verify": {
+            "en": "Verified score = 100P/(P+F) or null if none verified. Coverage = 10(P+F)%. Possible total = [10P, 10(P+U)]%. Round to two decimals.",
+            "zh": "已验证得分 = 100P/(P+F)，无已验证项为 null。覆盖率 = 10(P+F)%。总分可能区间为 [10P, 10(P+U)]%。保留两位小数。"
+          },
+          "exception": {
+            "en": "Weights are exploratory. PGI cannot override risks, become a merge gate, rank projects or classify accounts.",
+            "zh": "权重为探索性设定。PGI 不得覆盖风险、成为合并门禁、用于项目排名或账户分级。"
+          },
+          "algorithm": "0.1"
+        },
+        {
+          "id": "M01",
+          "title": {
+            "en": "Native protection",
+            "zh": "原生保护"
+          },
+          "text": {
+            "en": "Is the default branch protected?",
+            "zh": "默认分支是否受保护？"
+          },
+          "scope": {
+            "en": "Active software and static sites",
+            "zh": "活跃软件和静态站点"
+          },
+          "verify": {
+            "en": "Fail on any observed unprotected branch in scope. Pass only for a complete inventory with at least one applicable branch and all applicable branches protected.",
+            "zh": "范围内任一适用分支证实未保护即失败。仅清单完整、至少一个适用分支且所有适用分支均受保护才通过。"
+          },
+          "exception": {
+            "en": "Otherwise UNKNOWN. A protection flag cannot establish which checks ran.",
+            "zh": "其余为 UNKNOWN。保护标志不能证明具体检查已运行。"
+          },
+          "principle": "P01",
+          "weight": 1,
+          "implemented": true
+        },
+        {
+          "id": "M02",
+          "title": {
+            "en": "Autonomy",
+            "zh": "自治"
+          },
+          "text": {
+            "en": "Can the product ship independently?",
+            "zh": "产品能否独立发行？"
+          },
+          "scope": {
+            "en": "Native release paths",
+            "zh": "原生发行路径"
+          },
+          "verify": {
+            "en": "Compare isolated successful candidate runs with all declared paths.",
+            "zh": "比较隔离环境中成功的候选运行与所有声明路径。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. A workflow file cannot prove runtime independence.",
+            "zh": "未实现，UNKNOWN。工作流文件无法证明运行独立性。"
+          },
+          "principle": "P02",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M03",
+          "title": {
+            "en": "Separation of powers",
+            "zh": "分权"
+          },
+          "text": {
+            "en": "Are write capabilities separated from observation?",
+            "zh": "写能力与观察是否分离？"
+          },
+          "scope": {
+            "en": "Active credentials and jobs",
+            "zh": "有效凭据与作业"
+          },
+          "verify": {
+            "en": "Count compliant operations against the reviewed grants matrix.",
+            "zh": "依据已审授权矩阵统计符合要求的操作占比。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. Public metadata cannot establish effective grants.",
+            "zh": "未实现，UNKNOWN。公开元数据无法证明实际授权。"
+          },
+          "principle": "P03",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M04",
+          "title": {
+            "en": "Evidence efficiency",
+            "zh": "证据效率"
+          },
+          "text": {
+            "en": "Which applicable facts were reused?",
+            "zh": "适用事实中复用了哪些？"
+          },
+          "scope": {
+            "en": "Facts eligible for reuse",
+            "zh": "符合复用条件的事实"
+          },
+          "verify": {
+            "en": "Divide verified cache hits by eligible facts, matching inputs and expiry.",
+            "zh": "按输入与时效核对，以已验证命中数除以可复用事实数。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. Fresh observations may be required even with a matching hash.",
+            "zh": "未实现，UNKNOWN。摘要相同也可能需要实时观测。"
+          },
+          "principle": "P04",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M05",
+          "title": {
+            "en": "Honest uncertainty",
+            "zh": "不确定性处理"
+          },
+          "text": {
+            "en": "Are unknowns preserved?",
+            "zh": "是否保留未知项？"
+          },
+          "scope": {
+            "en": "Known gaps in fault fixtures",
+            "zh": "故障夹具中的已知缺口"
+          },
+          "verify": {
+            "en": "Count correctly reported gaps against injected gaps.",
+            "zh": "统计正确报告的缺口占注入缺口的比例。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. Fixtures cannot cover all real faults.",
+            "zh": "未实现，UNKNOWN。夹具无法覆盖全部真实故障。"
+          },
+          "principle": "P05",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M06",
+          "title": {
+            "en": "Automation",
+            "zh": "自动化程度"
+          },
+          "text": {
+            "en": "Do routine tasks run unaided?",
+            "zh": "常规任务能否自动运行？"
+          },
+          "scope": {
+            "en": "Authorized scheduled tasks",
+            "zh": "已授权定时任务"
+          },
+          "verify": {
+            "en": "Divide successful unaided runs by expected runs using schedule receipts.",
+            "zh": "按调度回执计算无人干预成功次数占预期次数的比例。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. Manual retries cannot demonstrate scheduled reliability.",
+            "zh": "未实现，UNKNOWN。手动重试无法证明调度可靠性。"
+          },
+          "principle": "P06",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M07",
+          "title": {
+            "en": "API budget",
+            "zh": "API 预算"
+          },
+          "text": {
+            "en": "Did the observation fit the request limit?",
+            "zh": "观测是否在请求限额内完成？"
+          },
+          "scope": {
+            "en": "One bounded public audit",
+            "zh": "单次有界公开审计"
+          },
+          "verify": {
+            "en": "Fail when the GET budget cuts collection short. Pass for a complete nonempty inventory with every expected public ID and head SHA observed within the limit.",
+            "zh": "GET 预算导致采集提前结束即失败。仅清单完整非空且限额内取得全部预期公开仓 ID 与提交 SHA 才通过。"
+          },
+          "exception": {
+            "en": "Otherwise UNKNOWN. API calls exclude human effort, agent tokens and CI minutes.",
+            "zh": "其余为 UNKNOWN。API 请求数未计入人工、Agent Token 与 CI 分钟。"
+          },
+          "principle": "P07",
+          "weight": 1,
+          "implemented": true
+        },
+        {
+          "id": "M08",
+          "title": {
+            "en": "Resilience",
+            "zh": "退化韧性"
+          },
+          "text": {
+            "en": "Do independent checks continue during an outage?",
+            "zh": "中断时独立检查能否继续？"
+          },
+          "scope": {
+            "en": "Isolated outage drills",
+            "zh": "隔离中断演练"
+          },
+          "verify": {
+            "en": "Compare unaffected successful checks with the healthy baseline under the same inputs.",
+            "zh": "输入相同时，比对无关检查成功数与健康基线。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. Unmeasured services cannot be inferred healthy.",
+            "zh": "未实现，UNKNOWN。无法推断未测服务健康。"
+          },
+          "principle": "P08",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M09",
+          "title": {
+            "en": "Human sovereignty",
+            "zh": "人类主权"
+          },
+          "text": {
+            "en": "Can the owner stop delegated operations?",
+            "zh": "主人能否停止委托操作？"
+          },
+          "scope": {
+            "en": "Authorized stop drills",
+            "zh": "已授权停止演练"
+          },
+          "verify": {
+            "en": "Count operations halted within the agreed window against attempted stops.",
+            "zh": "统计约定窗口内成功停止的操作占尝试次数的比例。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. A written policy cannot prove revocation.",
+            "zh": "未实现，UNKNOWN。书面制度无法证明撤权生效。"
+          },
+          "principle": "P09",
+          "weight": 1,
+          "implemented": false
+        },
+        {
+          "id": "M10",
+          "title": {
+            "en": "Removability",
+            "zh": "可去除性"
+          },
+          "text": {
+            "en": "Which native capabilities survive detachment?",
+            "zh": "退出后保留哪些原生能力？"
+          },
+          "scope": {
+            "en": "Isolated integrations",
+            "zh": "隔离集成"
+          },
+          "verify": {
+            "en": "Compare verified native capabilities after removal with the pre-removal inventory.",
+            "zh": "比对移除后已验证的原生能力与移除前清单。"
+          },
+          "exception": {
+            "en": "Unimplemented, UNKNOWN. A local drill cannot certify every deployment.",
+            "zh": "未实现，UNKNOWN。局部演练无法证明全部部署。"
+          },
+          "principle": "P10",
+          "weight": 1,
+          "implemented": false
+        }
+      ]
+    },
+    {
+      "id": "experience",
+      "title": {
+        "en": "Experience Library Policy",
+        "zh": "经验库政策"
+      },
+      "rules": [
+        {
+          "id": "E01",
+          "title": {
+            "en": "Observations",
+            "zh": "客观观测"
+          },
+          "text": {
+            "en": "Record a dated fact with its source, evidence scope and limitations. Preserve historical verdicts.",
+            "zh": "按日期记录事实、来源、证据范围和局限，保留历史结论。"
+          },
+          "scope": {
+            "en": "Assurance V and VI snapshots",
+            "zh": "Assurance V 与 VI 快照"
+          },
+          "verify": {
+            "en": "Assurance VI remained BLOCKED. G1, G4, G5, G6 and G9 passed. G2, G3 and G8 carried warnings. G7 was blocked.",
+            "zh": "Assurance VI 保持 BLOCKED。G1、G4、G5、G6、G9 通过，G2、G3、G8 警告，G7 阻塞。"
+          },
+          "exception": {
+            "en": "Historical observations cannot certify today’s deployment. Keep restricted records offline.",
+            "zh": "历史观测不证明当前部署状态。受限记录离线保管。"
+          }
+        },
+        {
+          "id": "E02",
+          "title": {
+            "en": "Candidates",
+            "zh": "候选经验"
+          },
+          "text": {
+            "en": "Agents may propose lessons with linked facts, conditions and limits. Keep proposals separate from official knowledge.",
+            "zh": "Agent 可提出带有事实依据、适用条件和局限的经验建议。与正式知识分开保存。"
+          },
+          "scope": {
+            "en": "Proposed lessons",
+            "zh": "拟议经验"
+          },
+          "verify": {
+            "en": "Trace each suggestion to a public observation and a specific source.",
+            "zh": "逐条追溯到公开观测与具体来源。"
+          },
+          "exception": {
+            "en": "A pending suggestion grants no authority and does not block release.",
+            "zh": "待审建议不产生授权，也不阻塞发行。"
+          }
+        },
+        {
+          "id": "E03",
+          "title": {
+            "en": "Approved Knowledge",
+            "zh": "正式知识"
+          },
+          "text": {
+            "en": "Only the owner can explicitly approve the exact text for official knowledge. A rule change needs a separate decision.",
+            "zh": "只有主人明确认可指定文本后才能纳入正式知识。规则变更还需单独决定。"
+          },
+          "scope": {
+            "en": "Official knowledge corpus",
+            "zh": "官方直接知识语料"
+          },
+          "verify": {
+            "en": "Use only the approved register, empty in Foundation. Keep the decision, scope and content digest with any future admission.",
+            "zh": "仅使用正式登记册，Foundation 初始为空。今后准入须附决定、范围和内容摘要。"
+          },
+          "exception": {
+            "en": "When authority is absent or the text changes, keep the item outside the approved register.",
+            "zh": "未获授权或文本变化时，不得进入正式登记册。"
+          }
+        }
+      ]
+    }
+  ]
+}

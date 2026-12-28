@@ -1,0 +1,80 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PFGAV 规范 · PFGAV</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="../../specification/" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>PFGAV 规范</h1>
+        <nav aria-label="规范目录"><a href="../principles/">原则</a><a href="./" aria-current="page">规范</a><a href="../architecture/">架构</a><a href="../quickstart/">快速开始</a><a href="../measurement/">度量</a><a href="../experience/">经验库</a></nav>
+
+
+    <article id="S01">
+      <h2><a href="#S01"><code>S01</code> 仓库治理契约</a></h2>
+      <p>先选版本制度，再按产品性质声明兼容性、生命周期、安全、发行渠道、验证、自动化授权与成本上限。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>软件、静态站点、文档、实验和归档</dd><dt>验证</dt><dd>对照实际措施检查契约。示例模式可选，沿用项目自己的 README、CI 和发布流程。</dd><dt>例外</dt><dd>例外须登记规则 ID、对象、原因、责任人、证据和复核日期，不得越过权利或安全边界。</dd></dl>
+      </details>
+    </article>
+    <article id="S02">
+      <h2><a href="#S02"><code>S02</code> 版本政策</a></h2>
+      <p>支持 SemVer、ZeroVer、CalVer、滚动发行、修订号、无版本及自定义制度。PFGAV 永久保持零主版本，Stable 表示发行验收状态。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>源码、公开制品及发行渠道</dd><dt>验证</dt><dd>按契约将发行映射到源码身份。PFGAV 的 v0.MINOR.PATCH 标签与 0.MINOR.PATCH 包版本对应。</dd><dt>例外</dt><dd>无版本项目使用不可变提交或部署身份。不得按零主版本推断成熟度。</dd></dl>
+      </details>
+    </article>
+    <article id="S03">
+      <h2><a href="#S03"><code>S03</code> 最低保障政策 v1</a></h2>
+      <p>G1 至 G9 依次验证服务与范围、许可、下载安全、下载与摘要、源码一致性、部署、核心自动化、历史风险、可复现性。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>按运维指南进行的组合验收</dd><dt>验证</dt><dd>各项最低要求均须有证据。全部通过且无警告才为 ACCEPTED，只有非关键缺口时为 ACCEPTED_WITH_WARNINGS。</dd><dt>例外</dt><dd>最低要求失败或缺少决定性证据即 BLOCKED。保留原判。PGI 和公开 CLI 快照都不授予验收通过。</dd></dl>
+      </details>
+    </article>
+    <article id="S04">
+      <h2><a href="#S04"><code>S04</code> 证据与不确定性模型</a></h2>
+      <p>每项事实按适用性绑定仓库 ID、提交、输入、工具链、环境、运行及尝试、摘要、策略版本、时间与有效条件。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>可复用证据与当前检查</dd><dt>验证</dt><dd>对变化的依赖、公告、构建、部署、环境和身份重新验证。下载制品须独立于构建候选核验。</dd><dt>例外</dt><dd>过期、冲突或受限证据不能证明成功。保留原始失败，指出需要新证据的决策。</dd></dl>
+      </details>
+    </article>
+    <article id="S05">
+      <h2><a href="#S05"><code>S05</code> 自动化政策</a></h2>
+      <p>保持观察只读。按目标和操作授权写入。第三方 Action 固定到完整提交 SHA，凭据与不可信代码隔离。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>Agent、工作流与修复配方</dd><dt>验证</dt><dd>合并前检查原生规则与当前提交。已授权写入后比对预期和实际变更。</dd><dt>例外</dt><dd>严禁通过 pull_request_target 执行不可信 PR 代码。权限漂移、变更冲突或写入结果不明时停止。</dd></dl>
+      </details>
+    </article>
+    <article id="S06">
+      <h2><a href="#S06"><code>S06</code> 许可政策</a></h2>
+      <p>PFGAV Foundation 原创软件采用 AGPL-3.0-only。原创新规范、文档、PGI 方法与经验采用 CC-BY-SA-4.0。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>许可政策划定的权属明确的原创作品</dd><dt>验证</dt><dd>根据 LICENSE_POLICY.md 核对路径、授权、通知与分发副本。接入治理不改变产品许可。</dd><dt>例外</dt><dd>保留历史 MIT 授权、第三方条款和权属未定文件原有许可。缺少必要权利时暂停相关分发。</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

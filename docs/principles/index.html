@@ -1,0 +1,112 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PFGAV Principles v1.0 · PFGAV</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="./" lang="en" hreflang="en" aria-current="page">EN</a> / <a href="../zh/principles/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>PFGAV Principles v1.0</h1>
+        <nav aria-label="Guide"><a href="./" aria-current="page">Principles</a><a href="../specification/">Specification</a><a href="../architecture/">Architecture</a><a href="../quickstart/">Quickstart</a><a href="../measurement/">Measurement</a><a href="../experience/">Experience</a></nav>
+
+
+    <article id="P01">
+      <h2><a href="#P01"><code>P01</code> Nativeness</a></h2>
+      <p>Use existing platform controls first. On GitHub, start with Rulesets, Actions, Dependabot, CodeQL, Releases and Projects where applicable.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Control selection</dd><dt>Verification</dt><dd>Map each required check to its native provider and current commit.</dd><dt>Exceptions</dt><dd>Document gaps before adding a custom check. Keep equivalent native controls intact.</dd></dl>
+      </details>
+    </article>
+    <article id="P02">
+      <h2><a href="#P02"><code>P02</code> Autonomy</a></h2>
+      <p>Each project owns its build, tests, security, versioning, release and deployment. Products must keep operating during a PFGAV outage.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Product repositories</dd><dt>Verification</dt><dd>Exercise the native path in isolation without observer credentials.</dd><dt>Exceptions</dt><dd>If a workflow imports a shared action, preserve an independent equivalent before removing the import.</dd></dl>
+      </details>
+    </article>
+    <article id="P03">
+      <h2><a href="#P03"><code>P03</code> Decentralization</a></h2>
+      <p>Separate observation, decisions, execution, permission changes and knowledge approval, even under one human account.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>People, agents and credentials</dd><dt>Verification</dt><dd>Compare job permissions and token scope with each operation.</dd><dt>Exceptions</dt><dd>One maintainer may hold multiple roles. A read credential must never acquire write authority.</dd></dl>
+      </details>
+    </article>
+    <article id="P04">
+      <h2><a href="#P04"><code>P04</code> Minimal Evidence</a></h2>
+      <p>Collect only evidence that can change a decision. Reuse applicable observations when their inputs match.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Collection and verification</dd><dt>Verification</dt><dd>Record the source, binding, freshness and reuse decision for each relied-on fact.</dd><dt>Exceptions</dt><dd>Refresh the affected scope on drift, expiry, incident or integrity failure.</dd></dl>
+      </details>
+    </article>
+    <article id="P05">
+      <h2><a href="#P05"><code>P05</code> Epistemic Tolerance</a></h2>
+      <p>Distinguish success, failure, unknown, inapplicable, restricted and degraded observations. Keep unresolved evidence visible.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>All verdicts</dd><dt>Verification</dt><dd>Inject denied and missing responses. Neither may yield a verified pass.</dd><dt>Exceptions</dt><dd>Block the dependent decision for a critical unknown. Report incidental gaps separately.</dd></dl>
+      </details>
+    </article>
+    <article id="P06">
+      <h2><a href="#P06"><code>P06</code> Automation by Default</a></h2>
+      <p>Run authorized routine work automatically within its declared scope and retry budget.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Routine operations</dd><dt>Verification</dt><dd>Compare the intended change, current inputs, effective grant and resulting receipt.</dd><dt>Exceptions</dt><dd>Stop the affected action for new authority, material policy changes or an unresolved exception.</dd></dl>
+      </details>
+    </article>
+    <article id="P07">
+      <h2><a href="#P07"><code>P07</code> Minimal Cost</a></h2>
+      <p>Bound API calls and compute. Count human time, agent tokens, CI minutes, maintenance and waiting when assessing value.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Every additional control</dd><dt>Verification</dt><dd>Compare cost with a specific risk or decision improved. Mark unmeasured costs unknown.</dd><dt>Exceptions</dt><dd>Do not skip required safety checks to fit a budget. Preserve incomplete results and resume selectively.</dd></dl>
+      </details>
+    </article>
+    <article id="P08">
+      <h2><a href="#P08"><code>P08</code> Graceful Degradation</a></h2>
+      <p>Isolate local failures. Keep unrelated checks and repository-native services running.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Partial service and dependency failures</dd><dt>Verification</dt><dd>Simulate an outage in fixtures and inspect successes, gaps and retry bounds separately.</dd><dt>Exceptions</dt><dd>A failed dependency still blocks decisions that require it. A stale result cannot clear it.</dd></dl>
+      </details>
+    </article>
+    <article id="P09">
+      <h2><a href="#P09"><code>P09</code> Human Sovereignty</a></h2>
+      <p>The owner can change rules, approve knowledge, stop automation and revoke access. Agents must preserve facts and authority limits.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>All delegated work</dd><dt>Verification</dt><dd>Trace changes and approvals to the exact content and an explicit owner decision where required.</dd><dt>Exceptions</dt><dd>Silence, elapsed time, a green run and an agent assertion never grant new authority.</dd></dl>
+      </details>
+    </article>
+    <article id="P10">
+      <h2><a href="#P10"><code>P10</code> Removability</a></h2>
+      <p>A project must be able to remove PFGAV while retaining native verification, release, deployment and security.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Integrations and offboarding</dd><dt>Verification</dt><dd>Compare required contexts and an isolated run before and after disconnecting the integration.</dd><dt>Exceptions</dt><dd>If a safeguard depends on a shared action, provide and test a local replacement before detachment.</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only
+      <span>Text · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>
