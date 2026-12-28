@@ -129,3 +129,31 @@ The default also rejects unnamed records and size discrepancies. Add
 listed sizes and reconstructed uninstaller stubs separately. The CycloneDX
 1.6 file inventory is incomplete in both modes. It cannot establish the
 installed state, dependency licenses, a trusted signature or provenance.
+
+## Producer-side checks
+
+Pin both actions to a reviewed full governance commit. In the build job,
+run actions/build-receipt with the staged directory and newline-separated
+workspace input paths. It retains a separate receipt named for job, run and
+attempt. The partial CycloneDX input inventory covers npm and Cargo lock
+metadata. It cannot prove runtime inclusion, rights or installation.
+
+For a flat release directory use actions/release-trust with directory,
+checksums, workflow (the producer filename) and phase. Use candidate for
+local set closure. Sign the exact same files in a separate hosted job with
+attestations and OIDC write permissions. In the publication job provide
+GH_TOKEN with attestations read and contents access. Run preflight before
+creating the release and published immediately after creation. Both phases
+require the original push or dispatch on a version tag. A branch dispatch
+checking out a separate tag cannot prove that tag's build. Never run producer
+code or unpack payloads in a privileged job. A failed public read requires
+investigation, and never authorizes replacing a published asset.
+
+The SHA-256 list must cover each other file exactly once. The signed set
+includes the list itself. The verifier checks each subject against the same
+run attempt and hosted builder. This does not prevent release creation with
+other credentials. Continue monitoring the release inventory independently.
+The V envelope and risk transitions live in scripts/evidence_v.py. The
+read-only member observer in scripts/member_evidence.py reports package
+declarations separately from file coverage. An incomplete observation cannot
+establish a complete distribution BOM.
