@@ -25,3 +25,12 @@
 - 最近一次自然调度的[目录校验](https://github.com/styayur/musical-spinningtop/actions/runs/50795641991)、[提供方索引](https://github.com/styayur/vextessera/actions/runs/50784109157)和[周审计](https://github.com/styayur/portfolio-governance/actions/runs/50750572085)均失败。此后有成功的手动或事件触发运行。按原计划单独核验下一次自然运行。
 
 本页是规则及准入快照。按[验收流程](automation.md#accepting-an-audit)核对当前主线与审计归档。成功采集不代表产品安全，也不证明未执行的发行路径。
+
+## 构建时的文件清单
+
+在原生打包测试后调用固定提交的 `actions/distribution-inventory`，用
+`packages` 逐行指定工作区内的候选归档。将 `distribution-inventory/`
+和候选包一同保存。需要 Python 3.11 或更高版本及只读运行环境。
+清单绑定运行身份、候选文件和包内成员摘要。PR 的 SHA 可能指向临时合并提交。
+发行时还须核验标签构建证明及公开下载字节。嵌套组件和许可义务需独立判断。
+支持的格式和容量限制见[制品完整性指南](release-integrity.md#build-side-archive-inventory)。

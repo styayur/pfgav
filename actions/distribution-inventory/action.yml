@@ -1,0 +1,15 @@
+name: Candidate distribution inventory
+description: Bind tested archives to the build and record each distributed file
+inputs:
+  packages:
+    description: One workspace-relative file pattern per line. Every pattern must match.
+    required: true
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        PACKAGE_PATTERNS: ${{ inputs.packages }}
+      run: |
+        set -eu
+        python -I -B "$GITHUB_ACTION_PATH/inventory.py"
