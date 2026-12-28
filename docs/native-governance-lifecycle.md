@@ -83,7 +83,7 @@ it. Keep private repository details on authorized storage.
 
 The weekly Portfolio audit uses its paginated public PR inventory, including
 drafts and bot updates. Review pr_flags in autonomy.json and the job summary.
-Full pr-follow-up.json records stay local. The [previous snapshot](https://github.com/styayur/portfolio-governance/blob/2e818ccd42d5280a62ec5720b53242381b52acd9/policy/pr-retention.json)
+Full pr-follow-up.json records stay local. The [previous snapshot](https://github.com/styayur/pfgav/blob/2e818ccd42d5280a62ec5720b53242381b52acd9/policy/pr-retention.json)
 retains closed PR dispositions.
 
 For each long-running PR, add a record to policy/pr-retention.json keyed by

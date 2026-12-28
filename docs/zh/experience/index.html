@@ -1,0 +1,56 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>经验库政策 · PFGAV</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="../../experience/" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>经验库政策</h1>
+        <nav aria-label="规范目录"><a href="../principles/">原则</a><a href="../specification/">规范</a><a href="../architecture/">架构</a><a href="../quickstart/">快速开始</a><a href="../measurement/">度量</a><a href="./" aria-current="page">经验库</a></nav>
+
+
+    <article id="E01">
+      <h2><a href="#E01"><code>E01</code> 客观观测</a></h2>
+      <p>按日期记录事实、来源、证据范围和局限，保留历史结论。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>Assurance V 与 VI 快照</dd><dt>验证</dt><dd>Assurance VI 保持 BLOCKED。G1、G4、G5、G6、G9 通过，G2、G3、G8 警告，G7 阻塞。</dd><dt>例外</dt><dd>历史观测不证明当前部署状态。受限记录离线保管。</dd></dl>
+      </details>
+    </article>
+    <article id="E02">
+      <h2><a href="#E02"><code>E02</code> 候选经验</a></h2>
+      <p>Agent 可提出带有事实依据、适用条件和局限的经验建议。与正式知识分开保存。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>拟议经验</dd><dt>验证</dt><dd>逐条追溯到公开观测与具体来源。</dd><dt>例外</dt><dd>待审建议不产生授权，也不阻塞发行。</dd></dl>
+      </details>
+    </article>
+    <article id="E03">
+      <h2><a href="#E03"><code>E03</code> 正式知识</a></h2>
+      <p>只有主人明确认可指定文本后才能纳入正式知识。规则变更还需单独决定。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>官方直接知识语料</dd><dt>验证</dt><dd>仅使用正式登记册，Foundation 初始为空。今后准入须附决定、范围和内容摘要。</dd><dt>例外</dt><dd>未获授权或文本变化时，不得进入正式登记册。</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

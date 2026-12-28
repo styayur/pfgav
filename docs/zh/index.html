@@ -1,0 +1,40 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PFGAV · Portfolio Framework for Governance, Assurance &amp; Verification</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../copy.js" defer></script>
+</head>
+<body class="home">
+  <header>
+
+    <div class="language"><a href="../" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>pfgav<span>.</span></h1>
+        <p class="position">去中心化的软件工程治理。</p>
+
+    <div class="command">
+      <code id="command">uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init</code>
+      <button hidden data-copy="复制" data-copied="已复制"
+        data-manual="请手动复制" aria-live="polite"></button>
+    </div>
+    <details class="hint"><summary><i aria-hidden="true">i</i>运行环境</summary>
+      <p>需要安装 uv 和 Git。命令从主分支运行 CLI，在本地生成接入计划和配置。</p>
+    </details>
+        <nav aria-label="规范目录"><a href="principles/">原则</a><a href="specification/">规范</a><a href="architecture/">架构</a><a href="quickstart/">快速开始</a><a href="measurement/">度量</a><a href="experience/">经验库</a></nav></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

@@ -1,4 +1,6 @@
-# Portfolio operations
+# PFGAV reference deployment
+
+The [reusable client](../pfgav/USAGE.md) needs no installation credential. The operations below apply to [styayur/pfgav](https://github.com/styayur/pfgav) and its existing public scope. The public site builds from main under `/docs` using native Pages. After changing the specification or site assets, run `python scripts/build_site.py --pages` and check the generated diff.
 
 ## Workflows
 

@@ -1,0 +1,64 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>快速开始 · PFGAV</title>
+  <link rel="stylesheet" href="../../style.css">
+  <script src="../../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="../../quickstart/" lang="en" hreflang="en">EN</a> / <a href="./" lang="zh-CN" hreflang="zh-CN" aria-current="page">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>快速开始</h1>
+        <nav aria-label="规范目录"><a href="../principles/">原则</a><a href="../specification/">规范</a><a href="../architecture/">架构</a><a href="./" aria-current="page">快速开始</a><a href="../measurement/">度量</a><a href="../experience/">经验库</a></nav>
+
+    <div class="command">
+      <code id="command">uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init</code>
+      <button hidden data-copy="复制" data-copied="已复制"
+        data-manual="请手动复制" aria-live="polite"></button>
+    </div>
+    <details class="hint"><summary><i aria-hidden="true">i</i>运行环境</summary>
+      <p>需要安装 uv 和 Git。命令从主分支运行 CLI，在本地生成接入计划和配置。</p>
+    </details>
+
+    <article id="Q01">
+      <h2><a href="#Q01"><code>Q01</code> 本地开始</a></h2>
+      <p>在可信检出目录用 Python 3.11 或更高版本运行 python -m pip install .，再到空工作目录运行 pfgav init。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>本地安装与配置</dd><dt>验证</dt><dd>运行 pfgav --version，选定范围前检查 .pfgav/config.json。</dd><dt>例外</dt><dd>空配置不授予权限。保留已有配置直至变更经过复核。</dd></dl>
+      </details>
+    </article>
+    <article id="Q02">
+      <h2><a href="#Q02"><code>Q02</code> 查看公开仓库</a></h2>
+      <p>运行 pfgav audit styayur/pfgav --output .pfgav/audit.json，再运行 pfgav gui .pfgav/audit.json 在本地查看快照。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>公开身份、默认分支提交与保护状态</dd><dt>验证</dt><dd>运行 pfgav verify .pfgav/audit.json，查看时间、缺口和退出码。快照只覆盖这些观测。</dd><dt>例外</dt><dd>请求被拒或遇到限流时保留部分结果并稍后重试。G1 至 G9 独立验收。</dd></dl>
+      </details>
+    </article>
+    <article id="Q03">
+      <h2><a href="#Q03"><code>Q03</code> 退出与恢复</a></h2>
+      <p>停止 GUI，保留所需证据，移除本地配置并卸载 PFGAV。云端集成仅停用已授权的连接并撤销专用授权。</p>
+      <details>
+        <summary>适用范围与验证方式</summary>
+        <dl><dt>适用范围</dt><dd>获得授权的集成负责人</dd><dt>验证</dt><dd>隔离演练原生检查、候选构建和部署验证。先恢复只读连接，核对当前 ID、检查与回执。</dd><dt>例外</dt><dd>能力不等效时暂停切换。通过正常 PR 恢复上次已审配置，复核实时证据。</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
+      <span>规范与文档 · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

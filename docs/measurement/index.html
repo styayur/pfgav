@@ -1,0 +1,120 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>PGI measurement specification · PFGAV</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="./" lang="en" hreflang="en" aria-current="page">EN</a> / <a href="../zh/measurement/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>PGI measurement specification</h1>
+        <nav aria-label="Guide"><a href="../principles/">Principles</a><a href="../specification/">Specification</a><a href="../architecture/">Architecture</a><a href="../quickstart/">Quickstart</a><a href="./" aria-current="page">Measurement</a><a href="../experience/">Experience</a></nav>
+
+
+    <article id="M00">
+      <h2><a href="#M00"><code>M00</code> PFGAV Governance Index 0.1</a></h2>
+      <p>Ten equal-weight dimensions map to the ten principles. Only native protection and API budget have implemented proxies. A high verified score can coexist with low coverage.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>One public audit snapshot. P, F and U count passes, failures and unknowns. P + F + U = 10.</dd><dt>Verification</dt><dd>Verified score = 100P/(P+F) or null if none verified. Coverage = 10(P+F)%. Possible total = [10P, 10(P+U)]%. Round to two decimals.</dd><dt>Exceptions</dt><dd>Weights are exploratory. PGI cannot override risks, become a merge gate, rank projects or classify accounts.</dd></dl>
+      </details>
+    </article>
+    <article id="M01">
+      <h2><a href="#M01"><code>M01</code> Native protection</a></h2>
+      <p>Is the default branch protected?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Active software and static sites</dd><dt>Verification</dt><dd>Fail on any observed unprotected branch in scope. Pass only for a complete inventory with at least one applicable branch and all applicable branches protected.</dd><dt>Exceptions</dt><dd>Otherwise UNKNOWN. A protection flag cannot establish which checks ran.</dd></dl>
+      </details>
+    </article>
+    <article id="M02">
+      <h2><a href="#M02"><code>M02</code> Autonomy</a></h2>
+      <p>Can the product ship independently?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Native release paths</dd><dt>Verification</dt><dd>Compare isolated successful candidate runs with all declared paths.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. A workflow file cannot prove runtime independence.</dd></dl>
+      </details>
+    </article>
+    <article id="M03">
+      <h2><a href="#M03"><code>M03</code> Separation of powers</a></h2>
+      <p>Are write capabilities separated from observation?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Active credentials and jobs</dd><dt>Verification</dt><dd>Count compliant operations against the reviewed grants matrix.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Public metadata cannot establish effective grants.</dd></dl>
+      </details>
+    </article>
+    <article id="M04">
+      <h2><a href="#M04"><code>M04</code> Evidence efficiency</a></h2>
+      <p>Which applicable facts were reused?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Facts eligible for reuse</dd><dt>Verification</dt><dd>Divide verified cache hits by eligible facts, matching inputs and expiry.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Fresh observations may be required even with a matching hash.</dd></dl>
+      </details>
+    </article>
+    <article id="M05">
+      <h2><a href="#M05"><code>M05</code> Honest uncertainty</a></h2>
+      <p>Are unknowns preserved?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Known gaps in fault fixtures</dd><dt>Verification</dt><dd>Count correctly reported gaps against injected gaps.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Fixtures cannot cover all real faults.</dd></dl>
+      </details>
+    </article>
+    <article id="M06">
+      <h2><a href="#M06"><code>M06</code> Automation</a></h2>
+      <p>Do routine tasks run unaided?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Authorized scheduled tasks</dd><dt>Verification</dt><dd>Divide successful unaided runs by expected runs using schedule receipts.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Manual retries cannot demonstrate scheduled reliability.</dd></dl>
+      </details>
+    </article>
+    <article id="M07">
+      <h2><a href="#M07"><code>M07</code> API budget</a></h2>
+      <p>Did the observation fit the request limit?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>One bounded public audit</dd><dt>Verification</dt><dd>Fail when the GET budget cuts collection short. Pass for a complete nonempty inventory with every expected public ID and head SHA observed within the limit.</dd><dt>Exceptions</dt><dd>Otherwise UNKNOWN. API calls exclude human effort, agent tokens and CI minutes.</dd></dl>
+      </details>
+    </article>
+    <article id="M08">
+      <h2><a href="#M08"><code>M08</code> Resilience</a></h2>
+      <p>Do independent checks continue during an outage?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Isolated outage drills</dd><dt>Verification</dt><dd>Compare unaffected successful checks with the healthy baseline under the same inputs.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Unmeasured services cannot be inferred healthy.</dd></dl>
+      </details>
+    </article>
+    <article id="M09">
+      <h2><a href="#M09"><code>M09</code> Human sovereignty</a></h2>
+      <p>Can the owner stop delegated operations?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Authorized stop drills</dd><dt>Verification</dt><dd>Count operations halted within the agreed window against attempted stops.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. A written policy cannot prove revocation.</dd></dl>
+      </details>
+    </article>
+    <article id="M10">
+      <h2><a href="#M10"><code>M10</code> Removability</a></h2>
+      <p>Which native capabilities survive detachment?</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Isolated integrations</dd><dt>Verification</dt><dd>Compare verified native capabilities after removal with the pre-removal inventory.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. A local drill cannot certify every deployment.</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only
+      <span>Text · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

@@ -14,7 +14,7 @@
     "unknown": "hold"
   },
   "pilots": {
-    "styayur/portfolio-governance": {
+    "styayur/pfgav": {
       "ecosystem": "pip",
       "defaultBranch": "main",
       "safeManifestPaths": [

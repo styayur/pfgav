@@ -31,7 +31,7 @@
       "end_condition": "Draft PR opened and merged, or branch closed and archived offline"
     },
     {
-      "repository": "styayur/portfolio-governance",
+      "repository": "styayur/pfgav",
       "branch": "codex/evaluator-hardening-reviewed-20261112",
       "kind": "ACTIVE_WORK",
       "reason": "Reviewed evaluator/CI provenance hardening, never opened as a pull request",

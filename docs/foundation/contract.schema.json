@@ -1,0 +1,47 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$comment": "SPDX-License-Identifier: CC-BY-SA-4.0",
+  "title": "PFGAV Repository Governance Contract",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "versioning", "profile", "lifecycle", "security", "channels", "verification",
+    "automation", "cost"
+  ],
+  "properties": {
+    "versioning": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scheme", "format", "compatibility"],
+      "properties": {
+        "scheme": {
+          "enum": [
+            "semver", "zerover", "calver", "rolling", "revision", "unversioned", "custom"
+          ]
+        },
+        "format": {"$ref": "#/$defs/text"},
+        "compatibility": {"$ref": "#/$defs/text"}
+      }
+    },
+    "profile": {
+      "enum": ["software", "static-site", "documentation", "experiment", "archived"]
+    },
+    "lifecycle": {"$ref": "#/$defs/text"},
+    "security": {"$ref": "#/$defs/text"},
+    "channels": {"$ref": "#/$defs/list"},
+    "verification": {"$ref": "#/$defs/list"},
+    "automation": {"$ref": "#/$defs/list"},
+    "cost": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["max_gets"],
+      "properties": {
+        "max_gets": {"type": "integer", "minimum": 1, "maximum": 10000}
+      }
+    }
+  },
+  "$defs": {
+    "text": {"type": "string", "pattern": "\\S"},
+    "list": {"type": "array", "items": {"$ref": "#/$defs/text"}}
+  }
+}

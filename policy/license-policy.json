@@ -180,11 +180,11 @@
       "reason": "按原 MIT 授权分发应用，保留直接运行依赖全文。课程材料及用户笔记独立。",
       "strategy": "AGPL-3.0-only + MIT"
     },
-    "portfolio-governance": {
-      "decision": "KEEP_EXISTING",
-      "evidencePath": "LICENSE",
-      "reason": "治理工具可独立复用，不改变产品授权。",
-      "strategy": "MIT"
+    "pfgav": {
+      "decision": "MIXED_LICENSE_REQUIRED",
+      "evidencePath": "LICENSE_POLICY.md",
+      "reason": "原创软件、规范及历史 MIT 授权分层保留。产品许可独立。",
+      "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT"
     },
     "publishing-workbench": {
       "decision": "MIXED_LICENSE_REQUIRED",

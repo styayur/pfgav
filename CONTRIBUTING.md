@@ -1,12 +1,13 @@
 # Contributing
 
-Start interactive work in a GitHub Codespace. Keep the change scoped to the governance contract or one repository at a time.
+Start from a trusted local checkout or a GitHub Codespace. Follow [the component licenses](LICENSE_POLICY.md) and identify any imported material and its terms. Keep the change scoped to the governance contract or one repository at a time.
 
 Before opening a PR:
 
 ```bash
 python3 -m pytest -q
-python3 -m compileall -q scripts tests
+python3 -m compileall -q pfgav scripts tests
+python3 scripts/build_site.py --check
 git diff --check
 ```
 

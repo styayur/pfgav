@@ -1,0 +1,51 @@
+<!doctype html>
+<!-- SPDX-License-Identifier: AGPL-3.0-only -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Local audit · PFGAV</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header>
+    <span class="wordmark">pfgav<span>.</span></span>
+    <span class="context">Local snapshot · Read only</span>
+    <button id="reload">Reload</button>
+    <button id="info" aria-label="About this audit" aria-haspopup="dialog"><span>i</span></button>
+  </header>
+  <div id="scope" aria-live="polite"></div>
+  <nav aria-label="Audit views">
+    <a href="#overview">Overview</a>
+    <a href="#repositories">Repositories</a>
+    <a href="#evidence">Evidence</a>
+    <a href="#policies">Policies</a>
+    <a href="#pgi">PGI</a>
+  </nav>
+  <main>
+    <p id="message" role="status">Reading the local snapshot…</p>
+    <noscript>Enable JavaScript to view this local audit.</noscript>
+    <section id="overview"></section>
+    <section id="repositories" hidden>
+      <div class="filters">
+        <input type="search" id="query" aria-label="Search repositories" placeholder="Search repositories">
+        <select id="status" aria-label="Filter by status"></select>
+      </div>
+      <p id="count" role="status"></p>
+      <div id="results"></div>
+    </section>
+    <section id="evidence" hidden></section>
+    <section id="policies" hidden></section>
+    <section id="pgi" hidden></section>
+  </main>
+  <dialog aria-labelledby="about-title">
+    <form method="dialog"><button aria-label="Close">×</button></form>
+    <h2 id="about-title">About this audit</h2>
+    <p>This viewer reads one local file. Reload reads it again without contacting GitHub. Run <code>pfgav audit OWNER</code> in a terminal to collect fresh evidence.</p>
+    <p>A verified observation can still show a failure. Unknown means the evidence cannot settle a question. Restricted means a source or file denied access.</p>
+    <p>Repository outcomes, portfolio assurance and release eligibility are separate decisions. PGI is an experimental measure and cannot authorize a merge or release.</p>
+    <p><a href="https://github.com/styayur/pfgav" rel="noreferrer">Source on GitHub</a> · AGPL-3.0-only<br>Specification · CC BY-SA 4.0</p>
+  </dialog>
+</body>
+</html>

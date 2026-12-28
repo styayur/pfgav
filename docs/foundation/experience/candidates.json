@@ -1,0 +1,185 @@
+{
+  "license": "CC-BY-SA-4.0",
+  "candidates": [
+    {
+      "id": "C01",
+      "observation": "O01",
+      "title": {
+        "en": "Evidence reuse",
+        "zh": "证据复用"
+      },
+      "suggestion": {
+        "en": "Compare asset identity and prior evidence before downloading unchanged bytes.",
+        "zh": "重复下载前核对附件身份与原有证据。"
+      },
+      "condition": {
+        "en": "A prior anonymous retrieval is bound to the same ID, digest and applicable inputs.",
+        "zh": "已有匿名实取记录绑定相同 ID、摘要和适用输入。"
+      },
+      "limit": {
+        "en": "Old bytes cannot establish current safety or source provenance.",
+        "zh": "历史字节无法证明当前安全状态或构建来源。"
+      }
+    },
+    {
+      "id": "C02",
+      "observation": "O02",
+      "title": {
+        "en": "Native migration",
+        "zh": "原生治理迁移"
+      },
+      "suggestion": {
+        "en": "Verify each project’s own build and release paths during migration.",
+        "zh": "迁移时验证项目自己的构建与发行路径。"
+      },
+      "condition": {
+        "en": "The project has a declared native path.",
+        "zh": "项目有明确的原生流程。"
+      },
+      "limit": {
+        "en": "Static references cannot prove every distribution route is enforced.",
+        "zh": "静态引用无法证明所有分发路径均受约束。"
+      }
+    },
+    {
+      "id": "C03",
+      "observation": "O03",
+      "title": {
+        "en": "Retiring a central gate",
+        "zh": "中央门禁退役"
+      },
+      "suggestion": {
+        "en": "Check native contexts and retain historical evidence when retiring a shared check.",
+        "zh": "退役共享检查时核对原生必需项并保留历史证据。"
+      },
+      "condition": {
+        "en": "A native replacement has been verified in isolation.",
+        "zh": "原生替代方案已在隔离环境验证。"
+      },
+      "limit": {
+        "en": "An archived workflow alone cannot attest downstream Rulesets.",
+        "zh": "仅归档工作流无法证明下游规则集正确。"
+      }
+    },
+    {
+      "id": "C04",
+      "observation": "O04",
+      "title": {
+        "en": "External dependency",
+        "zh": "外部依赖阻塞"
+      },
+      "suggestion": {
+        "en": "Track the advisory, affected product, failed job and resumption condition separately.",
+        "zh": "分别记录公告、受影响产品、失败作业和恢复条件。"
+      },
+      "condition": {
+        "en": "A required check rejects a dependency in actual use.",
+        "zh": "必需检查拒绝实际使用中的依赖。"
+      },
+      "limit": {
+        "en": "Input hardening and an earlier green run cannot clear the failed check.",
+        "zh": "输入加固和旧绿灯不能解除检查失败。"
+      }
+    },
+    {
+      "id": "C05",
+      "observation": "O05",
+      "title": {
+        "en": "Single-account delegation",
+        "zh": "单账户下的权限分离"
+      },
+      "suggestion": {
+        "en": "Separate read and write capabilities by operation under one owner.",
+        "zh": "单一主人账户下按操作分离读写能力。"
+      },
+      "condition": {
+        "en": "The write target and plan can be reviewed independently.",
+        "zh": "写入目标和计划可独立复核。"
+      },
+      "limit": {
+        "en": "Workflow declarations alone cannot verify live grants or owner consent.",
+        "zh": "仅凭工作流声明无法证明实时授权或主人同意。"
+      }
+    },
+    {
+      "id": "C06",
+      "observation": "O06",
+      "title": {
+        "en": "Source and release identity",
+        "zh": "发行证据与源码一致性"
+      },
+      "suggestion": {
+        "en": "Bind the tag, commit, workflow attempt and exact published bytes separately.",
+        "zh": "分别绑定标签、提交、工作流尝试和实际发布字节。"
+      },
+      "condition": {
+        "en": "A project claims a specific build origin.",
+        "zh": "项目声称制品来自特定构建。"
+      },
+      "limit": {
+        "en": "A hash match alone cannot verify the builder. A 404 cannot establish permanent absence.",
+        "zh": "仅摘要相符无法验证构建者，404 也无法证明永久缺失。"
+      }
+    },
+    {
+      "id": "C07",
+      "observation": "O07",
+      "title": {
+        "en": "Historical preservation",
+        "zh": "历史材料保全"
+      },
+      "suggestion": {
+        "en": "Keep exact identities, warnings and any later remediation in separate records.",
+        "zh": "分别保留原始身份、警示与后续修复记录。"
+      },
+      "condition": {
+        "en": "Historical distribution remains discoverable.",
+        "zh": "历史分发仍可访问。"
+      },
+      "limit": {
+        "en": "Preservation never authorizes installation, deletion or replacement.",
+        "zh": "保全不授权安装、删除或替换。"
+      }
+    },
+    {
+      "id": "C08",
+      "observation": "O08",
+      "title": {
+        "en": "Public and restricted evidence",
+        "zh": "公开与私有数据隔离"
+      },
+      "suggestion": {
+        "en": "Whitelist public identities and output fields before export.",
+        "zh": "导出前明确允许公开的身份和字段。"
+      },
+      "condition": {
+        "en": "Exports have a defined audience and reviewed scope.",
+        "zh": "导出物受众和范围明确并已核对。"
+      },
+      "limit": {
+        "en": "Public counts cannot attest private coverage.",
+        "zh": "公开计数不能证明私有覆盖率。"
+      }
+    },
+    {
+      "id": "C09",
+      "observation": "O09",
+      "title": {
+        "en": "Degradation and recovery",
+        "zh": "治理系统的退化与恢复"
+      },
+      "suggestion": {
+        "en": "Retain the failed receipt and verify the affected inputs before accepting a new run.",
+        "zh": "保留失败回执，核对受影响输入后再验收新运行。"
+      },
+      "condition": {
+        "en": "A later run binds the same service to the corrected inputs.",
+        "zh": "同一服务的后续运行绑定了修正后的输入。"
+      },
+      "limit": {
+        "en": "A recovered service cannot clear an unrelated product blocker.",
+        "zh": "服务恢复不能解除无关产品的阻塞。"
+      }
+    }
+  ]
+}

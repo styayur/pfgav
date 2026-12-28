@@ -1,0 +1,56 @@
+---
+layout: null
+---
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="source-revision" content="{{ site.github.build_revision }}">
+  <meta name="referrer" content="no-referrer">
+  <title>Architecture and trust boundaries · PFGAV</title>
+  <link rel="stylesheet" href="../style.css">
+  <script src="../copy.js" defer></script>
+</head>
+<body class="guide">
+  <header>
+    <a class="brand" href="../">pfgav<span>.</span></a>
+    <div class="language"><a href="./" lang="en" hreflang="en" aria-current="page">EN</a> / <a href="../zh/architecture/" lang="zh-CN" hreflang="zh-CN">中文</a></div>
+    <a href="https://github.com/styayur/pfgav">GitHub <span aria-hidden="true">↗</span></a>
+  </header>
+  <main>
+        <h1>Architecture and trust boundaries</h1>
+        <nav aria-label="Guide"><a href="../principles/">Principles</a><a href="../specification/">Specification</a><a href="./" aria-current="page">Architecture</a><a href="../quickstart/">Quickstart</a><a href="../measurement/">Measurement</a><a href="../experience/">Experience</a></nav>
+
+
+    <article id="A01">
+      <h2><a href="#A01"><code>A01</code> Public observation</a></h2>
+      <p>Core reads public metadata and produces a local snapshot. The CLI and loopback GUI use the same facts. Keep tokens, private content and raw restricted results out of public outputs.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>Public repository discovery and audit</dd><dt>Verification</dt><dd>Compare the owner, public visibility, current name and immutable ID to the reviewed scope. Preserve pagination gaps.</dd><dt>Exceptions</dt><dd>Discovery cannot expand hosted scope. Quarantine identity drift until the owner reviews it.</dd></dl>
+      </details>
+    </article>
+    <article id="A02">
+      <h2><a href="#A02"><code>A02</code> Six independent decisions</a></h2>
+      <p>Separate Governance Health, Observation Coverage, Repository Health, Portfolio Assurance, External Blockers and PFGAV Release Eligibility.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>All reports and release decisions</dd><dt>Verification</dt><dd>Tie each outcome to its subject and required evidence. A successful collector can report a failed product.</dd><dt>Exceptions</dt><dd>A product blocker affects PFGAV release only through a demonstrated dependency on its own acceptance criteria.</dd></dl>
+      </details>
+    </article>
+    <article id="A03">
+      <h2><a href="#A03"><code>A03</code> Reference deployment</a></h2>
+      <p>The reference App observes reviewed public repositories. The daily watchdog and weekly audit read data. A separate credential mirrors open public work into the restricted Project.</p>
+      <details>
+        <summary>Scope and verification</summary>
+        <dl><dt>Scope</dt><dd>The styayur deployment only</dd><dt>Verification</dt><dd>Compare effective scope with the reviewed IDs. Preview manual Project changes with an empty plan digest and verify the receipt.</dd><dt>Exceptions</dt><dd>Keep limited repairs on their own trusted path. Do not add a central merge gate, privileged bot or mandatory AI review.</dd></dl>
+      </details>
+    </article></main>
+  <footer>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
+    <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only
+      <span>Text · CC BY-SA 4.0</span></a>
+  </footer>
+</body>
+</html>

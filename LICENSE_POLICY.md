@@ -1,6 +1,27 @@
-# AGPL-first · 许可证治理制度
+<!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-本制度适用于新项目选择、已有项目变更审查和发行验收。本仓库继续使用 [MIT](LICENSE)。实际许可依据是权利人对具体文件及版本作出的授权。[逐仓决定](policy/license-policy.json)与[审计清单](policy/license-inventory.json)分别记录目标和证据，两者都不产生新授权。
+# PFGAV licensing and attribution
+
+Copyright © 2026 styayur and contributors. Attribute PFGAV to [styayur](https://github.com/styayur/pfgav), preserve notices and links to the applicable license and identify modifications. The package expression describes the collection. Each file keeps its own terms.
+
+| Material in this revision | SPDX identifier and scope |
+| --- | --- |
+| Original Core, CLI, local server, web assets, site generator, scripts, actions, tests, build and workflow code | [AGPL-3.0-only](LICENSES/AGPL-3.0-only.txt). For a modified version supporting remote interaction, offer those users the corresponding source as required by §13. The GUI and website link to source. |
+| Original README files, guides, principles, contract, PGI methodology, library prose, specification.json and original website text | [CC-BY-SA-4.0](LICENSES/CC-BY-SA-4.0.txt). This covers the original expression. Retain attribution and apply ShareAlike to adaptations. Facts, ideas, cited works and quoted third-party material remain subject to their own rights. |
+| Prior versions through [9d72785](https://github.com/styayur/pfgav/tree/9d72785a5ceb53b85fc0fe7852491342ab72ffeb), historical snapshots and uncertain material | Preserve [the prior MIT grant](LICENSES/MIT.txt) where applicable, and original notices. No retroactive revocation. |
+| evidence/, automation/evidence, automation/reports, archived or generated automation templates, dated reports and captured third-party data in policy/ or docs/ | Preserve source-specific terms. No new grant for imported content. Check provenance before reuse. License texts in LICENSES/ retain their own notices. |
+
+At the migration base, Git records 79 commits by styayur and [one Dependabot update](https://github.com/styayur/pfgav/commit/c945b2362d11a6d487f7a03957211117020f5e2c) to two CodeQL references. Author and co-author review found no other identified contributors. The owner authorized the original work and this AI-assisted revision. A Git name alone cannot establish ownership of imports. The action references remain under their prior terms. Producer repositories calling a pinned pre-migration action keep that revision's terms. Using this framework or its output does not relicense a product.
+
+The Python distribution contains original Python, JS, CSS, HTML and governance content. No third-party runtime package, vendored action, remote font, tracking library or browser is included. Python is supplied separately. The MIT/Apache-2.0 uv build backend runs at build time. CI uses pytest (MIT), PyYAML (MIT), packaging (Apache-2.0 or BSD-2-Clause), jsonschema (MIT) and Windows tzdata (Apache-2.0 with upstream data notices) outside the shipped distribution. Playwright is optional for browser checks. Upstream action code executes from pinned GitHub revisions. Recheck the actual archive and dependencies for each distribution.
+
+## PFGAV 分层许可
+
+软件与自动化的原创部分适用 AGPL-3.0-only，原创规范、PGI 方法说明、文档及经验文本适用 CC-BY-SA-4.0。请署名、保留对应许可并说明修改。历史 MIT 授权继续有效。旧报告、第三方作品、引用和来源不明的材料保留原边界，不因归档或打包获得新增授权。接入治理不改变产品许可。上表按文件类型界定范围。以下是参考组合的选择与审查制度。
+
+## AGPL-first · 许可证治理制度
+
+本制度适用于新项目选择、已有项目变更审查和发行验收。PFGAV 的分层授权见[许可索引](LICENSE)。实际许可依据是权利人对具体文件及版本作出的授权。[逐仓决定](policy/license-policy.json)与[审计清单](policy/license-inventory.json)分别记录目标和证据，两者都不产生新授权。
 
 ## 选择授权
 

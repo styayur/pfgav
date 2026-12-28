@@ -170,6 +170,33 @@
       "exceptions": [],
       "productionUrl": "https://styayur.github.io/chat-exportable-beta/",
       "productionSource": "verified prerelease archive"
+    },
+    "styayur/pfgav": {
+      "name": "PFGAV",
+      "repositoryId": 1449400406,
+      "lifecycle": "ACTIVE",
+      "defaultBranch": "main",
+      "stack": [
+        "Python",
+        "GitHub Pages"
+      ],
+      "requiredChecks": [
+        "test",
+        "security CodeQL"
+      ],
+      "rulesetId": 26763372,
+      "productionUrl": "https://styayur.github.io/pfgav/",
+      "productionSource": "main:/docs",
+      "privateAdvisories": "https://github.com/styayur/pfgav/security/advisories/new",
+      "profile": "software",
+      "ciWorkflow": ".github/workflows/self-governance.yml",
+      "dependencyUpdates": [
+        "pip",
+        "github-actions"
+      ],
+      "securityScanning": "codeql",
+      "exceptions": [],
+      "contract": "docs/foundation/pfgav.json"
     }
   },
   "profiles": {

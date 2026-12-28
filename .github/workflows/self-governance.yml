@@ -61,7 +61,8 @@ jobs:
         run: |
           python3 -m pip install --quiet -r requirements-dev.txt
           python3 -m pytest -q
-          python3 -m compileall -q scripts tests
+          python3 -m compileall -q pfgav scripts tests
+          python3 scripts/build_site.py --check
           git diff --check
           python3 - <<'PY'
           import json
@@ -72,3 +73,16 @@ jobs:
           discussions=json.loads(Path('policy/discussions.json').read_text())['categories']
           assert {'General','Ideas','Q&A','Announcements'} <= {item['name'] for item in discussions}
           PY
+
+      - name: Verify distributions against committed sources and run the installed CLI
+        run: |
+          python3 -m pip install --quiet uv==0.13.13
+          python3 scripts/build_distribution.py "$RUNNER_TEMP/public"
+          cd "$RUNNER_TEMP/public"
+          sha256sum -c SHA256SUMS.txt
+          python3 -m venv "$RUNNER_TEMP/smoke"
+          source "$RUNNER_TEMP/smoke/bin/activate"
+          python3 -m pip install --no-index ./*.whl
+          pfgav --version
+          pfgav doctor --json
+          pfgav init

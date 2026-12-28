@@ -3,7 +3,7 @@ import json
 import subprocess
 from datetime import datetime, timezone
 
-CENTRAL = "portfolio-governance"
+CENTRAL = "pfgav"
 
 
 def read(repo, path):
