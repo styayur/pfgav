@@ -1,0 +1,62 @@
+{
+ "asOf": "2026-12-28T01:04:47.872774+00:00",
+ "basis": "52196717767",
+ "GOVERNANCE_SERVICE": "DEGRADED",
+ "PORTFOLIO_LICENSING_ACCEPTANCE": "BLOCKED",
+ "gates": {
+  "G1": {
+   "status": "BLOCKED",
+   "reason": "覆盖身份已核，登记表变更待主线复验"
+  },
+  "G2": {
+   "status": "BLOCKED",
+   "reason": "calligra #112 未合并，14 个对象仅在分支核对"
+  },
+  "G3": {
+   "status": "BLOCKED",
+   "reason": "实际制品组件和授权适用性仍有缺口"
+  },
+  "G4": {
+   "status": "BLOCKED",
+   "reason": "Pillow 13.0.0，原生 API 安全审计失败"
+  },
+  "G5": {
+   "status": "BLOCKED",
+   "reason": "安装器、来源、第三方声明和实际物料仍有缺口"
+  },
+  "G6": {
+   "status": "BLOCKED",
+   "reason": "站点授权与精确版本入口未全数证实"
+  },
+  "G7": {
+   "status": "BLOCKED",
+   "reason": "标签已映射，历史证据和仍公开的制品有待核项"
+  },
+  "G8": {
+   "status": "BLOCKED",
+   "reason": "首次集中巡检发现 5 处输入变更，等待主线复跑"
+  },
+  "G9": {
+   "status": "BLOCKED",
+   "reason": "部分附件和站点完成独立回读，范围尚不完整"
+  }
+ },
+ "scope": {
+  "public": 47,
+  "private": 4,
+  "releases": 320,
+  "attachments": 1980,
+  "latestAttachments": 194,
+  "sites": 24,
+  "reviewRepositories": 33,
+  "flags": 64,
+  "dependencyRows": 444,
+  "grants": 101,
+  "mergedGrants": 87
+ },
+ "levels": {
+  "digest": 1836,
+  "insufficient": 119,
+  "verified-origin": 25
+ }
+}

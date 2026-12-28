@@ -1,0 +1,39 @@
+{
+ "run": "https://github.com/styayur/compoto/actions/runs/52197707002",
+ "sha": "c8a36033f8241dba2b174d5d8011abff34833ead",
+ "artifact": "Compoto_0.2.0_x64-setup.exe",
+ "sha256": "e6a6fd93f8d46f9a3e7cc1e0a1168c6269cbd9f70c55393087c0d9de38130dca",
+ "notices": {
+  "licenses/AGPL-3.0-only.txt": {
+   "sha256": "79735a75d0274d2a5dcc240d11a0f81e34cfc3533939b7fce8e84e35a150a238",
+   "sourceSha256": "79735a75d0274d2a5dcc240d11a0f81e34cfc3533939b7fce8e84e35a150a238",
+   "exact": true
+  },
+  "licenses/NOTICE.md": {
+   "sha256": "b76388e0d16ce57432d430b1e0fa98f900cdb059cb2fca10b90a47d017d3a3ea",
+   "sourceSha256": "b76388e0d16ce57432d430b1e0fa98f900cdb059cb2fca10b90a47d017d3a3ea",
+   "exact": true
+  },
+  "licenses/THIRD_PARTY_LICENSES.md": {
+   "sha256": "db21783b11f72b598663b0a45119b8e88284e7818570855673426bdf83613e34",
+   "sourceSha256": "c3630cffe872578b4abc698d9b9c6ded565ac87d510fd7a08c4220c721b8c61d",
+   "exact": false
+  },
+  "licenses/tauri-plugin-opener/LICENSE_MIT": {
+   "sha256": "9298f4d68d33a44fb63005697bb15eebddfa23024abd981ffe8b899dc99dccf1",
+   "sourceSha256": "89ff9689dcf9dd53968785d05a26f7898bb169dbfcada8d032b3e68cf0d55607",
+   "exact": false
+  },
+  "licenses/tauri-plugin-opener/LICENSE_APACHE-2.0": {
+   "sha256": "9264a6b3c134511ccfcae48ed3808320688ae6933ec4fc547476a005095fc1ef",
+   "sourceSha256": "0cec06e0e55fbc3dc5cee4fca9b607f66cb8f4e4dbcf3b3c013594dd156732e9",
+   "exact": false
+  },
+  "licenses/tauri-plugin-opener/changes.md": {
+   "sha256": "97d69f043a65ef1787fbef9edaa4e20bf9909bfd1ae5f938ef912f2be01812bd",
+   "sourceSha256": "97d69f043a65ef1787fbef9edaa4e20bf9909bfd1ae5f938ef912f2be01812bd",
+   "exact": true
+  }
+ },
+ "release": false
+}

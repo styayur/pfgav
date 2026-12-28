@@ -1,0 +1,16 @@
+{
+ "url": "https://pypi.org/pypi/Pillow/json",
+ "observed": "2026-12-28T00:57:17.915970+00:00",
+ "latest": "13.0.0",
+ "advisories": [
+  {
+   "id": "GHSA-rr9w-vmjp-9cg9",
+   "aliases": [
+    "CVE-2026-137940"
+   ],
+   "fixed_in": [],
+   "link": "https://osv.dev/vulnerability/GHSA-rr9w-vmjp-9cg9",
+   "withdrawn": null
+  }
+ ]
+}

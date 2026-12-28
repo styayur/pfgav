@@ -1,0 +1,28 @@
+# 许可证与发行核验记录
+
+2026-12-28 UTC。**全账户验收 BLOCKED**。首次集中巡检发现五处输入变更。本记录保留复核时的证据，服务状态以修复合并后在主线执行的 [Portfolio audit](https://github.com/styayur/portfolio-governance/actions/workflows/portfolio-audit.yml) 为准。巡检成功只证明该工作流覆盖的规则通过。
+
+## 范围与证据
+
+以永久 ID 对照两套接口，覆盖 47 个公开仓库和 4 个私有仓库。私有材料在隔离目录复核，公开记录仅含总数。未修改个人主页、旧标签、历史附件、基本制度或豁免。主线、被审提交、部署和发行独立登记，观察期间有并行提交。最大风险是把主线上的修复当成已经交付给用户的内容。
+
+机器结果见 [closure.json](../../evidence/licensing/assurance/closure.json)。同目录中各表为 UTF-8 JSON 经 gzip 压缩。portfolio 按永久 ID 登记，ledger 记录施工范围，pulls 提供 PR、提交、检查链接、源码包摘要和文件核对。flags 列出 33 个仓库的 64 个标记及分类依据。未能确定范围的记录保留阻塞，未用例外冲抵。原始注册表和历史报告继续保留。
+
+## 已执行的修复与限制
+
+* [calligra #112](https://github.com/styayur/calligra/pull/112) 已纳入 #111 的 Web 安全修复。固定提交的 14 个授权对象再次匹配。原 21 项整改合并 20 项，授权对象合计 101 个，其中 87 个已合并。[原生检查](https://github.com/styayur/calligra/actions/runs/52195017621) 中 Web、Android、Windows 成功，API 在依赖审计失败。API 回归 161 项通过。Pillow 13.0.0 的 [GHSA-rr9w-vmjp-9cg9](https://github.com/advisories/GHSA-rr9w-vmjp-9cg9) 涉及 ImageMath 整数运算导致进程异常退出。未发现应用直接使用该接口，仍需排查间接调用。观察时 [PyPI](https://pypi.org/pypi/Pillow/json) 无修复版本，见 pillow.json。保留阻断，待可验证的修复可用后重跑 API、安全、视觉和发布验证。
+* [compoto #84](https://github.com/styayur/compoto/pull/84) 在桌面端保留 opener 许可和改动记录，调整其 Linux/BSD 适配，锁定 zbus 6.9.0。[CI](https://github.com/styayur/compoto/actions/runs/52194744681) 和[已发布安装器测试](https://github.com/styayur/compoto/actions/runs/52196859573) 通过。v0.2.0 的 NSIS 清单未见独立许可文件。[#85](https://github.com/styayur/compoto/pull/85) 已合入六份随包文件及安装和卸载校验。[预览构建](https://github.com/styayur/compoto/actions/runs/52197707002) 下载后，三份与 Git 字节一致，另三份只差换行。见 preview.json。此证据不能替代新版签名发行、完整传递许可或 Linux 桌面实测。
+* [PearLite727 #34](https://github.com/styayur/pearlite727/pull/34) 修复测试在初始化完成前判断菜单、保存后在事务提交前读取状态的时序风险。等待界面、焦点、保存提示和 IndexedDB 提交，再校验刷新后状态。Chrome、Firefox、WebKit 各用桌面与触摸模式运行三轮，共 18 个会话无报告错误。触摸与桌面覆盖不同交互，未证实旧超时只有一个原因。
+* [治理中枢 #112](https://github.com/styayur/portfolio-governance/pull/112) 增加制品核验、来源绑定和例外到期检查。[首次集中巡检](https://github.com/styayur/portfolio-governance/actions/runs/52196717767) 的 5 处变动分别涉及中枢脚本、V2Wpro 导出、Jielliuq 样例、Skimmer-Scraper 内嵌包及 Entomarium 素材。按固定 Git 对象核对后重新生成登记表。两份内嵌 TGZ 都含许可正文，分别为 AGPL-3.0-only 和 MIT。Entomarium 现有 3,086 条图片声明，2,531 条 CC BY 与 555 条 CC0，均含来源、署名、修改、条款与摘要。尚未逐张取得独立上游确认。OPin 的原始 87 条链接继续保留来源边界。
+
+## 依赖与发行
+
+dependencies 保留最初 444 行和每行处置。309 个工作流引用、44 个依赖图根节点、50 行有精确包正文、5 行仅有声明、36 行仍需核实解析或工作区关系。工具引用中 286 行关联上游正文，其他行见具体引用证据。terms 保存包级证据，工作流正文见上一级 actions-notices.json.gz。受限的 7z-wasm 仍需核实实际捆绑、对应源码和 unRAR 限制。复合表达式和第三方子组件分别复核。未按包名推断授权，未把工具引用自动计入制品。
+
+history 覆盖 39 仓 320 个已公开 Release，映射至按仓去重的 309 个提交。artifacts 逐项列出 1,980 个附件的 URL、摘要、来源和缺口。current 单列 33 个 Latest 的 194 个附件。公开取证截止时 189 个 Latest 附件通过长度与摘要核对。媒体范围保留未核。sboms 保存 90 份基于附件的 Syft CycloneDX 扫描，空结果或只识别封装器时不能推定没有捆绑依赖。proofs 保存 GitHub 验证回执，25 个附件可按签名主体、摘要、工作流和源提交关联。工作流候选、同名文件、源码 ZIP 和摘要相符均不能独立证明构建来源。未宣称字节级复现。历史风险列表示标签层的待核起点，以附件级别的实际结果细分。
+
+sites 覆盖 24 个 Pages 站点。入口及部署提交的固定源树均可访问。只有一个首页 HTML 直接提供精确提交链接，另有站点在资源中包含版本字符串。动态界面需另验。部署回执与固定源树可用，仍不足以证明全部生产页面具备可见、准确的源码和第三方声明入口。
+
+## 持续运行
+
+按[维护手册](decision-tree.md)复算注册表、验证例外和制品、保存失败证据并复查生产站点。新版本须重新核对实际安装内容和来源。只在能确认权属时更新授权。构建失败、证据缺失和历史限制分别记录。此报告仅记录工程核验范围。
