@@ -55,6 +55,37 @@ alerts and reports missing reads separately. Scheduler distinguishes failed or
 overdue slots from absent first receipts. Platform coverage is public only.
 These fields do not grant approval or certify release artifacts.
 
+## Minimal Assurance Policy v1
+
+Use these gates for current portfolio acceptance from Assurance VI onward.
+Keep earlier verdicts and underlying audit results intact. Use the audit
+receipt below for service health. Product checks, release safeguards and
+repository rules still apply.
+
+| Gate | Minimum evidence |
+| --- | --- |
+| G1 | A successful governance run covers the expected scope and applies the baseline policies. |
+| G2 | License and notice boundaries are clear. No known material grant issue remains unaddressed. |
+| G3 | No unaddressed serious security risk affects a primary download, including a preview recommended to users. |
+| G4 | Current stable downloads work and match available checksums. |
+| G5 | Tags resolve to the intended source. Published versions and primary packages agree with it under the project's version scheme. |
+| G6 | Each production site maps to a specific deployed commit. |
+| G7 | Core builds, tests, release jobs and deployments work on their intended triggers. |
+| G8 | Serious historical risks have visible warnings, isolation or remediation. |
+| G9 | Another maintainer can reproduce key decisions using identified inputs and checks. |
+
+Reuse results while their inputs match. Check changed commits, deployments,
+asset identities and advisories. A fixed candidate cannot clear a shipped
+binary. Record the affected object and next action for each exception.
+Keep a compact inventory, gate results and checksums.
+
+Use `BLOCKED` for a failed minimum or missing evidence essential to decide it.
+Use `ACCEPTED_WITH_WARNINGS` when only non-blocking issues remain and
+`ACCEPTED` when all nine pass without warnings. Incomplete component SBOMs,
+missing historical build proofs, incomplete enforcement across release paths
+and auxiliary job failures alone do not block acceptance. Reassess any gap
+that affects licensing, safety or a core user path.
+
 ## Accepting an audit
 
 Run the existing Portfolio audit on main after self-checks finish. For a

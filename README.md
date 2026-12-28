@@ -4,7 +4,7 @@
 
 This repository maintains policies, tests and public repository audits for [styayur](https://github.com/styayur). Each product owns its CI, security checks, releases and deployment. GitHub Rulesets enforce required checks on the current PR head. Eligible changes use repository-local native auto-merge where enabled. Maintainers review workflow and permission changes.
 
-[Repository health and admission records](docs/INTEGRITY.zh-CN.md) · [Autonomy acceptance](docs/AUTONOMY.zh-CN.md)
+[Minimal Assurance Policy v1](docs/automation.md#minimal-assurance-policy-v1) · [Repository health and admission records](docs/INTEGRITY.zh-CN.md) · [Autonomy acceptance](docs/AUTONOMY.zh-CN.md)
 
 ## Operations
 
