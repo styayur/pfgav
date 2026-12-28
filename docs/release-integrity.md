@@ -108,3 +108,24 @@ fail the step. Limits are 50 packages, 50,000 entries per archive, and
 1 GiB each for compressed size and total file data per archive. Use a
 read-only runner. No release permissions or secrets are needed. The action
 does not unpack nested components or resolve license obligations.
+
+## Read-only NSIS review
+
+Run in an isolated, read-only environment with a trusted, pinned 7-Zip CLI.
+Supply the original release name and independently verified digest. For example,
+
+```sh
+python scripts/nsis_inventory.py download --name app-setup.exe --sha256 "$SHA256" \
+  --tool "$SEVEN_ZIP" --required required.json --output installer.cdx.json
+```
+
+The optional requirements file maps internal paths (forward slashes) to
+lowercase SHA-256 digests from the reviewed source. Output must be new.
+The reader streams files without installing. An independent parser checks
+the observed solid NSIS LZMA layout, CRC, lengths, offsets and record digests.
+An unsupported format, missing requirement or unaccounted difference fails.
+The default also rejects unnamed records and size discrepancies. Add
+`--observation` only to investigate accounted gaps. Review `@unlisted/`,
+listed sizes and reconstructed uninstaller stubs separately. The CycloneDX
+1.6 file inventory is incomplete in both modes. It cannot establish the
+installed state, dependency licenses, a trusted signature or provenance.
