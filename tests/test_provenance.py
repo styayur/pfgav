@@ -53,7 +53,10 @@ from zipfile import ZipFile
 def test_bad_members(tmp_path, path):
     archive = tmp_path / "app"
     with ZipFile(archive, "w") as z:
-        z.writestr(path, "s")
+        z.writestr(path.replace("\\", "|"), "s")
+    # Windows normalizes separators when writing a ZipInfo. Exercise the raw bytes.
+    if "\\" in path:
+        archive.write_bytes(archive.read_bytes().replace(b"app|exe", b"app\\exe"))
     with pytest.raises(ValueError):
         bill(archive, hashlib.sha256(archive.read_bytes()).hexdigest(), "a.zip", "now")
 
