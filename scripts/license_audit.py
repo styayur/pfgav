@@ -1,5 +1,6 @@
 """Read-only license monitoring inside Portfolio audit. No issue or content token."""
 import argparse
+from datetime import datetime, date, timezone
 import concurrent.futures
 import hashlib
 import json
@@ -100,6 +101,17 @@ def observe(row, prior, rules, source=None):
                 review=flags(current, rules), fingerprints=fingerprints(current))
 
 
+def check_exemptions(records, scope, today):
+    seen = set()
+    for item in records:
+        key = (item["repositoryId"], item["scope"])
+        if (key in seen or key[0] not in scope.values()
+                or any(not item[field].strip() for field in ("scope", "owner", "reason", "evidence"))
+                or date.fromisoformat(item["expires"]) <= today):
+            raise ValueError("expired, duplicate, incomplete or unadmitted exemption")
+        seen.add(key)
+
+
 def monitor(directory):
     scope = load(POLICY / "observation-scope.json")
     prior = {r["id"]: r for r in load(POLICY / "license-inventory.json")["repositories"]}
@@ -121,6 +133,8 @@ def monitor(directory):
     (directory / "license-observations.json").write_text(json.dumps(report, indent=2), encoding="utf-8")
     counts = {k: sum(bool(r[k]) for r in observations) for k in ("changes", "review")}
     print(json.dumps(counts))
+    check_exemptions(load(POLICY / "license-exemptions.json")["exemptions"], scope,
+                     datetime.now(timezone.utc).date())
     if report["absentIds"] or counts["changes"]:
         raise SystemExit("Unreviewed license inputs or incomplete scan. Review the observation artifact.")
 

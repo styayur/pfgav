@@ -48,3 +48,17 @@ Use python scripts/license_gate.py REVIEW.json on a reviewed distribution manife
 For a root licensing.json listing exact Git blobs, FILE_GRANT_REVIEW blocks a changed, missing or unreadable scope. Review the new authors, content, histories and grant authority before proposing any replacement. A former grant remains scoped to the original bytes. Directory manifests have separate rules and still require human review.
 
 每次扫描重新比对文件路径和 Git 对象。清单所列文件发生变化、删除或被替换为符号链接时，暂停套用原另授范围。核验新增贡献和授权后才能调整清单。旧对象继续适用原条款。目录规则仍须人工复核。
+
+## 制品与部署复核 · Distribution and deployment
+
+在独立目录下载固定提交源码和发行附件。以发布平台、独立构建或签名清单的 SHA-256 核对原始附件。保留失败响应、长度、摘要和观察时间，逐个核对归档内声明的路径与原始字节。安装程序须在对应平台的隔离工作机完成安装、启动、声明访问和卸载。记录旧版共存、更新和恢复结果。使用实际制品生成清单，空扫描或仅能识别封装器时须回查安装后的文件与构建输入。
+
+运行 `python scripts/distribution_gate.py path/to/distribution.json`。使用 [离线测试](../../tests/test_distribution_gate.py) 的 bundle 函数查看最小字段结构。只在受信任的本地证据目录运行。每个附件单独提交一份记录。公开仓库的 repository、repositoryId 必须与准入表一致，version、commitSha、sourceUrl、license、buildWorkflow、buildRunId、artifact 和 artifactSha256 应分别对应发行版本、固定源树、适用条款、工作流和原始文件。notices 列出包内路径及正文 SHA-256。sbom 与 provenance 分别提供同目录的 file、sha256。review 嵌入原发行审核记录，含固定源码归档的 sourceSha256。持续巡检按 UTC 检查例外到期和重复范围，例外仍不改变漂移判定。
+
+该命令适用于 ZIP 和 TAR 的严格子集。CycloneDX JSON 应在 metadata.component 指明附件名、版本与 SHA-256。组件列表使用扁平结构，逐个对照审核记录中的捆绑及链接项。以真实组件版本和来源区分同名组件，无法无歧义表示时停止。声明路径与摘要来自独立审核。保留 AND 的全部义务、WITH 的特定例外和 OR 的实际选项。需单独复核声明正文、著作权和兼容性。
+
+先使用发行方的签名验证工具校验附件和签发身份，保存完整回执。对于 GitHub 原生证明，可用 `gh attestation verify ARTIFACT --repo styayur/REPOSITORY --format json`，核对签发工作流和源提交，提取已验证的 in-toto v1 声明。当前接口检查 SLSA v1 的主体、精确 Git 来源、工作流路径和运行尝试链接。结构一致不证明签名可信、组件覆盖完整或可复现。
+
+生产部署按最后一次成功的环境回执定位，比较部署 SHA、页面内版本与实际来源链接。重新访问线上站点、交互界面、通知和固定源码下载。未发布的主线提交单列。重命名按永久 ID 对账，归档与历史标签单独维护。发现失配时保留原始快照，修复后另存新证据。私有项目以只读身份在受限目录核对，公开报告只列总数。按仓库 ID、提交、附件 ID、运行及观察时间归档，保存独立摘要副本。恢复时先复算摘要，再重放登记表生成、离线门禁和线上回读。
+
+Run the distribution gate once per downloaded ZIP or TAR after authenticating the build statement. Retain the original bytes, verified signature receipt, review, flat CycloneDX inventory, SLSA statement and installation results. The command verifies internal consistency and the public source archive. It cannot certify the signer, component completeness, compatibility, installer behavior or the live deployment. Unsupported formats require a separate review. Keep historical grants and failed checks available for replay.

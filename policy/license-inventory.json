@@ -1907,7 +1907,7 @@
       "assets": {
         "data": 9,
         "media": 11,
-        "vendor": 122
+        "vendor": 146
       },
       "boundaries": {
         "LICENSE": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
@@ -1917,21 +1917,24 @@
         "security/glib-regression/LICENSE-APACHE-2.0": "16e96a57b9891bac5f8cdfae39b33bd100c258a5",
         "src-tauri/src/licenses/mod.rs": "ab173e9cc270c01a40711dc84c49385fa1277115",
         "vendor/glib/COPYRIGHT": "aabc43fe2c90345b52634bd0c73c7fd423eb4848",
-        "vendor/glib/LICENSE": "64a801a7baf36086abdeef709e60b2c062d584d1"
+        "vendor/glib/LICENSE": "64a801a7baf36086abdeef709e60b2c062d584d1",
+        "vendor/tauri-plugin-opener/LICENSE.spdx": "cdd0df5ad76e63d23a80834469609c1d8109ff2e",
+        "vendor/tauri-plugin-opener/LICENSE_APACHE-2.0": "4947287f7b5ccb5d1e8b7b2d3aa5d89f322c160d",
+        "vendor/tauri-plugin-opener/LICENSE_MIT": "4d75472566358fac0eed03625b37d1837a33dfe2"
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "c5edee4d5b442807fdcf52f595aedc292de5ae1e",
+      "default_branch_sha": "c0af032c1740e908b1c7ee011370c4143d62da10",
       "evidencePath": "docs/licensing.md",
-      "files": 366,
+      "files": 391,
       "fingerprints": {
-        "assets": "d37a9afdacca7627e7fcb653424c1eb4ccf221735c6312c71bb1e799aa7e5703",
-        "dependencies": "25d8ede836919c1e426fcb696d6cb1f8a7282b584684b74b9d13d238550654b1",
-        "locks": "f43591da4048293f315352cca3ead98de75d115e6166d38bf8f5c4a3cb7e4b70",
-        "manifests": "29cda9137263b641d90e1efa62fa5b748bd55dbabc30c0ff0708db20edc520ab",
-        "notices": "0008fe5b4000bf53e693105caf0e0703c4e25c368ab6d3488b8858dd81e27efc",
-        "readme": "7a9051d41d72db07c7047cc601efadea123854ee8e52d8afa10d1215afbbca07",
-        "spdx": "79db1abaf85cb0e671fd9fe7a01308eaf0d30ace1e6b10254474789e560371bc",
+        "assets": "08b1145f9b7aee8fbe50ebae54fbcf90200249196447349d3e432b0cc75359ea",
+        "dependencies": "1e0ef4d06b92f21dbadbaa7a35d5790ba0bcbf8849aaa9ee96eaac09cecf0504",
+        "locks": "c3996bdd28e79349b040fe1e2e7a689833fa36af603360ff1bf894aa149685fa",
+        "manifests": "8c6038a85565d770eeb41a952e47b942e740dcd45d9457195c7be08460e8d0da",
+        "notices": "7c0b80b1a426ae521823079753079de5245c0f49711f7d4c7cefdfcfb2fc4257",
+        "readme": "ecdc86b1f162d581b1f96e24598f795cf7925849d629b2d0a0be23dd381cb2de",
+        "spdx": "16f8237924c5ea8d97b6ef20c3d5799f299f322b714fe7e0ec51d87d06655b13",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -1971,14 +1974,15 @@
         "de627f98e29ed379eb1ac85c484d20b080eeaee6",
         "35217c9ab396bb129e4a463bd0d4f1ebaeea0a42"
       ],
-      "lockedEntries": 543,
+      "lockedEntries": 524,
       "manifests": {
         "fixtures/scanner-smoke/package-lock.json": null,
         "fixtures/scanner-smoke/package.json": null,
         "package.json": "AGPL-3.0-only",
         "security/glib-regression/Cargo.toml": null,
         "src-tauri/Cargo.toml": "AGPL-3.0-only",
-        "vendor/glib/Cargo.toml": "MIT"
+        "vendor/glib/Cargo.toml": "MIT",
+        "vendor/tauri-plugin-opener/Cargo.toml": "Apache-2.0 OR MIT"
       },
       "mirror": false,
       "name": "compoto",
@@ -1991,7 +1995,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "c5edee4d5b442807fdcf52f595aedc292de5ae1e",
+      "reviewedCommit": "c0af032c1740e908b1c7ee011370c4143d62da10",
       "skipped": 2,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -4072,7 +4076,7 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "4ef68c3a4ad068ae293745405d0ca310eb214550",
+      "default_branch_sha": "87f3bd3be0473f89fe3603ad26eb384c903a5b0a",
       "evidencePath": "docs/DATA-POLICY.md",
       "files": 167,
       "fingerprints": {
@@ -4134,7 +4138,7 @@
       "reason": "MIT 允许应用再许可，原教材和测试授权保留。Rapier 0.19.3 为 Apache，历史 Three.js 声明不删除，外部实验数据须按来源引用。",
       "releases": 17,
       "review": [],
-      "reviewedCommit": "4ef68c3a4ad068ae293745405d0ca310eb214550",
+      "reviewedCommit": "87f3bd3be0473f89fe3603ad26eb384c903a5b0a",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
