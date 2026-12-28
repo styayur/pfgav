@@ -11,6 +11,45 @@
 
 See the [consolidation verification](PORTFOLIO-CONSOLIDATION.zh-CN.md) for the migration snapshot and rollback steps.
 
+## Controlled repairs
+
+The hosted watchdog remains read-only. It groups alerts by advisory, ecosystem,
+package and affected range. A change to the first patched version changes the
+receipt even if the alert ID stays the same. Check the native Dependabot PR and
+product tests before acting. A registry release alone cannot clear a gate.
+The daily collector reuses a complete branch history page for schedule evidence.
+It queries the specific workflow when the page is full.
+
+The owner can run the following command from a trusted checkout with GitHub CLI.
+Use a local journal outside the repository. Never run this with code from a PR.
+
+```sh
+python scripts/controlled_repair.py pearlite727 --mode plan --journal ../repairs.jsonl
+```
+
+Use `propose` to reconcile one reviewed README edit. Run again to observe its
+native checks. Use `merge` for a clean PR only when the same input, owner, head,
+base, required check providers and strict rules still match. Existing native
+auto-merge can finish first. Re-run to verify the merged file and main branch.
+A closed PR retires its key. An unexpected write result requires re-reading
+the deterministic branch before any retry. Read failures back off twice.
+A changed base, foreign commit, extra file, permission error or concurrent
+product PR stops writes. Never force-update or delete a conflicting branch.
+Rollback uses a regular revert PR. Removing a recipe disables that repair.
+
+Only the literal blob-bound link in RECIPES is admitted. Dependency, workflow,
+permission, architecture, data, licensing and product changes require separate
+review. Do not give the observation App write permissions. Receipts contain
+public identifiers only. Do not publish the local journal automatically.
+
+The accepted receipt adds seven dimensions. Active failures precede pending
+evidence, required owner review and external waiting in remediation. Governance
+uses the completed audit receipt. Compliance counts unverified workflow controls.
+Portfolio health retains the audit classification. Supply chain counts observed
+alerts and reports missing reads separately. Scheduler distinguishes failed or
+overdue slots from absent first receipts. Platform coverage is public only.
+These fields do not grant approval or certify release artifacts.
+
 ## Accepting an audit
 
 Run the existing Portfolio audit on main after self-checks finish. For a

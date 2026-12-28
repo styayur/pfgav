@@ -5,6 +5,7 @@ from pathlib import Path
 
 from audit_portfolio import gh_json
 from autonomy import finalize
+from closure import dimensions
 from incremental import CENTRAL, verified_archive
 
 
@@ -32,7 +33,9 @@ def accept(run_id):
                 or sum(summary["changes"].values()) != len(rows)):
             raise ValueError("Incomplete or mismatched audit")
     head = gh_json([base + "/branches/main"])["commit"]["sha"]
-    return dict(finalize(run, summary, head, artifact), sha=head, artifact_id=artifact["id"],
+    verified = finalize(run, summary, head, artifact)
+    return dict(verified, dimensions=dimensions(rows, inventory["repositories"], verified),
+                sha=head, artifact_id=artifact["id"],
                 digest=artifact["digest"], repositories=len(ids), workflows=len(rows))
 
 
