@@ -1,12 +1,12 @@
 {
- "asOf": "2026-12-28T01:04:47.872774+00:00",
- "basis": "52196717767",
- "GOVERNANCE_SERVICE": "DEGRADED",
+ "asOf": "2026-12-28T01:16:05.189665+00:00",
+ "basis": 52199974340,
+ "GOVERNANCE_SERVICE": "OPERATIONAL",
  "PORTFOLIO_LICENSING_ACCEPTANCE": "BLOCKED",
  "gates": {
   "G1": {
-   "status": "BLOCKED",
-   "reason": "覆盖身份已核，登记表变更待主线复验"
+   "status": "PASSED",
+   "reason": "51 个永久 ID 对账，47 个公开快照指纹无漂移，4 个受限快照单列。"
   },
   "G2": {
    "status": "BLOCKED",
@@ -29,16 +29,16 @@
    "reason": "站点授权与精确版本入口未全数证实"
   },
   "G7": {
-   "status": "BLOCKED",
-   "reason": "标签已映射，历史证据和仍公开的制品有待核项"
+   "status": "REVIEW",
+   "reason": "320 项 Release 均已登记，历史附件证据有缺口。未用历史限制免除仍在分发的义务。"
   },
   "G8": {
-   "status": "BLOCKED",
-   "reason": "首次集中巡检发现 5 处输入变更，等待主线复跑"
+   "status": "PASSED",
+   "reason": "主线巡检成功，47 个登记对象无变化，454 项测试通过。保留原有复核和工作流健康记录。"
   },
   "G9": {
    "status": "BLOCKED",
-   "reason": "部分附件和站点完成独立回读，范围尚不完整"
+   "reason": "回读合并源码、8 份关键附件和 24 个站点。单一浏览器入口存在加载超时，二进制及站点完整范围未证实。"
   }
  },
  "scope": {
@@ -55,8 +55,33 @@
   "mergedGrants": 87
  },
  "levels": {
-  "digest": 1836,
-  "insufficient": 119,
+  "digest": 1870,
+  "insufficient": 85,
   "verified-origin": 25
- }
+ },
+ "run": {
+  "databaseId": 52199974340,
+  "headSha": "13707753b8e42a5bf85f8d504190d7c9ba3bf7c2",
+  "url": "https://github.com/styayur/portfolio-governance/actions/runs/52199974340",
+  "conclusion": "success",
+  "createdAt": "2026-12-28T01:08:16Z",
+  "updatedAt": "2026-12-28T01:13:51Z",
+  "jobs": [
+   {
+    "name": "audit",
+    "conclusion": "success",
+    "url": "https://github.com/styayur/portfolio-governance/actions/runs/52199974340/job/161419291784"
+   }
+  ],
+  "scope": "registered public repos only. Private verification separate. Health and licensing acceptance tracked separately."
+ },
+ "latestLevels": {
+  "digest": 165,
+  "verified-origin": 25,
+  "insufficient": 4
+ },
+ "centralTests": 454,
+ "publicInputDrift": 0,
+ "privateEvidence": "separate",
+ "recheckedDownloads": 8
 }
