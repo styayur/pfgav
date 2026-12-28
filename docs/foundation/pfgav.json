@@ -9,17 +9,22 @@
   "security": "Preserve native rules, CodeQL, dependency checks and the SECURITY.md disclosure route. Never grant writes to observation credentials.",
   "channels": [
     "GitHub Releases for versioned source, Python distributions and SHA-256 checksums",
-    "GitHub Pages for the bilingual specification"
+    "GitHub Pages for the bilingual specification",
+    "PyPI for identical wheel and source distribution after Trusted Publisher authorization"
   ],
   "verification": [
     "python -m pytest -q",
     "Current PR and main checks, including all configured CodeQL languages",
-    "Foundation acceptance F1 through F14"
+    "Foundation acceptance F1 through F14",
+    "Empiricism acceptance matrix and public channel reconciliation"
   ],
   "automation": [
     "Anonymous read-only public audit",
     "Reference watchdog and audit within the reviewed public scope",
-    "Separate Project sync under its existing plan and credential"
+    "Separate Project sync under its existing plan and credential",
+    "Separately authorized, reversible local review branch for a missing security link"
   ],
-  "cost": {"max_gets": 60}
+  "cost": {
+    "max_gets": 60
+  }
 }

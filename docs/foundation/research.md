@@ -24,9 +24,13 @@ CeBASE 报告记录特定软件工程实验室的缺陷率与开发成本随时�
 
 ## Design decisions · 本框架的选择
 
-The ten [principles](../../pfgav/specification.json), the single owner’s approval boundary and the equal PGI weights are PFGAV design decisions. These sources supply neither a validation of those weights nor an endorsement of PFGAV.
+The ten [principles](../../pfgav/specification.json), the single owner’s approval boundary and the historical PGI 0.1 weights are PFGAV design decisions. These sources supply neither a validation of those weights nor an endorsement of PFGAV.
 
-十项原则、单一主人的认可边界及 PGI 等权方案由 PFGAV 自行提出。以上资料未验证这些权重，也未为 PFGAV 背书。
+十项原则、单一主人的认可边界及 历史 PGI 0.1 等权方案由 PFGAV 自行提出。以上资料未验证这些权重，也未为 PFGAV 背书。
+
+PGI 0.2 reports separate diagnostic dimensions. The reference cohort tests client behavior and cannot establish a causal link to governance outcomes.
+
+PGI 0.2 分维度诊断风险。参考样本用于测试客户端行为，无法据此推断治理效果的因果关系。
 
 ## Open hypotheses · 待验证假设
 

@@ -20,10 +20,13 @@ For a local install, use Python 3.11+ in a virtual environment at the root of a 
 python -m pip install .
 pfgav audit styayur/pfgav --contract docs/foundation/pfgav.json
 pfgav verify
+pfgav score
 pfgav gui
 ```
 
 The audit reads public identity, default head and branch protection without a token. It writes `.pfgav/audit.json` locally. The viewer binds to `http://127.0.0.1:8765/` until Ctrl+C. A successful observation covers those inputs only. See [measurement limits and exit codes](docs/foundation/README.md#reading-a-result).
+
+[Empiricism](docs/empiricism/README.md) on main includes [PGI 0.2](docs/empiricism/measurement.md) risk diagnostics, cache revalidation and CI usage. Check [release records](https://github.com/styayur/pfgav/releases) and matching artifact digests for published versions and channels.
 
 ## Reference deployment
 

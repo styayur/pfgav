@@ -45,7 +45,7 @@ def test_init_and_local_workflow(run, capsys):
     assert result["requests"] == 2
     assert run("report") == result
     assert run("verify")["digest"] == result["digest"]
-    assert run("score")["interval"] == [10, 100]
+    assert len(run("score")["gaps"]) == 9
     assert run("doctor")["status"] == "PASS"
     assert cli.main(["report"]) == 0
     human = capsys.readouterr().out
@@ -77,7 +77,7 @@ def test_scope_contract_and_eligibility(run):
 def test_invalid_inputs_and_partial_exit(run):
     result = run("audit", "ada/tool", "--budget", "1", exit_code=1)
     assert result["status"] == "PARTIAL"
-    assert run("score", exit_code=1)["score"] == 0
+    assert run("score", exit_code=1)["risks"] == ["P07"]
     assert run("audit", "ada/denied", exit_code=3)["status"] == "RESTRICTED"
     assert run("verify", exit_code=3)["integrity"] == "VERIFIED"
     run("audit", "ada/../secrets", exit_code=2)

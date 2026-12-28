@@ -467,8 +467,8 @@
             "zh": "仅限 styayur 参考部署"
           },
           "verify": {
-            "en": "Compare effective scope with the reviewed IDs. Preview manual Project changes with an empty plan digest and verify the receipt.",
-            "zh": "对比实际范围与已审 ID。手动同步时留空计划摘要预览，核对回执。"
+            "en": "Check the public ID map, effective read grants and current workflow receipts. The separate repair tool requires a signed, expiring plan before it can create a local review ref.",
+            "zh": "核对公开 ID、实际只读权限和当前工作流回执。独立整改工具须先核验签名和授权时限，才可创建本地待审引用。"
           },
           "exception": {
             "en": "Keep limited repairs on their own trusted path. Do not add a central merge gate, privileged bot or mandatory AI review.",
@@ -514,8 +514,8 @@
             "zh": "查看公开仓库"
           },
           "text": {
-            "en": "Run pfgav audit styayur/pfgav --output .pfgav/audit.json and then pfgav gui .pfgav/audit.json to inspect the snapshot locally.",
-            "zh": "运行 pfgav audit styayur/pfgav --output .pfgav/audit.json，再运行 pfgav gui .pfgav/audit.json 在本地查看快照。"
+            "en": "Run pfgav audit styayur/pfgav, then pfgav score and pfgav gui. Use pfgav costs OWNER/REPO RUN_ID for one public Actions attempt.",
+            "zh": "运行 pfgav audit styayur/pfgav，再运行 pfgav score 和 pfgav gui。用 pfgav costs OWNER/REPO RUN_ID 查看一次公开 Actions 运行的消耗。"
           },
           "scope": {
             "en": "Public identity, default head and branch protection",
@@ -565,26 +565,26 @@
         {
           "id": "M00",
           "title": {
-            "en": "PFGAV Governance Index 0.1",
-            "zh": "PFGAV 治理指数 0.1"
+            "en": "PFGAV Governance Index 0.2",
+            "zh": "PFGAV 治理指数 0.2"
           },
           "text": {
-            "en": "Ten equal-weight dimensions map to the ten principles. Only native protection and API budget have implemented proxies. A high verified score can coexist with low coverage.",
-            "zh": "十个等权维度对应十项原则。仅原生保护和 API 预算有已实现的代理指标。已验证得分高时，覆盖率仍可能很低。"
+            "en": "Diagnose failed controls first. Report maturity by principle, observation coverage and evidence credibility separately. Never rank projects or override a native gate.",
+            "zh": "优先诊断失效控制，分别报告各原则的成熟度、观测覆盖率与证据可信度。不得用于项目排名或覆盖原生门禁。"
           },
           "scope": {
-            "en": "One public audit snapshot. P, F and U count passes, failures and unknowns. P + F + U = 10.",
-            "zh": "单份公开审计快照。P、F、U 分别为通过、失败、未知数，P + F + U = 10。"
+            "en": "One current audit. Only M01, M04 and M07 use direct observations. The others require a prior inventory and local receipts bound to one public repository ID and commit.",
+            "zh": "针对一次有效审计。仅 M01、M04、M07 使用直接观测，其余各项需以预先确定的清单和本地回执绑定单一公开仓库 ID 与提交。"
           },
           "verify": {
-            "en": "Verified score = 100P/(P+F) or null if none verified. Coverage = 10(P+F)%. Possible total = [10P, 10(P+U)]%. Round to two decimals.",
-            "zh": "已验证得分 = 100P/(P+F)，无已验证项为 null。覆盖率 = 10(P+F)%。总分可能区间为 [10P, 10(P+U)]%。保留两位小数。"
+            "en": "For N declared cases, report 100 × successes / N only with all N observed and N > 0. Any failure remains a risk even with gaps. Coverage is 10% per complete dimension. M04 measures reuse only.",
+            "zh": "声明 N 个样本，N > 0 且全部可观测时才报告 100 × 成功数 / N。部分样本缺失时仍保留已知失败风险。每项完整观测贡献 10% 覆盖率。M04 仅度量复用。"
           },
           "exception": {
-            "en": "Weights are exploratory. PGI cannot override risks, become a merge gate, rank projects or classify accounts.",
-            "zh": "权重为探索性设定。PGI 不得覆盖风险、成为合并门禁、用于项目排名或账户分级。"
+            "en": "Unknown rates are null. Direct observations support conclusions within scope. Partial or local evidence has limited confidence. A digest alone cannot authenticate a receipt.",
+            "zh": "未知比率为 null。直接观测的结论仅在范围内成立。部分证据或本地回执置信度有限，摘要本身不能证明回执真实。"
           },
-          "algorithm": "0.1"
+          "algorithm": "0.2"
         },
         {
           "id": "M01",
@@ -601,15 +601,14 @@
             "zh": "活跃软件和静态站点"
           },
           "verify": {
-            "en": "Fail on any observed unprotected branch in scope. Pass only for a complete inventory with at least one applicable branch and all applicable branches protected.",
-            "zh": "范围内任一适用分支证实未保护即失败。仅清单完整、至少一个适用分支且所有适用分支均受保护才通过。"
+            "en": "Count protected default branches by public repository ID and observed commit. Require the complete inventory for a rate. An observed unprotected branch remains a risk.",
+            "zh": "按公开仓库 ID 和实测提交统计受保护默认分支。清单完整时才计算比率，已证实的无保护分支始终列为风险。"
           },
           "exception": {
-            "en": "Otherwise UNKNOWN. A protection flag cannot establish which checks ran.",
-            "zh": "其余为 UNKNOWN。保护标志不能证明具体检查已运行。"
+            "en": "Without an applicable profile the result is UNKNOWN. A protection flag cannot prove which checks ran.",
+            "zh": "无适用配置时为 UNKNOWN。保护标志不能证明具体检查已运行。"
           },
           "principle": "P01",
-          "weight": 1,
           "implemented": true
         },
         {
@@ -627,16 +626,15 @@
             "zh": "原生发行路径"
           },
           "verify": {
-            "en": "Compare isolated successful candidate runs with all declared paths.",
-            "zh": "比较隔离环境中成功的候选运行与所有声明路径。"
+            "en": "Count isolated successes with a candidate digest among all declared release paths. Verify observer access was absent in each drill.",
+            "zh": "在全部已声明发行路径中统计隔离成功且留有候选制品摘要的路径。逐次确认演练时没有观察权限。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. A workflow file cannot prove runtime independence.",
-            "zh": "未实现，UNKNOWN。工作流文件无法证明运行独立性。"
+            "en": "Missing runs leave the rate UNKNOWN. A workflow definition cannot establish runtime independence.",
+            "zh": "缺少运行记录时比率为 UNKNOWN。工作流定义无法证明实际运行独立。"
           },
           "principle": "P02",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M03",
@@ -653,16 +651,15 @@
             "zh": "有效凭据与作业"
           },
           "verify": {
-            "en": "Count compliant operations against the reviewed grants matrix.",
-            "zh": "依据已审授权矩阵统计符合要求的操作占比。"
+            "en": "Count jobs whose effective grants stay within reviewed scopes and levels. Observers must hold only read grants even if the plan permits writes.",
+            "zh": "统计实际授权未超出已审范围与等级的作业。即使计划允许写入，观察作业仍须仅有读权限。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. Public metadata cannot establish effective grants.",
-            "zh": "未实现，UNKNOWN。公开元数据无法证明实际授权。"
+            "en": "Without a complete grants inventory the rate is UNKNOWN. Never infer grants from public workflow text.",
+            "zh": "缺少完整授权清单时比率为 UNKNOWN。不得由公开工作流文本推断实际权限。"
           },
           "principle": "P03",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M04",
@@ -671,24 +668,23 @@
             "zh": "证据效率"
           },
           "text": {
-            "en": "Which applicable facts were reused?",
-            "zh": "适用事实中复用了哪些？"
+            "en": "How often did revalidation allow reuse?",
+            "zh": "复验后有多少次可以复用？"
           },
           "scope": {
-            "en": "Facts eligible for reuse",
-            "zh": "符合复用条件的事实"
+            "en": "Conditional branch GETs in one audit",
+            "zh": "单次审计中的分支条件 GET"
           },
           "verify": {
-            "en": "Divide verified cache hits by eligible facts, matching inputs and expiry.",
-            "zh": "按输入与时效核对，以已验证命中数除以可复用事实数。"
+            "en": "Reuse rate = 100 × revalidated hits / conditional GET attempts. Include retries and failed attempts. Bind cache entries to identity, inputs and expiry.",
+            "zh": "复用率 = 100 × 复验命中数 / 条件 GET 尝试数。包括重试和失败请求。缓存按身份、输入与时效绑定。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. Fresh observations may be required even with a matching hash.",
-            "zh": "未实现，UNKNOWN。摘要相同也可能需要实时观测。"
+            "en": "No attempts means UNKNOWN. A fresh response can be necessary. This rate contributes no maturity or risk judgment.",
+            "zh": "没有条件请求时为 UNKNOWN。获取新响应可能是必要操作，比率不参与成熟度或风险判断。"
           },
           "principle": "P04",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M05",
@@ -705,16 +701,15 @@
             "zh": "故障夹具中的已知缺口"
           },
           "verify": {
-            "en": "Count correctly reported gaps against injected gaps.",
-            "zh": "统计正确报告的缺口占注入缺口的比例。"
+            "en": "Count injected denials reported as RESTRICTED and network, incomplete or rate-limit faults reported as UNKNOWN across the declared cases.",
+            "zh": "在已声明样本中，统计拒绝访问被报告为 RESTRICTED，以及网络、数据残缺或限流故障被报告为 UNKNOWN 的次数。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. Fixtures cannot cover all real faults.",
-            "zh": "未实现，UNKNOWN。夹具无法覆盖全部真实故障。"
+            "en": "An omitted finding in a recorded run fails that case. A missing receipt leaves the rate UNKNOWN. Drills cannot cover all real faults.",
+            "zh": "已记录运行中漏报缺口即该项失败。缺失回执则比率为 UNKNOWN。演练无法覆盖全部真实故障。"
           },
           "principle": "P05",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M06",
@@ -731,16 +726,15 @@
             "zh": "已授权定时任务"
           },
           "verify": {
-            "en": "Divide successful unaided runs by expected runs using schedule receipts.",
-            "zh": "按调度回执计算无人干预成功次数占预期次数的比例。"
+            "en": "Count successful first scheduled attempts starting in each declared time window. Check run identity and event against the original schedule.",
+            "zh": "统计各预定窗口内按时启动且首次成功的定时运行。按原定调度核对运行 ID 与事件。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. Manual retries cannot demonstrate scheduled reliability.",
-            "zh": "未实现，UNKNOWN。手动重试无法证明调度可靠性。"
+            "en": "Manual retries receive no credit. Missing receipts leave the rate UNKNOWN. Never count one run twice.",
+            "zh": "手动重试不计为成功。缺失回执时比率为 UNKNOWN。不得重复计入同一次运行。"
           },
           "principle": "P06",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M07",
@@ -757,15 +751,14 @@
             "zh": "单次有界公开审计"
           },
           "verify": {
-            "en": "Fail when the GET budget cuts collection short. Pass for a complete nonempty inventory with every expected public ID and head SHA observed within the limit.",
-            "zh": "GET 预算导致采集提前结束即失败。仅清单完整非空且限额内取得全部预期公开仓 ID 与提交 SHA 才通过。"
+            "en": "One case per audit. A complete nonempty inventory with all expected heads inside the GET budget passes. A budget cutoff fails. Count every attempt.",
+            "zh": "每次审计为一个样本。非空清单完整且在 GET 预算内取得全部预期提交才通过。因预算截断即失败。每次尝试都计数。"
           },
           "exception": {
-            "en": "Otherwise UNKNOWN. API calls exclude human effort, agent tokens and CI minutes.",
-            "zh": "其余为 UNKNOWN。API 请求数未计入人工、Agent Token 与 CI 分钟。"
+            "en": "Other incomplete reads remain UNKNOWN. Provider throttling differs from budget exhaustion. GET counts omit human effort and CI costs.",
+            "zh": "其他未完成读取为 UNKNOWN。服务方限流与本地预算耗尽分开记录。GET 次数不含人工或 CI 成本。"
           },
           "principle": "P07",
-          "weight": 1,
           "implemented": true
         },
         {
@@ -783,16 +776,15 @@
             "zh": "隔离中断演练"
           },
           "verify": {
-            "en": "Compare unaffected successful checks with the healthy baseline under the same inputs.",
-            "zh": "输入相同时，比对无关检查成功数与健康基线。"
+            "en": "Count independent checks still succeeding during an injected outage. Require matching inputs and a healthy baseline per check.",
+            "zh": "统计故障注入时仍成功的独立检查。每项须绑定相同输入和成功基线。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. Unmeasured services cannot be inferred healthy.",
-            "zh": "未实现，UNKNOWN。无法推断未测服务健康。"
+            "en": "Without all matched drills the rate is UNKNOWN. Untested services have no inferred result.",
+            "zh": "缺少配对演练时比率为 UNKNOWN。不得推断未测服务的健康状态。"
           },
           "principle": "P08",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M09",
@@ -809,16 +801,15 @@
             "zh": "已授权停止演练"
           },
           "verify": {
-            "en": "Count operations halted within the agreed window against attempted stops.",
-            "zh": "统计约定窗口内成功停止的操作占尝试次数的比例。"
+            "en": "Compare elapsed milliseconds to the predeclared deadline for each authorized stop drill. Count only confirmed stops within the limit.",
+            "zh": "逐次对照已授权停止演练的实测毫秒数与预设期限。仅计入期限内确认停止的样本。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. A written policy cannot prove revocation.",
-            "zh": "未实现，UNKNOWN。书面制度无法证明撤权生效。"
+            "en": "An ongoing drill before its deadline remains UNKNOWN. A policy document cannot demonstrate revocation.",
+            "zh": "尚未到期且仍在进行的演练为 UNKNOWN。书面制度无法证明撤权生效。"
           },
           "principle": "P09",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         },
         {
           "id": "M10",
@@ -835,16 +826,15 @@
             "zh": "隔离集成"
           },
           "verify": {
-            "en": "Compare verified native capabilities after removal with the pre-removal inventory.",
-            "zh": "比对移除后已验证的原生能力与移除前清单。"
+            "en": "Count native capabilities still passing after verified removal. Preserve the pre-removal inventory, successful baseline and input digests for each capability.",
+            "zh": "统计确认移除后仍通过的原生能力。保留移除前的完整清单、逐项成功基线及输入摘要。"
           },
           "exception": {
-            "en": "Unimplemented, UNKNOWN. A local drill cannot certify every deployment.",
-            "zh": "未实现，UNKNOWN。局部演练无法证明全部部署。"
+            "en": "Missing paired runs leave the rate UNKNOWN. An isolated drill cannot certify other deployments.",
+            "zh": "缺少配对运行时比率为 UNKNOWN。隔离演练无法证明其他部署。"
           },
           "principle": "P10",
-          "weight": 1,
-          "implemented": false
+          "implemented": true
         }
       ]
     },
@@ -885,8 +875,8 @@
             "zh": "候选经验"
           },
           "text": {
-            "en": "Agents may propose lessons with linked facts, conditions and limits. Keep proposals separate from official knowledge.",
-            "zh": "Agent 可提出带有事实依据、适用条件和局限的经验建议。与正式知识分开保存。"
+            "en": "DEFERRED_INDEFINITELY. Preserve all nine Foundation candidates and their historical sources. Add no new entries or automatic approvals.",
+            "zh": "DEFERRED_INDEFINITELY。保留 Foundation 九类候选及其历史来源，禁止扩充或自动认可。"
           },
           "scope": {
             "en": "Proposed lessons",
@@ -916,8 +906,8 @@
             "zh": "官方直接知识语料"
           },
           "verify": {
-            "en": "Use only the approved register, empty in Foundation. Keep the decision, scope and content digest with any future admission.",
-            "zh": "仅使用正式登记册，Foundation 初始为空。今后准入须附决定、范围和内容摘要。"
+            "en": "The approved register remains empty and frozen. Check the three Foundation file digests. Deferral has no effect on release eligibility.",
+            "zh": "正式登记册保持空白并冻结。核对 Foundation 三份文件摘要。搁置不影响发行资格。"
           },
           "exception": {
             "en": "When authority is absent or the text changes, keep the item outside the approved register.",

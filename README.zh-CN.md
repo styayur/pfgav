@@ -20,10 +20,13 @@ uvx --from git+https://github.com/styayur/pfgav.git@main pfgav init
 python -m pip install .
 pfgav audit styayur/pfgav --contract docs/foundation/pfgav.json
 pfgav verify
+pfgav score
 pfgav gui
 ```
 
 审计无需令牌，读取公开仓库身份、默认分支提交和保护状态，并在本地写入 `.pfgav/audit.json`。查看器绑定到 `http://127.0.0.1:8765/`，按 Ctrl+C 退出。观测成功仅覆盖这些输入。参阅[度量局限与退出码](docs/foundation/README.zh-CN.md#解读结果)。
+
+[Empiricism](docs/empiricism/README.md) 在主线提供 [PGI 0.2](docs/empiricism/measurement.md) 风险诊断、缓存复验和 CI 消耗测量。正式版本与可用分发渠道以[发行记录](https://github.com/styayur/pfgav/releases)和对应制品摘要为准。
 
 ## 参考部署
 

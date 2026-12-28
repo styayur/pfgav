@@ -10,6 +10,8 @@ import tempfile
 
 from . import __version__, core
 from .github import GitHub
+from .costs import measure_run
+from .measurement import evaluate
 
 CONFIG = Path(".pfgav/config.json")
 SNAPSHOT = Path(".pfgav/audit.json")
@@ -29,7 +31,8 @@ def parser():
         ("init", "prepare a local scope for review, without granting permissions"),
         ("discover", "list verified public repository identities"),
         ("audit", "read public identity, default head and branch protection"),
-        ("score", "calculate experimental PGI from a verified snapshot"),
+        ("score", "diagnose risks and coverage from a verified snapshot"),
+        ("costs", "measure one public Actions run attempt and optional recorded charges"),
         ("verify", "validate snapshot integrity, freshness and consistency offline"),
         ("report", "read an audit offline"),
         ("doctor", "check the local installation offline"),
@@ -38,6 +41,13 @@ def parser():
         sub = commands.add_parser(name, help=help_text, description=help_text)
         if name != "gui":
             sub.add_argument("--json", action="store_true", default=argparse.SUPPRESS)
+        if name == "score":
+            sub.add_argument("--evidence", type=Path, help="local PGI evidence manifest and receipts")
+        if name == "costs":
+            sub.add_argument("target", metavar="OWNER/REPO")
+            sub.add_argument("run_id", type=int)
+            sub.add_argument("--billing", type=Path, help="local charge for this exact run attempt")
+            sub.add_argument("--budget", type=int, default=60)
         if name in ("init", "audit", "discover"):
             sub.add_argument("target", nargs=None if name == "discover" else "?", metavar="OWNER[/REPO]")
             sub.add_argument("--budget", type=int, help="maximum GET attempts including retries (default 60)")
@@ -128,7 +138,7 @@ def _audit(args):
         raise ValueError("unsafe output")
     if path.exists() and path != SNAPSHOT:
         old = core.read_json(path)
-        if old.get("policy") != core.POLICY or old.get("schema") != 1:
+        if (old.get("schema"), old.get("policy")) not in ((1, core.LEGACY), (2, core.POLICY)):
             raise ValueError("output is not an audit")
     result = core.audit(GitHub(budget), owner, repo, cache=path, **options)
     path.parent.mkdir(parents=True, exist_ok=True)
@@ -174,6 +184,9 @@ def _run(args):
         return _audit(args)
     if args.command in ("discover", "init"):
         return _inventory(args)
+    if args.command == "costs":
+        return measure_run(GitHub(args.budget), args.target, args.run_id,
+                           billing=core.read_json(args.billing) if args.billing else None)
     if args.command == "doctor":
         package = Path(__file__).parent
         policy = core.read_json(package / "specification.json")
@@ -183,7 +196,8 @@ def _run(args):
                     specification=policy["version"], gui_assets=assets)
     data = core.load_snapshot(args.snapshot)
     if args.command == "score":
-        return dict(status=data["status"], **data["pgi"])
+        report = evaluate(data, core.read_json(args.evidence)) if args.evidence else data["pgi"]
+        return dict(status=data["status"], **report)
     if args.command == "verify":
         return dict(status=data["status"], integrity="VERIFIED", digest=data["digest"],
                     observed_at=data["observed_at"])
@@ -200,15 +214,23 @@ def _human(data):
         print(f"Collector {data['governance']}  Assurance {data['assurance']}  "
               f"External {data['external_blockers']}  Release {data['release_eligibility']}")
         print(f"GETs {data['requests']}  Revalidated {data['reused']}")
+        if "conditional" in data:
+            hits = data["cache_hit_pct"]
+            print(f"Conditional {data['conditional']}  Hit rate {str(hits) + '%' if hits is not None else 'unknown'}"
+                  f"  Retries {data['retries']}  Elapsed {data['elapsed_ms']} ms")
         if data["issues"]:
             print("Issues", ", ".join(data["issues"]))
         for item in data["blockers"]:
             print(item["gate"], item["advisory"], "run", item["run_id"])
     elif "metrics" in data:
-        print(f"PGI {data['version']}  score {data['score'] if data['score'] is not None else 'unknown'}"
-              f"  coverage {data['coverage']}%  interval {data['interval']}")
+        print(f"PGI {data['version']}  coverage {data['coverage']}%")
+        if "risks" in data:
+            print("Observed risks", ", ".join(data["risks"]) or "none observed")
+            print("Evidence gaps", ", ".join(data["gaps"]) or "none")
         for metric in data["metrics"]:
-            print(metric["id"], metric["state"])
+            value = metric.get("percent")
+            print(metric["id"], metric["state"], "unknown" if value is None else f"{value}%",
+                  metric.get("credibility", "legacy"), metric.get("confidence", ""), metric.get("reason", ""))
     else:
         for key, value in data.items():
             if key == "repositories":

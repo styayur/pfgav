@@ -87,7 +87,7 @@ def test_failed_head_does_not_erase_independent_facts(audit, monkeypatch):
     assert result["governance"] == "DEGRADED"
     assert [r["status"] for r in result["repositories"]] == ["UNKNOWN", "PASS"]
     assert result["coverage"]["verified"] == 1
-    assert result["pgi"]["score"] is None
+    assert result["pgi"]["coverage"] == 0 and all(v is None for v in result["pgi"]["maturity"].values())
 
 
 @pytest.mark.parametrize("status,expected,reason", [
@@ -122,7 +122,7 @@ def test_budget_and_rate_limit_are_separate(audit):
         raise github.Unavailable("rate_limit")
 
     limited = audit(throttled)
-    assert limited["requests"] == 2 and limited["pgi"]["score"] is None
+    assert limited["requests"] == 2 and limited["pgi"]["coverage"] == 0
     assert limited["issues"] == ["rate_limit"]
     cut = audit(budget=1)
     assert cut["status"] == "PARTIAL" and cut["issues"] == ["budget"]
@@ -184,15 +184,15 @@ def test_reject_tampered_snapshot_even_with_recomputed_digest(audit, tmp_path, c
 def test_pgi_and_reviewed_profiles(audit):
     assert audit()["pgi"]["metrics"][0]["state"] == "UNKNOWN"
     result = audit(repo="repo1", profiles={"repo1": "software"})
-    assert result["pgi"]["score"] == 100
-    assert result["pgi"]["coverage"] == 20 and result["pgi"]["interval"] == [20, 100]
+    assert result["pgi"]["risks"] == [] and result["pgi"]["maturity"]["P01"] == 100
+    assert result["pgi"]["coverage"] == 20 and len(result["pgi"]["gaps"]) == 8
 
     def unprotected(path, tag):
         return (dict(head(), protected=False), None) if "/branches/" in path else transport(path, tag)
 
     bad = audit(unprotected, repo="repo1", profiles={"repo1": "static-site"})
     assert bad["status"] == "BLOCKED" and bad["governance"] == "PASS"
-    assert bad["pgi"]["score"] == 50 and bad["pgi"]["interval"] == [10, 90]
+    assert bad["pgi"]["risks"] == ["P01"] and bad["pgi"]["maturity"]["P01"] == 0
     assert bad["assurance"] == "UNKNOWN"
     assert measurement.summarize(dict.fromkeys(measurement.PRINCIPLES, "UNKNOWN")) == {
         "coverage": 0, "score": None, "interval": [0, 100],

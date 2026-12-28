@@ -24,11 +24,11 @@ layout: null
 
 
     <article id="M00">
-      <h2><a href="#M00"><code>M00</code> PFGAV Governance Index 0.1</a></h2>
-      <p>Ten equal-weight dimensions map to the ten principles. Only native protection and API budget have implemented proxies. A high verified score can coexist with low coverage.</p>
+      <h2><a href="#M00"><code>M00</code> PFGAV Governance Index 0.2</a></h2>
+      <p>Diagnose failed controls first. Report maturity by principle, observation coverage and evidence credibility separately. Never rank projects or override a native gate.</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>One public audit snapshot. P, F and U count passes, failures and unknowns. P + F + U = 10.</dd><dt>Verification</dt><dd>Verified score = 100P/(P+F) or null if none verified. Coverage = 10(P+F)%. Possible total = [10P, 10(P+U)]%. Round to two decimals.</dd><dt>Exceptions</dt><dd>Weights are exploratory. PGI cannot override risks, become a merge gate, rank projects or classify accounts.</dd></dl>
+        <dl><dt>Scope</dt><dd>One current audit. Only M01, M04 and M07 use direct observations. The others require a prior inventory and local receipts bound to one public repository ID and commit.</dd><dt>Verification</dt><dd>For N declared cases, report 100 × successes / N only with all N observed and N &gt; 0. Any failure remains a risk even with gaps. Coverage is 10% per complete dimension. M04 measures reuse only.</dd><dt>Exceptions</dt><dd>Unknown rates are null. Direct observations support conclusions within scope. Partial or local evidence has limited confidence. A digest alone cannot authenticate a receipt.</dd></dl>
       </details>
     </article>
     <article id="M01">
@@ -36,7 +36,7 @@ layout: null
       <p>Is the default branch protected?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Active software and static sites</dd><dt>Verification</dt><dd>Fail on any observed unprotected branch in scope. Pass only for a complete inventory with at least one applicable branch and all applicable branches protected.</dd><dt>Exceptions</dt><dd>Otherwise UNKNOWN. A protection flag cannot establish which checks ran.</dd></dl>
+        <dl><dt>Scope</dt><dd>Active software and static sites</dd><dt>Verification</dt><dd>Count protected default branches by public repository ID and observed commit. Require the complete inventory for a rate. An observed unprotected branch remains a risk.</dd><dt>Exceptions</dt><dd>Without an applicable profile the result is UNKNOWN. A protection flag cannot prove which checks ran.</dd></dl>
       </details>
     </article>
     <article id="M02">
@@ -44,7 +44,7 @@ layout: null
       <p>Can the product ship independently?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Native release paths</dd><dt>Verification</dt><dd>Compare isolated successful candidate runs with all declared paths.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. A workflow file cannot prove runtime independence.</dd></dl>
+        <dl><dt>Scope</dt><dd>Native release paths</dd><dt>Verification</dt><dd>Count isolated successes with a candidate digest among all declared release paths. Verify observer access was absent in each drill.</dd><dt>Exceptions</dt><dd>Missing runs leave the rate UNKNOWN. A workflow definition cannot establish runtime independence.</dd></dl>
       </details>
     </article>
     <article id="M03">
@@ -52,15 +52,15 @@ layout: null
       <p>Are write capabilities separated from observation?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Active credentials and jobs</dd><dt>Verification</dt><dd>Count compliant operations against the reviewed grants matrix.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Public metadata cannot establish effective grants.</dd></dl>
+        <dl><dt>Scope</dt><dd>Active credentials and jobs</dd><dt>Verification</dt><dd>Count jobs whose effective grants stay within reviewed scopes and levels. Observers must hold only read grants even if the plan permits writes.</dd><dt>Exceptions</dt><dd>Without a complete grants inventory the rate is UNKNOWN. Never infer grants from public workflow text.</dd></dl>
       </details>
     </article>
     <article id="M04">
       <h2><a href="#M04"><code>M04</code> Evidence efficiency</a></h2>
-      <p>Which applicable facts were reused?</p>
+      <p>How often did revalidation allow reuse?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Facts eligible for reuse</dd><dt>Verification</dt><dd>Divide verified cache hits by eligible facts, matching inputs and expiry.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Fresh observations may be required even with a matching hash.</dd></dl>
+        <dl><dt>Scope</dt><dd>Conditional branch GETs in one audit</dd><dt>Verification</dt><dd>Reuse rate = 100 × revalidated hits / conditional GET attempts. Include retries and failed attempts. Bind cache entries to identity, inputs and expiry.</dd><dt>Exceptions</dt><dd>No attempts means UNKNOWN. A fresh response can be necessary. This rate contributes no maturity or risk judgment.</dd></dl>
       </details>
     </article>
     <article id="M05">
@@ -68,7 +68,7 @@ layout: null
       <p>Are unknowns preserved?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Known gaps in fault fixtures</dd><dt>Verification</dt><dd>Count correctly reported gaps against injected gaps.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Fixtures cannot cover all real faults.</dd></dl>
+        <dl><dt>Scope</dt><dd>Known gaps in fault fixtures</dd><dt>Verification</dt><dd>Count injected denials reported as RESTRICTED and network, incomplete or rate-limit faults reported as UNKNOWN across the declared cases.</dd><dt>Exceptions</dt><dd>An omitted finding in a recorded run fails that case. A missing receipt leaves the rate UNKNOWN. Drills cannot cover all real faults.</dd></dl>
       </details>
     </article>
     <article id="M06">
@@ -76,7 +76,7 @@ layout: null
       <p>Do routine tasks run unaided?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Authorized scheduled tasks</dd><dt>Verification</dt><dd>Divide successful unaided runs by expected runs using schedule receipts.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Manual retries cannot demonstrate scheduled reliability.</dd></dl>
+        <dl><dt>Scope</dt><dd>Authorized scheduled tasks</dd><dt>Verification</dt><dd>Count successful first scheduled attempts starting in each declared time window. Check run identity and event against the original schedule.</dd><dt>Exceptions</dt><dd>Manual retries receive no credit. Missing receipts leave the rate UNKNOWN. Never count one run twice.</dd></dl>
       </details>
     </article>
     <article id="M07">
@@ -84,7 +84,7 @@ layout: null
       <p>Did the observation fit the request limit?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>One bounded public audit</dd><dt>Verification</dt><dd>Fail when the GET budget cuts collection short. Pass for a complete nonempty inventory with every expected public ID and head SHA observed within the limit.</dd><dt>Exceptions</dt><dd>Otherwise UNKNOWN. API calls exclude human effort, agent tokens and CI minutes.</dd></dl>
+        <dl><dt>Scope</dt><dd>One bounded public audit</dd><dt>Verification</dt><dd>One case per audit. A complete nonempty inventory with all expected heads inside the GET budget passes. A budget cutoff fails. Count every attempt.</dd><dt>Exceptions</dt><dd>Other incomplete reads remain UNKNOWN. Provider throttling differs from budget exhaustion. GET counts omit human effort and CI costs.</dd></dl>
       </details>
     </article>
     <article id="M08">
@@ -92,7 +92,7 @@ layout: null
       <p>Do independent checks continue during an outage?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Isolated outage drills</dd><dt>Verification</dt><dd>Compare unaffected successful checks with the healthy baseline under the same inputs.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. Unmeasured services cannot be inferred healthy.</dd></dl>
+        <dl><dt>Scope</dt><dd>Isolated outage drills</dd><dt>Verification</dt><dd>Count independent checks still succeeding during an injected outage. Require matching inputs and a healthy baseline per check.</dd><dt>Exceptions</dt><dd>Without all matched drills the rate is UNKNOWN. Untested services have no inferred result.</dd></dl>
       </details>
     </article>
     <article id="M09">
@@ -100,7 +100,7 @@ layout: null
       <p>Can the owner stop delegated operations?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Authorized stop drills</dd><dt>Verification</dt><dd>Count operations halted within the agreed window against attempted stops.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. A written policy cannot prove revocation.</dd></dl>
+        <dl><dt>Scope</dt><dd>Authorized stop drills</dd><dt>Verification</dt><dd>Compare elapsed milliseconds to the predeclared deadline for each authorized stop drill. Count only confirmed stops within the limit.</dd><dt>Exceptions</dt><dd>An ongoing drill before its deadline remains UNKNOWN. A policy document cannot demonstrate revocation.</dd></dl>
       </details>
     </article>
     <article id="M10">
@@ -108,9 +108,9 @@ layout: null
       <p>Which native capabilities survive detachment?</p>
       <details>
         <summary>Scope and verification</summary>
-        <dl><dt>Scope</dt><dd>Isolated integrations</dd><dt>Verification</dt><dd>Compare verified native capabilities after removal with the pre-removal inventory.</dd><dt>Exceptions</dt><dd>Unimplemented, UNKNOWN. A local drill cannot certify every deployment.</dd></dl>
+        <dl><dt>Scope</dt><dd>Isolated integrations</dd><dt>Verification</dt><dd>Count native capabilities still passing after verified removal. Preserve the pre-removal inventory, successful baseline and input digests for each capability.</dd><dt>Exceptions</dt><dd>Missing paired runs leave the rate UNKNOWN. An isolated drill cannot certify other deployments.</dd></dl>
       </details>
-    </article></main>
+    </article><p><a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/empiricism/measurement.md">Evidence formats and examples</a></p></main>
   <footer>
     <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
     <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only

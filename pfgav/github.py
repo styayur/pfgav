@@ -45,7 +45,7 @@ def request(path, etag):
     except HTTPError as exc:
         with exc:
             if exc.code == 304 and etag:
-                return UNCHANGED, etag
+                return UNCHANGED, exc.headers.get("ETag", etag)
             if exc.code == 429 or (exc.code == 403 and (
                     exc.headers.get("X-RateLimit-Remaining") == "0" or "Retry-After" in exc.headers)):
                 raise Unavailable("rate_limit") from None
@@ -67,25 +67,32 @@ class GitHub:
         if type(budget) is not int or not 1 <= budget <= 10_000:
             raise ValueError("budget must be between 1 and 10000")
         self.budget, self.transport = budget, transport
-        self.requests = self.reused = 0
+        self.requests = self.reused = self.conditional = self.retries = 0
         self.outages = 0
         self.stopped = None
 
+    def counters(self):
+        return self.requests, self.reused, self.conditional, self.retries
+
     def get(self, path, etag=None):
+        if etag is not None and (not isinstance(etag, str) or not ETAG.fullmatch(etag)):
+            raise ValueError("invalid validator")
         for attempt in range(2):
             if self.stopped:
                 raise Unavailable(self.stopped)
             if self.requests >= self.budget:
                 raise Unavailable("budget")
             self.requests += 1
+            self.conditional += int(etag is not None)
+            self.retries += attempt
             try:
                 body, tag = self.transport(path, etag)
                 self.outages = 0
                 if body is UNCHANGED:
-                    if not etag:
+                    if not etag or tag != etag:
                         raise Unavailable("incomplete")
                     self.reused += 1
-                return body, tag if tag and ETAG.fullmatch(tag) else None
+                return body, tag if isinstance(tag, str) and ETAG.fullmatch(tag) else None
             except Unavailable as exc:
                 if exc.reason != "network":
                     self.outages = 0

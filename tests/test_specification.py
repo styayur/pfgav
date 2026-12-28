@@ -44,10 +44,11 @@ def test_bilingual_rules_and_executable_metrics():
     for i, metric in enumerate(pgi["metrics"], 1):
         rule = rules[f"M{i:02}"]
         assert rule["principle"] == metric["id"]
-        assert rule["implemented"] is metric["implemented"]
-        assert rule["weight"] == 1
-        if not rule["implemented"]:
-            assert "UNKNOWN" in rule["exception"]["en"] and metric["state"] == "UNKNOWN"
+        assert rule["id"] == metric["indicator"]
+        assert rule["implemented"] is metric["implemented"] is True
+        assert "weight" not in rule
+        assert all("UNKNOWN" in value for value in rule["exception"].values())
+        assert metric["state"] == "UNKNOWN" and metric["percent"] is None
 
 
 def test_contract_schema_matches_the_cli(tmp_path):
