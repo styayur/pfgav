@@ -47,7 +47,7 @@ def build(output):
     require(re.fullmatch(r"0\.(?:0|[1-9]\d*)\.(?:0|[1-9]\d*)", version), "expected ZeroVer")
     require(f'__version__ = "{version}"' in git("show", "HEAD:pfgav/__init__.py").decode(),
             "runtime version mismatch")
-    paths = git("ls-tree", "-r", "--name-only", "HEAD", "--", "pfgav", "docs/foundation",
+    paths = git("ls-tree", "-r", "--name-only", "HEAD", "--", "pfgav", "docs/foundation", "docs/empiricism",
                 *LICENSES, "pyproject.toml", "README.md", "README.zh-CN.md").decode().splitlines()
     require(set(LICENSES) <= set(paths), "missing license")
     # Stage only the exact Git blobs in the package allowlist. Untracked files,

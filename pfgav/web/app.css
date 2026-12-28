@@ -79,3 +79,10 @@ dialog form { float: right; font-size: 1.5rem; }
   #pgi .row { display: grid; grid-template-columns: auto 1fr; gap: .1rem .8rem; }
   #pgi .row > :last-child { grid-column: 2; margin-left: 0; }
 }
+
+#pgi summary.row { border: 0; }
+#pgi summary.row::after { margin-left: 0; }
+@media (max-width: 560px) {
+  #pgi summary.row { grid-template-columns: auto 1fr auto; }
+  #pgi summary.row::after { grid-column: 3; grid-row: 1; }
+}

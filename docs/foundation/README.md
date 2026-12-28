@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-# PFGAV Foundation
+# PFGAV · Empiricism
 
 [简体中文](README.zh-CN.md) · [Read the specification](https://styayur.github.io/pfgav/) · [Bilingual rule registry](../../pfgav/specification.json) · [Release criteria](acceptance.md)
 
@@ -44,9 +44,13 @@ The local exit codes are 0 for a complete scoped operation, 1 for partial eviden
 - Determine **repository health** against the declared scope and retain **external blockers** with their affected subject and required check. Recheck the current advisory and product inputs before clearing a blocker.
 - Determine **portfolio assurance** under [G1–G9](../automation.md#minimal-assurance-policy-v1) and **PFGAV release eligibility** under [F1–F14](acceptance.md). A public snapshot alone leaves unassessed decisions unknown. At formal acceptance a missing decisive input blocks the dependent decision.
 
-For PGI 0.1, read each M01–M10 title as the goal, its question as the measurement question, scope as the object, verification as the proposed inputs and calculation, and exception as the limit. Only M01 and M07 have implemented proxies. For example, one pass and one failure with eight unknowns gives 50% verified, 20% coverage and a possible total of 10–90%. With no verified dimensions the score is null, coverage is 0% and the interval is 0–100%. See [calculation](../../pfgav/measurement.py) and [research limits](research.md). No score waives a gate.
+PGI 0.2 lists observed risks and gaps first. Read maturity by dimension alongside coverage, confidence and evidence source. A missing denominator leaves a null rate. See [M01–M10 and local receipts](../empiricism/measurement.md) and [research limits](research.md). Fresh Foundation snapshots remain readable. Run a new audit to migrate.
+
+[Empiricism acceptance and distribution](../empiricism/README.md) supplement F1–F14. [Separate authorized repairs](../empiricism/execution.md) create a local review ref. Remote PRs retain native checks. [Assurance VII](../assurance-vii/README.md) tracks portfolio health independently.
 
 ## Experience library
+
+**DEFERRED_INDEFINITELY**. Preserve all nine candidates, observations and the empty register at their [v0.1.0 digests](../empiricism/knowledge.json). No additions, automatic admissions or deletions. Deferral does not block release.
 
 [Observations](experience/observations.json) record the dated public facts behind [candidates](experience/candidates.json). Each candidate links to its observation, source, conditions and limitations. The public references support inspection of specific events. Full V and VI delivery packages remain under their existing access controls. Assurance VI stays **BLOCKED**.
 

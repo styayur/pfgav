@@ -96,7 +96,10 @@ function showEvidence() {
   view.replaceChildren(facts([
     ["Observed", audit.observed_at], ["Policy", audit.policy],
     ["API requests", audit.requests + " / " + audit.budget],
-    ["Reused", audit.reused], ["Snapshot digest", el("code", audit.digest)],
+    ["Revalidated hits", audit.reused],
+    ["Conditional requests", audit.conditional], ["Hit rate", percent(audit.cache_hit_pct)],
+    ["Retries", audit.retries], ["Collection time", audit.elapsed_ms == null ? null : audit.elapsed_ms + " ms"],
+    ["Snapshot digest", el("code", audit.digest)],
   ]), el("p", "Core checked the snapshot against its digest. The digest alone cannot prove who supplied the data."),
   el("details", el("summary", "Portfolio gates"),
     facts(Object.entries(audit.gates).map(([key, value]) => [key, state(value)]))),
@@ -121,13 +124,24 @@ function showPGI() {
   const titles = new Map(policy?.sections.flatMap(section =>
     section.rules.map(rule => [rule.id, rule.title.en])));
   const view = byId("pgi");
+  const modern = pgi.version === "0.2";
   view.replaceChildren(facts([
-    ["Verified score", percent(pgi.score)], ["Coverage", percent(pgi.coverage)],
-    ["Possible range", pgi.interval.map(percent).join(" – ")],
-  ], true), el("p", "PGI " + pgi.version + " · Experimental. Unknowns widen the range and receive no pass credit."));
-  for (const metric of pgi.metrics) {
-    view.append(row(el("code", metric.id), titles.get(metric.id) ?? "Principle",
-      metric.implemented ? state(metric.state) : el("small", "Unimplemented · " + label(metric.state))));
+    ["Observed risks", modern ? pgi.risks.length : null], ["Coverage", percent(pgi.coverage)],
+    ["Evidence gaps", modern ? pgi.gaps.length : null],
+  ], true), el("p", "PGI " + pgi.version + (modern
+    ? " · Open a dimension to inspect the evidence. An unknown dimension has no maturity value."
+    : " · Foundation snapshot. Run a new audit to collect current measurements.")));
+  const metrics = [...pgi.metrics].sort((a, b) => Number(b.state === "FAIL") - Number(a.state === "FAIL"));
+  for (const m of metrics) {
+    const title = titles.get(m.indicator ?? m.id) ?? "Principle";
+    const summary = el("summary", el("code", m.id), title, state(m.state));
+    summary.className = "row";
+    view.append(el("details", summary, facts(modern ? [
+      ["Reason", label(m.reason)], ["Source", label(m.source)],
+      ["Observed / expected", m.observed + " / " + (m.expected ?? "unknown")],
+      [m.indicator === "M04" ? "Reuse rate" : "Maturity proxy", percent(m.percent)],
+      ["Credibility", label(m.credibility)], ["Confidence", label(m.confidence)],
+    ] : [["Legacy proxy", m.implemented ? "Implemented" : "Unavailable"]])));
   }
 }
 

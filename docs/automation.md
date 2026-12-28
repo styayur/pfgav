@@ -2,6 +2,8 @@
 
 The [reusable client](../pfgav/USAGE.md) needs no installation credential. The operations below apply to [styayur/pfgav](https://github.com/styayur/pfgav) and its existing public scope. The public site builds from main under `/docs` using native Pages. After changing the specification or site assets, run `python scripts/build_site.py --pages` and check the generated diff.
 
+See [Assurance VII](assurance-vii/README.md) for read-only follow-up and [authorized repairs](empiricism/execution.md) for the separate local review workflow.
+
 ## Workflows
 
 - `assurance-watchdog.yml` checks public health and scheduled receipts daily with read-only access.

@@ -1,6 +1,6 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
 
-# PFGAV Foundation
+# PFGAV · Empiricism
 
 [English](README.md) · [阅读规范](https://styayur.github.io/pfgav/zh/) · [双语规则登记册](../../pfgav/specification.json) · [发行标准](acceptance.md)
 
@@ -44,9 +44,13 @@
 - 对照声明范围判断**仓库健康**，记录**外部阻塞**影响的对象及必需检查。解除阻塞前重新核对当前公告与产品输入。
 - 依照 [G1–G9](../automation.md#minimal-assurance-policy-v1) 判断**项目组合验收**，依照 [F1–F14](acceptance.md) 判断 **PFGAV 发行资格**。仅凭公开快照无法评估的决策标记未知。正式验收时，决定性输入缺失阻塞相关决策。
 
-PGI 0.1 中 M01–M10 的标题对应目标，问题对应度量问题，范围指出度量对象，验证给出拟议输入及算法，例外说明局限。仅 M01 与 M07 实现代理指标。例如一项通过、一项失败、八项未知，则已验证得分 50%，覆盖率 20%，总分可能区间 10–90%。无已验证维度时得分为 null，覆盖率 0%，可能区间 0–100%。参阅[算法](../../pfgav/measurement.py)与[研究局限](research.md)。分数不能豁免门禁。
+PGI 0.2 优先列出风险与证据缺口，再按维度展示成熟度、覆盖率、置信度和证据来源。缺少分母时比例为 null。先看 [M01–M10 与本地回执](../empiricism/measurement.md)，再看[研究局限](research.md)。旧版快照在有效期内可读，重新审计后才生成新版数据。
+
+[Empiricism 验收与分发](../empiricism/README.md)补充 F1–F14。[独立整改流程](../empiricism/execution.md)只创建本地待审引用，远程 PR 仍受原生检查约束。[Assurance VII](../assurance-vii/README.md)独立追踪组合健康。
 
 ## 经验库
+
+**DEFERRED_INDEFINITELY**。九类候选、原始观测和空白正式登记册按 [v0.1.0 摘要](../empiricism/knowledge.json)冻结。不扩充、不自动认可、不删除。搁置不阻塞发行。
 
 [客观观测](experience/observations.json)记录[候选经验](experience/candidates.json)所依据的历史公开事实。每项候选均可追溯到观测、来源、条件及局限。公开链接供复核具体事件，完整 V、VI 交付包保持原访问边界。Assurance VI 仍为 **BLOCKED**。
 

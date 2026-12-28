@@ -41,7 +41,7 @@ layout: null
     </article>
     <article id="Q02">
       <h2><a href="#Q02"><code>Q02</code> Inspect a public repository</a></h2>
-      <p>Run pfgav audit styayur/pfgav --output .pfgav/audit.json and then pfgav gui .pfgav/audit.json to inspect the snapshot locally.</p>
+      <p>Run pfgav audit styayur/pfgav, then pfgav score and pfgav gui. Use pfgav costs OWNER/REPO RUN_ID for one public Actions attempt.</p>
       <details>
         <summary>Scope and verification</summary>
         <dl><dt>Scope</dt><dd>Public identity, default head and branch protection</dd><dt>Verification</dt><dd>Use pfgav verify .pfgav/audit.json and inspect the time, gaps and exit code. The snapshot covers only these observations.</dd><dt>Exceptions</dt><dd>If a request is denied or rate limited, preserve the partial result and retry later. Keep G1–G9 separate.</dd></dl>
@@ -54,7 +54,7 @@ layout: null
         <summary>Scope and verification</summary>
         <dl><dt>Scope</dt><dd>Authorized integration owners</dd><dt>Verification</dt><dd>Rehearse native checks, a candidate build and deployment validation in isolation. Reconnect read-only first and verify current IDs, checks and receipts.</dd><dt>Exceptions</dt><dd>If equivalence fails, stop the cutover. Restore the last reviewed configuration through an ordinary PR and recheck live evidence.</dd></dl>
       </details>
-    </article></main>
+    </article><p><a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/empiricism/README.md">Empiricism acceptance and distribution</a></p></main>
   <footer>
     <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.md">Documentation</a>
     <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">Code · AGPL-3.0-only

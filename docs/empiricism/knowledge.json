@@ -1,0 +1,10 @@
+{
+  "status": "DEFERRED_INDEFINITELY",
+  "release_gate": false,
+  "baseline": "9892140a3a86e8fb724f785b51e50ace731cae3a",
+  "sha256": {
+    "approved.json": "8341398f5a0cd6a756d8a35d36fad9148620d3e8f76929447fe1460196c7e292",
+    "candidates.json": "d3925632a0bf883d38ab4223a3e913df795b01e5b75a7849a2556168eff2cca7",
+    "observations.json": "d93fb846cf77945e7e79e463fa0851fe05423e6a9f5c60a66ca19346f262d7e0"
+  }
+}

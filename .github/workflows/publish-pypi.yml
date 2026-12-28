@@ -1,0 +1,67 @@
+# Only the isolated publisher can obtain an OIDC token for the main-only pypi environment.
+name: Publish verified PFGAV distributions to PyPI
+on:
+  workflow_dispatch:
+    inputs:
+      manifest_sha256:
+        description: Accepted SHA-256 of SHA256SUMS.txt for the stable GitHub release
+        type: string
+        required: true
+permissions: {}
+concurrency:
+  group: pfgav-pypi
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository_id == '1449400406' && github.ref == 'refs/heads/main' && github.ref_protected
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - name: Rebuild from the protected source
+        run: |
+          python3 -m pip install uv==0.13.13
+          python3 scripts/build_distribution.py "$RUNNER_TEMP/rebuilt"
+      - name: Match accepted stable bytes, main and tag
+        env:
+          EXPECTED: ${{ inputs.manifest_sha256 }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$EXPECTED" =~ ^[0-9a-f]{64}$ ]]
+          tag=$(python3 -c 'import tomllib;print("v"+tomllib.load(open("pyproject.toml","rb"))["project"]["version"])')
+          test "$(git rev-parse "refs/tags/$tag^{commit}")" = "$GITHUB_SHA"
+          test "$(gh api repos/styayur/pfgav/branches/main --jq .commit.sha)" = "$GITHUB_SHA"
+          test "$(gh api repos/styayur/pfgav/releases/latest --jq .tag_name)" = "$tag"
+          gh release download "$tag" --dir "$RUNNER_TEMP/release"
+          cd "$RUNNER_TEMP/release"
+          echo "$EXPECTED  SHA256SUMS.txt" | sha256sum --check -
+          python3 "$GITHUB_WORKSPACE/scripts/verify_channel.py" "$GITHUB_SHA" . "$RUNNER_TEMP/rebuilt"
+          mkdir "$RUNNER_TEMP/upload"
+          cp -- *.whl *.tar.gz "$RUNNER_TEMP/upload/"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: verified-pfgav
+          path: ${{ runner.temp }}/upload/
+          retention-days: 1
+          if-no-files-found: error
+  publish:
+    needs: verify
+    environment: pypi
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    permissions:
+      id-token: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          name: verified-pfgav
+          path: dist/
+      - uses: pypa/gh-action-pypi-publish@7245906fb61fa33a13554f9d5fb856fe61758086
+        with:
+          attestations: true

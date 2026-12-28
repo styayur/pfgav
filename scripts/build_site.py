@@ -103,6 +103,14 @@ def render(spec, lang, section, sha):
         {command(zh)}
         <nav aria-label="{'规范目录' if zh else 'Guide'}">{''.join(links)}</nav>"""
         brand = ""
+    if slug in ("measurement", "architecture", "quickstart"):
+        destination = {"measurement": "measurement", "architecture": "execution", "quickstart": "README"}[slug]
+        caption = {
+            "measurement": ("Evidence formats and examples", "证据格式与示例"),
+            "architecture": ("Authorized local repairs", "授权本地整改"),
+            "quickstart": ("Empiricism acceptance and distribution", "Empiricism 验收与分发"),
+        }[slug][zh]
+        content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/{destination}.md">{caption}</a></p>'
     docs = f"{REPOSITORY}/blob/{sha}/docs/foundation/README{'.zh-CN' if zh else ''}.md"
     return f"""<!doctype html>
 <html lang="{LANGUAGES[lang]}">

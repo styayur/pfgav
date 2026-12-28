@@ -5,7 +5,7 @@ build-backend = "uv_build"
 
 [project]
 name = "pfgav"
-version = "0.1.0"
+version = "0.2.0"
 description = "Read-only, local governance evidence for public GitHub repositories"
 requires-python = ">=3.11"
 authors = [{name = "styayur"}]
@@ -24,4 +24,4 @@ Releases = "https://github.com/styayur/pfgav/releases"
 
 [tool.uv.build-backend]
 module-root = ""
-source-include = ["docs/foundation/**", "README.zh-CN.md"]
+source-include = ["docs/foundation/**", "docs/empiricism/**", "README.zh-CN.md"]

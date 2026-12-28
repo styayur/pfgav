@@ -8,20 +8,23 @@ from pathlib import Path
 import platform
 import re
 import sys
+import time
 from urllib.parse import quote
 
 from . import __version__
 from .github import API, ETAG, PROBLEMS, UNCHANGED, Unavailable
-from .measurement import PROTECTED, measure
+from .measurement import PROTECTED, measure, measure_v01
 
 OWNER = re.compile(r"[A-Za-z0-9](?:[A-Za-z0-9_-]{0,37}[A-Za-z0-9])?")
 NAME = re.compile(r"[A-Za-z0-9_.-]{1,100}")
 SHA = re.compile(r"[0-9a-f]{40}")
 HEX = re.compile(r"[0-9a-f]{64}")
 PROFILES = PROTECTED | {"public", "documentation", "experiment", "archived"}
-POLICY = "foundation-0.1"
+LEGACY = "foundation-0.1"
+POLICY = "empiricism-0.2"
 GATES = tuple(f"G{i}" for i in range(1, 10))
 FOUNDATION = tuple(f"F{i}" for i in range(1, 15))
+EMPIRICISM = tuple(f"E{i:02d}" for i in range(1, 11))
 TTL = timedelta(days=1)
 
 
@@ -37,6 +40,10 @@ def instant(value):
     return datetime.strptime(value, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
 
 
+def _invalid_number(_):
+    raise ValueError("invalid JSON number")
+
+
 def read_json(path):
     def unique(pairs):
         result = dict(pairs)
@@ -49,7 +56,7 @@ def read_json(path):
     if len(data) > 16 * 1024**2:
         raise ValueError("file exceeds observation limit")
     try:
-        return json.loads(data.decode("utf-8-sig"), object_pairs_hook=unique)
+        return json.loads(data.decode("utf-8-sig"), object_pairs_hook=unique, parse_constant=_invalid_number)
     except RecursionError:
         raise ValueError("invalid JSON depth") from None
 
@@ -89,6 +96,7 @@ def discover(client, owner, repo=None, *, expected=None, exact=False):
             raise ValueError("choose a repository or a reviewed scope")
     rows, names, issues = {}, set(), set()
     owner_id = None
+    seen_pages = set()
 
     def admit(item, requested=None):
         nonlocal owner_id
@@ -133,6 +141,11 @@ def discover(client, owner, repo=None, *, expected=None, exact=False):
             if not isinstance(items, list) or len(items) > 100:
                 issues.add("incomplete")
                 break
+            fingerprint = digest(items)
+            if fingerprint in seen_pages:
+                issues.update(("identity", "incomplete"))
+                break
+            seen_pages.add(fingerprint)
             before = len(rows)
             for item in items:
                 admit(item)
@@ -163,6 +176,19 @@ def verdicts(gates, foundation):
         "release_eligibility": ("BLOCKED" if release & {"FAIL", "BLOCKED"} else
                                 "ELIGIBLE" if release == {"PASS"} else "UNKNOWN"),
     }
+
+
+def release_status(foundation, empiricism):
+    """Resolve pre-publication eligibility and channel confirmation separately."""
+    allowed = {"PASS", "FAIL", "BLOCKED", "UNKNOWN"}
+    for group, required in ((foundation, FOUNDATION), (empiricism, EMPIRICISM)):
+        if not isinstance(group, dict) or group.keys() != set(required) or not set(group.values()) <= allowed:
+            raise ValueError("incomplete product evidence")
+    statuses = list(foundation.values()) + [empiricism[k] for k in EMPIRICISM[:-2]]
+    eligible = all(s == "PASS" for s in statuses)
+    channels = {"github": empiricism["E09"], "pypi": empiricism["E10"]}
+    return dict(candidate="ELIGIBLE" if eligible else "BLOCKED", **channels,
+                distribution="VERIFIED" if eligible and set(channels.values()) == {"PASS"} else "BLOCKED")
 
 
 def _external(blockers, ids, observed):
@@ -217,6 +243,13 @@ def _head(client, owner, item, profile, inputs, previous):
                 etag=tag if sha else None, binding=binding, status=status, reason=reason)
 
 
+def telemetry(client, counters, start):
+    attempts, hits, conditional, retries = (a - b for a, b in zip(client.counters(), counters))
+    return dict(requests=attempts, reused=hits, conditional=conditional, retries=retries,
+                elapsed_ms=(time.monotonic_ns() - start) // 1_000_000,
+                cache_hit_pct=round(100 * hits / conditional, 2) if conditional else None)
+
+
 def _summarize(data):
     rows, issues = data["repositories"], data["issues"]
     states = {r["status"] for r in rows}
@@ -233,12 +266,15 @@ def _summarize(data):
         governance="PASS" if complete else "DEGRADED",
         coverage=dict(verified=verified, total=total, complete=complete),
         gates=gates, external_blockers="EXTERNAL_BLOCKER" if data["blockers"] else "UNKNOWN",
-        pgi=measure(rows, complete, issues), **decisions,
+        pgi=(measure_v01(rows, complete, issues) if data["schema"] == 1 else
+             measure(rows, complete, issues, eligible=data["conditional"], reused=data["reused"])),
+        **decisions,
     )
 
 
 def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None,
           contract=None, blockers=None, cache=None):
+    start, counters = time.monotonic_ns(), client.counters()
     profiles = {} if profiles is None else profiles
     if (not isinstance(profiles, dict)
             or (profiles.keys() - (set(expected) if expected else {repo}))
@@ -251,7 +287,7 @@ def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None
     if cache:
         try:
             old = load_snapshot(cache)
-            if old["owner"] == owner:
+            if old["owner"] == owner and old["policy"] == POLICY:
                 previous = {r["id"]: r for r in old["repositories"]}
         except (ValueError, OSError):
             pass  # Invalid or expired evidence never prevents a fresh read.
@@ -261,8 +297,8 @@ def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None
                for r in rows]
     issues.update(r["reason"] for r in records if r["reason"] in PROBLEMS)
     data = dict(
-        schema=1, policy=POLICY, owner=owner, observed_at=now().strftime("%Y-%m-%dT%H:%M:%SZ"),
-        requests=client.requests, reused=client.reused, budget=client.budget, inputs=inputs,
+        schema=2, policy=POLICY, owner=owner, observed_at=now().strftime("%Y-%m-%dT%H:%M:%SZ"),
+        **telemetry(client, counters, start), budget=client.budget, inputs=inputs,
         repositories=records, issues=sorted(issues), blockers=[] if blockers is None else blockers,
         coverage={"total": len(expected) if expected else 1 if repo else len(rows)},
     )
@@ -299,13 +335,24 @@ def load_snapshot(path: Path):
         if digest(data) != stamp:
             raise ValueError
         rows, owner, total = data["repositories"], data["owner"], data["coverage"]["total"]
-        if (data["schema"] != 1 or data["policy"] != POLICY or not OWNER.fullmatch(owner)
+        extra = set()
+        if data["schema"] == 2:
+            extra = {"conditional", "retries", "elapsed_ms", "cache_hit_pct"}
+            conditional = data["conditional"]
+            if (any(type(data[k]) is not int or data[k] < 0 for k in extra - {"cache_hit_pct"})
+                    or not data["reused"] <= conditional <= data["requests"]
+                    or data["reused"] > len(rows) or data["retries"] > data["requests"] // 2
+                    or digest(data["cache_hit_pct"]) != digest(
+                        round(100 * data["reused"] / conditional, 2) if conditional else None)):
+                raise ValueError
+        if (type(data["schema"]) is not int or (data["schema"], data["policy"]) not in
+                ((1, LEGACY), (2, POLICY)) or not OWNER.fullmatch(owner)
                 or not HEX.fullmatch(data["inputs"]) or not isinstance(rows, list)
                 or not isinstance(data["issues"], list)
                 or not set(data["issues"]) <= PROBLEMS | {"empty"}
                 or type(total) is not int or total < len(rows)
                 or not all(type(data[k]) is int for k in ("reused", "budget", "requests"))
-                or not 0 <= data["reused"] <= data["requests"] <= data["budget"] <= 10_000
+                or data["budget"] < 1 or not 0 <= data["reused"] <= data["requests"] <= data["budget"] <= 10_000
                 or not timedelta() <= now() - instant(data["observed_at"]) < TTL):
             raise ValueError
         for row in rows:
@@ -316,8 +363,8 @@ def load_snapshot(path: Path):
             raise ValueError
         summary = _summarize(data)
         if (set(data) != {"schema", "owner", "observed_at", "requests", "reused", "budget",
-                          "inputs", "policy", "repositories", "issues", "blockers"} | summary.keys()
-                or any(data[k] != v for k, v in summary.items())):
+                          "inputs", "policy", "repositories", "issues", "blockers"} | summary.keys() | extra
+                or any(digest(data[k]) != digest(v) for k, v in summary.items())):
             raise ValueError
     except (KeyError, AttributeError, ValueError, TypeError, RecursionError):
         raise ValueError("invalid or expired public audit") from None

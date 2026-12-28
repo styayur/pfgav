@@ -59,6 +59,9 @@ def test_workbench(browser, viewer, tmp_path):
     assert "Verification" in page.locator("#policies").inner_text()
     page.click('a[href="#pgi"]')
     assert page.locator("#pgi .row").count() == 10
+    page.locator("#pgi summary").first.click()
+    assert "Credibility" in page.locator("#pgi").inner_text()
+    assert "Evidence gaps" in page.locator("#pgi").inner_text()
     fits(page)
     page.click("#info")
     page.locator("dialog").wait_for()

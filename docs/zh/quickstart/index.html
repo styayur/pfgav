@@ -41,7 +41,7 @@ layout: null
     </article>
     <article id="Q02">
       <h2><a href="#Q02"><code>Q02</code> 查看公开仓库</a></h2>
-      <p>运行 pfgav audit styayur/pfgav --output .pfgav/audit.json，再运行 pfgav gui .pfgav/audit.json 在本地查看快照。</p>
+      <p>运行 pfgav audit styayur/pfgav，再运行 pfgav score 和 pfgav gui。用 pfgav costs OWNER/REPO RUN_ID 查看一次公开 Actions 运行的消耗。</p>
       <details>
         <summary>适用范围与验证方式</summary>
         <dl><dt>适用范围</dt><dd>公开身份、默认分支提交与保护状态</dd><dt>验证</dt><dd>运行 pfgav verify .pfgav/audit.json，查看时间、缺口和退出码。快照只覆盖这些观测。</dd><dt>例外</dt><dd>请求被拒或遇到限流时保留部分结果并稍后重试。G1 至 G9 独立验收。</dd></dl>
@@ -54,7 +54,7 @@ layout: null
         <summary>适用范围与验证方式</summary>
         <dl><dt>适用范围</dt><dd>获得授权的集成负责人</dd><dt>验证</dt><dd>隔离演练原生检查、候选构建和部署验证。先恢复只读连接，核对当前 ID、检查与回执。</dd><dt>例外</dt><dd>能力不等效时暂停切换。通过正常 PR 恢复上次已审配置，复核实时证据。</dd></dl>
       </details>
-    </article></main>
+    </article><p><a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/empiricism/README.md">Empiricism 验收与分发</a></p></main>
   <footer>
     <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/docs/foundation/README.zh-CN.md">完整文档</a>
     <a href="https://github.com/styayur/pfgav/blob/{{ site.github.build_revision }}/LICENSE_POLICY.md">软件 · AGPL-3.0-only
