@@ -101,6 +101,11 @@ jobs:
         env:
           GH_TOKEN: ${{ steps.app.outputs.token }}
         run: python3 scripts/trust_watch.py "$AUDIT_OUTPUT_DIR/publish/trust-watch.json"
+      - name: Independently verify pinned public subjects and signed build runs
+        if: always() && steps.export.outcome == 'success' && steps.scope.outcome == 'success'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/verify_subjects.py "$AUDIT_OUTPUT_DIR/publish/verified-subjects.json"
       - name: Publish audit summary
         if: always()
         run: |

@@ -76,3 +76,17 @@ Do not import untrusted JSON as facts. Unknown, expired, revoked or conflicting
 evidence prevents promotion. File inventories alone cannot resolve components.
 Keep production and supported-release coverage separate from historical holds.
 The effective date for strict new formal releases is 2026-12-28 04:15 UTC.
+
+### Identity checks for signed tag builds
+
+Run `python3 scripts/verify_subjects.py verified-subjects.json` with curl
+and an authenticated GitHub CLI. The public identity pins in
+`policy/signed-subjects.json` cover the specified releases of Ergondesu,
+rhizomaybor and compoto. Download bytes without credentials. Verify the
+GitHub attestation, then match the signed SLSA v1 statement against the
+repository and owner IDs, hosted runner, workflow, exact tag, source commit,
+run and attempt, filename, size and SHA-256. The run and subject must be
+reviewed when onboarding any additional tag. A different build or rerun
+cannot stand in for the one recorded here. This is a signed provenance check.
+It does not establish component coverage, operating system code signing,
+reproducibility or a SLSA certification level.
