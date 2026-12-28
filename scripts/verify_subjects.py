@@ -29,7 +29,7 @@ def statement_matches(record, subject, statement):
         and identity["repository_id"] == str(record["repositoryId"])
         and identity["repository_owner_id"] == "324560549"
         and identity["runner_environment"] == "github-hosted"
-        and identity["event_name"] == "push"
+        and identity["event_name"] == record.get("event", "push")
         and run["builder"]["id"] == f"{repo}/{path}@{ref}"
         and run["metadata"]["invocationId"] == (
             f"{repo}/actions/runs/{record['run']}/attempts/{record['attempt']}")
