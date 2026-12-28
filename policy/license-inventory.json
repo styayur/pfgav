@@ -4270,15 +4270,15 @@
       "default_branch": "main",
       "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 507,
+      "files": 523,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "locks": "17eae34df9514740c3a91e6c745331b168c45b60f396986283191bef6aa31982",
+        "locks": "5f810cbb9b2f108bc8346e6f37aa37378e1d73d7c48d71449fb07ff88224cbd2",
         "manifests": "3dd81212d94f6226be8e062dd6c749113c19a6e64692cb2c2be05da7e2f7dfb9",
         "notices": "b99c838fe4ed34050401bd4b9222ea007ead6241520d773a446659c262023641",
-        "readme": "1b0484835353e13356a992f6b32eed1c98b2a46a2d7b7051eb9152cde8a2de80",
-        "spdx": "1571393100f42a8d264d28222339ec98557e930383b9533db683f79a3a891c71",
+        "readme": "263a712ee954e081c89c9a63a03d58ba9a6e4b5de335acc80d45c3c8b1776664",
+        "spdx": "159056c04ac1eadad5bc6c595927af0c817e2e96f8fb0138e63377409b2d62e1",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -4306,7 +4306,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
+      "reviewedCommit": "f9136c5766d75469bf0462d3ce379d07f9f30962",
       "skipped": 110,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
