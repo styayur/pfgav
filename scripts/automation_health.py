@@ -60,8 +60,9 @@ def classify(w, runs, head, source, now, inactive=False):
         expectation = "OPTIONAL"
     matching = []
     if required and not inactive:
-        matching = [r for r in history if r["head_sha"] == head and r["event"] in
-                    ("push", "workflow_dispatch", "dynamic", "schedule")]
+        # A successful dispatch at the same SHA does not satisfy a natural push.
+        expected = {"push"} if source.get("push") else {"dynamic"}
+        matching = [r for r in history if r["head_sha"] == head and r["event"] in expected]
         if not head or not matching:
             issues.append("head_push_not_observed")
         elif matching[0].get("conclusion") != "success":
@@ -104,7 +105,7 @@ def classify(w, runs, head, source, now, inactive=False):
         status = "HEALTHY"
     kind = next((k for k in ("dependabot", "deploy", "release", "security", "codeql", "sync", "audit", "merge")
                  if k in (w["name"] + w["path"]).lower()), "other")
-    return dict(expectation=expectation, next_due=next_due, kind=kind, id=w["id"], name=w["name"], path=w["path"], state=w["state"],
+    return dict(head_event_run=matching[0].get("id") if matching else None, expectation=expectation, next_due=next_due, kind=kind, id=w["id"], name=w["name"], path=w["path"], state=w["state"],
                 failed_update_ids=[r["id"] for r in failed_runs if r.get("id")],
                 current_update_failure=any(r.get("head_sha") in (None, head) for r in failed_runs),
                 head_failed=bool(matching and matching[0].get("conclusion") in ("failure", "timed_out", "startup_failure", "cancelled")),
