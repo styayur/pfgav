@@ -4252,7 +4252,7 @@
         "policy/license-exemptions.json": "23f40f1128850cf050fca5a51b41675ffd65ca15",
         "policy/license-exemptions.schema.json": "26e0ab6021ef6ab03d7e511c3e8af4e2bc5ad9bc",
         "policy/license-inventory.schema.json": "3dd9144baf075090fcad63915e2713f8e5bb0ea1",
-        "policy/license-policy.json": "66c71bbaac0fa70b97dc5ccd7ec5b1155a084e31",
+        "policy/license-policy.json": "7798af6d8c8b28b12cb33be13d8926516686b6ba",
         "policy/license-policy.schema.json": "9110cac816b8aeffcce2e0d9a99004a015012aa0",
         "scripts/license_audit.py": "0a1cd2a46df3f212ecbefb8bb2d72eaa84cca00a",
         "scripts/license_gate.py": "8cb557e1ed31643e85efe7740401431c9505f529",
@@ -4265,15 +4265,15 @@
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "40328cc19b1a196036eb3fbc95d6de98f6251f68",
+      "default_branch_sha": "17684db8d5f2400b3c74f5dbae6b168a91494843",
       "evidencePath": "LICENSE",
-      "files": 428,
+      "files": 452,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "notices": "f39110e03794e46aa39545696e01eaf2e9ab0f1105de66ff228656ebafba0924",
+        "notices": "b128f20f0985ba98685a840429ee7939224ddd193a60bbfe9a67723c87d22743",
         "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
         "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4299,7 +4299,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "40328cc19b1a196036eb3fbc95d6de98f6251f68",
+      "reviewedCommit": "17684db8d5f2400b3c74f5dbae6b168a91494843",
       "skipped": 108,
       "strategy": "MIT",
       "template": null,
