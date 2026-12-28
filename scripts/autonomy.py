@@ -15,7 +15,7 @@ CLASSES = set("""ACTIVE_FAILURE HISTORICAL_FAILURE EVIDENCE_PENDING EXTERNAL_BLO
 UNKNOWN_RESTRICTED ACCEPTED_EXCEPTION NOT_APPLICABLE""".split())
 SERVICES = {"portfolio-audit.yml": 192, "project-sync.yml": 48, "assurance-watchdog.yml": 48,
             "self-governance.yml": None}
-FAILURES = {"failure", "timed_out", "startup_failure", "action_required"}
+FAILURES = {"failure", "timed_out", "startup_failure", "cancelled", "action_required"}
 
 
 def review_policy(repo, rules):
