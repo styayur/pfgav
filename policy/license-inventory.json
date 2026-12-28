@@ -4246,26 +4246,26 @@
         "policy/license-inventory.schema.json": "3dd9144baf075090fcad63915e2713f8e5bb0ea1",
         "policy/license-policy.json": "66c71bbaac0fa70b97dc5ccd7ec5b1155a084e31",
         "policy/license-policy.schema.json": "9110cac816b8aeffcce2e0d9a99004a015012aa0",
-        "scripts/license_audit.py": "ef117a43e686dbe2432b13e92d77224f5476d419",
+        "scripts/license_audit.py": "0a1cd2a46df3f212ecbefb8bb2d72eaa84cca00a",
         "scripts/license_gate.py": "8cb557e1ed31643e85efe7740401431c9505f529",
         "scripts/license_issues.py": "e931e259ae51a9d3eba349916440200fcb8417b1",
         "scripts/license_records.py": "477e9a78a3e7b50cba9051aefb467fba6150f24e",
         "scripts/license_registry.py": "1409396c676abe631359d5dc3e753bc095ed1cb4",
         "scripts/license_release.py": "582a6f9f107bf230da063c6413dccc978922b7a0",
-        "scripts/license_scan.py": "0e90bf050a1f73648f5f430bc11699c306a9220a",
+        "scripts/license_scan.py": "d559c230f4659a2ab8e495ec8fe6cb8c11b73d5a",
         "tests/test_license_governance.py": "81eea5152a47d1a88c5ab1ffcc42c772cc57f7ea"
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "d1daa06d862b765c05d333a18a40eab5dd2ab60b",
+      "default_branch_sha": "40328cc19b1a196036eb3fbc95d6de98f6251f68",
       "evidencePath": "LICENSE",
-      "files": 401,
+      "files": 428,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "notices": "4f431fde50d8260d4caf2e377ca66a95da473e808b3f58cc450e42ad54543d64",
+        "notices": "f39110e03794e46aa39545696e01eaf2e9ab0f1105de66ff228656ebafba0924",
         "readme": "8c8f447f674d9749b72035a76717c04a7756e85ee47a6942c9acef5966061a1f",
         "spdx": "88dc97348cbd332430569ff12653e1ff5dd16ed2f28861248d61ee38d3aa119e",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4291,8 +4291,8 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "d1daa06d862b765c05d333a18a40eab5dd2ab60b",
-      "skipped": 93,
+      "reviewedCommit": "40328cc19b1a196036eb3fbc95d6de98f6251f68",
+      "skipped": 108,
       "strategy": "MIT",
       "template": null,
       "visibility": "PUBLIC"

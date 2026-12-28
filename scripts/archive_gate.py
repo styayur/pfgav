@@ -93,6 +93,48 @@ def verify(record, path):
     return dict(bom=bom, verification=result)
 
 
+def security_job(record, api):
+    """Require a named successful job on the exact release commit, including reruns."""
+    repo, rev = "styayur/" + record["name"], record["commit"]
+    job = record["securityJob"]
+    if not re.fullmatch(r"[1-9][0-9]*", str(job["id"])) or not job["name"]:
+        raise ValueError("security job")
+    base = "repos/" + repo + "/actions/"
+    data = api(base + "jobs/" + str(job["id"]))
+    run = api(base + "runs/" + str(int(data["run_id"])))
+    if (run["head_repository"]["full_name"] != repo or run["repository"]["full_name"] != repo
+            or run["head_sha"] != rev or data["head_sha"] != rev
+            or run["event"] not in {"push", "workflow_dispatch"}
+            or run["path"] != job["workflow"] or not run["path"].startswith(".github/workflows/")
+            or run["run_attempt"] != data["run_attempt"] or data["name"] != job["name"]
+            or run["conclusion"] != "success" or data["conclusion"] != "success"
+            or not any(step["name"] == job["step"] and step["conclusion"] == "success"
+                       for step in data["steps"])):
+        raise ValueError("security evidence")
+    return dict(job=data["id"], run=run["id"], attempt=run["run_attempt"], commit=rev)
+
+
+def consume():
+    """Read a trusted review. Never run repository build or artifact code."""
+    import os
+    from release_watch import api
+    root = Path.cwd().resolve()
+    review = Path(os.environ["REVIEW"]).resolve(strict=True)
+    if not review.is_relative_to(root) or review.suffix != ".json":
+        raise ValueError("review location")
+    record = load(review)
+    name = record["name"]
+    if (os.environ["GITHUB_REPOSITORY"] != "styayur/" + name
+            or load(POLICY / "observation-scope.json").get(name) != int(os.environ["REPO_ID"])):
+        raise ValueError("caller identity")
+    job = security_job(record, api)
+    with tempfile.TemporaryDirectory() as folder:
+        receipt = verify(record, Path(folder) / "archive.zip")
+    receipt["security"] = job
+    with (Path(os.environ["RUNNER_TEMP"]) / "release-receipt.json").open("x", encoding="utf8") as out:
+        json.dump(receipt, out)
+
+
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("review", type=Path)

@@ -1,0 +1,28 @@
+name: Verify a reviewed public release
+description: Verify the exact native security job, ZIP, notices, source and signed provenance
+inputs:
+  review:
+    required: true
+    description: Reviewed JSON file in the trusted checkout of the caller
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        REVIEW: ${{ inputs.review }}
+        GH_TOKEN: ${{ github.token }}
+        REPO_ID: ${{ github.repository_id }}
+        VISIBILITY: ${{ github.event.repository.visibility }}
+      run: |
+        set -euo pipefail
+        test "$VISIBILITY" = public
+        test "$GITHUB_EVENT_NAME" = workflow_dispatch
+        test "$GITHUB_REF" = refs/heads/main
+        test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+        git ls-files --error-unmatch -- "$REVIEW" >/dev/null
+        git diff --exit-code --quiet HEAD -- "$REVIEW"
+        python3 -I -c 'import sys
+        from pathlib import Path
+        sys.path.insert(0, str(Path(sys.argv[1]).resolve().parents[1] / "scripts"))
+        from archive_gate import consume
+        consume()' "$GITHUB_ACTION_PATH"

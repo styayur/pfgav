@@ -97,3 +97,24 @@ def test_components(monkeypatch):
     assert not changed_components(".", "x", {"vendor": "abc"})
     assert changed_components(".", "x", {"vendor": "def"})
     assert changed_components(".", "x", {"vendor": "abc", "lost": "xyz"})
+
+
+@pytest.mark.parametrize("change", [{}, {"run_attempt": 2}, {"head_sha": "c"*40},
+                                    {"conclusion": "skipped"}, {"steps": []}, {"name": "unit"}])
+def test_security_job(change):
+    from archive_gate import security_job
+    repo = {"full_name": "styayur/demo"}
+    path = ".github/workflows/audit.yml"
+    run = dict(id=1, head_repository=repo, repository=repo, path=path, event="push",
+               head_sha="b"*40, run_attempt=1, conclusion="success")
+    job = dict(id=2, name="safety", run_id=1, head_sha="b"*40, run_attempt=1,
+               conclusion="success", steps=[dict(name="audit", conclusion="success")])
+    job.update(change)
+    record = dict(name="demo", commit="b"*40,
+                  securityJob=dict(id=2, workflow=path, name="safety", step="audit"))
+    responses = {"repos/styayur/demo/actions/jobs/2": job, "repos/styayur/demo/actions/runs/1": run}
+    if change:
+        with pytest.raises(ValueError):
+            security_job(record, responses.__getitem__)
+    else:
+        assert security_job(record, responses.__getitem__)["attempt"] == 1

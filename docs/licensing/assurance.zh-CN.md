@@ -50,3 +50,9 @@ sidecars.json.gz 索引 462 个已核摘要的发布元数据、物料和校验�
 [对象清单](../../policy/component-objects.json) 将 Entomarium 署名、照片元数据及两组衍生图，Skimmer-Scraper 内嵌包和 rhizomaybor 的 7z 运行时绑定到 Git 对象。巡检比较实际文件及整棵目录树。新增、删除或同路径替换均需复核。更新前应检查上游许可、衍生关系、实际分发及源码义务。对象相同只说明内容未变。
 
 gitpad-plus、glyphibe 与 ipa-first-tts 的三个文件同时包含源码头和生成模板。扫描器识别模板注释中的转义换行。三项生成内容的标识与各自文件头相同。保留无效标识的检查和原始审计快照。
+
+### 发布后独立检查
+
+将 actions/verify-release 固定到中枢的完整提交。调用方在可信 main 分支通过 workflow_dispatch 运行，使用全新 Ubuntu 作业，检出同一提交并关闭凭据持久化。仅需 contents、actions 和 attestations 的读取权限。先安装 requirements-dev.txt 指定的 packaging 版本，使用 Python 3.11 以上及 GitHub CLI。输入 review 指向已提交且经过审查的 JSON，禁止直接传入 PR、发行附件或用户上传的记录。
+
+在 archive_gate.py 所需的发行记录之外，securityJob 记录原生依赖审计的 id、工作流文件路径 workflow、作业名 name 和实际审计步骤名 step。复核人应核对工作流和依赖范围。检查要求作业及运行均绑定发行提交，重跑次数一致，审计步骤实际成功。通过后在 RUNNER_TEMP 下生成 release-receipt.json，含安全作业、文件级清单和签名验证结果。组件识别仍需人工证据。适配器只接受具有逐文件审查清单、根授权和统一通知的公开 ZIP。安装器、平台信任及部署回读沿用项目原生门禁。
