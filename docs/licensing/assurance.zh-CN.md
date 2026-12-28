@@ -34,3 +34,11 @@ sidecars.json.gz 索引 462 个已核摘要的发布元数据、物料和校验�
 ## 持续运行
 
 按[维护手册](decision-tree.md)复算注册表、验证例外和制品、保存失败证据并复查生产站点。新版本须重新核对实际安装内容和来源。只在能确认权属时更新授权。构建失败、证据缺失和历史限制分别记录。此报告仅记录工程核验范围。
+
+## 后续发行和部署核验
+
+沿用原生依赖、安装和平台检查。公开仓库可在上传 Pages 之前调用固定提交的 `styayur/portfolio-governance/actions/pages`，传入已构建的 `directory`。只适用于当前提交直接构建且允许增加静态文件的站点。部署后对照 Pages 成功记录、`source-info.json` 中的提交和 HTML 摘要，另核对界面链接。其他标签构建和精确复现项目须单独适配。
+
+`python scripts/archive_gate.py review.json` 用于已审核的公开 ZIP。输入须来自独立复核，沿用 license_gate 的提交、源码摘要和发行审查字段。另填 tag、workflow、asset、sha256、created（UTC 时间）、licenseSha256、reviewedMembers（成员路径到 SHA-256）和 texts（摘要到 UTF-8 正文）。每个捆绑或链接的 packages 条目用 noticeSha256 绑定含署名的全文。构建时调用 archive_gate.notices 生成 THIRD_PARTY_NOTICES.txt。校验会匿名下载、逐件核对、验证根 LICENSE 和通知，并用 gh 限定仓库、签发工作流、源提交及 SLSA v1 签名对象。保留输出中的 CycloneDX 文件清单和验证回执。文件层清单不确认组件完整性，仍须提供组件级物料和原生安全审计。
+
+每周巡检按仓库 ID 对应的排序轮换抽查，记录最近 20 次发行中最新稳定版的一个附件。公开观察与强制发行检查分开，摘要、归档候选文件和证明存在性均不等同签名核验。缺失、不可用和媒体范围在 release-watch.json 分列。保留此前冻结记录，不追补历史签名。
