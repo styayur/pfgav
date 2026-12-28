@@ -4268,9 +4268,9 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "9d72785a5ceb53b85fc0fe7852491342ab72ffeb",
+      "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 505,
+      "files": 507,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -4284,11 +4284,12 @@
       "fork": false,
       "graphPackages": 15,
       "graphUnresolved": 7,
-      "homepage": null,
+      "homepage": "https://styayur.github.io/pfgav/",
       "id": 1449400406,
       "latestObserved": null,
-      "license": "MIT",
+      "license": "NOASSERTION",
       "licenseHistory": [
+        "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
         "19fd0e8a91ceca5bd75a31a397a26c6bc9516fda",
         "0810ed6595aa79520f9ecee8fbe3da05ab579baa"
       ],
@@ -4298,15 +4299,15 @@
       },
       "mirror": false,
       "name": "pfgav",
-      "pages": false,
+      "pages": true,
       "parent": null,
       "reason": "原创软件、规范及历史 MIT 授权分层保留。产品许可独立。",
       "releases": 0,
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "2d7c56247338c59fa3c58e3b5023f4a9729e2011",
-      "skipped": 108,
+      "reviewedCommit": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
+      "skipped": 110,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
       "visibility": "PUBLIC"
