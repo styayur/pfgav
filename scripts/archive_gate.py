@@ -41,8 +41,9 @@ def bill(path, expected, name, timestamp):
         if len(z.filelist) > 50000 or sum(i.file_size for i in z.filelist) > 2**30:
             raise ValueError("archive budget")
         for entry in z.filelist:
-            key = entry.filename
-            if (key.casefold() in seen or "\\" in key or ":" in key or key.startswith("/")
+            key = entry.orig_filename
+            if (not key or key != entry.filename or key.casefold() in seen or "\\" in key or ":" in key
+                    or key.startswith("/")
                     or ".." in PurePosixPath(key).parts or key.rstrip("/") != str(PurePosixPath(key))
                     or (entry.external_attr >> 16) & 0o170000 == 0o120000):
                 raise ValueError("unsafe member")
