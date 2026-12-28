@@ -82,6 +82,20 @@ def drift(row, prior, current):
     return sorted(changes)
 
 
+def changed_components(repo, sha, refs):
+    """Pin whole trees so replacement at an unchanged vendor path is observable."""
+    if not refs:
+        return False
+    raw = subprocess.check_output(["git", "-C", str(repo), "ls-tree", "-z", sha, "--", *refs],
+                                  timeout=30)
+    actual = {}
+    for row in raw.split(b"\0"):
+        if row:
+            meta, path = row.split(b"\t", 1)
+            actual[path.decode("utf8")] = meta.split()[2].decode("ascii")
+    return actual != refs
+
+
 def observe(row, prior, rules, source=None):
     name, sha = row["name"], row["default_branch_sha"]
     if not re.fullmatch(r"[A-Za-z0-9_.-]+", name) or name in {".", ".."}:
@@ -96,7 +110,11 @@ def observe(row, prior, rules, source=None):
                             "https://github.com/styayur/" + name + ".git", sha],
                            check=True, timeout=180, stderr=subprocess.DEVNULL)
         current = scan(repo, sha)
+        refs = load(POLICY / "component-objects.json").get(name, {})
+        replaced = changed_components(repo, sha, refs)
     changes = drift(row, prior, current)
+    if replaced:
+        changes.append("COMPONENT_OBJECT_CHANGED")
     return dict(id=row["id"], name=name, head=sha, changes=changes,
                 review=flags(current, rules), fingerprints=fingerprints(current))
 

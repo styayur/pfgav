@@ -1697,19 +1697,20 @@
       "boundaries": {
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "LICENSES/MIT.txt": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
+        "LICENSES/remark-math-6.0.0.txt": "ea3803784aa58da6fa7cd6e196948608def87bf9",
         "licensing.json": "f9385ebacfa22b7ad06d437f9dc97beeb0efea50"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "18b2b90cf624d2f6320a320b2fd899ff544f272d",
+      "default_branch_sha": "6b320c34423ebd2db1d0d599296554069bfcaf04",
       "evidencePath": "scripts/build-sdk.mjs",
-      "files": 322,
+      "files": 326,
       "fingerprints": {
         "assets": "236eecb48768c7e75a6468bce4b2f54ec2534d5405f6095b5c769141ba22754b",
         "dependencies": "d22239181aeee4b28f5b657e1a0403d3760afb61519fb380a1175fbd03f2d1c0",
-        "locks": "e5a48672e53d98f6772cf76e04417f2d66b695bc9868bff39f9ca0c2849aa5af",
+        "locks": "66cb645eded3fd513dbb0a98cd9358986c0acc48f10e6c83a273f1c6918206c4",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
-        "notices": "5936f5e4e331db6a6f8ef93caeb38092e7a3b3bdc94c1436a30fb5b6b537e19d",
+        "notices": "be7921d13967e997f1924c3cc159b7b79e686c91e91a7e909382fda536c47a5e",
         "readme": "ef2ae81164da4c32df6a3863fbf71be3cc8dab90975160ab68a20fa2115df9c8",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -1852,7 +1853,7 @@
       "reason": "应用分发按 MIT 再许可条款调整。共享核心、SDK、CEA 规范及原创向量保留 MIT，用户对话和媒体自行授权。核对嵌入字体及样式。",
       "releases": 18,
       "review": [],
-      "reviewedCommit": "18b2b90cf624d2f6320a320b2fd899ff544f272d",
+      "reviewedCommit": "6b320c34423ebd2db1d0d599296554069bfcaf04",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -1864,16 +1865,16 @@
       "boundaries": {},
       "decision": "NOT_APPLICABLE",
       "default_branch": "main",
-      "default_branch_sha": "adb86a14d0024f0564e84baaa21a8f380fbbfd7f",
+      "default_branch_sha": "ef2379a222025972fdd5b8709a79332faefffc7e",
       "evidencePath": "README.md",
-      "files": 4,
+      "files": 7,
       "fingerprints": {
         "assets": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "notices": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "readme": "d003609a738ae584d1d7651361f18adb90bee5407874bbdf59d842054a7d84f8",
+        "readme": "677906b3710ab03909b844fc8dc82ac7d7a54ae7a317ff3971553a84943fd225",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
@@ -1896,7 +1897,7 @@
       "review": [
         "ROOT_UNVERIFIED"
       ],
-      "reviewedCommit": "adb86a14d0024f0564e84baaa21a8f380fbbfd7f",
+      "reviewedCommit": "ef2379a222025972fdd5b8709a79332faefffc7e",
       "skipped": 0,
       "strategy": "deployment",
       "template": null,
@@ -1913,8 +1914,10 @@
         "LICENSE": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
         "LICENSE_AUDIT.md": "bbd0243482c3d56f8f22d8084ba18e02e76069ad",
         "NOTICE.md": "563cae370674f6b832bfac203f816c0a70dbdd14",
-        "THIRD_PARTY_LICENSES.md": "5384082783ecc3953cdc331e31d9b38fd887e5a0",
+        "THIRD_PARTY_LICENSES.md": "ec6309470644b372ea47a81de94488cc421d920d",
+        "THIRD_PARTY_NOTICES.txt": "2fa4377ea055d4001d57c461a0c97b82fda2fe24",
         "security/glib-regression/LICENSE-APACHE-2.0": "16e96a57b9891bac5f8cdfae39b33bd100c258a5",
+        "security/notice-inputs.json": "9bfc39913eb6c186a9ce01c6d814139dd127d14a",
         "src-tauri/src/licenses/mod.rs": "ab173e9cc270c01a40711dc84c49385fa1277115",
         "vendor/glib/COPYRIGHT": "aabc43fe2c90345b52634bd0c73c7fd423eb4848",
         "vendor/glib/LICENSE": "64a801a7baf36086abdeef709e60b2c062d584d1",
@@ -1924,17 +1927,17 @@
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
-      "default_branch_sha": "c0af032c1740e908b1c7ee011370c4143d62da10",
+      "default_branch_sha": "d8a2ee694c43f29f46ed70fee8a45a93717219aa",
       "evidencePath": "docs/licensing.md",
-      "files": 391,
+      "files": 394,
       "fingerprints": {
         "assets": "08b1145f9b7aee8fbe50ebae54fbcf90200249196447349d3e432b0cc75359ea",
         "dependencies": "1e0ef4d06b92f21dbadbaa7a35d5790ba0bcbf8849aaa9ee96eaac09cecf0504",
-        "locks": "c3996bdd28e79349b040fe1e2e7a689833fa36af603360ff1bf894aa149685fa",
+        "locks": "6f0180abb9b472d9c2b5168992beb64735a84f5da0248b7c6e4fc826945c3633",
         "manifests": "8c6038a85565d770eeb41a952e47b942e740dcd45d9457195c7be08460e8d0da",
-        "notices": "7c0b80b1a426ae521823079753079de5245c0f49711f7d4c7cefdfcfb2fc4257",
+        "notices": "2a29c53653741b3ba0fa86ebf3c68ce1c2bcd99ba1621daee38d591850fe6ca4",
         "readme": "ecdc86b1f162d581b1f96e24598f795cf7925849d629b2d0a0be23dd381cb2de",
-        "spdx": "16f8237924c5ea8d97b6ef20c3d5799f299f322b714fe7e0ec51d87d06655b13",
+        "spdx": "7ce206f2fb1fcde400a592e7730cbb3e6a69f32abfd3f10df6b1860364fb7c18",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -1995,7 +1998,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "c0af032c1740e908b1c7ee011370c4143d62da10",
+      "reviewedCommit": "d8a2ee694c43f29f46ed70fee8a45a93717219aa",
       "skipped": 2,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -2110,7 +2113,7 @@
         "manifests": "c150a8e1a48b481e3c03a0d1cabc54e740a7387f7a5c273540927dde6e289191",
         "notices": "f2e168cd5c051ea4215c6b3d5faa2f3225bd915099b1734acaed600ff85e0105",
         "readme": "f83896aba23d47281b3e2419561afc3278bdc7bf244106947d3b6113d5e2ac73",
-        "spdx": "1147110273ecf71afd1770092eb1181b61fd4560e332c225dd742b3943660eca",
+        "spdx": "f68e22f688879bb93638596bc5e2760bd82178b934a47fe43032d06754bf1e56",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -2343,8 +2346,7 @@
       "releases": 3,
       "review": [
         "COVERAGE_REVIEW",
-        "RESOLUTION_REQUIRED",
-        "SPDX_REVIEW"
+        "RESOLUTION_REQUIRED"
       ],
       "reviewedCommit": "2310a35b0f2511d17e9bd725ec996eaf0edc6a54",
       "skipped": 18,
@@ -2826,7 +2828,7 @@
         "manifests": "bf41a97a2789e4833bfff948be8765cffd4fe9711dce828c092b8ae8e0d8f042",
         "notices": "9a4eff621fb288e84e14cb4eb3355346ab86f1cdec31485fbbf18cebbe5e09ab",
         "readme": "00a795298f9d370161cc99f9c6b0ebad43aec08ddf911bca29ca61cd29064246",
-        "spdx": "9082d908d49729e57e0182e62cedd24d50ddd6205b826261c6b060f11ac7eed7",
+        "spdx": "00041a0712a31bea38996d19d2df731d7a97f07ead6d109d495ee735ce67ae65",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -2946,8 +2948,7 @@
       "releases": 8,
       "review": [
         "DEPENDENCY_UNKNOWN",
-        "MANIFEST_REVIEW",
-        "SPDX_REVIEW"
+        "MANIFEST_REVIEW"
       ],
       "reviewedCommit": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
       "skipped": 0,
@@ -3553,7 +3554,7 @@
         "manifests": "e6724f1c52eb15bff4f472ee0d2798cdd393d36658e18efa3c601d780f3c018d",
         "notices": "6755400be61a0c902ce3af4200913b3bf3e54d15b687b1edcd1d7a572ab5c29f",
         "readme": "d91176022d57d28b29c7dba2263145f336f5fb49bd1b2a79b17e077713c95f6f",
-        "spdx": "2ae13340c48154f2664f1204f623fa241731cdbb10f68b3cad5bc73e1d1f0eb9",
+        "spdx": "2d7599a887cc22a4cb6048576474368f59fc2226b447259a7d9f080be4e95995",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -3638,8 +3639,7 @@
       "reason": "应用和核心分别治理，eSpeak 依赖及语音模型独立核验。",
       "releases": 3,
       "review": [
-        "DEPENDENCY_UNKNOWN",
-        "SPDX_REVIEW"
+        "DEPENDENCY_UNKNOWN"
       ],
       "reviewedCommit": "4b0a33e92e2738c8a0f951d558c1a0b942d53eac",
       "skipped": 0,
@@ -4510,16 +4510,17 @@
         "data": 1,
         "font": 12,
         "media": 246,
-        "vendor": 773
+        "vendor": 774
       },
       "boundaries": {
         "APPLICATION-LICENSE.md": "7a7fd2042f7be9551a9ff9b881aabbc519126945",
         "LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
         "LICENSES/AGPL-3.0-only.txt": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "docs/measurements/style-reuse.json": "6ced1c42b5d5b4a06a57089f707aeaed49eb64b3",
-        "docs/third-party-notices.md": "029523064757279444b0f91c5e856a819a91b19e",
+        "docs/third-party-notices.md": "fd2de06a0cb0f280f0e2890e262e16a96afcf434",
         "licensing.json": "99f1fee083bb252a7b3bb343b4fe998493d290f2",
         "public/vendor/7z/License.txt": "f664d950b1c7210e5d097ca675e0a276245309e7",
+        "public/vendor/7z/THIRD-PARTY-NOTICES.txt": "462ea478918e2757137947eca0c52523363a9263",
         "vendor/glib/COPYRIGHT": "aabc43fe2c90345b52634bd0c73c7fd423eb4848",
         "vendor/glib/LICENSE": "64a801a7baf36086abdeef709e60b2c062d584d1",
         "vendor/muya-core/LICENSE": "a3f56a2544d9d78ab9926b4214b2ec7c10f664dc",
@@ -4528,15 +4529,15 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",
+      "default_branch_sha": "4e1db68109c381af6f823df9ab630ad3e5f7daaf",
       "evidencePath": "lib/project/export.ts",
-      "files": 1159,
+      "files": 1160,
       "fingerprints": {
-        "assets": "51a22365b93b05df7394d5bed34b1c8d8736cdb3503c7961d9109cf4b7a5c282",
+        "assets": "a67c2f0688d336212c781494a71208f6c88f40c7d42848173cd8b2292ec5ef03",
         "dependencies": "8ba304a40099b7460c14b4ecc49287d34aced6d6c409b9a6c41d82f41983bbc8",
         "locks": "cbecd7529a2eedcab6fbec70f90e4a1e11e4ce522daee8c938a686e094eada19",
         "manifests": "167c072a2b533ec4e043bce1d2844cf4a1a2e6018e9fcd6bdeefd929f3230b1d",
-        "notices": "7976afcc3bbb456993bfa7b4412b84fdfda5f2b958a8a434aadc03c038609f35",
+        "notices": "84582195e081e2d91e77ad2720b05270421dc531e2ecb04adf418298d4334570",
         "readme": "be925befb796b287225b791a9ff8fe0c5e0f0bc2e52e5beec5b06b664685c470",
         "spdx": "a60459720dc18397d8c56bc71da099c1588c205a3e2b5f9230f73beab63903c4",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4643,7 +4644,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "8669e98babe0ecf26a3c243ee24222a3b47eb82b",
+      "reviewedCommit": "4e1db68109c381af6f823df9ab630ad3e5f7daaf",
       "skipped": 2,
       "strategy": "AGPL-3.0-only OR MPL-2.0 (listed owner code only)",
       "template": null,

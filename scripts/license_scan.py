@@ -40,6 +40,17 @@ def check(expr):
     return value
 
 
+def expression(match):
+    """A generated comment can end at an escaped newline inside a source literal."""
+    raw = match.group(1).split("*/")[0].split("-->")[0].strip()
+    if r"\n" in raw:
+        text = match.string
+        left = text[text.rfind("\n", 0, match.start()) + 1:match.start()]
+        if re.search(r"""["'`](?://|#)\s*$|['"]@echo off\\nrem\s*$""", left):
+            return raw.split(r"\n", 1)[0].strip()
+    return raw
+
+
 def git(root, *args):
     return subprocess.check_output(["git", "-C", str(root), *args], timeout=180)
 
@@ -182,7 +193,7 @@ def scan(root, sha):
             out["readme"][path] = sorted(set(re.findall(
                 r"(?i)\b(?:MIT|(?:A?GPL|LGPL|MPL|Apache)[- v.]*\d(?:\.\d)?(?:-only|-or-later)?|CC-BY[-\w.]+)\b", text)))
         if "SPDX-License-" + "Identifier:" in text and not path.endswith((".json", ".jsonl")):
-            found = [v.split("*/")[0].split("-->")[0].strip() for v in SPDX.findall(text)]
+            found = [expression(m) for m in SPDX.finditer(text)]
             if found:
                 out["spdx"][path] = sorted(set(found))
         if re.search(r"(?i)copyright\s+(?:\(c\)|\d)|©|generated (?:by|with)|AI[- ](?:assisted|generated)|改编自|翻译自|转载自", text):

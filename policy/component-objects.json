@@ -1,0 +1,14 @@
+{
+  "Entomarium": {
+    "ATTRIBUTIONS.json": "b226460fc542ef0374f7399d3216469958654410",
+    "app/public/assets/full": "2c8be69dc0bd8f56d28d8791bbd5e5c6a926a1b6",
+    "app/public/assets/thumbs": "eedc72aaed8b7f64072cfd5c2c525ac5e65eefd2",
+    "data/intake/photos.jsonl": "9ddcf6ae69ea10b06a0f98fc735f2cb9ec300954"
+  },
+  "Skimmer-Scraper": {
+    "vendor": "88c8699f921a2c0ba9529457f77cba4b892beacd"
+  },
+  "rhizomaybor": {
+    "public/vendor/7z": "e472eceafd4cad675235e3fe71e4f83f5b399032"
+  }
+}
