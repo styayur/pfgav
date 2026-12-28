@@ -90,3 +90,21 @@ reviewed when onboarding any additional tag. A different build or rerun
 cannot stand in for the one recorded here. This is a signed provenance check.
 It does not establish component coverage, operating system code signing,
 reproducibility or a SLSA certification level.
+
+## Build-side archive inventory
+
+After the native package tests, use the pinned composite action
+`actions/distribution-inventory` with Python 3.11+ on PATH. Pass one
+workspace-relative file pattern per line in `packages`. Upload the new
+`distribution-inventory/` directory with the tested packages. The action
+records runner identity fields, package digests, and CycloneDX 1.6 file
+inventories for ZIP, JAR, XPI, WHL, APK, TGZ, tar.gz and crate archives.
+The runner SHA may be a PR merge commit. Keep this evidence distinct
+from a signed tag build and compare bytes again on publication.
+
+Every pattern must match. Unsupported formats, empty archives, symbolic
+links, ambiguous paths, repeated selections or a pre-existing destination
+fail the step. Limits are 50 packages, 50,000 entries per archive, and
+1 GiB each for compressed size and total file data per archive. Use a
+read-only runner. No release permissions or secrets are needed. The action
+does not unpack nested components or resolve license obligations.
