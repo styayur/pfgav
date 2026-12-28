@@ -15,7 +15,7 @@
     "Entomarium": {
       "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "data/derived/media.jsonl",
-      "reason": "仅自编结构数据适用 LICENSE-DATA，原创文字按 LICENSE-CONTENT。照片逐条保留作者和版本，核实程序版本选项。",
+      "reason": "自编结构数据按 LICENSE-DATA，原创文字按 LICENSE-CONTENT。馆藏照片逐件保留 ATTRIBUTIONS.json，补充图版及 ONNX 另见第三方通知。未对外部模型权重作授权判断。",
       "strategy": "AGPL v3 family + CC0-1.0 + CC-BY-4.0"
     },
     "Ergondesu": {
@@ -141,8 +141,8 @@
     "matsh": {
       "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "NOTICE",
-      "reason": "原创交互和解说与 John Verzani 教材分开署名，保留上游 MIT，翻译、图表和引文逐项追源。",
-      "strategy": "MIT"
+      "reason": "站点原创代码及 Julia 教材保留 MIT。IMS 改编按 CC BY-SA 3.0，Diffy Qs 选编及注释按 CC BY-SA 4.0，Random 保留 CC BY 2.0 与 1.0 两处声明。插图按各书清单单独署名。",
+      "strategy": "MIT (site code and Calculus with Julia) + CC BY-SA 3.0/4.0 and CC BY (see NOTICE by work)"
     },
     "musical-spinningtop": {
       "decision": "MIXED_LICENSE_REQUIRED",

@@ -257,15 +257,16 @@
     {
       "archived": false,
       "assets": {
-        "data": 87,
-        "media": 6173
+        "data": 103,
+        "media": 6377,
+        "model": 7
       },
       "boundaries": {
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "LICENSE-CONTENT": "0938e419c4437a45f723168f73dae697789a8a69",
         "LICENSE-DATA": "84df5576af11d2295859d790db6d380b2e30b6dd",
-        "THIRD-PARTY-NOTICES.md": "0081acfdcdda0413b7ee89acc1c4908fcfca58e4",
-        "app/public/api/v1/licenses.json": "38ed22c63a00dd9291b2328862611470c165b687",
+        "THIRD-PARTY-NOTICES.md": "d13adaca4509d7dad2a94d48c8ecfaa80246bd2b",
+        "app/public/api/v1/licenses.json": "90635b2ccd8ca6c21ef39ad76d2911b36528a16a",
         "docs/DATA-LICENSE-POLICY.md": "df4675a96eda99aaa73363b347468927fd348bbb",
         "docs/audit/evidence/gbif-license-facets.json": "80c7e6c73419bcd01848fa992915b0e3e5ab7202",
         "docs/audit/evidence/gbif__insecta_license_facet.json": "9ebd8a315597d186b6a89bf53322fb1426e4ef9f",
@@ -274,17 +275,17 @@
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "72fa6e3e526e7fd5d3b678745698eabe5d52892d",
+      "default_branch_sha": "5e44543b829dd35a9b86ff07208dfdfc5a3da25e",
       "evidencePath": "data/derived/media.jsonl",
-      "files": 6705,
+      "files": 7036,
       "fingerprints": {
-        "assets": "5fe8be51e880837e57dd4cfdb097ea15ba22802d87d92a2891c47b1c21b1f162",
-        "dependencies": "160893d9557c8d19895b403c452792ff075a16be50abf8813264c6f3f1b6ac9b",
-        "locks": "8d27ea82e3d71908bbbe4278fb957d8fc25043bb67f7dc418af58f1a63374ffc",
+        "assets": "637d3b840ce5e791ef8147d06681d02a947f31b21b410cc70b1b71b5177db434",
+        "dependencies": "8910cc3a49edda4a35ef4ef6ee79862304fcbaa0142945f6e81f28ae8195c419",
+        "locks": "b8fc153854a429ae047cae0e5dd7e5019c63e556dee3010725bb46e3381760df",
         "manifests": "1ff26f9cdeae15ced0a58afff59829ebb373394965b3cd7433213e9e758cecce",
-        "notices": "b3901f084aa2117c245e42017b5d78ef33d6ba59c28f8965ab6d0be87f9599ce",
+        "notices": "4a5f2be7b35dece2bde8757ed48457e1f2672ca886626ef6d981fa88d669a33d",
         "readme": "0ea05c62b2901a67c7963de90e94e8a1073c2d35293684e7a1a236f12788d12a",
-        "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+        "spdx": "8848a1cb81f991853f3613397d26f33dc2dd524526813593821cabb64fdcd3ea",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -295,40 +296,50 @@
       "latestObserved": {
         "assets": [
           [
-            "entomarium-v0.9.0-acceptance.json",
-            9143,
-            "sha256:2400899734c44389c63fa7a6da74ab309f87ad218274846fb8632efd4795faee"
+            "entomarium-v0.20.0-acceptance.json",
+            9233,
+            "sha256:eb7c3b5776601552c35b18a6eceadb059060fe19619d2c3a1b4c8ce07841f41b"
           ],
           [
-            "entomarium-v0.9.0-dist.tar.gz",
-            99065408,
-            "sha256:122bde47239f9602ffecd532b432b637bbe53340c2743aac37c9913357b8a664"
+            "entomarium-v0.20.0-benchmark.tar.gz",
+            14055081,
+            "sha256:3d9e4164d787ee59442d846c642ea486842d463fbddd205c4a7380abc7733099"
           ],
           [
-            "entomarium-v0.9.0-licenses.tar.gz",
-            207805,
-            "sha256:740f47ede1e28193922a144f1fe283e49572c1d35d0e903db88d7a9bcb159246"
+            "entomarium-v0.20.0-dist.tar.gz",
+            368907530,
+            "sha256:1b06faca8a3e208f5c0d2fc4a87a401e08563d3cc50e1ae56719d27bc27b1806"
           ],
           [
-            "entomarium-v0.9.0-open-data.tar.gz",
-            1642249,
-            "sha256:c657a5be7937d2b55f40956c484bc73d773877755d003da878dec2ba37a7722f"
+            "entomarium-v0.20.0-licenses.tar.gz",
+            790083,
+            "sha256:d312ec327e72459a7989861d6d1aa527b1d55d3ee0185a0fd4a9e8e402079a66"
+          ],
+          [
+            "entomarium-v0.20.0-ontology.tar.gz",
+            1028032,
+            "sha256:998a38f3c66162f3d4477dec71d32e0d29dc7396274fae01a1a8215026b9c9b0"
+          ],
+          [
+            "entomarium-v0.20.0-open-data.tar.gz",
+            11997658,
+            "sha256:3aa5d3bdf6c425a6a237fb1388dcb484eb5c5ab6aedb464008c828cb3f7b7a26"
           ],
           [
             "SHA256SUMS.txt",
-            397,
-            "sha256:de7b1ba2ff9f2ccee4c7066d5b2694a8e41d3ff14c4f0695b84eb6ce35f407d6"
+            604,
+            "sha256:90dc3961d9757c6b4f5ae2bb1038c1f9a0ddca13ff7540bbb9a86c506d275cc9"
           ]
         ],
         "draft": false,
-        "tag": "v0.9.0",
-        "url": "https://github.com/styayur/Entomarium/releases/tag/v0.9.0"
+        "tag": "v0.20.0",
+        "url": "https://github.com/styayur/Entomarium/releases/tag/v0.20.0"
       },
       "license": "AGPL-3.0",
       "licenseHistory": [
         "38356e3d2a2c79d73397dbe4f29a66963e88504c"
       ],
-      "lockedEntries": 208,
+      "lockedEntries": 224,
       "manifests": {
         "app/package-lock.json": null,
         "app/package.json": null
@@ -337,14 +348,14 @@
       "name": "Entomarium",
       "pages": true,
       "parent": null,
-      "reason": "仅自编结构数据适用 LICENSE-DATA，原创文字按 LICENSE-CONTENT。照片逐条保留作者和版本，核实程序版本选项。",
-      "releases": 10,
+      "reason": "自编结构数据按 LICENSE-DATA，原创文字按 LICENSE-CONTENT。馆藏照片逐件保留 ATTRIBUTIONS.json，补充图版及 ONNX 另见第三方通知。未对外部模型权重作授权判断。",
+      "releases": 12,
       "review": [
         "COVERAGE_REVIEW",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "72fa6e3e526e7fd5d3b678745698eabe5d52892d",
-      "skipped": 5,
+      "reviewedCommit": "5e44543b829dd35a9b86ff07208dfdfc5a3da25e",
+      "skipped": 7,
       "strategy": "AGPL v3 family + CC0-1.0 + CC-BY-4.0",
       "template": null,
       "visibility": "PUBLIC"
@@ -3651,25 +3662,26 @@
     {
       "archived": false,
       "assets": {
-        "data": 9,
-        "media": 177
+        "data": 20,
+        "media": 739
       },
       "boundaries": {
         "LICENSE": "cfe1a79ed13d3d1d5933a6da0222255ac25a9c23",
-        "NOTICE": "2fb3271fbae694e423c85b66522c4f090caa51a8"
+        "NOTICE": "472123ebe104fb414603cf0e88db3899711f930b",
+        "books/ims/en/authors.json": "b39aec48e0fdd4db47107d648f0bde02276e05d8"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
-      "default_branch_sha": "7b417d94116c1060a63976c7a433beb596e5acc2",
+      "default_branch_sha": "d79598d8cced75e58f527e8dbce0c7c4f142dea1",
       "evidencePath": "NOTICE",
-      "files": 544,
+      "files": 1514,
       "fingerprints": {
-        "assets": "6337a511c29f02f13c6cecf92e35e9ec5e1f1bbde00868ab1bc597d2c077986b",
+        "assets": "de0c2366ad3a29fe7975b3b47329db05d5a3effd928c50f9ee63b7a63cc5b641",
         "dependencies": "ae791eac2c2c492cfd992b07b45685a15f8a877f13e402478c2dbc48533bb81a",
-        "locks": "498a436671e3cf35100c44ecdeed60d5561e099dbd73b7ace486e4671a5ce90d",
+        "locks": "9ac5eb90579c06b752b62ea2815053900ae17fdfb31fb27f539d80a7277bfd50",
         "manifests": "419a39e768a40c9709d86986130722669f2f16e0616ec5c117b54132cf3b810e",
-        "notices": "5c8cd3298c883c0aa4b2701a3036d72ce14a90ec1bf984f888d7af654dda5fdd",
-        "readme": "9a5808dd252f222da5e4ae03d7a11324eab448865cbd80c33c32a457e1525dd6",
+        "notices": "80005b4f38d6f238e250a58721ca083f1ce892c3113787a22954c2eb2f096757",
+        "readme": "9b9e66acfcca7b609e869df23855121e3b898e65d80a3e763c7fc10e625133a5",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
@@ -3681,29 +3693,24 @@
       "latestObserved": {
         "assets": [
           [
-            "acceptance.json",
-            1567,
-            "sha256:105f709d829c68a333ed7d9e866993ed82f48a67e3ca31a021bf1e17b3ca26db"
+            "matsh-v2026.12.0-pages.zip",
+            158971352,
+            "sha256:e4158f835d959281cc23244223abf9b03305eade40e33d71d8dcea2561fd2c45"
           ],
           [
-            "matsh-v1.6.0-evidence.zip",
-            1868929,
-            "sha256:21d544c2979f2c90e42222851dbff472d205627abfec3c4b2777c5c042b3e729"
+            "matsh-v2026.12.0-verification.zip",
+            2327891,
+            "sha256:17a5abd6cf17ddd7910cabb8fdbece06800860907bbb46563ec72be65efc86b0"
           ],
           [
-            "report.zh.md",
-            2552,
-            "sha256:e6a6eb89d4f769489dc455c29911f42f744bc2173331c0951b71b256832ecee7"
-          ],
-          [
-            "SHA256SUMS.txt",
-            256,
-            "sha256:5a702b445776724c4cdf15247a98ae29f4a1ea466678ef61d0841cce3775f864"
+            "SHA256SUMS",
+            193,
+            "sha256:844cbb876c69afd9996050206f6843d96ccde219f91276f49cfad40c441dd31d"
           ]
         ],
         "draft": false,
-        "tag": "v1.6.0",
-        "url": "https://github.com/styayur/matsh/releases/tag/v1.6.0"
+        "tag": "v2026.12.0",
+        "url": "https://github.com/styayur/matsh/releases/tag/v2026.12.0"
       },
       "license": "NOASSERTION",
       "licenseHistory": [
@@ -3718,12 +3725,12 @@
       "name": "matsh",
       "pages": true,
       "parent": null,
-      "reason": "原创交互和解说与 John Verzani 教材分开署名，保留上游 MIT，翻译、图表和引文逐项追源。",
-      "releases": 14,
+      "reason": "站点原创代码及 Julia 教材保留 MIT。IMS 改编按 CC BY-SA 3.0，Diffy Qs 选编及注释按 CC BY-SA 4.0，Random 保留 CC BY 2.0 与 1.0 两处声明。插图按各书清单单独署名。",
+      "releases": 15,
       "review": [],
-      "reviewedCommit": "7b417d94116c1060a63976c7a433beb596e5acc2",
+      "reviewedCommit": "d79598d8cced75e58f527e8dbce0c7c4f142dea1",
       "skipped": 0,
-      "strategy": "MIT",
+      "strategy": "MIT (site code and Calculus with Julia) + CC BY-SA 3.0/4.0 and CC BY (see NOTICE by work)",
       "template": null,
       "visibility": "PUBLIC"
     },
