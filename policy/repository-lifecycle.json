@@ -8,7 +8,7 @@
   "defaultCategory": "ACTIVE",
   "repositoryOverrides": {
     "styayur/TinySTT": "LOW_ACTIVITY",
-    "styayur/whinset": "LOW_ACTIVITY",
+    "styayur/cangeq": "LOW_ACTIVITY",
     "styayur/cdswitch": "LOW_ACTIVITY"
   },
   "classificationPurpose": "maintenance-priority-only",
