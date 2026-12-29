@@ -28,6 +28,7 @@ def parser():
     root.add_argument("--json", action="store_true", help="use JSON output")
     commands = root.add_subparsers(dest="command", required=True)
     for name, help_text in [
+        ("editorial", "check local Git objects from a verified public audit"),
         ("remedy", "derive an offline remediation proposal from a reviewed finding"),
         ("preview", "inspect a remediation proposal without authorizing it"),
         ("batch", "audit reviewed portfolios under a shared anonymous budget"),
@@ -49,6 +50,12 @@ def parser():
         sub = commands.add_parser(name, help=help_text, description=help_text)
         if name != "gui":
             sub.add_argument("--json", action="store_true", default=argparse.SUPPRESS)
+        if name == "editorial":
+            sub.add_argument("snapshot", type=Path)
+            sub.add_argument("root", type=Path, help="parent of trusted local clones named by repository")
+            sub.add_argument("--baseline", type=Path)
+            sub.add_argument("--policy", type=Path)
+            sub.add_argument("--output", type=Path)
         if name in ("remedy", "preview"):
             sub.add_argument("file", type=Path)
         if name in ("batch", "policy", "migrate"):
@@ -207,6 +214,15 @@ def _inventory(args):
 
 
 def _run(args):
+    if args.command == "editorial":
+        from .editorial import review
+        snapshot = core.load_snapshot(args.snapshot)
+        previous = core.read_json(args.baseline) if args.baseline else None
+        policy = core.read_json(args.policy) if args.policy else {}
+        result = review(snapshot, args.root, policy, previous)
+        if args.output:
+            _write_new(args.output, result)
+        return result
     if args.command in ("remedy", "preview"):
         from .praxis import proposal, validate
         data = core.read_json(args.file)
@@ -281,7 +297,10 @@ def _run(args):
 
 def _human(data):
     print(data["status"])
-    if "results" in data:
+    if data.get("schema") == "pfgav-editorial/1":
+        print("Public repositories", data["coverage"]["total"], "Incomplete", data["coverage"]["incomplete"])
+        print("New errors", data["new_errors"], "For review", data["review"])
+    elif "results" in data:
         for item in data["results"]:
             snapshot = item["snapshot"]
             status = snapshot["status"] if snapshot else "UNOBSERVED"

@@ -104,3 +104,8 @@ Open **Remediation** to inspect the proposed diff and requested authority. Suppl
 in place of the plan to inspect its history. The local viewer never accepts credentials or applies a patch.
 See the [operator guide](https://github.com/styayur/pfgav/blob/main/docs/empiricism/praxis.md).
 在 Remediation 页核对差异和请求的授权。改传状态导出文件即可查看历史。界面不接收凭据或应用补丁。
+
+
+## Review public text from a checkout
+
+With Git installed, run `python -m pfgav editorial audit.json clones --policy review.json --output first.json` from trusted source. Each clone in `clones/` must use the repository name and contain the commit in the verified audit. For the next snapshot add `--baseline first.json` and choose a fresh output path. Use `--json` for the review queue. See the [charter and policy format](../docs/foundation/editorial.md) for coverage, exceptions and review limits.
