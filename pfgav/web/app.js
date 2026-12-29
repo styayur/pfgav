@@ -251,23 +251,55 @@ function showPGI(indicator) {
 function navigate() {
   const links = [...document.querySelectorAll("nav a")];
   const active = links.find(link => link.hash === location.hash &&
-    (!batch || selected || ["#policies", "#repositories"].includes(link.hash))) ??
+    (!batch || selected || ["#policies", "#repositories", "#remediation"].includes(link.hash))) ??
     (batch ? links.find(link => link.hash === "#repositories") : links[0]);
-  const list = batch && (!selected || active.hash === "#repositories" || active.hash === "#policies");
+  const list = batch && (!selected || active.hash === "#repositories" || ["#policies", "#remediation"].includes(active.hash));
   for (const link of links) {
     if (link === active) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
     const target = link.hash.slice(1);
-    link.hidden = Boolean(list && !["policies", "repositories"].includes(target));
-    byId(target).hidden = link !== active || (target !== "policies" && !audit && !batch);
+    link.hidden = Boolean(list && !["policies", "repositories", "remediation"].includes(target));
+    byId(target).hidden = link !== active || (!["policies", "remediation"].includes(target) && !audit && !batch);
   }
   if (batch) {
     byId("scope").replaceChildren(...(list
       ? [el("h1", "Batch audit"), state(batch.status), el("small", batch.requests + " / " + batch.budget + " requests")]
       : [el("h1", selected.target), state(audit.status), el("small", selected.portfolio), el("time", audit.observed_at)]));
   }
-  message.hidden = Boolean(audit || batch) || active.hash === "#policies";
+  message.hidden = Boolean(audit || batch) || ["#policies", "#remediation"].includes(active.hash);
   document.title = active.textContent + " · PFGAV";
+}
+
+async function showRemediation() {
+  const view = byId("remediation");
+  view.replaceChildren();
+  try {
+    const response = await fetch("/remediation");
+    if (response.status === 204) {
+      view.append(el("h2", "Pending work"), el("p", "Open a local plan or status export with ",
+        el("code", "pfgav gui --remediation FILE"), "."));
+      return;
+    }
+    if (!response.ok) throw Error();
+    const {plan, events, state: outcome} = await response.json();
+    const expired = plan.expires * 1000 <= Date.now();
+    view.append(el("h2", plan.repository), row(plan.benefit, state(outcome)),
+      facts([["Risk", plan.risk], ["Scope", plan.scope.join(", ")],
+        ["Baseline", el("code", plan.base)], ["Checks", plan.checks.join(", ")]]),
+      el("h2", "Proposed change"), el("pre", plan.preview),
+      el("details", el("summary", "Requested authority · " + (expired ? "Expired" : "Unverified")),
+        facts([["Principal", plan.authority], ["Operations", plan.operations.join(", ")],
+               ["Until", new Date(plan.expires * 1000).toISOString()], ["Recovery", plan.rollback],
+               ["Plan", el("code", plan.id)]])),
+      el("h2", "Execution history"));
+    if (!events.length) view.append(el("p", "Pending review. No events recorded."));
+    for (const event of events) {
+      const stamp = new Date(event.at * 1000).toISOString();
+      view.append(row(stamp, event.event + (event.reason ? " · " + event.reason : "")));
+    }
+  } catch {
+    view.textContent = "Cannot read this remediation export.";
+  }
 }
 
 async function load() {
@@ -282,6 +314,7 @@ async function load() {
   for (const id of ["overview", "results", "evidence", "pgi"]) byId(id).replaceChildren();
   navigate();
   try {
+    await showRemediation();
     const response = await fetch("/policies");
     if (!response.ok) throw Error();
     policy = await response.json();

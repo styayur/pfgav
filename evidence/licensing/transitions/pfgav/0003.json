@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "spdx"
+    ],
+    "previous": "c6bcdb68bda5076831fcc40f42ec4d1ed8d11f51",
+    "previousSha256": "d0f8b51f73073e61c886c9103b6da113b63e7764092bf16c166b45b22d6a1ea8",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "094d4d6e6204950bda2b8aeb169c5cf6a938e6fc",
+    "targetSha256": "40d513e9efae73ffc80a88d5ea3ea4d7362b087f8a3d3612da15e86c8e1a0130"
+  },
+  "compatibility": "The sole pyproject change is the release version. No new dependencies or embedded third-party code. Build requirements, workflow pins, license files and historical exceptions are unchanged.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The wheel adds offline proposals, metrics and read-only views. The source distribution also contains the Praxis guide. Operator code and its external Git, GitHub CLI and OpenSSH tools are outside both Python packages.",
+  "limits": "Input review only. Verify the emitted distributions, provenance, deployment and channel identities separately. No grant for target repositories or transferred materials.",
+  "ownership": "Existing AGPL-3.0-only software terms apply to the new Python operator, offline planner, tests and GUI changes. Original guides and schemas retain CC-BY-SA-4.0. Existing grants and attribution remain intact.",
+  "packages": [],
+  "reviewer": "Praxis source and input review, 2026-12-29 UTC",
+  "source": "https://github.com/styayur/pfgav/compare/a30ece64343ef26de406b9e727c42382209f6aa7...094d4d6e6204950bda2b8aeb169c5cf6a938e6fc. Compared Git objects, scanner delta, project metadata, notices and scope."
+}

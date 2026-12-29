@@ -103,6 +103,13 @@ def render(spec, lang, section, sha):
         {command(zh)}
         <nav aria-label="{'规范目录' if zh else 'Guide'}">{''.join(links)}</nav>"""
         brand = ""
+    if not slug or slug in ("quickstart", "architecture", "measurement"):
+        title = "Praxis 0.4.0 · 整改计划与授权" if zh else "Praxis 0.4.0 · Plans and authorization"
+        content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/praxis.md">{title}</a></p>'
+    if slug == "quickstart":
+        hint = ("先离线检查计划与权限范围。写入由独立运维工具执行。" if zh else
+                "Inspect the proposal offline. Only the separate operator can apply it.")
+        content += f'<p>{hint}</p><p><code>pfgav preview plan.json</code></p>'
     if slug in ("measurement", "architecture", "quickstart"):
         destination = {"measurement": "measurement", "architecture": "execution", "quickstart": "README"}[slug]
         caption = {

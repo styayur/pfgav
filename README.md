@@ -6,6 +6,8 @@
 
 **Portfolio Framework for Governance, Assurance & Verification** helps individual maintainers and agents inspect public GitHub repositories while each project keeps its own checks, releases and deployment. The human owner controls permissions and policy.
 
+[Praxis 0.4](docs/empiricism/praxis.md) turns a confirmed finding into a reviewable proposal. The client stays read-only. A separate operator verifies each signed grant.
+
 [Generality 0.3](docs/empiricism/generality.md) supports multi-owner plans, batch audits, offline comparisons and structured exports.
 
 [Consolidation 0.2.1](docs/empiricism/consolidation.md) adds bounded parallel audits, scheduled run receipts and a shutdown drill.

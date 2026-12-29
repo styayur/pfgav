@@ -172,3 +172,35 @@ def test_batch_filters_and_evidence(browser, viewer, batch_view):
     assert "octo/" not in page.locator("body").text_content()
     assert not errors and all(method == "GET" and link.startswith(url) for method, link in calls)
     page.close()
+
+
+def test_remediation_preview(browser, tmp_path):
+    from pfgav.gui import server
+    from pfgav.praxis import proposal
+    from test_praxis import finding
+
+    path = tmp_path / "status.json"
+    proposal_data = proposal(**dict(finding(), text="<script>throw Error()</script>"))
+    path.write_text(json.dumps(dict(plan=proposal_data, events=[
+        dict(event="WAIT_CI", previous=None, at=proposal_data["observed"])])))
+    with server(tmp_path / "absent", 0, path) as httpd:
+        thread = Thread(target=httpd.serve_forever)
+        thread.start()
+        try:
+            page = browser.new_page()
+            errors = []
+            page.on("pageerror", errors.append)
+            page.goto(f"http://127.0.0.1:{httpd.server_port}/#remediation")
+            for width in (320, 1280):
+                page.set_viewport_size({"width": width, "height": 800})
+                view = page.locator("#remediation")
+                assert "<script>" in view.locator("pre").inner_text()
+                assert "WAIT_CI" in view.inner_text() and view.locator("button").count() == 0
+                assert not view.locator("script").count()
+                view.locator("summary").click()
+                fits(page)
+            assert not errors
+            page.close()
+        finally:
+            httpd.shutdown()
+            thread.join()

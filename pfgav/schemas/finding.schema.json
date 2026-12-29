@@ -1,0 +1,113 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PFGAV finding",
+  "type": "object",
+  "properties": {
+    "repository": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9-]{0,38}/[A-Za-z0-9_][A-Za-z0-9_.-]{0,99}$"
+    },
+    "repository_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "owner_id": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "base": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{40}$"
+    },
+    "recipe": {
+      "enum": [
+        "security-link",
+        "release-link",
+        "action-pin",
+        "ci-path",
+        "baseline",
+        "evidence"
+      ]
+    },
+    "observed": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "authority": {
+      "type": "string",
+      "pattern": "^[\\w.-]{1,80}$"
+    },
+    "checks": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 149
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "change": {
+      "oneOf": [
+        {
+          "type": "object",
+          "properties": {},
+          "required": [],
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "old": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200000
+            },
+            "new": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 200000
+            }
+          },
+          "required": [
+            "old",
+            "new"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "merge": {
+      "type": "boolean"
+    },
+    "path": {
+      "type": "string",
+      "pattern": "^(?:README(?:\\.zh-CN)?\\.md|\\.github/workflows/[\\w-]+\\.ya?ml|evidence/(?:baseline|evidence)\\.json)$"
+    },
+    "text": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200000
+    },
+    "source": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200000
+    }
+  },
+  "required": [
+    "repository",
+    "repository_id",
+    "owner_id",
+    "base",
+    "recipe",
+    "observed",
+    "authority",
+    "checks",
+    "path",
+    "text",
+    "source"
+  ],
+  "additionalProperties": false,
+  "$comment": "SPDX-License-Identifier: CC-BY-SA-4.0"
+}
