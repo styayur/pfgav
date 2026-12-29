@@ -196,3 +196,15 @@ def test_npm_increment_binds_declarations_and_tarballs():
         npm_transition.additions(before, dict(after, notices=dict(after["notices"], LICENSE="0" * 40)))
     with pytest.raises(ValueError):
         npm_transition.additions(before, dict(after, declared=after["declared"][1:]))
+
+
+def test_admitted_renames_preserve_evidence_and_reject_identity_changes():
+    from license_transition import historical_scope
+    live = load(POLICY / "observation-scope.json")
+    evidence = historical_scope(live)
+    assert evidence["whinset"] == live["cangeq"] == 1378504882
+    assert evidence["publishing-workbench"] == live["suseng"] == 1409472340
+    assert len(evidence) == len(live)
+    for changed in ({"cangeq": 1}, {"whinset": 2}, {"extra": live["suseng"]}):
+        with pytest.raises(ValueError):
+            verify_anchor({**live, **changed})
