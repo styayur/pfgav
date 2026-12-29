@@ -114,6 +114,8 @@ def render(spec, lang, section, sha):
     if slug == "quickstart":
         label = "自然调度与停止演练" if zh else "Scheduled evidence and shutdown drill"
         content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/consolidation.md">{label}</a></p>'
+        title = "跨账户批量审计与 Python API" if zh else "Multi-owner audits and Python API"
+        content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/generality.md">{title}</a></p>'
     docs = f"{REPOSITORY}/blob/{sha}/docs/foundation/README{'.zh-CN' if zh else ''}.md"
     return f"""<!doctype html>
 <html lang="{LANGUAGES[lang]}">

@@ -1,0 +1,32 @@
+{
+  "schema": "pfgav-plan/1",
+  "max_gets": 20,
+  "policy": {
+    "max_gets": 4
+  },
+  "portfolios": [
+    {
+      "name": "examples",
+      "projects": [
+        {
+          "target": "octocat/Hello-World",
+          "repository_id": 1296269
+        }
+      ]
+    },
+    {
+      "name": "languages",
+      "projects": [
+        {
+          "target": "rust-lang/rust",
+          "repository_id": 724712
+        },
+        {
+          "target": "golang/example",
+          "repository_id": 22327691,
+          "profile": "documentation"
+        }
+      ]
+    }
+  ]
+}

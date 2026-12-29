@@ -8,7 +8,7 @@ from pathlib import Path
 import sys
 import tempfile
 
-from . import __version__, core
+from . import __version__, core, portfolio
 from .github import GitHub
 from .costs import measure_run
 from .measurement import evaluate
@@ -28,6 +28,11 @@ def parser():
     root.add_argument("--json", action="store_true", help="use JSON output")
     commands = root.add_subparsers(dest="command", required=True)
     for name, help_text in [
+        ("batch", "audit reviewed portfolios under a shared anonymous budget"),
+        ("policy", "validate and resolve a portable plan or repository contract"),
+        ("migrate", "translate a legacy scope without changing its source"),
+        ("compare", "compare matched repository IDs in two local results"),
+        ("export", "write a verified structured result to a new location"),
         ("init", "prepare a local scope for review, without granting permissions"),
         ("discover", "list verified public repository identities"),
         ("audit", "read public identity, default head and branch protection"),
@@ -42,6 +47,19 @@ def parser():
         sub = commands.add_parser(name, help=help_text, description=help_text)
         if name != "gui":
             sub.add_argument("--json", action="store_true", default=argparse.SUPPRESS)
+        if name in ("batch", "policy", "migrate"):
+            sub.add_argument("plan", type=Path)
+        if name in ("batch", "migrate", "export"):
+            sub.add_argument("--output", type=Path, required=True)
+        if name == "batch":
+            sub.add_argument("--cache", type=Path)
+        if name == "verify":
+            sub.add_argument("--plan", type=Path)
+        if name == "compare":
+            sub.add_argument("before", type=Path)
+            sub.add_argument("after", type=Path)
+        if name == "export":
+            sub.add_argument("snapshot", type=Path)
         if name == "score":
             sub.add_argument("--evidence", type=Path, help="local PGI evidence manifest and receipts")
         if name == "schedule":
@@ -77,23 +95,18 @@ def parser():
 
 
 def _contract(path):
-    contract = core.read_json(path)
-    version = contract["versioning"]
-    lists = ("channels", "verification", "automation")
+    return portfolio.contract(core.read_json(path))
 
-    def text(value):
-        return isinstance(value, str) and value.strip()
 
-    if (set(contract) != {"versioning", "profile", "lifecycle", "security", *lists, "cost"}
-            or set(version) != {"scheme", "format", "compatibility"}
-            or version["scheme"] not in {"semver", "zerover", "calver", "rolling", "revision", "unversioned", "custom"}
-            or contract["profile"] not in core.PROFILES - {"public"}
-            or not all(map(text, [version["format"], version["compatibility"], contract["lifecycle"], contract["security"]]))
-            or not all(isinstance(contract[k], list) and all(map(text, contract[k])) for k in lists)
-            or set(contract["cost"]) != {"max_gets"}):
-        raise ValueError("invalid governance contract")
-    GitHub(contract["cost"]["max_gets"])
-    return contract
+def _write_new(path, value):
+    if path.is_symlink() or path.exists():
+        raise UsageError("Choose a new output path")
+    encoded = json.dumps(value, sort_keys=True, separators=(",", ":"))
+    if len(encoded) > 16 * 1024**2:
+        raise UsageError("Split the batch into smaller plans")
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("x", encoding="utf-8") as stream:
+        stream.write(encoded)
 
 
 def _audit(args):
@@ -203,7 +216,37 @@ def _run(args):
         return dict(status="PASS" if assets and policy["sections"] else "BLOCKED",
                     version=__version__, python=sys.version.split()[0], platform=sys.platform,
                     specification=policy["version"], gui_assets=assets)
-    data = core.load_snapshot(args.snapshot)
+    if args.command == "compare":
+        return portfolio.compare(portfolio.load(args.before), portfolio.load(args.after))
+    if args.command in ("migrate", "policy", "batch"):
+        plan = core.read_json(args.plan)
+        if args.command == "migrate":
+            migrated = portfolio.migrate(plan)
+            _write_new(args.output, migrated)
+            return dict(status="PASS", plan_digest=core.digest(migrated))
+        if args.command == "policy":
+            if "versioning" in plan:
+                return dict(status="PASS", contract_digest=core.digest(portfolio.contract(plan)))
+            return dict(status="PASS", plan_digest=core.digest(plan), projects=portfolio.resolve(plan))
+        if args.output.exists() or args.output.is_symlink():
+            raise UsageError("Choose a new output path")
+        result = portfolio.batch(plan, cache=args.cache)
+        portfolio.verify(result, plan)
+        _write_new(args.output, result)
+        return result
+    if args.command in ("export", "report", "verify"):
+        plan = core.read_json(args.plan) if args.command == "verify" and args.plan else None
+        if args.command == "verify" and args.plan and plan is None:
+            raise ValueError("invalid plan")
+        data = portfolio.load(args.snapshot, plan)
+        if args.command == "export":
+            _write_new(args.output, data)
+            return dict(status=data["status"], digest=data["digest"])
+        if data["schema"] == portfolio.BATCH and args.command == "verify":
+            return dict(status=data["status"], integrity="VERIFIED", digest=data["digest"],
+                        projects=len(data["results"]), plan_bound=plan is not None)
+    else:
+        data = core.load_snapshot(args.snapshot)
     if args.command == "schedule":
         from .schedule import collect
         if args.output.exists():
@@ -224,7 +267,13 @@ def _run(args):
 
 def _human(data):
     print(data["status"])
-    if "governance" in data:
+    if "results" in data:
+        for item in data["results"]:
+            snapshot = item["snapshot"]
+            status = snapshot["status"] if snapshot else "UNOBSERVED"
+            print(f"{item['portfolio']}  {item['target']}  {status}")
+        print(f"GETs {data['requests']} / {data['budget']}  Stop {data['stopped'] or 'none'}")
+    elif "governance" in data:
         c = data["coverage"]
         print(f"{data['owner']}  {data['observed_at']}  public heads {c['verified']}/{c['total']}")
         for r in data["repositories"]:

@@ -7,7 +7,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import BoundedSemaphore
 
-from .core import load_snapshot
+from . import portfolio
 
 
 ROOT = Path(__file__).resolve().parent
@@ -17,6 +17,32 @@ ASSETS = {
     "/app.js": ("text/javascript", ROOT / "web/app.js"),
     "/policies": ("application/json", ROOT / "specification.json"),
 }
+
+
+def public_view(data):
+    """Project validated records for display without changing the CLI cache."""
+    def select(record, fields):
+        return {key: record[key] for key in fields.split() if key in record}
+
+    def snapshot(item):
+        result = select(item, "schema owner status observed_at policy budget requests conditional reused "
+                              "cache_hit_pct retries elapsed_ms digest coverage governance assurance "
+                              "external_blockers release_eligibility issues blockers gates pgi")
+        result["repositories"] = [
+            select(row, "name id archived source sha protected profile status reason")
+            for row in item["repositories"]
+        ]
+        return result
+
+    if data["schema"] != "pfgav-batch/1":
+        return snapshot(data)
+    result = select(data, "schema status requests budget digest stopped")
+    result["results"] = [
+        dict(select(item, "portfolio target repository_id profile limit"),
+             snapshot=snapshot(item["snapshot"]) if item["snapshot"] is not None else None)
+        for item in data["results"]
+    ]
+    return result
 
 
 class LoopbackServer(ThreadingHTTPServer):
@@ -91,19 +117,13 @@ def server(snapshot: Path, port: int = 8765) -> ThreadingHTTPServer:
             if self.path != "/snapshot":
                 return self.reply(HTTPStatus.NOT_FOUND)
             try:
-                # Only Core can admit evidence. Never serve the file verbatim.
-                result = load_snapshot(snapshot)
+                result = public_view(portfolio.load(snapshot))
             except FileNotFoundError:
                 return self.reply(HTTPStatus.NO_CONTENT)
             except PermissionError:
                 return self.reply(HTTPStatus.FORBIDDEN)
-            except (OSError, ValueError):
+            except (OSError, ValueError, KeyError, TypeError):
                 return self.reply(HTTPStatus.UNPROCESSABLE_ENTITY)
-            # Revalidation inputs stay in the CLI cache. The browser only
-            # displays the digest of the original validated snapshot.
-            del result["inputs"]
-            for repo in result["repositories"]:
-                del repo["etag"], repo["binding"]
             self.reply(HTTPStatus.OK, json.dumps(result).encode(), "application/json")
 
         do_HEAD = do_GET

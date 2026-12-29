@@ -65,6 +65,22 @@ New audits write schema 2 under policy empirical version `empiricism-0.2`. The 2
 
 Run `pfgav costs OWNER/REPO RUN_ID --json` for the latest attempt observed at lookup. This sums timed, completed, non-skipped jobs, including failed jobs. Parallel runtime adds across jobs. A missing page or unfinished job produces partial evidence. The command ignores logs and makes no price assumptions. `billed` stays null until an operator supplies an exact charge via `--billing FILE` for a fully observed attempt. Required fields are numeric repository_id, run_id and attempt, the head sha, currency (three uppercase letters), nonnegative integer amount_micros in millionths of that currency and receipt_sha256 (lowercase hex). A confirmed match outputs only `LOCAL_RECEIPT_MATCHED`. Read the observed amount in the local record or use the Python API `pfgav.costs.local_charge(observation, billing)` in memory. Retain and verify the underlying receipt separately. This is a local claim, unauthenticated by GitHub. Keep billing data private.
 
+## Generality
+
+See [portable contracts and the Python API](https://github.com/styayur/pfgav/blob/main/docs/empiricism/generality.md).
+Review the scope after migration. Keep a trusted copy of the plan. A cache file is optional.
+
+```sh
+pfgav migrate .pfgav/config.json --output plan.json
+pfgav policy plan.json
+pfgav batch plan.json --output cold.json
+pfgav batch plan.json --cache cold.json --output warm.json
+pfgav verify warm.json --plan plan.json
+pfgav compare cold.json warm.json --json
+pfgav export warm.json --output evidence.json
+pfgav gui warm.json
+```
+
 ## Consolidation
 
 Use `audit OWNER --workers 2` to overlap branch reads within the same budget (1–4 workers).

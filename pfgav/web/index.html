@@ -30,7 +30,19 @@
     <section id="repositories" hidden>
       <div class="filters">
         <input type="search" id="query" aria-label="Search repositories" placeholder="Search repositories">
+        <select id="portfolio" aria-label="Filter by portfolio" hidden></select>
         <select id="status" aria-label="Filter by status"></select>
+      </div>
+      <div class="filters" id="dimensions" hidden>
+        <select id="metric" aria-label="Filter by PGI dimension"></select>
+        <select id="finding" aria-label="Filter by finding">
+          <option value="">All findings</option>
+          <option value="FAIL">Failures</option>
+          <option value="GAP">Evidence gaps</option>
+          <option value="OBSERVED">Observations</option>
+          <option value="PASS">Passes</option>
+        </select>
+        <button id="clear">Reset filters</button>
       </div>
       <p id="count" role="status"></p>
       <div id="results"></div>
