@@ -40,6 +40,12 @@ Reasonable refactors and dependency replacements are allowed when the stable evi
 
 CodeForge integration is retired across active repositories. Do not add CodeForge PR, main-branch or release checks, required statuses, or automation dependencies. Preserve native CI, tests, security checks, branch protection and release verification. Historical evidence and the CodeForge Engine product remain available.
 
+## Integration and recovery
+
+Read the remote default branch, open work and deployment references before editing. Give each temporary branch one purpose. After merging, check CI on the new default commit and verify deployed changes at their public URLs. At release time, confirm Latest, the downloadable files and their checksums. Keep the user guide and linked issues current and identify the replacement before closing superseded work.
+
+Retire a temporary branch only after checking the exact head, stacked work, protection, consumers and any remaining changes. Retain verified recovery evidence and use a lease on the observed tip. A scheduled report may flag stale branches for review. It must never delete them.
+
 ## Documentation maintenance
 
 Update the existing guide first. Check commands and limitations against the implementation and distinguish published builds from work on main. Keep English and Chinese entry points consistent. Link to the canonical architecture guide and release history. Keep work logs, agent handoffs and historical checklists out of the README. Preserve unique evidence and verify links and automation before removing a document.

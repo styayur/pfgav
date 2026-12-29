@@ -23,7 +23,27 @@ def sha(data):
     return hashlib.sha256(data).hexdigest()
 
 
+# Only the live repository names changed. Keep all signed-off evidence under
+# its original name and make a reused name or a different repository fail shut.
+RENAMES = {
+    "cangeq": (1378504882, "whinset"),
+    "suseng": (1409472340, "publishing-workbench"),
+}
+
+
+def historical_scope(live):
+    scope = dict(live)
+    for current, (rid, original) in RENAMES.items():
+        if scope.pop(current, None) != rid or original in scope:
+            raise ValueError("repository rename does not match the reviewed ID")
+        scope[original] = rid
+    if len(set(scope.values())) != len(scope):
+        raise ValueError("duplicate repository ID")
+    return scope
+
+
 def verify_anchor(scope):
+    scope = historical_scope(scope)
     if digest({k: sha((EVIDENCE / (k + ".json.gz")).read_bytes()) for k in scope}) != ANCHOR:
         raise ValueError("legacy record or scope changed; a new admission requires separate review")
 
@@ -45,7 +65,8 @@ def delta(name, previous, current):
     elif ([row for row in current["declared"] if not row[0].endswith("Cargo.toml")] !=
             [row for row in previous["declared"] if not row[0].endswith("Cargo.toml")]):
         raise ValueError("new declarations require a supported resolver")
-    return dict(**metadata, repository=name, repositoryId=load(POLICY / "observation-scope.json")[name],
+    scope = historical_scope(load(POLICY / "observation-scope.json"))
+    return dict(**metadata, repository=name, repositoryId=scope[name],
                 previous=previous["head"], target=current["head"],
                 previousSha256=digest(previous), targetSha256=digest(current),
                 changed=changed, added=list(map(list, (new - old).elements())),
@@ -176,6 +197,8 @@ def update(name, repo, revision, review=None, packages=None, recheck=False):
     remote = git(repo, "remote", "get-url", "origin").decode().strip().removesuffix(".git")
     if remote not in {f"https://github.com/styayur/{name}", f"git@github.com:styayur/{name}"}:
         raise ValueError("unexpected source remote")
+    if name in RENAMES:
+        name = RENAMES[name][1]
     with gzip.open(EVIDENCE / (name + ".json.gz"), "rt", encoding="utf8") as f:
         previous = reviewed(json.load(f), repo=repo if recheck else None, packages=packages)
     current = scan(repo, revision)

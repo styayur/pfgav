@@ -7,7 +7,7 @@ CENTRAL = "pfgav"
 
 
 def read(repo, path):
-    if repo not in (CENTRAL, "ogleans", "whinset"):
+    if repo not in (CENTRAL, "ogleans", "cangeq"):
         raise ValueError("Outside observation scope")
     return json.loads(subprocess.check_output(
         ["gh", "api", "--method", "GET", f"repos/styayur/{repo}/{path}"],

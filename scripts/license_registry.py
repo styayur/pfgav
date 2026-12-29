@@ -6,7 +6,7 @@ from pathlib import Path
 
 from license_audit import POLICY, flags, fingerprints, load
 from license_scan import check
-from license_transition import EVIDENCE, reviewed, verify_anchor
+from license_transition import EVIDENCE, historical_scope, reviewed, verify_anchor
 
 
 def read(path):
@@ -22,9 +22,10 @@ def build():
     scope = load(POLICY / "observation-scope.json")
     decisions = load(POLICY / "license-policy.json")["decisions"]
     rules = load(POLICY / "license-compatibility.json")
+    verify_anchor(scope)
+    scope = historical_scope(scope)
     if set(scope) != set(decisions):
         raise ValueError("admission requires a decision")
-    verify_anchor(scope)
     rows = []
     for name, rid in sorted(scope.items()):
         record = read(EVIDENCE / (name + ".json.gz"))
