@@ -23,6 +23,31 @@ def test_site_binding(tmp_path):
         stage(tmp_path, "styayur/demo", "b"*40, [])
 
 
+def test_site_disclosure_respects_csp(tmp_path):
+    index = tmp_path / "index.html"
+    header = b"""<meta http-equiv="Content-Security-Policy" content="default-src 'self'"><body>OK"""
+    index.write_bytes(header + b"</body>")
+    stage(tmp_path, "styayur/demo", "c"*40, ["LICENSE"])
+    for path in (index, tmp_path / "source-info.html"):
+        data = path.read_bytes()
+        assert b'<link rel="stylesheet" href="./source-info.css">' in data
+        assert b"style=" not in data and b"<style" not in data
+    assert index.read_bytes().startswith(header)
+    assert b'class="pfgav-source-link"' in index.read_bytes()
+    assert b'a.pfgav-source-link{position:fixed' in (tmp_path / "source-info.css").read_bytes()
+
+
+def test_disclosure_preserves_existing_stylesheet(tmp_path):
+    index = tmp_path / "index.html"
+    index.write_bytes(b"<body>OK</body>")
+    styles = tmp_path / "source-info.css"
+    styles.write_bytes(b"/* original */")
+    with pytest.raises(ValueError, match="conflicting disclosure"):
+        stage(tmp_path, "styayur/demo", "d"*40, [])
+    assert styles.read_bytes() == b"/* original */"
+    assert index.read_bytes() == b"<body>OK</body>"
+
+
 @pytest.mark.parametrize("repo,sha", [("example/demo", "a"*40), ("styayur/demo", "main")])
 def test_unsafe_site(tmp_path, repo, sha):
     with pytest.raises(ValueError):

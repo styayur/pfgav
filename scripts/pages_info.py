@@ -23,23 +23,29 @@ def stage(directory, repo, sha, files):
     info = directory / "source-info.html"
     index = directory / "index.html"
     receipt = directory / "source-info.json"
-    if any(p.is_symlink() for p in [info, index, receipt]) or info.exists() or receipt.exists():
+    styles = directory / "source-info.css"
+    if index.is_symlink() or any(p.is_symlink() or p.exists() for p in (info, receipt, styles)):
         raise ValueError("unsafe site path or conflicting disclosure")
     data = index.read_bytes()
     ends = list(re.finditer(b"(?i)</body\\s*>", data))
     if len(ends) != 1:
         raise ValueError("expected one body")
-    anchor = ('<a href="./source-info.html" aria-label="Source and licenses · 源码与许可" '
-              'title="Source and licenses · 源码与许可" style="position:fixed;right:8px;'
-              'bottom:calc(8px + env(safe-area-inset-bottom));z-index:30;display:grid;place-items:center;'
-              'width:24px;height:24px;border-radius:50%;background:#253142dc;color:white;'
-              'text-decoration:none;font:italic bold 16px Georgia,serif">i</a>').encode()
+    # Host pages may forbid style attributes under default-src 'self'.
+    stylesheet = '<link rel="stylesheet" href="./source-info.css">'
+    anchor = (stylesheet + '<a class="pfgav-source-link" href="./source-info.html" '
+              'aria-label="Source and licenses · 源码与许可" title="Source and licenses · 源码与许可">i</a>').encode()
+    styles.write_text('a.pfgav-source-link{position:fixed;right:8px;'
+                      'bottom:calc(8px + env(safe-area-inset-bottom));z-index:30;display:grid;place-items:center;'
+                      'width:24px;height:24px;border-radius:50%;background:#253142dc;color:white;'
+                      'text-decoration:none;font:italic bold 16px Georgia,serif}\n'
+                      'body.pfgav-source-info{max-width:44rem;margin:5vh auto;padding:1rem;'
+                      'font:1rem/1.8 system-ui;overflow-wrap:anywhere}body.pfgav-source-info a{color:#185b89}\n',
+                      encoding="utf8")
     at = ends[0].start()
     updated = data[:at] + anchor + data[at:]
     body = "".join(f'<li><a href="{html.escape(url)}">{html.escape(text)}</a></li>' for text, url in links)
     info.write_text('<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1">'
-                    '<title>Source · 源码与许可</title><style>body{max-width:44rem;margin:5vh auto;padding:1rem;'
-                    'font:1rem/1.8 system-ui;overflow-wrap:anywhere}a{color:#185b89}</style>'
+                    f'<title>Source · 源码与许可</title>{stylesheet}<body class="pfgav-source-info">'
                     f'<main><a href="./">← {repo}</a><h1>Source · 源码与许可</h1><code>{sha}</code><ul>{body}</ul>'
                     '<p>Check individual terms for third-party materials. 第三方材料按各自条款使用。</p></main>',
                     encoding="utf8")
