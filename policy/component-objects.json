@@ -1,4 +1,9 @@
 {
+  "AnamaAura": {
+    "scripts/windows-notices.py": "fd2803a1dff74b4b4287bb6e8884082cabb45510",
+    "security/notices": "179c57b018afe835a315147500f8bc35def59405",
+    "vendor/glib": "23af33d20488cc2e1d3ea81e94ec2d4fb3e69e3e"
+  },
   "Caligura": {
     "assets/KleeOne-Regular.ttf": "a8d1fb83ab703597032b50ace882488916150692",
     "assets/MaShanZheng-Regular.ttf": "11bbfb9867d70612158229d037e7a5f622bd0e38"

@@ -6,6 +6,8 @@
 
 **Portfolio Framework for Governance, Assurance & Verification** 帮助个人维护者与 Agent 观察 GitHub 公开仓库。每个项目保留自己的检查、发行和部署流程，人类主人掌握权限与规则。
 
+[Consolidation 0.2.1](docs/empiricism/consolidation.md) 提供有预算上限的并发审计、自然调度回执与停止演练。
+
 ## 本地体验
 
 安装 uv 和 Git 后，在新的工作目录中生成可审阅的配置。此命令运行当前 main 分支。

@@ -6,6 +6,8 @@
 
 The registry is the source for the site and the local policy viewer. Each rule carries a stable ID, scope, verification method and exception boundary. P01–P10 define Principles v1.0. S01–S06 govern contracts, versions, assurance, evidence, automation and licensing. A01–A03 describe trust boundaries. Q01–Q03 cover adoption and removal. M00–M10 and E01–E03 govern measurement and knowledge. Cite the rule ID and the source commit when recording a decision.
 
+[Consolidation 0.2.1](../empiricism/consolidation.md) adds bounded parallel audits, scheduled run receipts and a shutdown drill.
+
 ## Architecture and trust boundaries
 
 | Path | Authority | Evidence and limits |

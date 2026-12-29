@@ -64,3 +64,11 @@ New audits write schema 2 under policy empirical version `empiricism-0.2`. The 2
 `requests` counts every GET attempt for the audit. `conditional` counts attempts supplying a validator, including retries and errors. `cache_hit_pct` is 100 × verified 304 responses / conditional attempts, or null without a denominator. A hit still makes a network request. `elapsed_ms` measures monotonic collection time through the last read, including cache validation, excluding report serialization.
 
 Run `pfgav costs OWNER/REPO RUN_ID --json` for the latest attempt observed at lookup. This sums timed, completed, non-skipped jobs, including failed jobs. Parallel runtime adds across jobs. A missing page or unfinished job produces partial evidence. The command ignores logs and makes no price assumptions. `billed` stays null until an operator supplies an exact charge via `--billing FILE` for a fully observed attempt. Required fields are numeric repository_id, run_id and attempt, the head sha, currency (three uppercase letters), nonnegative integer amount_micros in millionths of that currency and receipt_sha256 (lowercase hex). A confirmed match outputs only `LOCAL_RECEIPT_MATCHED`. Read the observed amount in the local record or use the Python API `pfgav.costs.local_charge(observation, billing)` in memory. Retain and verify the underlying receipt separately. This is a local claim, unauthenticated by GitHub. Keep billing data private.
+
+## Consolidation
+
+Use `audit OWNER --workers 2` to overlap branch reads within the same budget (1–4 workers).
+Use `schedule AUDIT WORKFLOW_ID RUN_ID DUE_UTC WINDOW_SECONDS --output SLOT.json`
+and `score AUDIT --evidence SLOT.json` for a predeclared natural slot. Keep the original
+run and review its schedule, SHA and identity. A manual dispatch supplies no receipt.
+See [the drill and migration notes](https://github.com/styayur/pfgav/blob/main/docs/empiricism/consolidation.md).

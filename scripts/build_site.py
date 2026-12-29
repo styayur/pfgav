@@ -111,6 +111,9 @@ def render(spec, lang, section, sha):
             "quickstart": ("Empiricism acceptance and distribution", "Empiricism 验收与分发"),
         }[slug][zh]
         content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/{destination}.md">{caption}</a></p>'
+    if slug == "quickstart":
+        label = "自然调度与停止演练" if zh else "Scheduled evidence and shutdown drill"
+        content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/consolidation.md">{label}</a></p>'
     docs = f"{REPOSITORY}/blob/{sha}/docs/foundation/README{'.zh-CN' if zh else ''}.md"
     return f"""<!doctype html>
 <html lang="{LANGUAGES[lang]}">

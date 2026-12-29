@@ -32,6 +32,7 @@ def parser():
         ("discover", "list verified public repository identities"),
         ("audit", "read public identity, default head and branch protection"),
         ("score", "diagnose risks and coverage from a verified snapshot"),
+        ("schedule", "bind one natural workflow run to a local audit and UTC slot"),
         ("costs", "measure one public Actions run attempt and optional recorded charges"),
         ("verify", "validate snapshot integrity, freshness and consistency offline"),
         ("report", "read an audit offline"),
@@ -43,6 +44,13 @@ def parser():
             sub.add_argument("--json", action="store_true", default=argparse.SUPPRESS)
         if name == "score":
             sub.add_argument("--evidence", type=Path, help="local PGI evidence manifest and receipts")
+        if name == "schedule":
+            sub.add_argument("snapshot", type=Path)
+            sub.add_argument("workflow_id", type=int)
+            sub.add_argument("run_id", type=int)
+            sub.add_argument("due", help="UTC YYYY-MM-DDTHH:MM:SSZ")
+            sub.add_argument("window_seconds", type=int)
+            sub.add_argument("--output", type=Path, required=True)
         if name == "costs":
             sub.add_argument("target", metavar="OWNER/REPO")
             sub.add_argument("run_id", type=int)
@@ -55,6 +63,7 @@ def parser():
             default = CONFIG if name == "init" else SNAPSHOT
             sub.add_argument("--output", type=Path, default=default, help=f"local file (default {default})")
         if name == "audit":
+            sub.add_argument("--workers", type=int, default=1, choices=range(1, 5))
             sub.add_argument("--config", type=Path, help="reviewed subset (default .pfgav/config.json without a target)")
             sub.add_argument("--scope", type=Path, help="exact NAME to ID map for OWNER")
             sub.add_argument("--admissions", type=Path, help="repository admissions for --scope")
@@ -140,7 +149,7 @@ def _audit(args):
         old = core.read_json(path)
         if (old.get("schema"), old.get("policy")) not in ((1, core.LEGACY), (2, core.POLICY)):
             raise ValueError("output is not an audit")
-    result = core.audit(GitHub(budget), owner, repo, cache=path, **options)
+    result = core.audit(GitHub(budget), owner, repo, cache=path, workers=args.workers, **options)
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile("w", dir=path.parent, delete=False, encoding="utf-8") as stream:
         temp = Path(stream.name)
@@ -195,6 +204,15 @@ def _run(args):
                     version=__version__, python=sys.version.split()[0], platform=sys.platform,
                     specification=policy["version"], gui_assets=assets)
     data = core.load_snapshot(args.snapshot)
+    if args.command == "schedule":
+        from .schedule import collect
+        if args.output.exists():
+            raise UsageError("Choose a new evidence file")
+        result, proof = collect(GitHub(2), data, args.workflow_id, args.run_id,
+                                args.due, args.window_seconds)
+        with args.output.open("x", encoding="utf-8") as stream:
+            json.dump(proof, stream, indent=2)
+        return result
     if args.command == "score":
         report = evaluate(data, core.read_json(args.evidence)) if args.evidence else data["pgi"]
         return dict(status=data["status"], **report)

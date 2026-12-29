@@ -38,6 +38,16 @@ def previous_watch():
     return {}
 
 
+def required_runs(history, wid, branch, sha):
+    """A dispatch at the same SHA cannot recover a missed or failed push."""
+    def expected(run):
+        return ("dynamic" if run["path"].startswith("dynamic/github-code-scanning/") else "push")
+
+    return sorted((r for r in history if r["workflow_id"] == wid and r["head_sha"] == sha
+                   and r["head_branch"] == branch and r["event"] == expected(r)),
+                  key=lambda r: (r["created_at"], r["id"]), reverse=True)
+
+
 def signals(repo, rows, now, approved):
     name = repo["full_name"]
     branch = quote(repo["default_branch"], safe="")
@@ -74,10 +84,10 @@ def signals(repo, rows, now, approved):
         if runs and runs[0]["conclusion"] in FAILURES:
             result[key] = ["failure", sha, runs[0]["conclusion"]]
         if row["expectation"].startswith("REQUIRED_"):
+            runs = required_runs(runs, wid, repo["default_branch"], sha)
             if not runs and len(history) == 100:
-                runs = gh_json([actions + f"workflows/{wid}/runs?branch={branch}&head_sha={sha}&per_page=5"])[
-                    "workflow_runs"]
-                runs = [r for r in runs if r["event"] not in ("pull_request", "pull_request_target")]
+                page = gh_json([actions + f"workflows/{wid}/runs?branch={branch}&head_sha={sha}&per_page=100"])
+                runs = required_runs(page["workflow_runs"], wid, repo["default_branch"], sha)
             if not runs or runs[0]["conclusion"] != "success":
                 result[key] = ["head_unverified", sha,
                                (runs[0]["conclusion"] or runs[0]["status"]) if runs else None]
@@ -94,11 +104,20 @@ def signals(repo, rows, now, approved):
         cron = yaml.load(base64.b64decode(blob["content"]), Loader=yaml.BaseLoader)["on"]["schedule"]
         natural = schedule_runs(history, wid, lambda: gh_json([
             actions + f"workflows/{wid}/runs?event=schedule&branch={branch}&per_page=20"]))
-        warnings, _ = evaluate(cron, natural, now, registered=wf["created_at"])
+        if any(r["workflow_id"] != wid or r["event"] != "schedule"
+               or r["head_branch"] != repo["default_branch"] for r in natural):
+            raise ValueError("Schedule receipt identity changed")
+        receipts = []
+        warnings, _ = evaluate(cron, natural, now, registered=wf["created_at"], receipts=receipts)
         if natural and natural[0].get("conclusion") in FAILURES:
             warnings.append("natural_" + natural[0]["conclusion"])
         if warnings:
             result.setdefault(key, []).extend(sorted(set(warnings)))
+            # Identical overdue flags can refer to distinct missed slots. Keep
+            # the newest natural attempt separate from the matched receipt.
+            last = natural[0] if natural else {}
+            result.setdefault("schedules", {})[key] = dict(
+                windows=receipts, latest=last.get("id"), attempt=last.get("run_attempt"))
     return result
 
 

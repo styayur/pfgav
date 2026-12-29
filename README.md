@@ -6,6 +6,8 @@
 
 **Portfolio Framework for Governance, Assurance & Verification** helps individual maintainers and agents inspect public GitHub repositories while each project keeps its own checks, releases and deployment. The human owner controls permissions and policy.
 
+[Consolidation 0.2.1](docs/empiricism/consolidation.md) adds bounded parallel audits, scheduled run receipts and a shutdown drill.
+
 ## Try it locally
 
 With uv and Git, create a configuration for review in a new working directory. This command runs the current main branch.

@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "notices",
+      "spdx"
+    ],
+    "previous": "f9136c5766d75469bf0462d3ce379d07f9f30962",
+    "previousSha256": "0eb8e5a479fc019f6b65114409e374491e82b8970d3594819d862c796d3b3ae9",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "538426566b30220ffa376a6ca5a7fa125f47c495",
+    "targetSha256": "3430f22122234c520656c007a6e5897aee95d7bfa4b22af22ef0609f05a0f25c"
+  },
+  "compatibility": "Existing layered grants retained. No additional production dependency or third-party software incorporated. The registry and SHA-256 validation use Python standard library modules. Project license and root license files remain unchanged.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Version 0.2.1 metadata, schedule support and a shutdown drill. The public package includes only product sources under existing terms. Operator registry and input reviews stay outside the Python wheel. No network service grant or permission expansion.",
+  "limits": "Input review only. Verify final wheel and source archive, Pages, native checks, provider receipts and both public channels separately. Host classification NOASSERTION and legacy binary coverage warnings remain visible.",
+  "ownership": "Original PFGAV changes to scripts, tests, CLI and web interface retain AGPL-3.0-only. The new guide uses CC-BY-SA-4.0. Historical material, MIT terms and third-party notices remain preserved. AnamaAura evidence identifies upstream sources and retains their rights.",
+  "packages": [],
+  "reviewer": "PFGAV independent consolidation review, 2026-12-29 UTC",
+  "source": "styayur/pfgav Consolidation pre-registry Git tree from the v0.2.0 baseline. Reviewed the source diff and new files. Recompute monitored fingerprints from the final commit to avoid self-reference."
+}

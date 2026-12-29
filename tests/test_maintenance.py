@@ -62,7 +62,8 @@ def test_weekly_window_and_no_recovery_by_removal():
 def test_watch_keeps_natural_failure_and_detects_control_loss(monkeypatch):
     import base64
     run = dict(workflow_id=9, event="schedule", created_at="2026-12-21T00:00:00Z",
-               conclusion="failure", head_sha="old", id=7)
+               conclusion="failure", head_sha="old", head_branch="main", id=7,
+               path=".github/workflows/x.yml", run_attempt=1)
     latest = dict(run, event="workflow_dispatch", head_sha="main", conclusion="success",
                   created_at="2026-12-27T01:00:00Z", id=8)
     branch = {"commit": {"sha": "main"}, "protected": False}
@@ -80,17 +81,36 @@ def test_watch_keeps_natural_failure_and_detects_control_loss(monkeypatch):
     repo = dict(name="example", full_name="styayur/example", has_pages=False, default_branch="main")
     rows = [dict(workflow_id=9, expectation="SCHEDULED_GOVERNANCE")]
     assert daily.signals(repo, rows, NOW, {}) == {
-        "branch": "unprotected", "9": ["natural_failure", "scheduled_run_unverified"]}
+        "branch": "unprotected", "9": ["natural_failure", "scheduled_run_unverified"],
+        "schedules": {"9": {"latest": 7, "attempt": 1, "windows": [{
+            "due": "2026-12-21T00:00:00+00:00", "deadline": "2026-12-21T06:00:00+00:00",
+            "next_slot": "2026-12-28T00:00:00+00:00", "run": 7, "attempt": 1, "outcome": "failure"}]}}}
     branch["protected"] = True
     run["conclusion"] = "success"
     assert daily.signals(repo, rows, NOW, {}) == {}
+    missed = daily.signals(repo, rows, NOW.replace(day=29), {})
+    assert missed["9"] == ["schedule_overdue"]
+    assert missed["schedules"]["9"]["windows"][0]["run"] is None
+    assert missed != daily.signals(repo, rows, NOW.replace(year=2027, month=1, day=5), {})
     rows[0]["expectation"] = "REQUIRED_CI"
+    assert daily.signals(repo, rows, NOW, {}) == {"9": ["head_unverified", "main", None]}
+    payload["actions/runs"]["workflow_runs"].append(dict(latest, event="push", id=6, conclusion="failure"))
+    assert daily.signals(repo, rows, NOW, {}) == {"9": ["head_unverified", "main", "failure"]}
     latest["conclusion"] = "failure"
     first = daily.signals(repo, rows, NOW, {})
     latest["id"] += 1
     assert first and daily.signals(repo, rows, NOW, {}) == first
     branch["commit"]["sha"] = latest["head_sha"] = "next"
     assert daily.signals(repo, rows, NOW, {}) != first
+
+
+def test_required_run_matches_default_head_event_and_workflow():
+    codeql = dict(workflow_id=1, event="dynamic", path="dynamic/github-code-scanning/codeql",
+                  head_sha="abcd", head_branch="main", id=4, created_at="2026-12-27T01:00:00Z")
+    candidates = [codeql, dict(codeql, event="push"), dict(codeql, event="workflow_dispatch"),
+                  dict(codeql, path=".github/workflows/manual.yml"), dict(codeql, head_branch="feature"),
+                  dict(codeql, workflow_id=2), dict(codeql, head_sha="another")]
+    assert daily.required_runs(candidates, 1, "main", "abcd") == [codeql]
 
 
 def test_repeat_patch_not_announced_for_unrelated_drift(tmp_path, monkeypatch, capsys):
