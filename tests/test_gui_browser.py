@@ -28,7 +28,7 @@ def test_workbench(browser, viewer, tmp_path):
     page = browser.new_page(viewport={"width": 375, "height": 812})
     page.set_default_timeout(4000)
     errors, calls = [], []
-    page.on("pageerror", errors.append)
+    page.on("pageerror", lambda error: errors.append(error))
     page.on("request", lambda request: calls.append((request.method, request.url)))
     url = f"http://127.0.0.1:{viewer.server_port}/"
     page.goto(url)
@@ -88,7 +88,7 @@ def test_site_navigation_and_copy(browser, tmp_path):
         try:
             errors = []
             page = browser.new_page()
-            page.on("pageerror", errors.append)
+            page.on("pageerror", lambda error: errors.append(error))
             page.set_default_timeout(4000)
             page.context.grant_permissions(["clipboard-read", "clipboard-write"])
             url = f"http://127.0.0.1:{web.server_port}/pfgav/"
@@ -122,7 +122,7 @@ def test_batch_filters_and_evidence(browser, viewer, batch_view):
     page = browser.new_page(viewport={"width": 320, "height": 812})
     page.set_default_timeout(5000)
     calls, errors = [], []
-    page.on("pageerror", errors.append)
+    page.on("pageerror", lambda error: errors.append(error))
     page.on("request", lambda request: calls.append((request.method, request.url)))
     url = f"http://127.0.0.1:{viewer.server_port}/"
     page.goto(url)
@@ -189,7 +189,7 @@ def test_remediation_preview(browser, tmp_path):
         try:
             page = browser.new_page()
             errors = []
-            page.on("pageerror", errors.append)
+            page.on("pageerror", lambda error: errors.append(error))
             page.goto(f"http://127.0.0.1:{httpd.server_port}/#remediation")
             for width in (320, 1280):
                 page.set_viewport_size({"width": width, "height": 800})
