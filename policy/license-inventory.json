@@ -4263,24 +4263,25 @@
         "scripts/license_gate.py": "8cb557e1ed31643e85efe7740401431c9505f529",
         "scripts/license_issues.py": "e931e259ae51a9d3eba349916440200fcb8417b1",
         "scripts/license_records.py": "477e9a78a3e7b50cba9051aefb467fba6150f24e",
-        "scripts/license_registry.py": "3c4533794f127b42ea0ff1779fc20bf97154021b",
+        "scripts/license_registry.py": "50baa3959131c5f97581a35c44da4b625f24f106",
         "scripts/license_release.py": "582a6f9f107bf230da063c6413dccc978922b7a0",
         "scripts/license_scan.py": "d559c230f4659a2ab8e495ec8fe6cb8c11b73d5a",
-        "tests/test_license_governance.py": "81eea5152a47d1a88c5ab1ffcc42c772cc57f7ea"
+        "scripts/license_transition.py": "dbf3f4ceccff91a01225170a189805641bcff624",
+        "tests/test_license_governance.py": "124b607f49ef93750198e111122b83bfc72ce14e"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
       "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 523,
+      "files": 530,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "locks": "5f810cbb9b2f108bc8346e6f37aa37378e1d73d7c48d71449fb07ff88224cbd2",
+        "locks": "c6f3727cbe3f0978d6ec2a508d1ebcd8f3ae7f07ab93e8c8d4c56ed405fab0be",
         "manifests": "3dd81212d94f6226be8e062dd6c749113c19a6e64692cb2c2be05da7e2f7dfb9",
-        "notices": "b99c838fe4ed34050401bd4b9222ea007ead6241520d773a446659c262023641",
+        "notices": "f351442b38eefe6f03586dbd6a1d70ba374d57f6b6142e569a6e393c61685c31",
         "readme": "263a712ee954e081c89c9a63a03d58ba9a6e4b5de335acc80d45c3c8b1776664",
-        "spdx": "159056c04ac1eadad5bc6c595927af0c817e2e96f8fb0138e63377409b2d62e1",
+        "spdx": "ae3057240456a4fe401fb352044d1185321947de9e62fc26a5375612ede149e7",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -4308,8 +4309,8 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "f9136c5766d75469bf0462d3ce379d07f9f30962",
-      "skipped": 110,
+      "reviewedCommit": "538426566b30220ffa376a6ca5a7fa125f47c495",
+      "skipped": 111,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
       "visibility": "PUBLIC"
