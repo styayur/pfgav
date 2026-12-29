@@ -172,3 +172,27 @@ def test_gate_rejects_unresolved_choice_and_string_attestations():
         record["packages"] = [dict(name="fixture", version="1", use="linked", selectedLicense=expr,
                                    evidence="COPYING", compatible=True)]
         assert evaluate(record, RULES) == ["COMPATIBILITY"]
+
+
+def test_npm_increment_binds_declarations_and_tarballs():
+    import npm_transition
+    root = EVIDENCE / "transitions/ripple"
+    before = read(EVIDENCE / "ripple.json.gz")["source"]
+    after = read(root / "0001.json.gz")["snapshot"]
+    review = load(root / "0001.json")
+    verify_review("ripple", before, after, review)
+    first, *rest = review["packages"]
+    assert len(review["change"]["added"]) == 8
+    assert len(rest) == 8 and first["use"] == "cli"
+    for override in (dict(use="browser"), dict(integrity="sha512-invalid"), dict(declared="MIT"),
+                     dict(source="https://other.invalid/package"), dict(compatible=False), dict(notices={})):
+        with pytest.raises(ValueError):
+            verify_review("ripple", before, after, dict(review, packages=[dict(first, **override), *rest]))
+    with pytest.raises(ValueError):
+        verify_review("ripple", before, after, dict(review, packages=rest))
+    with pytest.raises(ValueError):
+        npm_transition.inspect_archive(b"unrelated", first)
+    with pytest.raises(ValueError):
+        npm_transition.additions(before, dict(after, notices=dict(after["notices"], LICENSE="0" * 40)))
+    with pytest.raises(ValueError):
+        npm_transition.additions(before, dict(after, declared=after["declared"][1:]))

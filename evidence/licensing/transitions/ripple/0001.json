@@ -1,0 +1,259 @@
+{
+  "bundles": {
+    "chrome": {
+      "name": "ripple-chrome-0.3.0.zip",
+      "sha256": "86d404402212bb711a16dbc2898176851cf193bf11b4e9800f3e8169ef1905c9"
+    },
+    "web": {
+      "name": "ripple-web-0.3.0.zip",
+      "sha256": "9b32257e74e2ab85dcd9c73f1aab00f2d051e264d3ab974f49fe016994139b6b"
+    }
+  },
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "argparse",
+        "3.0.5",
+        "PSF-2.0",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "entities",
+        "8.1.0",
+        "BSD-2-Clause",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "linkify-it",
+        "6.1.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "markdown-it",
+        "15.2.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "mdurl",
+        "2.1.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "punycode.js",
+        "2.3.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "uc.micro",
+        "3.0.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "yaml",
+        "2.9.1",
+        "ISC",
+        "runtime-or-optional"
+      ]
+    ],
+    "changed": [
+      "assets",
+      "dependencies",
+      "locks",
+      "notices",
+      "readme"
+    ],
+    "npm": [
+      [
+        "package.json",
+        "markdown-it",
+        "15.2.2",
+        "dependencies"
+      ],
+      [
+        "package.json",
+        "yaml",
+        "2.9.1",
+        "dependencies"
+      ],
+      [
+        "package.json",
+        "fflate",
+        "0.8.4",
+        "devDependencies"
+      ]
+    ],
+    "previous": "4cf6b3a8e10765703764ee613e2dc44aa6c6229f",
+    "previousSha256": "3336ac98ba4132fa588c5726a12492f34720cc433cf54c99d2d62c0a1fee0991",
+    "removed": [],
+    "repository": "ripple",
+    "repositoryId": 1433866493,
+    "target": "50b622a5e1c27b72f76ab514443f06713dd79f5f",
+    "targetSha256": "6ed284be0fcdc7ad18e5e60d0c82f28ef6612fbcb9886f359d02fb941cbb4256"
+  },
+  "compatibility": "Existing lock entries and root license text are unchanged. Runtime MIT, BSD-2-Clause and ISC notices were compared bytewise after trimming outer whitespace. The PSF-2.0 review is limited to argparse 3.0.5 in the non-shipping CLI path. No third-party grant, root license, exception or disclosure policy is modified.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Eight added lock entries and one newly direct existing build dependency. Seven browser libraries have full original texts in both NOTICE.txt files. argparse is a command-line dependency of markdown-it. The version-specific upstream review excludes it from browser inputs. fflate is build and test tooling. Browser archives retain LICENSE.txt and build.json at the observed revision.",
+  "limits": "Input evidence only. Scope excludes a general legal clearance, store publication, installation, source authorship attestation and exhaustive bundle reachability analysis. The dated license-summary.json is historical. Recheck if dependencies, delivery paths or notice bytes change.",
+  "ownership": "The root MPL-2.0 file retains its original object identity. New icon variants, product screenshots, browser assets and observation files are tracked as first-party product material for this input comparison. No rights are inferred for other files. Attribution below follows the original package texts.",
+  "packages": [
+    {
+      "attribution": "Python Software Foundation, PSF license v2 retained in the upstream CLI archive",
+      "compatible": true,
+      "declared": "PSF-2.0",
+      "integrity": "sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw==",
+      "lock": "package-lock.json",
+      "name": "argparse",
+      "notices": {
+        "package/LICENSE": "ab745c5061d1dea43a3885e5b4b6befc7e983954954775c5736debeefcdfd89b"
+      },
+      "selected": "PSF-2.0",
+      "sha256": "eec09c39cae9c3dda67d773a89d3060e0102a8c0fdac26c8150dc54db3944b3b",
+      "source": "https://registry.npmjs.org/argparse/-/argparse-3.0.5.tgz",
+      "use": "cli",
+      "version": "3.0.5"
+    },
+    {
+      "attribution": "Copyright (c) Felix Böhm",
+      "compatible": true,
+      "declared": "BSD-2-Clause",
+      "integrity": "sha512-kxL7msIffSuh9aaFAMD7rxAIuTRMAHMeBtgHW2yUdWw732ZNh4MehkF2gdjvtdmikkaIP9bFDDJOPlsvm7avrA==",
+      "lock": "package-lock.json",
+      "name": "entities",
+      "notices": {
+        "package/LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164"
+      },
+      "selected": "BSD-2-Clause",
+      "sha256": "e9a27d66db0d0a6f2d76454219d94f5729ae2a29f08ab06c92e5f6eaa37cbe68",
+      "source": "https://registry.npmjs.org/entities/-/entities-8.1.0.tgz",
+      "use": "browser",
+      "version": "8.1.0"
+    },
+    {
+      "attribution": "Copyright (c) 2026 Arjun Barrett",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==",
+      "lock": "package-lock.json",
+      "name": "fflate",
+      "notices": {
+        "package/LICENSE": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+      },
+      "selected": "MIT",
+      "sha256": "fb742a2bbbd6a68afe814a60ae109e18433e2fee4a6a4980f3dec0141306c952",
+      "source": "https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz",
+      "use": "build",
+      "version": "0.8.4"
+    },
+    {
+      "attribution": "Copyright (c) 2015 Vitaly Puzrin.",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-yHcxDqYLKH1zUtGzqWti7aIGCwT5urnngD8wAiVsy8MV/xNobpxs9hHORUta9rG8+H9XZzszA8hs9rOlGNGeCA==",
+      "lock": "package-lock.json",
+      "name": "linkify-it",
+      "notices": {
+        "package/LICENSE": "95e3f7f0e81e9b4940cdfaa1956aaff5e4dfd2fb1565041e7c78eb9a606f23e3"
+      },
+      "selected": "MIT",
+      "sha256": "d3f493dc38a870d6589a12bdfe61025b4d7137b01f1e41e191f17cba87f5ce9d",
+      "source": "https://registry.npmjs.org/linkify-it/-/linkify-it-6.1.3.tgz",
+      "use": "browser",
+      "version": "6.1.3"
+    },
+    {
+      "attribution": "Copyright (c) 2014 Vitaly Puzrin, Alex Kocharin.",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-pGN/uzpFJntXypDJ9SCeQaeDqppePXLyoXEjLWG1d0M5HEkMWCXyAG41SDoWZN80alIzb7HnbURo4ixRWiV32A==",
+      "lock": "package-lock.json",
+      "name": "markdown-it",
+      "notices": {
+        "package/LICENSE": "792c48c5a849a15fdf9e37e8bcf9e6d1dd13b32b46c642a748a0a46a9919d473"
+      },
+      "selected": "MIT",
+      "sha256": "92d558d598622172ea012e7990227dc59199742d0a9dfaed97786ca28b62adfa",
+      "source": "https://registry.npmjs.org/markdown-it/-/markdown-it-15.2.2.tgz",
+      "use": "browser",
+      "version": "15.2.2"
+    },
+    {
+      "attribution": "Copyright (c) 2015 Vitaly Puzrin, Alex Kocharin.",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-1+HBaOx0zi/dQWht8rNv9MYf9qqpqL/kxI0hXImU6Y547zM6Sni8BQibt7ifgMcYtQg41ao3Ivd6cnSM86inpg==",
+      "lock": "package-lock.json",
+      "name": "mdurl",
+      "notices": {
+        "package/LICENSE": "6b6a356c4337e2446841f30f3cdf7e7023af8c5260b5e347c0f987b9f6aa2644"
+      },
+      "selected": "MIT",
+      "sha256": "23fc27c3d70e776c3aa40ec019c2be21ef43ed33b73f8476ada8715c5aabd11d",
+      "source": "https://registry.npmjs.org/mdurl/-/mdurl-2.1.0.tgz",
+      "use": "browser",
+      "version": "2.1.0"
+    },
+    {
+      "attribution": "Copyright Mathias Bynens <https://mathiasbynens.be/>",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-uxFIHU0YlHYhDQtV4R9J6a52SLx28BCjT+4ieh7IGbgwVJWO+km431c4yRlREUAsAmt/uMjQUyQHNEPf0M39CA==",
+      "lock": "package-lock.json",
+      "name": "punycode.js",
+      "notices": {
+        "package/LICENSE-MIT.txt": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+      },
+      "selected": "MIT",
+      "sha256": "8768d89aa6359164220014ba575e1464e3ddff11bedff1cc268e39a21f7324a8",
+      "source": "https://registry.npmjs.org/punycode.js/-/punycode.js-2.3.1.tgz",
+      "use": "browser",
+      "version": "2.3.1"
+    },
+    {
+      "attribution": "Copyright Mathias Bynens <https://mathiasbynens.be/>",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-U3PppEkleoTnIfi8BozMx3yju3qc/L6SwqWo2Sw+54PX+PX0q9I+r1Um5HCmqD7n9VDX5/v3vQH/AjA6deDdtw==",
+      "lock": "package-lock.json",
+      "name": "uc.micro",
+      "notices": {
+        "package/LICENSE.txt": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+      },
+      "selected": "MIT",
+      "sha256": "23a2704905d2f7a773f89c97be1102a4a2eb3a69b58c0e8c326a649c75552981",
+      "source": "https://registry.npmjs.org/uc.micro/-/uc.micro-3.0.0.tgz",
+      "use": "browser",
+      "version": "3.0.0"
+    },
+    {
+      "attribution": "Copyright Eemeli Aro <eemeli@gmail.com>",
+      "compatible": true,
+      "declared": "ISC",
+      "integrity": "sha512-3NxN8+78OdzbT7C/WjGsyfPAtJaN3FNDsWxv7Y7mcDsT/oOmgW8BpyQQFFBnvZE3j9Y2Sdz1ULFLezL7Eb2yFw==",
+      "lock": "package-lock.json",
+      "name": "yaml",
+      "notices": {
+        "package/LICENSE": "5bba27375d93e9119f76c1015f7672cf9ad5f70952296e0842fb2243d6376869"
+      },
+      "selected": "ISC",
+      "sha256": "4ef6c54cf559b8a207b7b518378230805a1c84af239b14960e8c67c7d59de5d3",
+      "source": "https://registry.npmjs.org/yaml/-/yaml-2.9.1.tgz",
+      "use": "browser",
+      "version": "2.9.1"
+    }
+  ],
+  "reviewer": "PFGAV Praxis incremental source and archive review, 2026-12-29 UTC",
+  "source": "https://github.com/styayur/ripple/compare/4cf6b3a8e10765703764ee613e2dc44aa6c6229f...50b622a5e1c27b72f76ab514443f06713dd79f5f. Read immutable Git objects and independently verified the GitHub 0.3.0 release manifest, both browser archives and the nine npm tarballs identified below."
+}

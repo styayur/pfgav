@@ -11,6 +11,7 @@ import tomllib
 
 from license_audit import POLICY, ROOT, digest, fingerprints, load
 from license_scan import git, scan
+import npm_transition
 
 EVIDENCE = ROOT / "evidence/licensing"
 TRANSITIONS = EVIDENCE / "transitions"
@@ -35,12 +36,16 @@ def delta(name, previous, current):
     if not changed:
         raise ValueError("empty input change")
     old, new = (Counter(map(tuple, r["dependencies"])) for r in (previous, current))
-    if any(row[0] != "Cargo.lock" for row in (new - old)):
+    npm = any(row[0] == "package-lock.json" for row in (new - old))
+    metadata = {}
+    if npm:
+        metadata["npm"] = list(map(list, npm_transition.additions(previous, current)))
+    elif any(row[0] != "Cargo.lock" for row in (new - old)):
         raise ValueError("unsupported dependency source")
-    if ([row for row in current["declared"] if not row[0].endswith("Cargo.toml")] !=
+    elif ([row for row in current["declared"] if not row[0].endswith("Cargo.toml")] !=
             [row for row in previous["declared"] if not row[0].endswith("Cargo.toml")]):
         raise ValueError("new declarations require a supported resolver")
-    return dict(repository=name, repositoryId=load(POLICY / "observation-scope.json")[name],
+    return dict(**metadata, repository=name, repositoryId=load(POLICY / "observation-scope.json")[name],
                 previous=previous["head"], target=current["head"],
                 previousSha256=digest(previous), targetSha256=digest(current),
                 changed=changed, added=list(map(list, (new - old).elements())),
@@ -54,6 +59,8 @@ def verify_review(name, previous, current, review):
     for key in ("reviewer", "source", "ownership", "distribution", "compatibility", "limits"):
         if not isinstance(review[key], str) or not review[key].strip():
             raise ValueError("missing review: " + key)
+    if "npm" in diff:
+        return npm_transition.validate(diff, current, review)
     packages = review["packages"]
     if Counter((p["lock"], p["name"], p["version"]) for p in packages) != Counter(
             tuple(row[:3]) for row in diff["added"]):
@@ -155,6 +162,8 @@ def reviewed(record, *, repo=None, packages=None):
 
 
 def verify_inputs(repo, previous, current, review, packages):
+    if "npm" in review["change"]:
+        return npm_transition.verify(repo, previous, current, review, packages)
     if previous["locks"].get("Cargo.lock") != current["locks"].get("Cargo.lock") or review["packages"]:
         verify_crates(repo, previous, current, review["packages"], packages)
 
