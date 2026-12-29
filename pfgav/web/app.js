@@ -7,7 +7,12 @@ const percent = value => value == null ? "Unknown" : value + "%";
 const message = byId("message");
 const query = byId("query");
 const filter = byId("status");
+const group = byId("portfolio");
+const dimension = byId("metric");
+const finding = byId("finding");
 let audit;
+let batch;
+let selected;
 let policy;
 
 // Treat every string, including evidence and policy text, as plain text.
@@ -82,6 +87,8 @@ function repository(repo) {
 
 function filterRepositories() {
   const needle = query.value.toLowerCase().trim();
+  if (batch) return filterBatch(needle);
+  if (!audit) return;
   const matches = audit.repositories.filter(repo =>
     repo.name.toLowerCase().includes(needle) && (!filter.value || repo.status === filter.value));
   const total = audit.repositories.length;
@@ -89,6 +96,83 @@ function filterRepositories() {
     ? matches.length + " of " + total + (total === 1 ? " repository" : " repositories")
     : "No public repositories in this snapshot.";
   byId("results").replaceChildren(...matches.map(repository));
+}
+
+function options(control, title, values, display = value => value) {
+  const previous = control.value;
+  control.replaceChildren(new Option(title, ""),
+    ...Array.from(values, key => new Option(display(key), key)));
+  if (values.has(previous)) control.value = previous;
+}
+
+function metricTitles() {
+  return new Map(policy?.sections.flatMap(section =>
+    section.rules.map(rule => [rule.id, rule.title.en])));
+}
+
+function inspect(item, target, indicator) {
+  selected = item;
+  audit = item.snapshot;
+  showOverview();
+  showEvidence();
+  showPGI(indicator);
+  location.hash = target;
+  navigate();
+  const destination = byId(target).querySelector("details[open] summary") ?? byId("scope").querySelector("h1");
+  destination.tabIndex = -1;
+  destination.focus();
+}
+
+function jump(text, action) {
+  const button = el("button", text);
+  button.className = "jump";
+  button.onclick = action;
+  return button;
+}
+
+const outcome = item => item.snapshot?.status ?? "UNKNOWN";
+const metricId = m => m.indicator ?? m.id;
+const gap = m => m.state === "UNKNOWN" || (m.indicator && m.percent == null);
+
+function filterBatch(needle) {
+  const rows = [];
+  for (const item of batch.results) {
+    const {snapshot, portfolio, target, repository_id, profile} = item;
+    const status = outcome(item);
+    if ((group.value && portfolio !== group.value) || (filter.value && status !== filter.value)) continue;
+    const text = [portfolio, target, repository_id, profile, ...(snapshot?.issues ?? [batch.stopped ?? "unknown"])];
+    if (!text.some(value => String(value).toLowerCase().includes(needle))) continue;
+    const metrics = snapshot?.pgi.metrics ?? [];
+    const matches = metrics.filter(m =>
+      (!dimension.value || dimension.value === metricId(m)) &&
+      (!finding.value || (finding.value === "GAP" ? gap(m) : m.state === finding.value)));
+    if ((dimension.value || finding.value) && !matches.length &&
+        (snapshot || (finding.value && finding.value !== "GAP"))) continue;
+    const title = el("h2", target, state(status));
+    const article = el("article", title, el("small", portfolio + " · " + profile + " · ID " + (repository_id ?? "unknown")));
+    article.className = "batch-row";
+    if (!snapshot) {
+      article.append(el("p", "No snapshot. Collection stopped (" + label(batch.stopped ?? "unknown") + ")."));
+    } else {
+      const focus = (dimension.value || finding.value) ? metricId(matches[0]) : null;
+      const failures = metrics.filter(m => m.state === "FAIL").map(metricId);
+      const gaps = metrics.filter(gap).length;
+      if (snapshot.issues.length) article.append(el("p", snapshot.issues.map(label).join(" · ")));
+      if (focus) {
+        const m = matches[0];
+        const detail = el("span", el("code", focus), state(m.state));
+        detail.className = "finding";
+        article.append(detail);
+      } else if (failures.length) {
+        article.append(el("p", state("FAIL"), " · " + failures.join(", ")));
+      }
+      article.append(jump(focus ? "Inspect " + focus : "PGI · " + gaps + (gaps === 1 ? " gap" : " gaps"),
+        () => inspect(item, "pgi", focus)), jump("Evidence", () => inspect(item, "evidence")));
+    }
+    rows.push(article);
+  }
+  byId("count").textContent = rows.length + " of " + batch.results.length + " targets";
+  byId("results").replaceChildren(...rows);
 }
 
 function showEvidence() {
@@ -104,6 +188,13 @@ function showEvidence() {
   el("details", el("summary", "Portfolio gates"),
     facts(Object.entries(audit.gates).map(([key, value]) => [key, state(value)]))),
   el("h2", "Source records"), ...audit.repositories.map(repository));
+  if (selected) {
+    view.append(el("h2", "Batch context"), facts([
+      ["Portfolio", selected.portfolio], ["Target", selected.target],
+      ["Request limit", selected.limit], ["Batch requests", batch.requests + " / " + batch.budget],
+      ["Batch digest", el("code", batch.digest)],
+    ]));
+  }
 }
 
 function showPolicies() {
@@ -119,10 +210,9 @@ function showPolicies() {
   }
 }
 
-function showPGI() {
+function showPGI(indicator) {
   const pgi = audit.pgi;
-  const titles = new Map(policy?.sections.flatMap(section =>
-    section.rules.map(rule => [rule.id, rule.title.en])));
+  const titles = metricTitles();
   const view = byId("pgi");
   const modern = pgi.version === "0.2";
   view.replaceChildren(facts([
@@ -136,34 +226,57 @@ function showPGI() {
     const title = titles.get(m.indicator ?? m.id) ?? "Principle";
     const summary = el("summary", el("code", m.indicator ?? m.id), title, state(m.state));
     summary.className = "row";
-    view.append(el("details", summary, facts(modern ? [
+    const detail = el("details", summary, facts(modern ? [
       ["Failed units", m.failed_units.join(", ") || "None observed"],
       ["Missing units", m.missing_units.join(", ") || "None listed"],
       ["Reason", label(m.reason)], ["Source", label(m.source)],
       ["Observed / expected", m.observed + " / " + (m.expected ?? "unknown")],
       [m.indicator === "M04" ? "Reuse rate" : "Maturity proxy", percent(m.percent)],
       ["Credibility", label(m.credibility)], ["Confidence", label(m.confidence)],
-    ] : [["Legacy proxy", m.implemented ? "Implemented" : "Unavailable"]])));
+    ] : [["Legacy proxy", m.implemented ? "Implemented" : "Unavailable"]]));
+    if (m.indicator === "M01") {
+      const branch = audit.repositories.filter(repo => ["static-site", "software"].includes(repo.profile) && !repo.archived);
+      for (const repo of branch) detail.append(repository(repo));
+    } else if (m.indicator === "M04") {
+      detail.append(facts([["Revalidated hits", audit.reused], ["Conditional requests", audit.conditional]]));
+    } else if (m.indicator === "M07") {
+      detail.append(facts([["API requests", audit.requests + " / " + audit.budget],
+        ["Retries", audit.retries], ["Collection issues", audit.issues.map(label).join(", ") || "None observed"]]));
+    }
+    detail.open = Boolean(indicator && indicator === metricId(m));
+    view.append(detail);
   }
 }
 
 function navigate() {
   const links = [...document.querySelectorAll("nav a")];
-  const active = links.find(link => link.hash === location.hash) ?? links[0];
+  const active = links.find(link => link.hash === location.hash &&
+    (!batch || selected || ["#policies", "#repositories"].includes(link.hash))) ??
+    (batch ? links.find(link => link.hash === "#repositories") : links[0]);
+  const list = batch && (!selected || active.hash === "#repositories" || active.hash === "#policies");
   for (const link of links) {
     if (link === active) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
     const target = link.hash.slice(1);
-    byId(target).hidden = link !== active || (target !== "policies" && !audit);
+    link.hidden = Boolean(list && !["policies", "repositories"].includes(target));
+    byId(target).hidden = link !== active || (target !== "policies" && !audit && !batch);
   }
-  message.hidden = Boolean(audit) || active.hash === "#policies";
+  if (batch) {
+    byId("scope").replaceChildren(...(list
+      ? [el("h1", "Batch audit"), state(batch.status), el("small", batch.requests + " / " + batch.budget + " requests")]
+      : [el("h1", selected.target), state(audit.status), el("small", selected.portfolio), el("time", audit.observed_at)]));
+  }
+  message.hidden = Boolean(audit || batch) || active.hash === "#policies";
   document.title = active.textContent + " · PFGAV";
 }
 
 async function load() {
   byId("reload").disabled = true;
-  audit = null;
+  audit = batch = selected = null;
   policy = null;
+  group.hidden = byId("dimensions").hidden = true;
+  for (const control of [group, dimension, filter]) control.replaceChildren();
+  query.value = finding.value = "";
   byId("scope").replaceChildren(el("h1", "Local audit"));
   message.textContent = "Reading the local snapshot…";
   for (const id of ["overview", "results", "evidence", "pgi"]) byId(id).replaceChildren();
@@ -187,20 +300,29 @@ async function load() {
       message.textContent = "Cannot verify this snapshot. Check the file with pfgav verify.";
     } else {
       if (!response.ok) throw Error();
-      audit = await response.json();
-      showOverview();
-      showEvidence();
-      showPGI();
-      const statuses = new Set(audit.repositories.map(repo => repo.status));
-      const selected = filter.value;
-      filter.replaceChildren(new Option("All statuses", ""),
-        ...Array.from(statuses, key => new Option(label(key), key)));
-      if (statuses.has(selected)) filter.value = selected;
+      const data = await response.json();
+      if (data.schema === "pfgav-batch/1") {
+        batch = data;
+        const titles = metricTitles();
+        const indicators = Array.from({length: 10}, (_, index) => "M" + String(index + 1).padStart(2, "0"));
+        options(dimension, "All dimensions", new Set(indicators),
+          key => key + (titles.has(key) ? " · " + titles.get(key) : ""));
+        options(group, "All portfolios", new Set(batch.results.map(item => item.portfolio)));
+        options(filter, "All statuses", new Set(batch.results.map(outcome)), label);
+        group.hidden = group.options.length <= 2;
+        byId("dimensions").hidden = false;
+      } else {
+        audit = data;
+        showOverview();
+        showEvidence();
+        showPGI();
+        options(filter, "All statuses", new Set(audit.repositories.map(repo => repo.status)), label);
+        byId("scope").replaceChildren(el("h1", audit.owner), state(audit.status), el("time", audit.observed_at));
+      }
       filterRepositories();
-      byId("scope").replaceChildren(el("h1", audit.owner), state(audit.status), el("time", audit.observed_at));
     }
   } catch {
-    audit = null;
+    audit = batch = selected = null;
     message.textContent = "Could not load the audit. Check the local viewer and reload.";
   } finally {
     byId("reload").disabled = false;
@@ -209,7 +331,12 @@ async function load() {
 }
 
 query.addEventListener("input", filterRepositories);
-filter.addEventListener("change", filterRepositories);
+for (const control of [filter, group, dimension, finding]) control.addEventListener("change", filterRepositories);
+byId("clear").onclick = () => {
+  for (const control of [query, filter, group, dimension, finding]) control.value = "";
+  filterRepositories();
+  query.focus();
+};
 byId("info").onclick = () => document.querySelector("dialog").showModal();
 byId("reload").onclick = load;
 window.addEventListener("hashchange", navigate);

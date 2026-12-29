@@ -1,0 +1,38 @@
+name: Anonymous reference audits
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pfgav-anonymous-references
+  cancel-in-progress: false
+
+jobs:
+  reference:
+    if: github.ref == 'refs/heads/main' && github.ref_protected
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    strategy:
+      fail-fast: false
+      matrix:
+        group: [1, 2, 3]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Read four anonymous samples and probe two pages
+        env:
+          GROUP: ${{ matrix.group }}
+        run: python3 -m scripts.reference_audit "$RUNNER_TEMP/reference" --group "$GROUP" --budget 30 --pagination
+      - name: Replay the fresh snapshots offline
+        run: python3 -m scripts.reference_audit "$RUNNER_TEMP/reference" --replay
+      - name: Retain partial observations on failure
+        if: always()
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        with:
+          name: reference-${{ matrix.group }}-${{ github.run_id }}-${{ github.run_attempt }}
+          path: ${{ runner.temp }}/reference/
+          if-no-files-found: error
+          retention-days: 7

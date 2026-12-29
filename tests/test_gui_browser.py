@@ -9,7 +9,7 @@ from threading import Thread
 import pytest
 
 from scripts.build_site import COMMAND, LINKS, build
-from test_gui import observed, viewer
+from test_gui import batch_view, observed, viewer
 
 playwright = pytest.importorskip("playwright.sync_api")
 
@@ -116,3 +116,59 @@ def test_site_navigation_and_copy(browser, tmp_path):
         finally:
             web.shutdown()
             thread.join()
+
+
+def test_batch_filters_and_evidence(browser, viewer, batch_view):
+    page = browser.new_page(viewport={"width": 320, "height": 812})
+    page.set_default_timeout(5000)
+    calls, errors = [], []
+    page.on("pageerror", errors.append)
+    page.on("request", lambda request: calls.append((request.method, request.url)))
+    url = f"http://127.0.0.1:{viewer.server_port}/"
+    page.goto(url)
+    page.locator("#scope h1", has_text="Batch audit").wait_for()
+    results = page.locator("#results")
+    assert "4 of 4" in page.locator("#count").inner_text()
+    assert "No snapshot" in results.inner_text()
+    fits(page)
+    page.select_option("#portfolio", "desktop")
+    page.select_option("#metric", "M01")
+    page.select_option("#finding", "FAIL")
+    assert results.locator("article").count() == 1
+    assert "octo/unprotected" in results.inner_text()
+    results.get_by_role("button", name="Inspect M01").click()
+    assert "octo/unprotected" in page.locator("#scope").inner_text()
+    assert "Failed units" in page.locator("#pgi details[open]").inner_text()
+    page.locator("#pgi details[open] details summary").click()
+    assert "https://api.github.com/repos/octo/unprotected" in page.locator("#pgi").inner_text()
+    fits(page)
+    page.click('a[href="#evidence"]')
+    assert batch_view["digest"] in page.locator("#evidence").inner_text()
+    assert batch_view["results"][0]["snapshot"]["digest"] in page.locator("#evidence").inner_text()
+    page.click('a[href="#repositories"]')
+    assert results.locator("article").count() == 1
+    page.click("#clear")
+    page.select_option("#metric", "M04")
+    page.select_option("#finding", "GAP")
+    page.fill("#query", "VERIFIED")
+    results.get_by_role("button", name="Inspect M04").click()
+    assert "Conditional requests" in page.locator("#pgi details[open]").inner_text()
+    page.click('a[href="#repositories"]')
+    page.set_viewport_size({"width": 1280, "height": 900})
+    page.click("#clear")
+    page.select_option("#metric", "M07")
+    page.select_option("#finding", "FAIL")
+    assert results.locator("article").count() == 1
+    results.get_by_role("button", name="Inspect M07").click()
+    assert "1 / 1" in page.locator("#pgi details[open]").inner_text()
+    fits(page)
+    page.click('a[href="#repositories"]')
+    page.click("#clear")
+    page.select_option("#status", "UNKNOWN")
+    assert results.locator("article").count() == 1 and "octo/skipped" in results.inner_text()
+    page.route("**/snapshot", lambda route: route.fulfill(status=422))
+    page.click("#reload")
+    page.get_by_text("Cannot verify", exact=False).wait_for()
+    assert "octo/" not in page.locator("body").text_content()
+    assert not errors and all(method == "GET" and link.startswith(url) for method, link in calls)
+    page.close()

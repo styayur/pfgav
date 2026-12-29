@@ -1,7 +1,98 @@
 [
-  {"target":"octocat/Hello-World","id":1296269,"profile":"public","owner_type":"User","language":null,"cohort":"individual sample"},
-  {"target":"pallets/flask","id":596892,"profile":"public","owner_type":"Organization","language":"Python","cohort":"organization library"},
-  {"target":"rust-lang/rust","id":724712,"profile":"public","owner_type":"Organization","language":"Rust","cohort":"language project"},
-  {"target":"nodejs/node","id":27193779,"profile":"public","owner_type":"Organization","language":"JavaScript","cohort":"runtime project"},
-  {"target":"atom/atom","id":3228505,"profile":"archived","owner_type":"Organization","language":"JavaScript","cohort":"archived application"}
+  {
+    "target": "octocat/Hello-World",
+    "id": 1296269,
+    "profile": "public",
+    "owner_type": "User",
+    "language": null,
+    "cohort": "individual sample"
+  },
+  {
+    "target": "pallets/flask",
+    "id": 596892,
+    "profile": "public",
+    "owner_type": "Organization",
+    "language": "Python",
+    "cohort": "organization library"
+  },
+  {
+    "target": "rust-lang/rust",
+    "id": 724712,
+    "profile": "public",
+    "owner_type": "Organization",
+    "language": "Rust",
+    "cohort": "language project"
+  },
+  {
+    "target": "nodejs/node",
+    "id": 27193779,
+    "profile": "public",
+    "owner_type": "Organization",
+    "language": "JavaScript",
+    "cohort": "runtime project"
+  },
+  {
+    "target": "atom/atom",
+    "id": 3228505,
+    "profile": "archived",
+    "owner_type": "Organization",
+    "language": "JavaScript",
+    "cohort": "archived application"
+  },
+  {
+    "target": "sindresorhus/is",
+    "id": 104379939,
+    "owner_type": "User",
+    "language": "TypeScript",
+    "profile": "public",
+    "cohort": "typed validation library"
+  },
+  {
+    "target": "golang/example",
+    "id": 22327691,
+    "owner_type": "Organization",
+    "language": "Go",
+    "profile": "public",
+    "cohort": "teaching examples"
+  },
+  {
+    "target": "github/gitignore",
+    "id": 1062897,
+    "owner_type": "Organization",
+    "language": null,
+    "profile": "public",
+    "cohort": "community templates"
+  },
+  {
+    "target": "pypa/sampleproject",
+    "id": 14899596,
+    "owner_type": "Organization",
+    "language": "Python",
+    "profile": "public",
+    "cohort": "packaging demonstration"
+  },
+  {
+    "target": "jlevy/the-art-of-command-line",
+    "id": 35955666,
+    "owner_type": "User",
+    "language": null,
+    "profile": "public",
+    "cohort": "multilingual manual"
+  },
+  {
+    "target": "antirez/kilo",
+    "id": 62994219,
+    "owner_type": "User",
+    "language": "C",
+    "profile": "public",
+    "cohort": "small educational editor"
+  },
+  {
+    "target": "rxi/json.lua",
+    "id": 40619562,
+    "owner_type": "User",
+    "language": "Lua",
+    "profile": "public",
+    "cohort": "single-file utility"
+  }
 ]

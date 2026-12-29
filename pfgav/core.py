@@ -289,7 +289,7 @@ def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None
     previous = {}
     if cache and not issues:
         try:
-            old = load_snapshot(cache)
+            old = verify_snapshot(cache) if isinstance(cache, dict) else load_snapshot(cache)
             if old["owner"] == owner and old["policy"] == POLICY and old["coverage"]["complete"]:
                 previous = {r["id"]: r for r in old["repositories"]}
         except (ValueError, OSError):
@@ -342,7 +342,14 @@ def load_snapshot(path: Path):
 
     SHA-256 detects accidental damage. It does not authenticate an untrusted producer.
     """
-    data = read_json(path)
+    return verify_snapshot(read_json(path))
+
+
+def verify_snapshot(value):
+    """Recompute all summaries from a parsed document without mutating the caller."""
+    if not isinstance(value, dict):
+        raise ValueError("invalid snapshot")
+    data = value.copy()
     try:
         stamp = data.pop("digest")
         if digest(data) != stamp:

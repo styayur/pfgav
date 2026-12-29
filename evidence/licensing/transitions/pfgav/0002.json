@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "spdx"
+    ],
+    "previous": "538426566b30220ffa376a6ca5a7fa125f47c495",
+    "previousSha256": "3430f22122234c520656c007a6e5897aee95d7bfa4b22af22ef0609f05a0f25c",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "c6bcdb68bda5076831fcc40f42ec4d1ed8d11f51",
+    "targetSha256": "d0f8b51f73073e61c886c9103b6da113b63e7764092bf16c166b45b22d6a1ea8"
+  },
+  "compatibility": "The package keeps the existing layered license expression. No changes to LICENSE, LICENSE_POLICY.md, license texts, build backend or development requirements. Only the project version changed in pyproject.toml. New Python modules use the standard library and existing PFGAV modules.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The 0.3.0 wheel includes local GUI assets, portable scope handling and four JSON Schemas. The sample plan and public repository reference list are guide material in the source package. The read-only reference workflow invokes pinned GitHub actions outside the product.",
+  "limits": "Input review only. Verify emitted packages, source availability, release provenance and hosted assets separately. Retain the existing host classification and historical scan limitations. No new grant for reference projects.",
+  "ownership": "The candidate records styayur as author. Original software, tests and automation retain AGPL-3.0-only. New guides and the four original machine-readable specifications carry CC-BY-SA-4.0. Reference data lists public identifiers and factual metadata without importing project software. Historical MIT grants and external rights remain intact.",
+  "packages": [],
+  "reviewer": "PFGAV independent Generality input review, 2026-12-29 UTC",
+  "source": "https://github.com/styayur/pfgav/compare/d9eb286bf21bb69f3692f4fcd9f28259e3514900...c6bcdb68bda5076831fcc40f42ec4d1ed8d11f51. Reviewed the 33 changed files and compared frozen inputs to the candidate Git tree."
+}

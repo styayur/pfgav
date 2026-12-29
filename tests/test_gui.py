@@ -51,6 +51,43 @@ def observed():
     return audit(GitHub(transport=transport), "example", expected={"public": 1, "limited": 2})
 
 
+@pytest.fixture
+def batch_view(tmp_path):
+    from pfgav import portfolio
+
+    names = ["unprotected", "verified", "partial", "skipped"]
+    projects = [dict(target="octo/" + name, repository_id=i, profile="software")
+                for i, name in enumerate(names, 1)]
+    plan = dict(schema=portfolio.PLAN, max_gets=5, portfolios=[
+        dict(name="desktop", projects=projects[:2]), dict(name="tools", projects=projects[2:])])
+
+    def transport(path, etag):
+        name = path.split("/")[3]
+        rid = names.index(name) + 1
+        if "/branches/" in path:
+            return {"name": "main", "commit": {"sha": "a" * 40},
+                    "protected": rid == 2}, '"' + "b" * 40 + '"'
+        return {"name": name, "id": rid, "owner": {"login": "octo", "id": 10},
+                "visibility": "public", "private": False, "archived": False,
+                "default_branch": "main"}, None
+
+    data = portfolio.batch(plan, transport=transport)
+    (tmp_path / "local.json").write_text(json.dumps(data))
+    return data
+
+
+def test_batch_projection_keeps_unknown_and_drops_revalidation_data(viewer, batch_view):
+    original = json.dumps(batch_view)
+    status, _, body = request(viewer, "/snapshot")
+    assert status == 200
+    assert not any(key in body for key in (b'"binding"', b'"etag"', b'"inputs"'))
+    result = json.loads(body)
+    assert result["digest"] == batch_view["digest"]
+    assert result["results"][3]["snapshot"] is None
+    assert result["results"][0]["snapshot"]["pgi"]["risks"] == ["P01"]
+    assert json.dumps(batch_view) == original
+
+
 def test_public_snapshot_or_empty(viewer, tmp_path):
     assert request(viewer, "/snapshot")[0] == 204
     path = tmp_path / "local.json"
