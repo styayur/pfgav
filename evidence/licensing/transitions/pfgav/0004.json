@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices",
+      "spdx"
+    ],
+    "previous": "094d4d6e6204950bda2b8aeb169c5cf6a938e6fc",
+    "previousSha256": "40d513e9efae73ffc80a88d5ea3ea4d7362b087f8a3d3612da15e86c8e1a0130",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "4871301f1e95628e4a61f9462b8c60f5f8d593a5",
+    "targetSha256": "8b7bdcc30b5325bb726f7b0955831a10d01bd1b561c2db1cda44bf74d9719758"
+  },
+  "compatibility": "The notice fingerprint includes a modified license transition script. Root license bytes, requirements, package metadata and native authorization boundaries are unchanged. Verified the original anchor and additive chain.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "An updated source guide explains the incremental recheck. The operator-side scripts, review fixtures and tests remain outside Python distributions. No executable client change.",
+  "limits": "Only the reviewed inputs are covered. Distribution, production site and release identity require separate verification. Historical limitations remain.",
+  "ownership": "Existing grants retained. The new operator-side verification script uses AGPL-3.0-only. The guide retains CC-BY-SA-4.0. No third-party package contents were added.",
+  "packages": [],
+  "reviewer": "PFGAV input replay and change review, 2026-12-29 UTC",
+  "source": "https://github.com/styayur/pfgav/compare/28fbdd9125666d011db880d0249e2701068a0bb0...4871301f1e95628e4a61f9462b8c60f5f8d593a5. Verified the license scanner code, new standard-library npm verifier, review records, guide and tests against the preceding tree."
+}

@@ -4266,22 +4266,22 @@
         "scripts/license_registry.py": "50baa3959131c5f97581a35c44da4b625f24f106",
         "scripts/license_release.py": "582a6f9f107bf230da063c6413dccc978922b7a0",
         "scripts/license_scan.py": "d559c230f4659a2ab8e495ec8fe6cb8c11b73d5a",
-        "scripts/license_transition.py": "dbf3f4ceccff91a01225170a189805641bcff624",
-        "tests/test_license_governance.py": "124b607f49ef93750198e111122b83bfc72ce14e"
+        "scripts/license_transition.py": "90deec18b7ca7ac2c7badf0d7a1310d5cffc0f4f",
+        "tests/test_license_governance.py": "ec3637e9238b89ee4ef3940b02ce11d3dd447b2c"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
       "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 555,
+      "files": 560,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "0be1f07f9a75a614331e5978b252bedb9cd2c783f556a241a81c7508e01d9d68",
         "manifests": "3dd81212d94f6226be8e062dd6c749113c19a6e64692cb2c2be05da7e2f7dfb9",
-        "notices": "f351442b38eefe6f03586dbd6a1d70ba374d57f6b6142e569a6e393c61685c31",
+        "notices": "33ea9bd4031946929f3e0bfe33de16a7ef9f66c236f0c2484d57db1ffb810021",
         "readme": "263a712ee954e081c89c9a63a03d58ba9a6e4b5de335acc80d45c3c8b1776664",
-        "spdx": "111bd54ecc5ce4b7ae544bfa84adc4a71f80be50edddd85c26aecef4e456f744",
+        "spdx": "11000bcdcdc19cd2fe3328c8a89cae96f8f2c7e78b9e855238a6aecbd74b90a5",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -4309,8 +4309,8 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "094d4d6e6204950bda2b8aeb169c5cf6a938e6fc",
-      "skipped": 113,
+      "reviewedCommit": "4871301f1e95628e4a61f9462b8c60f5f8d593a5",
+      "skipped": 115,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
       "visibility": "PUBLIC"
