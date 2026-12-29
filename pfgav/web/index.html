@@ -22,6 +22,7 @@
     <a href="#evidence">Evidence</a>
     <a href="#policies">Policies</a>
     <a href="#pgi">PGI</a>
+    <a href="#remediation">Remediation</a>
   </nav>
   <main>
     <p id="message" role="status">Reading the local snapshot…</p>
@@ -50,11 +51,12 @@
     <section id="evidence" hidden></section>
     <section id="policies" hidden></section>
     <section id="pgi" hidden></section>
+    <section id="remediation" hidden></section>
   </main>
   <dialog aria-labelledby="about-title">
     <form method="dialog"><button aria-label="Close">×</button></form>
     <h2 id="about-title">About this audit</h2>
-    <p>This viewer reads one local file. Reload reads it again without contacting GitHub. Run <code>pfgav audit OWNER</code> in a terminal to collect fresh evidence.</p>
+    <p>This viewer reads a local audit and an optional remediation export. The export is a separate record. Its signature and live authority must be checked by the operator. Reload reads it again without contacting GitHub. Run <code>pfgav audit OWNER</code> in a terminal to collect fresh evidence.</p>
     <p>A verified observation can still show a failure. Unknown means the evidence cannot settle a question. Restricted means a source or file denied access.</p>
     <p>Repository outcomes, portfolio assurance and release eligibility are separate decisions. PGI is an experimental measure and cannot authorize a merge or release.</p>
     <p><a href="https://github.com/styayur/pfgav" rel="noreferrer">Source on GitHub</a> · AGPL-3.0-only<br>Specification · CC BY-SA 4.0</p>

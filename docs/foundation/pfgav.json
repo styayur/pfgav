@@ -16,13 +16,15 @@
     "python -m pytest -q",
     "Current PR and main checks, including all configured CodeQL languages",
     "Foundation acceptance F1 through F14",
-    "Empiricism acceptance matrix and public channel reconciliation"
+    "Empiricism acceptance matrix and public channel reconciliation",
+    "Generality and Praxis matrices, fault injection, field read-back and rollback boundaries"
   ],
   "automation": [
     "Anonymous read-only public audit",
     "Reference watchdog and audit within the reviewed public scope",
     "Separate Project sync under its existing plan and credential",
-    "Separately authorized, reversible local review branch for a missing security link"
+    "Separately authorized, reversible local review branch for a missing security link",
+    "Offline remediation plans. Optional external operator with per-plan authorization, protected PR and fresh checks"
   ],
   "cost": {
     "max_gets": 60

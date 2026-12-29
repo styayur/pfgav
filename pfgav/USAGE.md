@@ -88,3 +88,19 @@ Use `schedule AUDIT WORKFLOW_ID RUN_ID DUE_UTC WINDOW_SECONDS --output SLOT.json
 and `score AUDIT --evidence SLOT.json` for a predeclared natural slot. Keep the original
 run and review its schedule, SHA and identity. A manual dispatch supplies no receipt.
 See [the drill and migration notes](https://github.com/styayur/pfgav/blob/main/docs/empiricism/consolidation.md).
+
+## Praxis 0.4
+
+Use a reviewed JSON finding and a fresh output filename. The commands work offline.
+使用已审阅的发现 JSON 和新的输出路径。以下命令均可离线运行。
+
+~~~sh
+pfgav remedy finding.json --output plan.json
+pfgav preview plan.json --json
+pfgav gui --remediation plan.json
+~~~
+
+Open **Remediation** to inspect the proposed diff and requested authority. Supply a status export
+in place of the plan to inspect its history. The local viewer never accepts credentials or applies a patch.
+See the [operator guide](https://github.com/styayur/pfgav/blob/main/docs/empiricism/praxis.md).
+在 Remediation 页核对差异和请求的授权。改传状态导出文件即可查看历史。界面不接收凭据或应用补丁。

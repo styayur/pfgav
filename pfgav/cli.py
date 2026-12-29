@@ -28,6 +28,8 @@ def parser():
     root.add_argument("--json", action="store_true", help="use JSON output")
     commands = root.add_subparsers(dest="command", required=True)
     for name, help_text in [
+        ("remedy", "derive an offline remediation proposal from a reviewed finding"),
+        ("preview", "inspect a remediation proposal without authorizing it"),
         ("batch", "audit reviewed portfolios under a shared anonymous budget"),
         ("policy", "validate and resolve a portable plan or repository contract"),
         ("migrate", "translate a legacy scope without changing its source"),
@@ -47,9 +49,11 @@ def parser():
         sub = commands.add_parser(name, help=help_text, description=help_text)
         if name != "gui":
             sub.add_argument("--json", action="store_true", default=argparse.SUPPRESS)
+        if name in ("remedy", "preview"):
+            sub.add_argument("file", type=Path)
         if name in ("batch", "policy", "migrate"):
             sub.add_argument("plan", type=Path)
-        if name in ("batch", "migrate", "export"):
+        if name in ("batch", "migrate", "export", "remedy"):
             sub.add_argument("--output", type=Path, required=True)
         if name == "batch":
             sub.add_argument("--cache", type=Path)
@@ -90,6 +94,7 @@ def parser():
         if name in ("verify", "score", "report", "gui"):
             sub.add_argument("snapshot", nargs="?", type=Path, default=SNAPSHOT)
         if name == "gui":
+            sub.add_argument("--remediation", type=Path, help="optional operator status export")
             sub.add_argument("--port", type=int, default=8765, help="0 for an automatically allocated port")
     return root
 
@@ -202,6 +207,15 @@ def _inventory(args):
 
 
 def _run(args):
+    if args.command in ("remedy", "preview"):
+        from .praxis import proposal, validate
+        data = core.read_json(args.file)
+        if args.command == "remedy":
+            plan = proposal(**data)
+            _write_new(args.output, plan)
+        else:
+            plan = validate(data)
+        return dict(status="PASS", plan=plan, authorization="UNVERIFIED")
     if args.command == "audit":
         return _audit(args)
     if args.command in ("discover", "init"):
@@ -314,7 +328,7 @@ def main(argv=None):
             from .gui import serve
             if not 0 <= args.port <= 65535:
                 raise ValueError("invalid port")
-            serve(args.snapshot, args.port)
+            serve(args.snapshot, args.port, args.remediation)
             return 0
         result = _run(args)
     except UsageError as exc:

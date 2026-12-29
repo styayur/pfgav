@@ -7,7 +7,7 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from threading import BoundedSemaphore
 
-from . import portfolio
+from . import core, portfolio, praxis
 
 
 ROOT = Path(__file__).resolve().parent
@@ -74,7 +74,20 @@ class LoopbackServer(ThreadingHTTPServer):
         super().serve_forever(poll_interval)
 
 
-def server(snapshot: Path, port: int = 8765) -> ThreadingHTTPServer:
+def remediation_view(path):
+    data = core.read_json(path)
+    plan = praxis.validate(data.get("plan", data))
+    records = []
+    previous = None
+    for r in data.get("events", []):
+        praxis.require(r["previous"] == previous and type(r["at"]) is int
+                       and isinstance(r["event"], str) and r["event"])
+        previous = praxis.digest(r)
+        records.append({k: r[k] for k in ("event", "at", "number", "reason") if k in r})
+    return dict(plan=plan, events=records, state=records[-1]["event"] if records else "PREVIEW")
+
+
+def server(snapshot: Path, port: int = 8765, remediation: Path | None = None) -> ThreadingHTTPServer:
     """Return a loopback-only server. A zero port selects an available port."""
 
     class Viewer(BaseHTTPRequestHandler):
@@ -114,6 +127,14 @@ def server(snapshot: Path, port: int = 8765) -> ThreadingHTTPServer:
                 except OSError:
                     return self.reply(HTTPStatus.SERVICE_UNAVAILABLE)
                 return self.reply(HTTPStatus.OK, body, mime)
+            if self.path == "/remediation":
+                if remediation is None:
+                    return self.reply(HTTPStatus.NO_CONTENT)
+                try:
+                    body = json.dumps(remediation_view(remediation)).encode()
+                except (OSError, ValueError, KeyError, TypeError, AttributeError, RecursionError):
+                    return self.reply(HTTPStatus.UNPROCESSABLE_ENTITY)
+                return self.reply(HTTPStatus.OK, body, "application/json")
             if self.path != "/snapshot":
                 return self.reply(HTTPStatus.NOT_FOUND)
             try:
@@ -131,8 +152,8 @@ def server(snapshot: Path, port: int = 8765) -> ThreadingHTTPServer:
     return LoopbackServer(("127.0.0.1", port), Viewer)
 
 
-def serve(snapshot: Path, port: int = 8765) -> None:
-    with server(snapshot, port) as viewer:
+def serve(snapshot: Path, port: int = 8765, remediation: Path | None = None) -> None:
+    with server(snapshot, port, remediation) as viewer:
         print(f"PFGAV http://127.0.0.1:{viewer.server_port}/  (Ctrl+C to stop)", flush=True)
         try:
             viewer.serve_forever()

@@ -103,3 +103,6 @@ dialog form { float: right; font-size: 1.5rem; }
   #pgi summary.row { grid-template-columns: auto 1fr auto; }
   #pgi summary.row::after { grid-column: 3; grid-row: 1; }
 }
+
+#remediation pre { white-space: pre-wrap; overflow-wrap: anywhere; padding: .8rem 0; line-height: 1.55; }
+#remediation .row, #remediation code { overflow-wrap: anywhere; }
