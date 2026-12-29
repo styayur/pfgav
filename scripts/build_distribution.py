@@ -60,7 +60,10 @@ def build(output):
             dest.parent.mkdir(parents=True, exist_ok=True)
             blobs[name] = git("show", f"{commit}:{name}")
             dest.write_bytes(blobs[name])
-        tool = subprocess.check_output(["uv", "--version"], text=True).strip()
+        # Platform/build suffixes vary. Pin and record the actual backend version.
+        tool = subprocess.check_output(["uv", "--version"], text=True).strip().split()
+        require(tool[:2] == ["uv", "0.13.13"], "wrong build tool")
+        tool = " ".join(tool[:2])
         subprocess.run(["uv", "build", "--no-sources", "--out-dir", str(source / "dist")],
                        cwd=source, check=True)
         for artifact in (source / "dist").iterdir():

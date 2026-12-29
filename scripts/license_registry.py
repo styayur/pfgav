@@ -4,10 +4,9 @@ import json
 import sys
 from pathlib import Path
 
-from license_audit import POLICY, ROOT, flags, fingerprints, load
+from license_audit import POLICY, flags, fingerprints, load
 from license_scan import check
-
-EVIDENCE = ROOT / "evidence/licensing"
+from license_transition import EVIDENCE, reviewed, verify_anchor
 
 
 def read(path):
@@ -25,6 +24,7 @@ def build():
     rules = load(POLICY / "license-compatibility.json")
     if set(scope) != set(decisions):
         raise ValueError("admission requires a decision")
+    verify_anchor(scope)
     rows = []
     for name, rid in sorted(scope.items()):
         record = read(EVIDENCE / (name + ".json.gz"))
@@ -33,14 +33,10 @@ def build():
         if (row["visibility"] != "PUBLIC" or row["id"] != rid or row["name"] != name
                 or row["default_branch_sha"] != source["head"]):
             raise ValueError("snapshot mismatch")
-        # Approved input fingerprints can precede the merge of the hub PR.
-        if "reviewedInputs" in record:
-            if name != "pfgav":
-                raise ValueError("unexpected override")
-            source = record["reviewedInputs"]
-            row["reviewedCommit"] = source["head"]
-        else:
-            row["reviewedCommit"] = row["default_branch_sha"]
+        if "reviewedInputs" in record and name != "pfgav":
+            raise ValueError("unexpected override")
+        source = reviewed(record)
+        row["reviewedCommit"] = source["head"]
         notices = source["notices"]
         releases = record["releases"]
         sbom = EVIDENCE / (name + ".spdx.json.gz")

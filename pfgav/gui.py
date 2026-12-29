@@ -5,6 +5,7 @@ import json
 from http import HTTPStatus
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import BoundedSemaphore
 
 from .core import load_snapshot
 
@@ -16,6 +17,35 @@ ASSETS = {
     "/app.js": ("text/javascript", ROOT / "web/app.js"),
     "/policies": ("application/json", ROOT / "specification.json"),
 }
+
+
+class LoopbackServer(ThreadingHTTPServer):
+    """Bound idle connections and join request handlers before confirming close."""
+    daemon_threads = False
+
+    def __init__(self, *args):
+        self.capacity = BoundedSemaphore(16)
+        super().__init__(*args)
+
+    def process_request(self, request, address):
+        if not self.capacity.acquire(blocking=False):
+            self.shutdown_request(request)
+            return
+        try:
+            request.settimeout(1)
+            super().process_request(request, address)
+        except Exception:
+            self.capacity.release()
+            raise
+
+    def process_request_thread(self, *args):
+        try:
+            super().process_request_thread(*args)
+        finally:
+            self.capacity.release()
+
+    def serve_forever(self, poll_interval=0.02):
+        super().serve_forever(poll_interval)
 
 
 def server(snapshot: Path, port: int = 8765) -> ThreadingHTTPServer:
@@ -78,7 +108,7 @@ def server(snapshot: Path, port: int = 8765) -> ThreadingHTTPServer:
 
         do_HEAD = do_GET
 
-    return ThreadingHTTPServer(("127.0.0.1", port), Viewer)
+    return LoopbackServer(("127.0.0.1", port), Viewer)
 
 
 def serve(snapshot: Path, port: int = 8765) -> None:

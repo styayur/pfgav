@@ -134,9 +134,11 @@ function showPGI() {
   const metrics = [...pgi.metrics].sort((a, b) => Number(b.state === "FAIL") - Number(a.state === "FAIL"));
   for (const m of metrics) {
     const title = titles.get(m.indicator ?? m.id) ?? "Principle";
-    const summary = el("summary", el("code", m.id), title, state(m.state));
+    const summary = el("summary", el("code", m.indicator ?? m.id), title, state(m.state));
     summary.className = "row";
     view.append(el("details", summary, facts(modern ? [
+      ["Failed units", m.failed_units.join(", ") || "None observed"],
+      ["Missing units", m.missing_units.join(", ") || "None listed"],
       ["Reason", label(m.reason)], ["Source", label(m.source)],
       ["Observed / expected", m.observed + " / " + (m.expected ?? "unknown")],
       [m.indicator === "M04" ? "Reuse rate" : "Maturity proxy", percent(m.percent)],

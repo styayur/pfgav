@@ -1,6 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-only
 """Scope public facts before collecting evidence. Keep each decision independent."""
 
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 import hashlib
 import json
@@ -273,7 +274,9 @@ def _summarize(data):
 
 
 def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None,
-          contract=None, blockers=None, cache=None):
+          contract=None, blockers=None, cache=None, workers=1):
+    if type(workers) is not int or not 1 <= workers <= 4:
+        raise ValueError("choose 1 to 4 workers")
     start, counters = time.monotonic_ns(), client.counters()
     profiles = {} if profiles is None else profiles
     if (not isinstance(profiles, dict)
@@ -284,17 +287,27 @@ def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None
         raise ValueError("conflicting profiles")
     rows, issues = discover(client, owner, repo, expected=expected, exact=exact)
     previous = {}
-    if cache:
+    if cache and not issues:
         try:
             old = load_snapshot(cache)
-            if old["owner"] == owner and old["policy"] == POLICY:
+            if old["owner"] == owner and old["policy"] == POLICY and old["coverage"]["complete"]:
                 previous = {r["id"]: r for r in old["repositories"]}
         except (ValueError, OSError):
             pass  # Invalid or expired evidence never prevents a fresh read.
     inputs = digest([owner, expected, exact, profiles, contract, POLICY, __version__,
                      platform.python_version(), sys.platform, client.budget])
-    records = [_head(client, owner, r, profiles.get(repo or r["name"], "public"), inputs, previous)
-               for r in rows]
+
+    def observe(row):
+        return _head(client, owner, row, profiles.get(repo or row["name"], "public"), inputs, previous)
+
+    if workers == 1 or len(rows) < 2:
+        records = list(map(observe, rows))
+    else:
+        # Bound both the number in flight and the executor queue. Keep discovery order.
+        records = []
+        with ThreadPoolExecutor(max_workers=workers) as pool:
+            for start_index in range(0, len(rows), workers):
+                records.extend(pool.map(observe, rows[start_index:start_index + workers]))
     issues.update(r["reason"] for r in records if r["reason"] in PROBLEMS)
     data = dict(
         schema=2, policy=POLICY, owner=owner, observed_at=now().strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -307,7 +320,7 @@ def audit(client, owner, repo=None, *, expected=None, exact=False, profiles=None
 
 
 def _validate(row, owner):
-    if (set(row) != {"name", "id", "archived", "source", "sha", "protected", "profile",
+    if (not isinstance(row, dict) or set(row) != {"name", "id", "archived", "source", "sha", "protected", "profile",
                      "etag", "binding", "status", "reason"}
             or not valid_name(row["name"]) or not valid_id(row["id"])
             or type(row["archived"]) is not bool or row["profile"] not in PROFILES

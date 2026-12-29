@@ -13,6 +13,7 @@ from license_scan import check, manifest
 from license_audit import POLICY, drift, fingerprints, flags, load
 from license_release import inspect
 from license_registry import build, read, EVIDENCE
+from license_transition import reviewed, verify_review, verify_anchor
 from license_issues import reconcile
 
 RULES = load(POLICY / "license-compatibility.json")
@@ -30,7 +31,7 @@ def test_schemas_and_reproduction():
     for r in inventory["repositories"]:
         assert r["visibility"] == "PUBLIC"
         record = read(EVIDENCE / (r["name"] + ".json.gz"))
-        source = record.get("reviewedInputs", record["source"])
+        source = reviewed(record)
         assert not drift(r, r, source)
         if r["fork"] or r["mirror"]:
             assert r["decision"] == "UPSTREAM_PRESERVE"
@@ -44,6 +45,50 @@ def test_expression_and_upstream():
     assert check("LicenseRef-Unreviewed") == "CUSTOM"
     assert check(None) == "UNKNOWN"
     assert check("GPL-2.0-only WITH Classpath-exception-2.0").startswith("GPL-2.0-only WITH")
+
+
+@pytest.mark.parametrize("field", ["ownership", "source", "compatibility", "distribution", "limits"])
+def test_increment_requires_review(field):
+    root = EVIDENCE / "transitions/AnamaAura"
+    original = read(EVIDENCE / "AnamaAura.json.gz")["source"]
+    current = read(root / "0001.json.gz")["snapshot"]
+    review = load(root / "0001.json")
+    verify_review("AnamaAura", original, current, review)
+    with pytest.raises(ValueError):
+        verify_review("AnamaAura", original, current, dict(review, **{field: " "}))
+
+
+def test_increment_rejects_replacement_and_mismatched_packages():
+    root = EVIDENCE / "transitions/AnamaAura"
+    original = read(EVIDENCE / "AnamaAura.json.gz")["source"]
+    current = read(root / "0001.json.gz")["snapshot"]
+    review = load(root / "0001.json")
+    first, *rest = review["packages"]
+    for packages in (rest, rest + [first, first], rest + [dict(first, compatible="false")],
+                     rest + [dict(first, selected="Unknown")], rest + [dict(first, sha256="invalid")],
+                     rest + [dict(first, source="file:///local")], rest + [dict(first, notices={})]):
+        with pytest.raises(ValueError):
+            verify_review("AnamaAura", original, current, dict(review, packages=packages))
+    with pytest.raises(ValueError):
+        verify_review("AnamaAura", current, current, review)
+    with pytest.raises(ValueError):
+        verify_review("AnamaAura", original, dict(current, notices={}), review)
+    with pytest.raises(ValueError):
+        verify_anchor({"AnamaAura": 1399679894})
+
+
+def test_review_digest_is_checked_on_replay(tmp_path, monkeypatch):
+    import license_transition
+    root = EVIDENCE / "transitions/AnamaAura"
+    target = tmp_path / "AnamaAura"
+    target.mkdir()
+    (target / "0001.json.gz").write_bytes((root / "0001.json.gz").read_bytes())
+    review = load(root / "0001.json")
+    review["packages"][0]["sha256"] = "0" * 64
+    (target / "0001.json").write_text(json.dumps(review), encoding="utf8")
+    monkeypatch.setattr(license_transition, "TRANSITIONS", tmp_path)
+    with pytest.raises(ValueError, match="altered review"):
+        reviewed(read(EVIDENCE / "AnamaAura.json.gz"))
 
 
 def test_mutations():

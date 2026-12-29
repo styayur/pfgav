@@ -50,7 +50,7 @@ def slots(entry, now):
     raise ValueError("unresolved calendar")
 
 
-def evaluate(entries, runs, now, *, registered=None):
+def evaluate(entries, runs, now, *, registered=None, receipts=None):
     if registered is not None:
         registered = datetime.fromisoformat(registered.replace("Z", "+00:00"))
         if registered.tzinfo is None or registered > now:
@@ -60,17 +60,22 @@ def evaluate(entries, runs, now, *, registered=None):
         prior, due, upcoming = slots(entry, now)
         grace = min(timedelta(hours=6), (due-prior)/2, (upcoming-due)/2)
         expected = prior if now < due + grace else due
-        windows.append((expected, grace, upcoming))
+        windows.append((expected, grace, upcoming, due if expected == prior else upcoming))
     if not windows:
         raise ValueError("missing cron")
     signals, used = [], set()
-    for expected, grace, _ in sorted(windows):
+    for expected, grace, _, next_slot in sorted(windows):
         # No job was owed for a cron instant before GitHub registered the workflow.
         if registered is not None and expected < registered:
             continue
         candidates = sorted((datetime.fromisoformat(r["created_at"].replace("Z", "+00:00")), i)
                             for i, r in enumerate(runs) if r["event"] == "schedule" and i not in used)
         index = next((i for t,i in candidates if expected <= t <= expected + grace), None)
+        if receipts is not None:
+            matched = runs[index] if index is not None else {}
+            receipts.append(dict(due=expected.isoformat(), deadline=(expected + grace).isoformat(),
+                                 next_slot=next_slot.isoformat(), run=matched.get("id"),
+                                 attempt=matched.get("run_attempt"), outcome=matched.get("conclusion")))
         if index is None:
             signals.append("schedule_overdue")
         else:

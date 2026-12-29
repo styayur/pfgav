@@ -4,6 +4,7 @@
 import json
 import re
 import time
+from threading import Lock
 from http.client import HTTPException
 from urllib.error import HTTPError
 from urllib.request import HTTPRedirectHandler, Request, build_opener
@@ -70,36 +71,41 @@ class GitHub:
         self.requests = self.reused = self.conditional = self.retries = 0
         self.outages = 0
         self.stopped = None
+        self._lock = Lock()
 
     def counters(self):
-        return self.requests, self.reused, self.conditional, self.retries
+        with self._lock:
+            return self.requests, self.reused, self.conditional, self.retries
 
     def get(self, path, etag=None):
         if etag is not None and (not isinstance(etag, str) or not ETAG.fullmatch(etag)):
             raise ValueError("invalid validator")
         for attempt in range(2):
-            if self.stopped:
-                raise Unavailable(self.stopped)
-            if self.requests >= self.budget:
-                raise Unavailable("budget")
-            self.requests += 1
-            self.conditional += int(etag is not None)
-            self.retries += attempt
+            with self._lock:
+                if self.stopped:
+                    raise Unavailable(self.stopped)
+                if self.requests >= self.budget:
+                    raise Unavailable("budget")
+                self.requests += 1
+                self.conditional += int(etag is not None)
+                self.retries += attempt
             try:
                 body, tag = self.transport(path, etag)
-                self.outages = 0
-                if body is UNCHANGED:
-                    if not etag or tag != etag:
-                        raise Unavailable("incomplete")
-                    self.reused += 1
+                with self._lock:
+                    self.outages = 0
+                    if body is UNCHANGED:
+                        if not etag or tag != etag:
+                            raise Unavailable("incomplete")
+                        self.reused += 1
                 return body, tag if isinstance(tag, str) and ETAG.fullmatch(tag) else None
             except Unavailable as exc:
-                if exc.reason != "network":
-                    self.outages = 0
-                elif attempt:
-                    self.outages += 1
-                if exc.reason == "rate_limit" or self.outages >= 3:
-                    self.stopped = exc.reason
+                with self._lock:
+                    if exc.reason != "network":
+                        self.outages = 0
+                    elif attempt:
+                        self.outages += 1
+                    if exc.reason == "rate_limit" or self.outages >= 3:
+                        self.stopped = self.stopped or exc.reason
                 if attempt or exc.reason != "network":
                     raise
                 time.sleep(0.25)

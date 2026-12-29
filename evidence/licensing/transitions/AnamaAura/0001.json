@@ -1,0 +1,446 @@
+{
+  "change": {
+    "added": [
+      [
+        "Cargo.lock",
+        "fallible-iterator",
+        "0.3.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "fallible-streaming-iterator",
+        "0.1.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hashlink",
+        "0.12.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "libsqlite3-sys",
+        "0.41.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rsqlite-vfs",
+        "0.2.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rusqlite",
+        "0.44.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "sqlite-wasm-rs",
+        "0.7.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "streaming-iterator",
+        "0.1.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter",
+        "0.27.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-c",
+        "0.24.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-cpp",
+        "0.23.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-javascript",
+        "0.25.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-language",
+        "0.1.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-python",
+        "0.25.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-rust",
+        "0.24.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tree-sitter-typescript",
+        "0.23.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "vcpkg",
+        "0.2.15",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks",
+      "notices"
+    ],
+    "previous": "741fc658ac1b69c9480676a6f0a05fc02706b508",
+    "previousSha256": "f3dabce795d4998052630b533992505c5d99473880a9aaf4b10665716e9bcbf0",
+    "removed": [],
+    "repository": "AnamaAura",
+    "repositoryId": 1399679894,
+    "target": "cf90a62738d0e42b5b7ab30003592f95b31ef938",
+    "targetSha256": "71f4d993d4c1c8ebe6fc8a318e8503a87e27bf73f0096a24594648dc2550a932"
+  },
+  "compatibility": "Keep MPL-2.0 covered source available with its notices. Use the MIT option for these separate unmodified dependencies and retain original copyrights, permission and warranty texts. Keep alternate license texts. SQLite library code has its own public-domain dedication. See https://www.mozilla.org/en-US/MPL/2.0/FAQ/ and https://opensource.org/license/mit and https://www.sqlite.org/copyright.html",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Cargo workspace version and npm root metadata now 0.4.0. No new npm dependencies. lce-content links Tree-sitter with six grammars. search-daemon links rusqlite with bundled SQLite. windows-sys adds a threading feature. Windows notices include normal and build packages. The two wasm-only packages are excluded from the Windows target. No grant for a new platform or package.",
+  "limits": "Source input review only. Latest was v0.3.0 when observed. Recheck any v0.4.0 binaries, generated notices, source offer and actual linkage at distribution. Lockfiles omit Rust license expressions. Historical graph, installer, icon, benchmark requirements, blank-webview project, security regression manifest and prior coverage warnings remain separate.",
+  "ownership": "All ten intervening commits list styayur as author. The Git log does not establish ownership of imported materials. Preserve upstream notices and author credits as printed. Root MPL, old notices and glib unchanged. The notice index only gained SQLite and Tree-sitter information. No relicensing.",
+  "packages": [
+    {
+      "attribution": "The rust-openssl-verify Developers (2015), as printed in LICENSE-MIT. Preserve this historic attribution verbatim.",
+      "compatible": true,
+      "declared": "MIT/Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "fallible-iterator",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "0816e154b159ba255c563f7c8c7df5bbb8cc5fc96f5ab8cf9f4743b4f41fe7eb"
+      },
+      "repository": "https://github.com/sfackler/rust-fallible-iterator",
+      "selected": "MIT",
+      "sha256": "2acce4a10f12dc2fb14a218589d4f1f62ef011b2d0cc4b3cb1bba8e94da14649",
+      "source": "https://static.crates.io/crates/fallible-iterator/fallible-iterator-0.3.0.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.3.0"
+    },
+    {
+      "attribution": "The fallible-streaming-iterator Developers (2016)",
+      "compatible": true,
+      "declared": "MIT/Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "fallible-streaming-iterator",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "8dcec5569a9be5b0e086c80faed6f1aefa670af0ec29cecc2f714303096887e0"
+      },
+      "repository": "https://github.com/sfackler/fallible-streaming-iterator",
+      "selected": "MIT",
+      "sha256": "7360491ce676a36bf9bb3c56c1aa791658183a54d2744120f27285738d90465a",
+      "source": "https://static.crates.io/crates/fallible-streaming-iterator/fallible-streaming-iterator-0.1.9.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.1.9"
+    },
+    {
+      "attribution": "Derived from linked-hash-map, The Rust Project Developers (2015)",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "hashlink",
+      "notices": {
+        "LICENSE-APACHE": "c144680885b29e4719e2a51f0aab5439a1e02d980692b5aaf086cae12727f28b",
+        "LICENSE-MIT": "e915669a595b11a200873df8286561881b0e04932f6412a585db6297ba0bc97c"
+      },
+      "repository": "https://github.com/djc/hashlink",
+      "selected": "MIT",
+      "sha256": "8fe4badf6aa94b0c8888a01da97c6c5b5757556ca683880f3bc77ff3ca3d2aae",
+      "source": "https://static.crates.io/crates/hashlink/hashlink-0.12.3.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.12.3"
+    },
+    {
+      "attribution": "The rusqlite developers (2014), bindings only. SQLite library code has a separate dedication.",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "libsqlite3-sys",
+      "notices": {
+        "LICENSE": "c10c1f27337546471e5f7e4e97fdd398b35b9d4e126115dcd22de8d8e65abf6f"
+      },
+      "repository": "https://github.com/rusqlite/rusqlite",
+      "selected": "MIT",
+      "sha256": "7afda52a0fe64b054cb7027592478e1121f85e3a81cb767e9920eeb4578572aa",
+      "source": "https://static.crates.io/crates/libsqlite3-sys/libsqlite3-sys-0.41.0.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.41.0"
+    },
+    {
+      "attribution": "Spxg (2024)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "rsqlite-vfs",
+      "notices": {
+        "vfs.LICENSE": "e1c1975c3474cce31722836f101a40ffaf1cc784e4d2f38ce3e77b9712934e78"
+      },
+      "repository": "https://github.com/Spxg/sqlite-wasm-rs",
+      "selected": "MIT",
+      "sha256": "353b74f9810d5b085b6c42c9d86a5f0fdb795553235cdd48753b32e3809d18a7",
+      "source": "https://static.crates.io/crates/rsqlite-vfs/rsqlite-vfs-0.2.0.crate",
+      "supplement": {
+        "vfs.LICENSE": "https://raw.githubusercontent.com/Spxg/sqlite-wasm-rs/3d8318430bacd7d6a1aafdf5b5e54fb0fee8d451/LICENSE"
+      },
+      "use": "other-target",
+      "version": "0.2.0"
+    },
+    {
+      "attribution": "The rusqlite developers (2014)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "rusqlite",
+      "notices": {
+        "LICENSE": "c10c1f27337546471e5f7e4e97fdd398b35b9d4e126115dcd22de8d8e65abf6f"
+      },
+      "repository": "https://github.com/rusqlite/rusqlite",
+      "selected": "MIT",
+      "sha256": "18c59678a9392184cbb205d0b162dd5a96950101ed44679c7afbe676dd6e2cb9",
+      "source": "https://static.crates.io/crates/rusqlite/rusqlite-0.44.0.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.44.0"
+    },
+    {
+      "attribution": "Spxg (2024)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "sqlite-wasm-rs",
+      "notices": {
+        "LICENSE": "e1c1975c3474cce31722836f101a40ffaf1cc784e4d2f38ce3e77b9712934e78"
+      },
+      "repository": "https://github.com/Spxg/sqlite-wasm-rs",
+      "selected": "MIT",
+      "sha256": "96a699020b511fe064f00451f05c8730f19da4d06a1c979e601737569e8ab468",
+      "source": "https://static.crates.io/crates/sqlite-wasm-rs/sqlite-wasm-rs-0.7.1.crate",
+      "supplement": {},
+      "use": "other-target",
+      "version": "0.7.1"
+    },
+    {
+      "attribution": "Steven Fackler (2016)",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "streaming-iterator",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "34cb64162194d52a8412e96d8693ebf43a67d019c6b5bd76da3bb377ba7507aa"
+      },
+      "repository": "https://github.com/sfackler/streaming-iterator",
+      "selected": "MIT",
+      "sha256": "2b2231b7c3057d5e4ad0156fb3dc807d900806020c5ffa3ee6ff2c8c76fb8520",
+      "source": "https://static.crates.io/crates/streaming-iterator/streaming-iterator-0.1.9.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.1.9"
+    },
+    {
+      "attribution": "Max Brunsfeld (2018)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter",
+      "notices": {
+        "LICENSE": "c5cfb43042b6b72045f4ba997834d0a7786d2793d91680868b5815b39f14fc78"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter",
+      "selected": "MIT",
+      "sha256": "8221f172d73e6d0f86fda99359d832340b3d96fa9e7a16893dd3dba485621efc",
+      "source": "https://static.crates.io/crates/tree-sitter/tree-sitter-0.27.3.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.27.3"
+    },
+    {
+      "attribution": "Max Brunsfeld (2014)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-c",
+      "notices": {
+        "LICENSE": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter-c",
+      "selected": "MIT",
+      "sha256": "a9b2eb57a55fed6b00812912e730b7a275cf4fe98bfd6a5d76263d4438371728",
+      "source": "https://static.crates.io/crates/tree-sitter-c/tree-sitter-c-0.24.2.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.24.2"
+    },
+    {
+      "attribution": "Max Brunsfeld (2014)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-cpp",
+      "notices": {
+        "tree-sitter-cpp-LICENSE.txt": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter-cpp",
+      "selected": "MIT",
+      "sha256": "df2196ea9d47b4ab4a31b9297eaa5a5d19a0b121dceb9f118f6790ad0ab94743",
+      "source": "https://static.crates.io/crates/tree-sitter-cpp/tree-sitter-cpp-0.23.4.crate",
+      "supplement": {
+        "tree-sitter-cpp-LICENSE.txt": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-cpp/f41e1a044c8a84ea9fa8577fdd2eab92ec96de02/LICENSE"
+      },
+      "use": "linked",
+      "version": "0.23.4"
+    },
+    {
+      "attribution": "Max Brunsfeld (2014)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-javascript",
+      "notices": {
+        "LICENSE": "2e0110e07abef7c2548b26ec9d6969775617ca539a0dc8dbeeb14d6452c711d1"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter-javascript",
+      "selected": "MIT",
+      "sha256": "68204f2abc0627a90bdf06e605f5c470aa26fdcb2081ea553a04bdad756693f5",
+      "source": "https://static.crates.io/crates/tree-sitter-javascript/tree-sitter-javascript-0.25.0.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.25.0"
+    },
+    {
+      "attribution": "Max Brunsfeld (2018)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-language",
+      "notices": {
+        "LICENSE": "c5cfb43042b6b72045f4ba997834d0a7786d2793d91680868b5815b39f14fc78"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter",
+      "selected": "MIT",
+      "sha256": "d0af592be68c579aa78a16846bd19422978c3c52e438523d45ff5d1bff1f9d4a",
+      "source": "https://static.crates.io/crates/tree-sitter-language/tree-sitter-language-0.1.9.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.1.9"
+    },
+    {
+      "attribution": "Max Brunsfeld (2016)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-python",
+      "notices": {
+        "LICENSE": "d724405ce238a22c0d35769c5a36b386ad5958192efe8bbb304fb2896254575f"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter-python",
+      "selected": "MIT",
+      "sha256": "6bf85fd39652e740bf60f46f4cda9492c3a9ad75880575bf14960f775cb74a1c",
+      "source": "https://static.crates.io/crates/tree-sitter-python/tree-sitter-python-0.25.0.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.25.0"
+    },
+    {
+      "attribution": "Maxim Sokolov (2017)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-rust",
+      "notices": {
+        "LICENSE": "31d5b6f4243d5c7c6e1c4ebbbb9f6407bd1457a08bcc4f706521710341acba36"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter-rust",
+      "selected": "MIT",
+      "sha256": "439e577dbe07423ec2582ac62c7531120dbfccfa6e5f92406f93dd271a120e45",
+      "source": "https://static.crates.io/crates/tree-sitter-rust/tree-sitter-rust-0.24.2.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.24.2"
+    },
+    {
+      "attribution": "Max Brunsfeld (2017)",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tree-sitter-typescript",
+      "notices": {
+        "tree-sitter-typescript-LICENSE.txt": "49bf33cf78ef5897e4e161ce1517df7de1ae5042a65b6bcfd44401e0fc606559"
+      },
+      "repository": "https://github.com/tree-sitter/tree-sitter-typescript",
+      "selected": "MIT",
+      "sha256": "6c5f76ed8d947a75cc446d5fccd8b602ebf0cde64ccf2ffa434d873d7a575eff",
+      "source": "https://static.crates.io/crates/tree-sitter-typescript/tree-sitter-typescript-0.23.2.crate",
+      "supplement": {
+        "tree-sitter-typescript-LICENSE.txt": "https://raw.githubusercontent.com/tree-sitter/tree-sitter-typescript/f975a621f4e7f532fe322e13c4f79495e0a7b2e7/LICENSE"
+      },
+      "use": "linked",
+      "version": "0.23.2"
+    },
+    {
+      "attribution": "Jim McGrath (2017)",
+      "compatible": true,
+      "declared": "MIT/Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "vcpkg",
+      "notices": {
+        "LICENSE-APACHE": "60c93a31f490375aadf64098b75f10715010379541021e00261045d7800611d3",
+        "LICENSE-MIT": "016d20f335060a70e79d9fcf8dfaa6201114d65d592211f4bdfb8ae9ca2bc1dc"
+      },
+      "repository": "https://github.com/mcgoo/vcpkg-rs",
+      "selected": "MIT",
+      "sha256": "accd4ea62f7bb7a82fe23066fb0957d48ef677f6eeb8215f372f52e48bb32426",
+      "source": "https://static.crates.io/crates/vcpkg/vcpkg-0.2.15.crate",
+      "supplement": {},
+      "use": "build",
+      "version": "0.2.15"
+    }
+  ],
+  "reviewer": "PFGAV independent consolidation review, 2026-12-29 UTC",
+  "source": "https://github.com/styayur/AnamaAura/compare/741fc658ac1b69c9480676a6f0a05fc02706b508...cf90a62738d0e42b5b7ab30003592f95b31ef938. Checked both immutable trees. Fetched all 17 new .crate files and verified lock SHA-256, published manifests and immediate notices. Matched two omitted grammar notices to pinned Git upstreams and shipping inputs. Checked the missing rsqlite-vfs text at its crate VCS revision."
+}

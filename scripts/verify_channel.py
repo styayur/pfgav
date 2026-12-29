@@ -29,6 +29,9 @@ def verify(commit, release, rebuilt):
 
     expected = read(rebuilt)
     require(read(release) == expected, "release and source disagree")
+    for name in ("build.json", "SHA256SUMS.txt"):
+        require((release / name).read_bytes() == (rebuilt / name).read_bytes(),
+                "build receipt or manifest drift")
     return expected
 
 

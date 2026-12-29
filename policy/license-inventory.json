@@ -9,7 +9,7 @@
       },
       "boundaries": {
         "LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
-        "THIRD_PARTY_LICENSES.md": "cc2a1a3e17b8cc8886d4e38b649d837f4bb1d208",
+        "THIRD_PARTY_LICENSES.md": "013d168ae7ee4fe12fb7617458c006afc1db9c6b",
         "security/notices/WebView2Loader-LICENSE.txt": "3199844cbdb580d709723a97a3822bd8e7fdf7c7",
         "security/notices/WebView2Loader-NOTICE.txt": "bb64ba3bd97765174422b672d225205c5c70b488",
         "security/notices/alloc-stdlib-LICENSE.txt": "cd496ba72eb37e83a44958358d1f89a8a28cbc15",
@@ -22,6 +22,8 @@
         "security/notices/tauri-plugin-LICENSE-APACHE-2.0.txt": "f433b1a53f5b830a205fd2df78e2b34974656c7b",
         "security/notices/tauri-plugin-LICENSE-MIT.txt": "b08530d59433b3060f4fad8751ac2610c0b0aff3",
         "security/notices/tauri-plugin-LICENSE.spdx.txt": "4080281f12fc44a831babb7bb4f531aeb070078b",
+        "security/notices/tree-sitter-cpp-LICENSE.txt": "4b52d191cead337b11e274b79459a86f1b5a7779",
+        "security/notices/tree-sitter-typescript-LICENSE.txt": "aa9f858db5722d9576104726471b11cc0e31f131",
         "security/notices/webview2-com-LICENSE.txt": "de9a7e660e173136b351982a34f715af424ff812",
         "security/notices/webview2-com-macros-LICENSE.txt": "de9a7e660e173136b351982a34f715af424ff812",
         "security/notices/webview2-com-sys-LICENSE.txt": "de9a7e660e173136b351982a34f715af424ff812",
@@ -32,13 +34,13 @@
       "default_branch": "main",
       "default_branch_sha": "741fc658ac1b69c9480676a6f0a05fc02706b508",
       "evidencePath": "Cargo.toml",
-      "files": 417,
+      "files": 428,
       "fingerprints": {
         "assets": "69066c8b854b345521dd186cd431ce794e3d541582948c82abbf64642aa581ad",
-        "dependencies": "feb3d23fecc5530848f1e228771ec6a32102aa583751f83ca89e33f52980057f",
-        "locks": "b3d1f34f9f1b6e812771014dbb2461939f88eb8c75621e5ac443f1f28387ae1e",
+        "dependencies": "e7b7bcf730f7655ec978c6fb645b70e7b535dd3d507afd4d8233e217e1a49891",
+        "locks": "6440736b522731592580983ce3ccd643bf1c5d6f17c96c6d51abbc1b21802ace",
         "manifests": "fa410794cf13f11a30d6ff409cdd31af2e13fd4bfa8eeb0c9097618f3de09bf7",
-        "notices": "5da864796e6ba8d7f86a34b408a90808c28c76e87b4221e2fa1d2d093786fc94",
+        "notices": "ba958331441c20b1509a7dce98748bbbe00f10c4920161fd5c1fce66cd1b10ea",
         "readme": "644b805f0a29ab4b2a036e876c551fee0a467aea0fd725bd1f833e0a407d8cfc",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -75,7 +77,7 @@
         "afe573544b31abcec8c31f5d1758adbe0b28cef8",
         "197616abb37218c24a2516ba6207256e64b3449d"
       ],
-      "lockedEntries": 802,
+      "lockedEntries": 819,
       "manifests": {
         "Cargo.toml": "MPL-2.0",
         "apps/desktop/package-lock.json": "MPL-2.0",
@@ -148,7 +150,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "741fc658ac1b69c9480676a6f0a05fc02706b508",
+      "reviewedCommit": "cf90a62738d0e42b5b7ab30003592f95b31ef938",
       "skipped": 3,
       "strategy": "MPL-2.0",
       "template": null,

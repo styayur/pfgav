@@ -29,7 +29,24 @@ python scripts/license_issues.py pearlite727
 
 The weekly audit uses the existing admission and reporting workflow. A mismatch in public IDs stops token issuance. Review renamed or new repositories by numeric ID in observation-scope.json. The monitor reads public Git objects without checkout, then publishes identifiers, hashes and fixed review codes. A changed fingerprint or incomplete scan requires review. Unchanged review findings remain open risks. No content token is passed to the scanner. The separate operator command accepts --apply only for authenticated issue reconciliation. It checks the current default branch again, ignores forks and archives, and deduplicates threads by repository ID, author and type. Never run with write access on untrusted refs.
 
-审批后更新对应压缩记录，使用 scripts/license_scan.py 的 scan(root, sha) 从完整 Git 对象重新扫描。保留原记录作历史证据，更新 decisions、授权变更依据和发行信息。运行 python scripts/license_registry.py 生成清单，再检查差异、模式和测试。例外不改变扫描结果。每次上线从独立环境核对最终 URL、源码下载、归档哈希、版本和中英文声明。
+## Incremental input review · 增量核验
+
+Keep the v0.2.0 records intact. The registry checks the aggregate SHA-256 and replays ordered [input reviews](../../evidence/licensing/transitions/). The original host observations, dependency graph and releases retain their observation dates. Only reviewed inputs advance. An input review cannot approve a release, license change or exception.
+
+先核实公开仓库 ID、默认分支 SHA 和来源，固定前后两个 Git 对象，逐项检查依赖、清单、锁、贡献者和通知差异。保留旧记录及每次增量，禁止重置原始摘要。使用受信任的本地副本，不执行目标代码。以 [AnamaAura 第一次复核](../../evidence/licensing/transitions/AnamaAura/0001.json) 为例，复核者应独立下载其中 source 指定的包及 supplement 指定的文本，按原始文件名和补充文件键保存。检查压缩包内部的清单、通知、实际署名、来源、使用范围、组合条件及摘要。查看 [MPL 文件边界](https://www.mozilla.org/en-US/MPL/2.0/FAQ/)、[MIT 声明义务](https://opensource.org/license/mit)和 [SQLite 自身声明](https://www.sqlite.org/copyright.html)。新仓、新授权和未支持的依赖来源须另行审查。
+
+```sh
+python scripts/license_transition.py NAME REPO REVISION
+python scripts/license_transition.py NAME REPO REVISION --append REVIEW.json --packages DIR
+python scripts/license_registry.py
+python scripts/license_registry.py --check
+python scripts/license_transition.py NAME REPO REVISION --recheck --packages DIR
+python -m pytest -q tests/test_license_governance.py
+```
+
+The first command previews the exact change. Put it under `change` in the independent review and supply reviewer, source, ownership, distribution, compatibility, limits, decision and packages. The current automatic package verifier supports new crates.io entries in root Cargo.lock with a reviewed MIT choice. Unresolved or unsupported additions need separate review and verifier support. Archive verification checks lock digests, manifests, selected terms, notice digests and supplemental references. The offline registry checks the saved chain. Keep both reviews and receipts under native PR controls. SHA-256 detects changes to the recorded bytes and cannot authenticate the reviewer.
+
+PFGAV 可在写入登记表前，以已审查的暂存树 `git write-tree` 作为 REVISION，避免自引用。无依赖变化时 packages 为空数组并省略 --packages。使用 --append 前后均须核对差异，合并后以主线完整提交 SHA 再执行 --recheck 比对输入指纹。回滚以新变更留痕。发行文件、站点及历史豁免分别复核。
 
 ## Scope and limits · 覆盖边界
 
