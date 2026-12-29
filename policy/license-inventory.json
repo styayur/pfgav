@@ -4672,26 +4672,26 @@
       "archived": false,
       "assets": {
         "data": 1,
-        "media": 5
+        "media": 13
       },
       "boundaries": {
         "LICENSE": "570135f7c18cc45c5a666d9370e4277c25ab08bc",
-        "THIRD_PARTY_NOTICES.md": "fc703c5b4f261be7c8705953b9cad24de06d437e",
+        "THIRD_PARTY_NOTICES.md": "fedfd22f9504438d1dd8f7d6db2182ecc76bf426",
         "docs/evidence/license-summary.json": "1be19b681033086bfa45f3e56b0fea2e9daffbcd",
-        "scripts/licenses.mjs": "1bb84683f854aab39cca88ce1b158e166a6f85ce"
+        "scripts/licenses.mjs": "dac6a3f4f4731ed4dcb109d14ab49081a87320c2"
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
       "default_branch_sha": "4cf6b3a8e10765703764ee613e2dc44aa6c6229f",
       "evidencePath": "THIRD_PARTY_NOTICES.md",
-      "files": 96,
+      "files": 141,
       "fingerprints": {
-        "assets": "c2334ef580a6dc05826520799607e94cf8b92fa4098f4ddb829c4816a54e36c2",
-        "dependencies": "2f1abc2d78495896fcf33917deb02763f56c88e6cca427ff553886885716399d",
-        "locks": "48dce88eed2721a1780b1376763246ccc87fee481c8a38c13622bd07e3d0e8b7",
+        "assets": "b01cbc5ef0b69801ef2782820c2da9dd0aca64fe19c257c84af7c8766b685226",
+        "dependencies": "b5ac794d79bb4f86fe97385018aa9af2070c950161d75fb812f06a6ad4ac3947",
+        "locks": "b7897c1b170d33e9be37e04351081b28ea62c3efbf39b8b5300336c020fb7efb",
         "manifests": "c9c5b05f224f8d1366159ef3e239b9fd7bf4ad17babe9d2df22b8553735c8fd1",
-        "notices": "516c66a0b15f3ad72b1d26081c6d99bf2f7232ffc868964616e76ae12e17c0c0",
-        "readme": "3467ba56b738ba801294f493a5e3eaed4df978ad0f258a1ce5a723b5feb6ddaa",
+        "notices": "81d609467907c1881721262d9fb2d15883f7b7a427924f3e1b39e5fd8eac98fe",
+        "readme": "5bca47bdbe81d57fc8abb07524e06f49a25d3623a26cf5a03e91a45d80f9265c",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
@@ -4731,7 +4731,7 @@
       "licenseHistory": [
         "50631d39601bba750ed90d918b33cd9bdb0a25fd"
       ],
-      "lockedEntries": 152,
+      "lockedEntries": 160,
       "manifests": {
         "package-lock.json": "MPL-2.0",
         "package.json": "MPL-2.0"
@@ -4745,7 +4745,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "4cf6b3a8e10765703764ee613e2dc44aa6c6229f",
+      "reviewedCommit": "50b622a5e1c27b72f76ab514443f06713dd79f5f",
       "skipped": 1,
       "strategy": "MPL-2.0",
       "template": null,
