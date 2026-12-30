@@ -4269,20 +4269,20 @@
         "scripts/license_registry.py": "d853abedc30e696e42cdf25e0283824fcb1814df",
         "scripts/license_release.py": "582a6f9f107bf230da063c6413dccc978922b7a0",
         "scripts/license_scan.py": "d559c230f4659a2ab8e495ec8fe6cb8c11b73d5a",
-        "scripts/license_transition.py": "9a4a282cc52f9ad853524255ab495b6eb8318c46",
+        "scripts/license_transition.py": "d3dd3f1556c9db4f8ea31292bb2b9f128810742f",
         "tests/test_license_governance.py": "dee320d5504f30e7fbb4b00e721a26a505c205e6"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
       "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 609,
+      "files": 637,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "0be1f07f9a75a614331e5978b252bedb9cd2c783f556a241a81c7508e01d9d68",
         "manifests": "3dd81212d94f6226be8e062dd6c749113c19a6e64692cb2c2be05da7e2f7dfb9",
-        "notices": "ebde82496f57f8c353e65c6e8329713f6b633c83d2b191983d01b8ed430cea40",
+        "notices": "0beca9b572b25ee4ee5ebaec27bb112e7e6bd79e3097b65741f896b18f5ad1a4",
         "readme": "263a712ee954e081c89c9a63a03d58ba9a6e4b5de335acc80d45c3c8b1776664",
         "spdx": "c4dcc90b327384f0f51fd96b79a051b697a033255637eb2899fab6c0cfd1ffbc",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4312,8 +4312,8 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "6c236c09016592cd3dd9d6f5169cf9fdfe9527fc",
-      "skipped": 136,
+      "reviewedCommit": "26d68c6a391ff5be71c70fd15841ba0ba585d227",
+      "skipped": 150,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
       "visibility": "PUBLIC"
