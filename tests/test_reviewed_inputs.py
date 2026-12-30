@@ -13,12 +13,11 @@ from license_transition import TRANSITIONS, delta, verify_review
 import lock_review
 
 
-@pytest.mark.parametrize("name", sorted(lock_review.REVIEWS))
-def test_bounded_revision(name):
+@pytest.mark.parametrize("name,target", sorted(lock_review.REVIEWS))
+def test_bounded_revision(name, target):
     original = read(EVIDENCE / (name + ".json.gz"))
     before = original.get("reviewedInputs", original["source"])
     path = TRANSITIONS / name
-    target = lock_review.REVIEWS[name][1]
     for item in sorted(path.glob("*.json")):
         review = load(item)
         after = read(item.with_suffix(".json.gz"))["snapshot"]
@@ -26,6 +25,8 @@ def test_bounded_revision(name):
             before = after
             continue
         verify_review(name, before, after, review)
+        with pytest.raises(ValueError):
+            verify_review(name, dict(before, head="0" * 40), after, review)
         bad = copy.deepcopy(review)
         if bad["packages"]:
             bad["packages"][0]["notices"] = {}

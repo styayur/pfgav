@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices"
+    ],
+    "previous": "844dd3ff800a34c44a32937c0c2ef7fdf5388f1b",
+    "previousSha256": "3562bef392fab5fc606db049f1af3737e27a4cc01b1c07461e379a9f80ce4f83",
+    "removed": [],
+    "repository": "petite-grace",
+    "repositoryId": 1451642496,
+    "target": "34cf14aa1344d55bd56161dd64948be563b1c54d",
+    "targetSha256": "2dea3c77b69b38c2d936704627b80c40100aa165c4cc852c0de5e66b634c04d1"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The released userscript references the application license and notices. The Chrome zip for v0.8.0 contains NOTICES.txt (SHA-256 5e290de4259d3ccbc0a59d4b8d34e6e6018840f274fc62db199dbc33a4954736) with the source revision, AGPL text and six runtime entries for Preact, idb, fflate, PDF.js, CryptoJS and hls.js. Preserve the individual terms and corresponding source when distributing. No permission is inferred for course materials or user content.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The v0.8.0 package adds an MV3 extension alongside the userscript, three product screenshots and build commands. The lock changes the application version only. Both distributions retain AGPL-3.0-only and the existing third-party boundaries.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/petite-grace/compare/844dd3ff800a34c44a32937c0c2ef7fdf5388f1b...34cf14aa1344d55bd56161dd64948be563b1c54d"
+}
