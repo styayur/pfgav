@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "previous": "2310a35b0f2511d17e9bd725ec996eaf0edc6a54",
+    "previousSha256": "30233c5fdebf6a5fd073d8f821bce797b54b9eacf8f30a79684e7213c3e7b13e",
+    "removed": [],
+    "repository": "gitpad-plus",
+    "repositoryId": 1440448445,
+    "target": "8881431e3a4ceb19b86b2f01443a03b5f7195387",
+    "targetSha256": "c0d01bb440006dcdd2e79ad17902433041ab116d86c0f14ca78ef48fe36cf3a2"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "This updates the application version only. Preserve the existing distribution notices and packaging checks.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The package version moves from 0.1.0-alpha.3 to 0.1.0. No root notice, dependency declaration or pinned component changed.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/gitpad-plus/compare/2310a35b0f2511d17e9bd725ec996eaf0edc6a54...8881431e3a4ceb19b86b2f01443a03b5f7195387"
+}

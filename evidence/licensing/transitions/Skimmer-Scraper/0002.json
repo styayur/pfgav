@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "notices"
+    ],
+    "previous": "a580b19741f7c9200e5f87c883b471de0901b0a8",
+    "previousSha256": "9956aaec855042ebdbf993043cb429b7c8146ede331cb3640b5fdc299c9dc8d7",
+    "removed": [],
+    "repository": "Skimmer-Scraper",
+    "repositoryId": 1450106896,
+    "target": "026f5b1cc97acebc38b22a2ebccde2d7c2dfb601",
+    "targetSha256": "9a246386e0fb52cb011081844a9184b3b0d36a085542c91eee2fc9f8d5a5c992"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Both LF-normalized package lock hashes match the corresponding dependency notice. All other notice values are identical. The release process still requires its own evidence.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The npm and Cargo manifests and locks change the application version from 0.21.0 to 0.21.1. No dependency record or license has changed.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/Skimmer-Scraper/compare/a580b19741f7c9200e5f87c883b471de0901b0a8...026f5b1cc97acebc38b22a2ebccde2d7c2dfb601"
+}

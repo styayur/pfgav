@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets"
+    ],
+    "previous": "59524e3c68161491f3fed77b3941bf05b783c9dc",
+    "previousSha256": "81f275c40e953ab49dd43bb3de13a243261704b85deef55e2b81cf5aa00fb899",
+    "removed": [],
+    "repository": "whinset",
+    "repositoryId": 1378504882,
+    "target": "9222e69f050d76ab1d7309b9cf5ea6a1bb2d5c82",
+    "targetSha256": "bef3b792c93f2307618cd6c60315eaf82f876186bc3e601d322424f06045e9e5"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "These documentation images do not change installer, vendor or system software terms. No right to redistribute operating system material follows from this review.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "Repository 1378504882 has the same root MIT text as whinset. The new reviewed asset paths are the architecture and web screenshots.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/cangeq/compare/59524e3c68161491f3fed77b3941bf05b783c9dc...9222e69f050d76ab1d7309b9cf5ea6a1bb2d5c82"
+}

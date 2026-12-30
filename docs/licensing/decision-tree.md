@@ -46,6 +46,10 @@ python -m pytest -q tests/test_license_governance.py
 
 The first command previews the exact change. Put it under `change` in the independent review and supply reviewer, source, ownership, distribution, compatibility, limits, decision and packages. The current automatic package verifier supports new crates.io entries in root Cargo.lock with a reviewed MIT choice. Unresolved or unsupported additions need separate review and verifier support. Archive verification checks lock digests, manifests, selected terms, notice digests and supplemental references. The offline registry checks the saved chain. Keep both reviews and receipts under native PR controls. SHA-256 detects changes to the recorded bytes and cannot authenticate the reviewer.
 
+For the [explicitly reviewed lock revisions](../../scripts/lock_review.py), the verifier checks both commits, both scan digests and the full reviewed package list. Store each npm archive as `name-version.tgz`, replacing the slash in scoped names with `+`. Keep Python archives under their original filenames. The OPin change is a version bump of its editable local project. Its external resolution must be identical. The Biome CLI packages reference the same-version wrapper’s MIT and Apache texts. Recheck the actual bundle separately before distribution.
+
+指定的依赖更新仅适用于清单内一组精确的前后对象。新的提交、替换包、通知或摘要均须另行核验。更名前的历史记录仍使用原仓库名，现行监测按固定仓库 ID 和已审查的对应名称进行。
+
 PFGAV 可在写入登记表前，以已审查的暂存树 `git write-tree` 作为 REVISION，避免自引用。无依赖变化时 packages 为空数组并省略 --packages。使用 --append 前后均须核对差异，合并后以主线完整提交 SHA 再执行 --recheck 比对输入指纹。回滚以新变更留痕。发行文件、站点及历史豁免分别复核。
 
 ## Scope and limits · 覆盖边界

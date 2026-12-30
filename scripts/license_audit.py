@@ -133,6 +133,13 @@ def check_exemptions(records, scope, today):
 def monitor(directory):
     scope = load(POLICY / "observation-scope.json")
     prior = {r["id"]: r for r in load(POLICY / "license-inventory.json")["repositories"]}
+    # Retain the historical evidence name. Compare the two reviewed renames
+    # only after the current public scope and numeric identity are checked.
+    from license_transition import RENAMES, historical_scope
+    historical_scope(scope)
+    for current, (rid, original) in RENAMES.items():
+        if rid in prior and prior[rid]["name"] == original:
+            prior[rid] = dict(prior[rid], name=current)
     rules = load(POLICY / "license-compatibility.json")
     rows = load(directory / "portfolio-inventory.json")["repositories"]
     if (len(rows) != len(scope) or {r["name"]: r["id"] for r in rows} != scope

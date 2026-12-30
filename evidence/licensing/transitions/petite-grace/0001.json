@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks"
+    ],
+    "previous": "2ff660f73cec060bcaafc29313706b6580220007",
+    "previousSha256": "7f0e4ede97f4de486035555960fc9505e1cf313fd724f5ea05259d22d4400712",
+    "removed": [],
+    "repository": "petite-grace",
+    "repositoryId": 1451642496,
+    "target": "844dd3ff800a34c44a32937c0c2ef7fdf5388f1b",
+    "targetSha256": "3562bef392fab5fc606db049f1af3737e27a4cc01b1c07461e379a9f80ce4f83"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The review is restricted to the published default branch. It does not approve another development branch, distribution, screenshot reuse or any user content.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "Version metadata and documentation screenshots changed. The original license and resolved packages remain unchanged.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/petite-grace/compare/2ff660f73cec060bcaafc29313706b6580220007...844dd3ff800a34c44a32937c0c2ef7fdf5388f1b"
+}

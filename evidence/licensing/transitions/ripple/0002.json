@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "previous": "50b622a5e1c27b72f76ab514443f06713dd79f5f",
+    "previousSha256": "6ed284be0fcdc7ad18e5e60d0c82f28ef6612fbcb9886f359d02fb941cbb4256",
+    "removed": [],
+    "repository": "ripple",
+    "repositoryId": 1433866493,
+    "target": "199f8704dd5229bb5f915cf6a367e3dfad4295a1",
+    "targetSha256": "f17a6976f7f1104c62aae972ac0aa382b73dd90de18900d41b36d972872c0a35"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Preserve the earlier browser notice checks. This review does not substitute for verification of later web, extension or standalone bundles.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The manifest updates the application version and scripts. The locked package versions and terms remain identical to the prior review.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/ripple/compare/50b622a5e1c27b72f76ab514443f06713dd79f5f...199f8704dd5229bb5f915cf6a367e3dfad4295a1"
+}

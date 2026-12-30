@@ -12,6 +12,7 @@ import tomllib
 from license_audit import POLICY, ROOT, digest, fingerprints, load
 from license_scan import git, scan
 import npm_transition
+import lock_review
 
 EVIDENCE = ROOT / "evidence/licensing"
 TRANSITIONS = EVIDENCE / "transitions"
@@ -58,7 +59,9 @@ def delta(name, previous, current):
     old, new = (Counter(map(tuple, r["dependencies"])) for r in (previous, current))
     npm = any(row[0] == "package-lock.json" for row in (new - old))
     metadata = {}
-    if npm:
+    if lock_review.matches(name, previous, current):
+        metadata["lockRevision"] = True
+    elif npm:
         metadata["npm"] = list(map(list, npm_transition.additions(previous, current)))
     elif any(row[0] != "Cargo.lock" for row in (new - old)):
         raise ValueError("unsupported dependency source")
@@ -80,6 +83,8 @@ def verify_review(name, previous, current, review):
     for key in ("reviewer", "source", "ownership", "distribution", "compatibility", "limits"):
         if not isinstance(review[key], str) or not review[key].strip():
             raise ValueError("missing review: " + key)
+    if "lockRevision" in diff:
+        return lock_review.validate(diff, previous, current, review)
     if "npm" in diff:
         return npm_transition.validate(diff, current, review)
     packages = review["packages"]
@@ -91,7 +96,10 @@ def verify_review(name, previous, current, review):
         if (p["lock"] != "Cargo.lock" or not re.fullmatch(r"[a-zA-Z0-9_-]+", n)
                 or not re.fullmatch(r"[0-9a-zA-Z.+-]+", v)
                 or p["source"] != f"https://static.crates.io/crates/{n}/{n}-{v}.crate"
-                or p["declared"] not in {"MIT", "MIT/Apache-2.0", "MIT OR Apache-2.0"}
+                or (p["declared"] not in {"MIT", "MIT/Apache-2.0", "MIT OR Apache-2.0"}
+                    and (n, v, p["declared"], p["sha256"]) != (
+                        "rustix", "1.1.7", "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+                        "78fc28619c8989d5a51b5e9d2aa50debdfbb0ede0659b117f31a1bf800072f51"))
                 or p["selected"] != "MIT" or not p["attribution"].strip()
                 or p["use"] not in {"linked", "build", "other-target"}
                 or p["compatible"] is not True or not p["notices"]
@@ -183,6 +191,8 @@ def reviewed(record, *, repo=None, packages=None):
 
 
 def verify_inputs(repo, previous, current, review, packages):
+    if "lockRevision" in review["change"]:
+        return lock_review.verify(repo, previous, current, review, packages)
     if "npm" in review["change"]:
         return npm_transition.verify(repo, previous, current, review, packages)
     if previous["locks"].get("Cargo.lock") != current["locks"].get("Cargo.lock") or review["packages"]:

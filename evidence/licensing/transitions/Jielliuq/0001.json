@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "readme"
+    ],
+    "previous": "847298a3a1bf596ac365c2e660f11be40d5c17f5",
+    "previousSha256": "dbd9946e54328af902192f8a633b24fbb1f7fa401aa412cb93e50964b5786468",
+    "removed": [],
+    "repository": "Jielliuq",
+    "repositoryId": 1477891960,
+    "target": "bf2d70dd1b8cd8c9b30d8840f3663d290d7ee6c1",
+    "targetSha256": "53bfe238ccb60c57c728610e99589214e3134c07536b56dddd55a8152523b20b"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "This is documentation only. The SDK and lab retain their prior licensing boundaries and upstream notices.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "A bilingual .github/README.md adds browser and SDK instructions. No component license text or grant changed.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/Jielliuq/compare/847298a3a1bf596ac365c2e660f11be40d5c17f5...bf2d70dd1b8cd8c9b30d8840f3663d290d7ee6c1"
+}

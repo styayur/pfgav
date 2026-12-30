@@ -358,5 +358,110 @@
     "sha256": "406dce5d7bcec31f10d32eeca08961815e59eb51ad8b3a0bad72bba38b6d253f"
    }
   ]
+ },
+ {
+  "attempt": 1,
+  "commit": "5f134a2a2070114210bb4e277ae2429d714f6cd3",
+  "repo": "cangeq",
+  "repositoryId": 1378504882,
+  "run": 52571457146,
+  "subjects": [
+   {
+    "id": 966408170,
+    "name": "acceptance-matrix.json",
+    "sha256": "e3be022597881659bbb69284c042495298cc99069f38c461403d9510949cf2b2",
+    "size": 5671
+   },
+   {
+    "id": 966408172,
+    "name": "beatwin.txt",
+    "sha256": "8d59b19423772672a23042469c35dca5387ba5bb539e9ae741593452de2449f7",
+    "size": 7427
+   },
+   {
+    "id": 966408168,
+    "name": "cangeq-v2026.12.0-beta.3-windows.zip",
+    "sha256": "034779aa999c956b60da418150ba624e6d3ef9e72aa68ff0a5adf770ca1f9ff8",
+    "size": 2884303
+   },
+   {
+    "id": 966408167,
+    "name": "SHA256SUMS.txt",
+    "sha256": "01ef9de227f75b60db3d6cb76664e7476840e1fdde948fa2b05257450a75e1d4",
+    "size": 270
+   }
+  ],
+  "tag": "v2026.12.0-beta.3",
+  "workflow": ".github/workflows/release.yml"
+ },
+ {
+  "attempt": 1,
+  "commit": "a2057c3970a1a0b02bd0c2ad0d603c56fc5c71a3",
+  "repo": "cangeq",
+  "repositoryId": 1378504882,
+  "run": 52525214180,
+  "subjects": [
+   {
+    "id": 965141408,
+    "name": "acceptance-matrix.json",
+    "sha256": "bb0d6c19816dbe30afc8d9fbd5546f785810d1fe3ee7c7d1149b9f405dfbf1cc",
+    "size": 4109
+   },
+   {
+    "id": 965141410,
+    "name": "beatwin.txt",
+    "sha256": "21a71cfd3550750aee298e1bc5a8f6fad2232effa1ceac1378d255369e231db2",
+    "size": 7427
+   },
+   {
+    "id": 965141411,
+    "name": "cangeq-v2026.12.0-beta.2-windows.zip",
+    "sha256": "89059711bfc2cbc370c1a9432c1bf6834ca611665a98506b8089d84ee6cf700e",
+    "size": 2592357
+   },
+   {
+    "id": 965141402,
+    "name": "SHA256SUMS.txt",
+    "sha256": "2859fba77040533377f74da342055c9d37e89983e95eaa297431692badd90d31",
+    "size": 270
+   }
+  ],
+  "tag": "v2026.12.0-beta.2",
+  "workflow": ".github/workflows/release.yml"
+ },
+ {
+  "attempt": 1,
+  "commit": "ed3deae1359c3c891556948380aa40dd52368cbe",
+  "repo": "cangeq",
+  "repositoryId": 1378504882,
+  "run": 52501604192,
+  "subjects": [
+   {
+    "id": 964444002,
+    "name": "acceptance-matrix.json",
+    "sha256": "667786f387698cdeeca622468c86235dd2b09a058e76720ea19a9308de5bd10b",
+    "size": 3113
+   },
+   {
+    "id": 964443995,
+    "name": "beatwin.txt",
+    "sha256": "1b87dba0ec5fe9825fe76daacf7a6bf6d73793271a8612471a4cfe323f7bde1a",
+    "size": 7427
+   },
+   {
+    "id": 964443994,
+    "name": "cangeq-v2026.12.0-beta.1-windows.zip",
+    "sha256": "651baef6aa20b94dd1cfe73abbdd58e551e590fc72b6715f59638d3c550b46c4",
+    "size": 2335117
+   },
+   {
+    "id": 964443996,
+    "name": "SHA256SUMS.txt",
+    "sha256": "8d88612608e1ca4cd592eaf2d14c25fe50855f632f38a263fcd9b5c593179de2",
+    "size": 270
+   }
+  ],
+  "tag": "v2026.12.0-beta.1",
+  "workflow": ".github/workflows/release.yml"
  }
 ]
