@@ -1,0 +1,63 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "280af867803f586f4629aa4efd3b55be3200a320",
+    "previousSha256": "d9d59f9f424db71be077854c272c0ef9ac955dc4bd18fa8662ce8e4c77a28f00",
+    "removed": [],
+    "repository": "trucli",
+    "repositoryId": 1431300746,
+    "target": "ece966489173ade818471329954858c7acf39061",
+    "targetSha256": "d4e02c9e68e1e5810c029b38bbe13cfa3a3485918bdc480c99515b87509fce9f"
+  },
+  "compatibility": "The selected license terms cover the reviewed build use. Each listed tarball matches the lock integrity, package metadata and original notice text. Existing application and distribution decisions stand.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Reviewed @isaacs/nonrecursive-glob-match 1.1.14, minimatch 11.0.30 as build tooling. Keep the Blue Oak 1.0.0 texts or license link with copies of those packages. Check each shipped distribution independently.",
+  "limits": "No new grant, distribution approval, waiver, publisher verification or release identity change. Unresolved coverage remains visible.",
+  "ownership": "This is a development lock review. The browser and native host terms and notices remain unchanged.",
+  "packages": [
+    {
+      "attribution": "Contributors to isaacs/nonrecursive-glob-match",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
+      "lock": "pnpm-lock.yaml",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "4af8d31b918f985641bf6defbe90a6985e505e0fd227734827483ba1e5f2d296",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "use": "build",
+      "version": "1.1.14"
+    },
+    {
+      "attribution": "Isaac Z. Schlueter and the minimatch contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==",
+      "lock": "pnpm-lock.yaml",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "08137ed1b282d98e1997a0c1a83ac2d76e4600a57c242a23a8a48486ab9d76b3",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.30.tgz",
+      "use": "build",
+      "version": "11.0.30"
+    }
+  ],
+  "pnpm": {
+    "documents": 2,
+    "lock": "pnpm-lock.yaml",
+    "workspaceAfter": "c0fdc12b0582b9f0e1df8d9355beeb637b23ea9e",
+    "workspaceBefore": "c0fdc12b0582b9f0e1df8d9355beeb637b23ea9e"
+  },
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "Compared 55e80d52b9b4fa7c8947c54093d2abce2f5f4822 with the merged commit in https://github.com/styayur/trucli/pull/35. Read each pnpm YAML document and the exact workspace objects. Importers and unchanged package resolutions match. The existing scanner coverage finding remains open."
+}

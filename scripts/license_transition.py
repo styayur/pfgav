@@ -61,7 +61,13 @@ def delta(name, previous, current):
     metadata = {}
     if lock_review.matches(name, previous, current):
         metadata["lockRevision"] = True
+    elif any(path.endswith("pnpm-lock.yaml") and previous["locks"].get(path) != current["locks"].get(path)
+             for path in previous["locks"].keys() | current["locks"].keys()):
+        raise ValueError("pnpm changes require an exact lock review")
     elif npm:
+        # The direct-addition resolver cannot authorize a replaced lock entry.
+        if old - new:
+            raise ValueError("npm replacements require an exact lock review")
         metadata["npm"] = list(map(list, npm_transition.additions(previous, current)))
     elif any(row[0] != "Cargo.lock" for row in (new - old)):
         raise ValueError("unsupported dependency source")

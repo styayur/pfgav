@@ -1,0 +1,118 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.14",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "brace-expansion",
+        "5.1.6",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "minimatch",
+        "11.0.31",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "a30335f19e9c460c9dedaf44af4de131fef67453",
+    "previousSha256": "14c2bd731b12e9b6f9eaea0c4cf08a13f71bf14df3d9cef8057519dd6a79426a",
+    "removed": [
+      [
+        "package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.0",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "brace-expansion",
+        "5.1.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "minimatch",
+        "11.0.12",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "repository": "vextessera",
+    "repositoryId": 1393107744,
+    "target": "1fa231698c10bdd7873de88c7a4495f4e27b7668",
+    "targetSha256": "4e7cf418f9099332342ef6f9fcef69b03be38c166bceeba83a791554992c578e"
+  },
+  "compatibility": "The selected license terms cover the reviewed build use. Each listed tarball matches the lock integrity, package metadata and original notice text. Existing application and distribution decisions stand.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Reviewed @isaacs/nonrecursive-glob-match 1.1.14, brace-expansion 5.1.6, minimatch 11.0.31 as build tooling. Keep the Blue Oak 1.0.0 texts or license link with copies of those packages. Preserve the MIT attribution and permission text when copying brace-expansion. Check each shipped distribution independently.",
+  "limits": "No new grant, distribution approval, waiver, publisher verification or release identity change. Unresolved coverage remains visible.",
+  "ownership": "Only the development lock changed relative to the audited main commit. The root application terms, runtime entries and shipped notice files are unchanged.",
+  "packages": [
+    {
+      "attribution": "Contributors to isaacs/nonrecursive-glob-match",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
+      "lock": "package-lock.json",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "4af8d31b918f985641bf6defbe90a6985e505e0fd227734827483ba1e5f2d296",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "use": "build",
+      "version": "1.1.14"
+    },
+    {
+      "attribution": "Julian Gruber and Isaac Z. Schlueter (TypeScript port)",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==",
+      "lock": "package-lock.json",
+      "name": "brace-expansion",
+      "notices": {
+        "LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+      },
+      "selected": "MIT",
+      "sha256": "b48af9ac230f8fc465a12e6d71dc825fad1816d006e8bddbb324d96b80ec85d5",
+      "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz",
+      "use": "build",
+      "version": "5.1.6"
+    },
+    {
+      "attribution": "Isaac Z. Schlueter and the minimatch contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==",
+      "lock": "package-lock.json",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "fbfb998d076616014b0c0a0c6c5a7ec497cf86e94fbd5d38e5acd7af0a341f6f",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.31.tgz",
+      "use": "build",
+      "version": "11.0.31"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "Compared 17f3b7e7303a9e2da9c5e0b20a39e9e32b6c142d with the merged commit in https://github.com/styayur/vextessera/pull/111. The npm package paths and all non-development entries match. Verified each changed development resolution and the root declarations."
+}

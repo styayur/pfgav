@@ -34,6 +34,19 @@ def test_bounded_revision(name, target):
             bad["packages"] = [{"name": "extra"}]
         with pytest.raises(ValueError):
             verify_review(name, before, after, bad)
+        if "pnpm" in review:
+            bad = copy.deepcopy(review)
+            bad["pnpm"]["workspaceAfter"] = "0" * 40
+            with pytest.raises(ValueError):
+                verify_review(name, before, after, bad)
+            with pytest.raises(ValueError):
+                verify_review(name, before, after, dict(review, packages=review["packages"][:-1]))
+        if name == "glyphibe":
+            assert {p["lock"] for p in review["packages"]} == {
+                "apps/desktop/package-lock.json", "apps/extension/package-lock.json"}
+            with pytest.raises(ValueError):
+                verify_review(name, before, after, dict(review, packages=[
+                    p for p in review["packages"] if p["lock"] == "apps/desktop/package-lock.json"]))
         if name == "calligra":
             with pytest.raises(ValueError):
                 verify_review(name, before, after, dict(review, runtime=[]))
