@@ -1,0 +1,156 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "@dimforge/rapier3d-compat",
+        "0.21.0",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@types/three",
+        "0.188.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "meshoptimizer",
+        "1.1.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "three",
+        "0.188.0",
+        "MIT",
+        "runtime-or-optional"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks",
+      "notices"
+    ],
+    "lockRevision": true,
+    "previous": "d79598d8cced75e58f527e8dbce0c7c4f142dea1",
+    "previousSha256": "ad3f20e8ff3752aa73b5dc5dd9436d8c59494e8e23c0e6ddde8ecfa740b7e569",
+    "removed": [
+      [
+        "package-lock.json",
+        "@dimforge/rapier3d-compat",
+        "0.12.0",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@types/three",
+        "0.178.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@webgpu/types",
+        "0.1.74",
+        "BSD-3-Clause",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "meshoptimizer",
+        "0.18.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "three",
+        "0.178.0",
+        "MIT",
+        "runtime-or-optional"
+      ]
+    ],
+    "repository": "matsh",
+    "repositoryId": 1512384641,
+    "target": "b279de434459b9576339d44c0dfbd96a4bcd86ae",
+    "targetSha256": "d143e3d62789b8d6e10c5077af7edf965208d8f25d83c8d66bbfe1eb46591ce9"
+  },
+  "compatibility": "The package choices below cover the described source and build uses. Keep the full copyright and notice texts, including separate upstream licenses. This review does not determine compatibility of other combinations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Three.js remains a shipped MIT runtime. The updated type and tool dependencies are development inputs. Preserve the root notices, book attribution and per-media terms.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The application license, textbook grants and figure attributions remain separate. Four npm packages changed. The three.js notice now follows 0.188.0 and the existing bundler copies its original MIT text.",
+  "packages": [
+    {
+      "attribution": "Copyright 2020 Dimforge EURL",
+      "compatible": true,
+      "declared": "Apache-2.0",
+      "integrity": "sha512-tCl1HPGwOhn5aCQbgqWbOH+Nx/5fnr3IPAnzQuR7zIhC/raqi2yxC6LhvZqjdI2El5hQgY5RDAwDrAjAi2FdPA==",
+      "lock": "package-lock.json",
+      "name": "@dimforge/rapier3d-compat",
+      "notices": {
+        "LICENSE": "4c05555705e3efde601fb1252ae48f1d63992af8a8fb8947745b7fa834e8f519"
+      },
+      "selected": "Apache-2.0",
+      "sha256": "e036e2e958b8d314b5731cbae256d3c4e42198cda8a56bf3b25fce983ded05b4",
+      "source": "https://registry.npmjs.org/@dimforge/rapier3d-compat/-/rapier3d-compat-0.21.0.tgz",
+      "use": "build",
+      "version": "0.21.0"
+    },
+    {
+      "attribution": "DefinitelyTyped contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-3X6QHg/isN1e9lCVKr2nrKGTSYQ20j2qRn1YMDOJi1RK2fIpGarD6X6T5+s+o4Tr7Dl6Y4GG6fLKzS70UQTJzw==",
+      "lock": "package-lock.json",
+      "name": "@types/three",
+      "notices": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "selected": "MIT",
+      "sha256": "c11cd998dc8fec6ac1b61a673b767f0be00a04285f9be23d0dd30ecdf9127010",
+      "source": "https://registry.npmjs.org/@types/three/-/three-0.188.0.tgz",
+      "use": "build",
+      "version": "0.188.0"
+    },
+    {
+      "attribution": "Copyright (c) 2016-2026 Arseny Kapoulkine",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-oRFNWJRDA/WTrVj7NWvqa5HqE1t9MYDj2VaWirQCzCCrAd2GHrqR/sQezCxiWATPNlKTcRaPRHPJwIRoPBAp5g==",
+      "lock": "package-lock.json",
+      "name": "meshoptimizer",
+      "notices": {
+        "LICENSE.md": "f03037ca7bad1e3eb7f4a63fa6084a8baabd5ba30d3c239a9a7f35705d873e26"
+      },
+      "selected": "MIT",
+      "sha256": "c23bef9ef57613c8a4e85d446c738154e52cac38e1a017dfb6ed33cfffa43593",
+      "source": "https://registry.npmjs.org/meshoptimizer/-/meshoptimizer-1.1.1.tgz",
+      "use": "build",
+      "version": "1.1.1"
+    },
+    {
+      "attribution": "Copyright © 2010-2026 three.js authors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-GaivmqgAanchd5Jcw3qV2BY6HwWjkJsYDIuG7MHFNAiVFqrJJjgUtZR+wfCNNIfoWb7pFGcI5nywzfeyvCamYg==",
+      "lock": "package-lock.json",
+      "name": "three",
+      "notices": {
+        "LICENSE": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+      },
+      "selected": "MIT",
+      "sha256": "6a831e501974e52888e996ef7f02dd6e4d964e469717f3171249a14049d8b8d9",
+      "source": "https://registry.npmjs.org/three/-/three-0.188.0.tgz",
+      "use": "browser",
+      "version": "0.188.0"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/matsh/compare/d79598d8cced75e58f527e8dbce0c7c4f142dea1...b279de434459b9576339d44c0dfbd96a4bcd86ae"
+}

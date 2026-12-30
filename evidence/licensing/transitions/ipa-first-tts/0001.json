@@ -1,0 +1,60 @@
+{
+  "change": {
+    "added": [
+      [
+        "Cargo.lock",
+        "tiny_http",
+        "0.12.2",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks",
+      "notices"
+    ],
+    "previous": "4b0a33e92e2738c8a0f951d558c1a0b942d53eac",
+    "previousSha256": "42b00b204caa4e1a0e9cb1694063b3dce9a6274bd3a02abcef9bcb6db36ac436",
+    "removed": [
+      [
+        "Cargo.lock",
+        "tiny_http",
+        "0.12.0",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "ipa-first-tts",
+    "repositoryId": 1409449480,
+    "target": "a0f0db2d8706ef499c4eeac230ae5889223c91b5",
+    "targetSha256": "d0b8c644a9c707d8094daa2717a29e94b16d4704d1512ed00ecf3a76d00b67e2"
+  },
+  "compatibility": "The package choices below cover the described source and build uses. Keep the full copyright and notice texts, including separate upstream licenses. This review does not determine compatibility of other combinations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The 0.12.2 crate is linked under the MIT choice. The archive and both notice hashes match the source lock and checked-in notices. Keep both texts when rebuilding.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The tiny_http update retains published MIT and Apache notices. Its shipped texts are listed in the Rust inventory. The project license is unchanged.",
+  "packages": [
+    {
+      "attribution": "Copyright (c) 2014-2019 The tiny-http contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "tiny_http",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "e69bb98ae371fc43e5ef9cb1fc648762faf92edd93a8afd71411fac419b1b550"
+      },
+      "repository": "https://github.com/tiny-http/tiny-http",
+      "selected": "MIT",
+      "sha256": "22826deb6e42ee87fd85d2a0a786edcfe5038beadc483f9ad4b5c51dba37e215",
+      "source": "https://static.crates.io/crates/tiny_http/tiny_http-0.12.2.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.12.2"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/ipa-first-tts/compare/4b0a33e92e2738c8a0f951d558c1a0b942d53eac...a0f0db2d8706ef499c4eeac230ae5889223c91b5"
+}

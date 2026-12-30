@@ -382,3 +382,25 @@ def test_registration_limits_scheduled_slots_without_relaxing_push_or_grace():
     for created in ("bad", "2026-12-22", "2027-01-01T00:00:00Z"):
         sample = dict(w, created_at=created)
         assert "UNKNOWN_SCHEDULE" in health.classify(sample, [push], "head", src, now)["signals"]
+
+
+@pytest.mark.parametrize("kind,state", [("Issue", "CLOSED"), ("PullRequest", "MERGED")])
+def test_project_recurring_issue_and_merged_pr(monkeypatch, tmp_path, kind, state):
+    # A stale open search result can race with a processed issue or a merged PR.
+    # Replay it twice. Neither run may add the item or change its final status.
+    project = snapshot("Done")
+    fields = project["fields"]["nodes"][0]
+    fields["options"].append(dict(id="done", name="Done"))
+    project["items"]["nodes"][0]["content"].update(__typename=kind, state=state)
+    result = dict(repository_url="https://api.github.com/repos/styayur/example", node_id="subject")
+    monkeypatch.delenv("GITHUB_EVENT_NAME", raising=False)
+    monkeypatch.setattr(sync, "OUT", tmp_path / "replay.json")
+    monkeypatch.setattr(sync, "project_snapshot", lambda: project)
+    monkeypatch.setattr(sync, "authorized", lambda: True)
+    monkeypatch.setattr(sync, "gql", lambda *_: pytest.fail("unexpected project mutation"))
+    monkeypatch.setattr(sync, "update_field", lambda *_: pytest.fail("unexpected field mutation"))
+    reports = [sync.execute({"styayur/example"}, [result], True) for _ in range(2)]
+    assert reports[0] == reports[1]
+    assert reports[0]["untouched"] == 1
+    assert reports[0]["items"] == reports[0]["attempted"] == reports[0]["fields"] == 0
+    assert "subject" not in sync.OUT.read_text()

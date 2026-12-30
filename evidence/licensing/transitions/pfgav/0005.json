@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices",
+      "spdx"
+    ],
+    "previous": "4871301f1e95628e4a61f9462b8c60f5f8d593a5",
+    "previousSha256": "8b7bdcc30b5325bb726f7b0955831a10d01bd1b561c2db1cda44bf74d9719758",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "3afd394cc1f3f2616b72e746f82b2a8d6c34decf",
+    "targetSha256": "cc2593e0b9d16813e031b775422e0b52f8779fc5b68d25cfd69dc7b05daec72b"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Registry scripts, tests and fixed review digests affect the reference deployment only. The monitor compares two named repository IDs after the rename. No new runtime dependency is introduced.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The monitoring and verification code retains AGPL terms. The editorial guide and original documentation retain CC BY-SA. Historical receipts remain separate, including the original MIT option where applicable.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "Reviewed Git tree 3afd394cc1f3f2616b72e746f82b2a8d6c34decf in this change, before adding its own registry receipt"
+}

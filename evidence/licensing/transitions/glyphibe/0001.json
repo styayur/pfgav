@@ -1,0 +1,26 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices",
+      "spdx"
+    ],
+    "previous": "5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2",
+    "previousSha256": "38d658d17b5878bec5e8e936c5aef6ed85a256ee6b50403429e1f2b05d39819d",
+    "removed": [],
+    "repository": "glyphibe",
+    "repositoryId": 1435515075,
+    "target": "7d652d5923d2453b292849a9f1cfa423ea295801",
+    "targetSha256": "89d43b5540a8c0d3495e4837a8a738ddba66c277e796fbe47a7fce5b87271ea8"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The MPL headers and the existing per-object AGPL option are distinct. CalVer, local lock metadata and screenshots do not change third-party grants. The v2026.12.0 packages and prior grants remain as distributed.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The four changed view objects are recorded in the reviewed file list from #82. Ten paths match Git. The prior manifest remains anchored. Only the owner’s original application contributions have the extra option. Shared tokens, integration code, other contributors and third-party material are excluded.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/glyphibe/compare/5eda4ccb9bdc4d85de1f57d7f50be9da09b8a5e2...7d652d5923d2453b292849a9f1cfa423ea295801"
+}

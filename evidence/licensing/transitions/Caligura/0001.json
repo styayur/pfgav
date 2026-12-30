@@ -1,0 +1,97 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "playwright",
+        "1.66.1",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright-core",
+        "1.66.1",
+        "Apache-2.0",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "d07ac1b5eb85b583117e0855a576933ca4d43205",
+    "previousSha256": "611d174aea21b9ea855bdfe3d79b7b0d78825ef67d7cc6cf26677df74304461d",
+    "removed": [
+      [
+        "package-lock.json",
+        "fsevents",
+        "2.3.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright",
+        "1.61.1",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright-core",
+        "1.61.1",
+        "Apache-2.0",
+        "dev"
+      ]
+    ],
+    "repository": "Caligura",
+    "repositoryId": 1513516684,
+    "target": "4ba54f84daeae08843b42c3225c83880d3445173",
+    "targetSha256": "9bff3c68dd65ebadff1ef1c8b92e2f58dcabeb29c10607732d0188d57c1b2b60"
+  },
+  "compatibility": "The package choices below cover the described source and build uses. Keep the full copyright and notice texts, including separate upstream licenses. This review does not determine compatibility of other combinations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The two new test archives were checked for SRI, manifest, LICENSE and NOTICE. Neither is a browser runtime input of the calculator.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The root license and additional application permissions remain intact. Playwright and its core are Apache-2.0 test tools.",
+  "packages": [
+    {
+      "attribution": "Portions Copyright (c) Microsoft Corporation.",
+      "compatible": true,
+      "declared": "Apache-2.0",
+      "integrity": "sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==",
+      "lock": "package-lock.json",
+      "name": "playwright",
+      "notices": {
+        "LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+      },
+      "selected": "Apache-2.0",
+      "sha256": "572dae9215ae554dcb8356ca57ca636766ca7968bf0acee666156c06dc2af1c2",
+      "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz",
+      "use": "build",
+      "version": "1.66.1"
+    },
+    {
+      "attribution": "Portions Copyright (c) Microsoft Corporation.",
+      "compatible": true,
+      "declared": "Apache-2.0",
+      "integrity": "sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==",
+      "lock": "package-lock.json",
+      "name": "playwright-core",
+      "notices": {
+        "LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+      },
+      "selected": "Apache-2.0",
+      "sha256": "278b23535e0c0047aba3e773dc6733320afcc029d045664ee56b6e0d272ec743",
+      "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz",
+      "use": "build",
+      "version": "1.66.1"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/Caligura/compare/d07ac1b5eb85b583117e0855a576933ca4d43205...4ba54f84daeae08843b42c3225c83880d3445173"
+}

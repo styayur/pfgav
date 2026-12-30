@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "a47139e1e5430483a5ac46a3785adba93072ed36",
+    "previousSha256": "29190fec7f13f89c7d0ba8c555de24a1dd5723483c441cd750d50d41fdd932e6",
+    "removed": [],
+    "repository": "fitimart",
+    "repositoryId": 1364395119,
+    "target": "f1c195719b40d9ce1c0c9a3841b2f8480011ca40",
+    "targetSha256": "416565f65ad32debf1ab0c31fcde88e38da142ddbe95184ff1429830fe98cfcb"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "This records the historical notice and verified application boundary. The remote translation provider, syndicated material and user content remain outside the grant.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The previous file-level grant remains attached to its original bytes. The revised translation component does not inherit the extra option. The application retains its original MPL terms.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/fitimart/compare/a47139e1e5430483a5ac46a3785adba93072ed36...f1c195719b40d9ce1c0c9a3841b2f8480011ca40"
+}

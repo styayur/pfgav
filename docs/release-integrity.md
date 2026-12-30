@@ -77,12 +77,21 @@ evidence prevents promotion. File inventories alone cannot resolve components.
 Keep production and supported-release coverage separate from historical holds.
 The effective date for strict new formal releases is 2026-12-28 04:15 UTC.
 
+The [Cangeq](https://github.com/styayur/cangeq/releases) and
+[Suseng](https://github.com/styayur/suseng/releases) repository IDs are
+1378504882 and 1409472340. Their 53 and 84 existing attachment fingerprints
+were compared with the [earlier inventory](https://github.com/styayur/pfgav/blob/8fc3148c627c85f787568c7c1edd3c84be881292/policy/release-identities.json).
+Substituting the former repository name in each URL reproduced the old
+fingerprint. All 137 downloads matched the registered digests. Only those
+URL changes advance the existing inventory. New IDs remain separate intake
+subjects. A verified build signature alone does not authorize distribution.
+
 ### Identity checks for signed tag builds
 
 Run `python3 scripts/verify_subjects.py verified-subjects.json` with curl
 and an authenticated GitHub CLI. The public identity pins in
 `policy/signed-subjects.json` cover the specified releases of Ergondesu,
-rhizomaybor and compoto. Download bytes without credentials. Verify the
+rhizomaybor, compoto and the three Cangeq 2026.12.0 betas. Download bytes without credentials. Verify the
 GitHub attestation, then match the signed SLSA v1 statement against the
 repository and owner IDs, hosted runner, workflow, exact tag, source commit,
 run and attempt, filename, size and SHA-256. The run and subject must be

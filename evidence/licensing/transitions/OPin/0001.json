@@ -1,0 +1,43 @@
+{
+  "change": {
+    "added": [
+      [
+        "uv.lock",
+        "opportunity-index",
+        "0.10.0",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "assets",
+      "dependencies",
+      "locks",
+      "notices"
+    ],
+    "lockRevision": true,
+    "previous": "6e6b1b952635cb4fe22755ab15c19c633679e2bb",
+    "previousSha256": "0d681d406d1ae5c365b1431fb791adb163c5c787a61d866e933b337c6a343a96",
+    "removed": [
+      [
+        "uv.lock",
+        "opportunity-index",
+        "0.2.0rc1",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "OPin",
+    "repositoryId": 1495135856,
+    "target": "a1b82668b17eb7686c932880f3575a89f90afcc0",
+    "targetSha256": "c92c0d571440d04d724196da708f409c422ab88b53da13b97f2faa9430938ce2"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The editable uv project and Python manifest only change the local project version. All other resolution entries are identical. Preserve the CCFDDL notice and review external data sources separately.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The notice for CCFDDL credits the upstream project under MIT. Its data and source-specific rights remain separate from the AGPL application. This is not a new grant for the benchmark data.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/OPin/compare/6e6b1b952635cb4fe22755ab15c19c633679e2bb...a1b82668b17eb7686c932880f3575a89f90afcc0"
+}

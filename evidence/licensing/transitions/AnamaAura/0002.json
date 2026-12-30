@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "cf90a62738d0e42b5b7ab30003592f95b31ef938",
+    "previousSha256": "71f4d993d4c1c8ebe6fc8a318e8503a87e27bf73f0096a24594648dc2550a932",
+    "removed": [],
+    "repository": "AnamaAura",
+    "repositoryId": 1399679894,
+    "target": "36101a3edbec51cc962926265e1d73cfbffafac1",
+    "targetSha256": "9c45791060c6be78306d548411d03fc88ba3af899652a09c8ec84d5291e36a3a"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "No package or distribution input changed in this diff. Maintain the reviewed library notices and prior attribution.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The third-party notice heading now names Cognition 0.4. The copyright and license paragraphs are unchanged.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/AnamaAura/compare/cf90a62738d0e42b5b7ab30003592f95b31ef938...36101a3edbec51cc962926265e1d73cfbffafac1"
+}

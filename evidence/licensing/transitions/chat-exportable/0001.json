@@ -1,0 +1,1463 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "@biomejs/biome",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-android-arm64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-android-x64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-darwin-arm64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-darwin-x64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-arm64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-arm64-musl",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-x64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-x64-musl",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-win32-arm64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-win32-x64",
+        "2.6.12",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.11",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@oxc-project/types",
+        "0.164.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-android-arm-eabi",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-android-arm64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-darwin-arm64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-darwin-x64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-freebsd-x64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-arm-gnueabihf",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-arm64-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-arm64-musl",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-ppc64-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-s390x-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-x64-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-x64-musl",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-openharmony-arm64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-wasm32-wasi",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-win32-arm64-msvc",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-win32-x64-msvc",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/core",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/engine-javascript",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/engine-oniguruma",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/langs",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/primitive",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/themes",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/types",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@ungap/structured-clone",
+        "1.4.1",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "baseline-browser-mapping",
+        "2.11.46",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "electron-to-chromium",
+        "1.5.515",
+        "ISC",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "node-releases",
+        "2.0.71",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "path-scurry",
+        "4.1.5",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "rolldown",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "serialize-javascript",
+        "7.1.6",
+        "BSD-3-Clause",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "shiki",
+        "4.8.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "tinybench",
+        "6.2.6",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "update-browserslist-db",
+        "1.4.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "vite",
+        "8.4.6",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "6b320c34423ebd2db1d0d599296554069bfcaf04",
+    "previousSha256": "a41fe708c4b8687e9748c716277bc0d5a3c8b062a9b8aed92d6898c6e67d28bf",
+    "removed": [
+      [
+        "package-lock.json",
+        "@biomejs/biome",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-android-arm64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-android-x64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-darwin-arm64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-darwin-x64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-arm64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-arm64-musl",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-x64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-linux-x64-musl",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-win32-arm64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@biomejs/cli-win32-x64",
+        "2.6.11",
+        "MIT OR Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.9",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@oxc-project/types",
+        "0.163.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-android-arm-eabi",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-android-arm64",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-darwin-arm64",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-darwin-x64",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-freebsd-x64",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-arm-gnueabihf",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-arm64-gnu",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-arm64-musl",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-ppc64-gnu",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-s390x-gnu",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-x64-gnu",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-linux-x64-musl",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-openharmony-arm64",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-wasm32-wasi",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-win32-arm64-msvc",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rolldown/binding-win32-x64-msvc",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/core",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/engine-javascript",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/engine-oniguruma",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/langs",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/primitive",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/themes",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@shikijs/types",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@ungap/structured-clone",
+        "1.4.0",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "baseline-browser-mapping",
+        "2.11.45",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "electron-to-chromium",
+        "1.5.513",
+        "ISC",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "node-releases",
+        "2.0.70",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "path-scurry",
+        "4.1.4",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "rolldown",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "serialize-javascript",
+        "7.1.5",
+        "BSD-3-Clause",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "shiki",
+        "4.6.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "tinybench",
+        "6.2.5",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "update-browserslist-db",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "vite",
+        "8.4.4",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "repository": "chat-exportable",
+    "repositoryId": 1504631712,
+    "target": "d151597bf1a422258d83bcdf7e6ef5ba18ad7eee",
+    "targetSha256": "cb8792be7feadabd88806fc4453bf28d9cd4f809d9620b2b3a204cc892d093bc"
+  },
+  "compatibility": "The package choices below cover the described source and build uses. Keep the full copyright and notice texts, including separate upstream licenses. This review does not determine compatibility of other combinations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The changed browser candidates use MIT or ISC. The SHA-512 values newly present on 19 unchanged versions fill missing lock metadata. Both local web and SDK builds produced their third-party notices. The generated lists include Shiki and its MIT notice. Some optional lock entries are not identified as separate bundled modules. Recheck any actual distribution, including runtime notices and bundled components.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "localNotices": {
+    "dist/THIRD-PARTY.md": "725a8328c43598d9a9dd3e44fcdd82345fbc70e8455a523ac522d176eae5df71",
+    "sdk-dist/THIRD-PARTY.md": "1538992b48745e6032ccd3b17e1bb6ad4a90ddb2d7fc24b623457f0c28c125ef"
+  },
+  "ownership": "The application keeps its AGPL and historical MIT boundaries. Dependency code and themes retain upstream terms. All 47 changed packages were read as archives. The ten optional Biome tool binaries resolve to the same-version wrapper and its two notices.",
+  "packages": [
+    {
+      "attribution": "Copyright (c) 2023 Biome Developers and Contributors.",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-gOBoblH1yDwGDBlg0uk8lc+Gwynfcj38FzUljRRR+6bG8m+ehK+FjRf3NbrcwRR90v3/4lBs09/Whmfzx+viRA==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "91152fa3d75f576fe67cc568b7d8420b4c2ce3d534a4fe43af22633276305cf8",
+      "source": "https://registry.npmjs.org/@biomejs/biome/-/biome-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-IomsLUHUkuYpYpouD7AYqECfCM46xsyXemo7xjkd5C+zlcSJvjIPPa0wzzGfTfmCBUiC+rKuW9sXYn0Vfk8tpw==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-android-arm64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "f28da269b66ee794877665cc4b1e6a4b8596a975d7577f81120f56046095be85",
+      "source": "https://registry.npmjs.org/@biomejs/cli-android-arm64/-/cli-android-arm64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-z28SizvS6u+HPCfK/S+3nTGYFyOiGxIopQfJpEJ3aoVqeGNxeFr5pT1lW7BVVMtLNa0z7ksjcee+n75V/rvg+A==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-android-x64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "3496e518acd5450bdef5334868161ee7338900dfb4c93f3ac895a78ab266581f",
+      "source": "https://registry.npmjs.org/@biomejs/cli-android-x64/-/cli-android-x64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-vr6zQkC+ZFPbKWaoO4PKNPy/mW/zRT+OoEj4GiZhWuRQqZKECen+VY9RVeWYl6gTkiuOIQFsrjOA1M9jtimF9A==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-darwin-arm64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "0dc29a19d487997a8f7e89a16e68068713a15d4b0912b42024ae491cae13617e",
+      "source": "https://registry.npmjs.org/@biomejs/cli-darwin-arm64/-/cli-darwin-arm64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-+BJVm/dCeYKnWnlsnM1NKt1Gaix31R3NN9BP9T9gTIxJe81nLmeqmtRoaD2EVdcUzmf24y5HltNxStKZA+KUGQ==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-darwin-x64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "988ad1e9933fdda5094274349a86743640b3893f205aee4732242727fe661f89",
+      "source": "https://registry.npmjs.org/@biomejs/cli-darwin-x64/-/cli-darwin-x64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-svID4XcOK/+/UHp6g0zdxoomMs2lNKFBVq3/92w95FGUV3AWfcA6Oi/Rl8pqT6h0kUPFqlZTtd/oSlyXQIuIBQ==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-linux-arm64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "e2808fe61781b5844d3ff94ba20525cea51d72733530c541713df09d1b61b38e",
+      "source": "https://registry.npmjs.org/@biomejs/cli-linux-arm64/-/cli-linux-arm64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-Bb+f8G090Id/nwU0JZ5wim/B5yvc8WneKrvKuSkHhBjohMhPPLB470HkcZFXMVUHo9+wDafyCwA7JdARsNTkqQ==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-linux-arm64-musl",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "0d509673ab5e7f393346d014b7c1b539a40da230833b26a5ff33141ad6fad4b0",
+      "source": "https://registry.npmjs.org/@biomejs/cli-linux-arm64-musl/-/cli-linux-arm64-musl-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-EcrU1ZkYOeGu6lzA5SGqtb2VwJlU3oYg9s5e5X8stKwcPO6KnOT4pZnMAxq6T9iTUbOgT1v5TG2jLjKkM3dTAg==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-linux-x64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "d47b4ed592bfe7d95fb3d45c92d22b773f44bddc6ff842ec7eefeb086cd10818",
+      "source": "https://registry.npmjs.org/@biomejs/cli-linux-x64/-/cli-linux-x64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-VJfiN8dhl4X3OIqFPEArb4mDpZIkXZIQ87QuldjNgECPm7qJBYTpWxzGKHK+e5dTEYf7VxMgObzASAUZiQK2DA==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-linux-x64-musl",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "ed1d27366b74e991bf224c37d7a04cfd84636a3a79184d29a2af246d6396d5c1",
+      "source": "https://registry.npmjs.org/@biomejs/cli-linux-x64-musl/-/cli-linux-x64-musl-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-1vENcqyuHk6T7BhHofv5WwEjqJe4l2GFYEsSuWdLPqeliWMuS4/DLJ7tE759KlVukKcX9W1+u22Wngfr/7w5lQ==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-win32-arm64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "96a42380b517ec430eda188990e459686fe659a3b352b1049d836e29d389bd93",
+      "source": "https://registry.npmjs.org/@biomejs/cli-win32-arm64/-/cli-win32-arm64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "Biome contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "integrity": "sha512-qhKrlRlhBo0gnkcWEgewBMBnq9Czv79vZvywR6PtVPO72KLdLF5pjsL+tOSSxXeCtHCCjObsEg+RLjF3L33sNw==",
+      "lock": "package-lock.json",
+      "name": "@biomejs/cli-win32-x64",
+      "noticeFrom": "@biomejs/biome",
+      "notices": {
+        "LICENSE-APACHE": "e2746aba8799f7a3378259f36a83a079e811ca7926cbdd248a2eb7ca9cbbac5d",
+        "LICENSE-MIT": "4f6a0d776a00c0f46e1da1879321896071494229aa3219862a625e4560691a3a"
+      },
+      "selected": "MIT",
+      "sha256": "9ff3a33fc7b01fa7fe084708199983c869cc3b7fab5e7256eae189768955f194",
+      "source": "https://registry.npmjs.org/@biomejs/cli-win32-x64/-/cli-win32-x64-2.6.12.tgz",
+      "use": "build",
+      "version": "2.6.12"
+    },
+    {
+      "attribution": "@isaacs/nonrecursive-glob-match upstream contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-sOusAQgGncjOTVw+B4F9fZOiyW4Azu+iMCg7zGOSCCUE6G3NgYL7FITkl2vb1sKbSTbZq+7vbd9OYqcGi4ls2g==",
+      "lock": "package-lock.json",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "a264ab88c92910064e5d1fccdbdc218de38ff72f0a9a5b8e91a9d92fcc5852b2",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.11.tgz",
+      "use": "build",
+      "version": "1.1.11"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-1JjEcP70HexWwqyVcprAljkmeuPuX455ayiUrqnbXEt3NeN/N0+qxCkln3Gywccyd625TfmrqY3nwoLyKO6r6g==",
+      "lock": "package-lock.json",
+      "name": "@oxc-project/types",
+      "notices": {
+        "LICENSE": "95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3"
+      },
+      "selected": "MIT",
+      "sha256": "b569ed89db8a90d909538ab3c866863077691250f64ea965092dee25f9c6bdad",
+      "source": "https://registry.npmjs.org/@oxc-project/types/-/types-0.164.0.tgz",
+      "use": "build",
+      "version": "0.164.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-YMjMgmqf/nk+tzo2uKPmggduG4Ep9PU55Q9neFpo1b22ptLEl0+Ojww4pPh9uFaI7En7ylfX/RUh9WU6RBGq6w==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-android-arm-eabi",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "0ca33b4604dc0f87e85f9f5fbe872dd18b391004a2921154206846626cab713b",
+      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-Arp/Q73KCgnKzor/mYxJe7+Ev3d6aO+hdkK18DdILNRANJ+13MuE5GW6b1msPa56Glselr+WIIMIgvWswbGuMg==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-android-arm64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "e98d2f58af109c09d2783e6955d5b3f264d993250be3045b60d7407e48f75028",
+      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-kUcrlr6013TFzjkM4tcZfPFRERTn2RsGgrOjdxCCPrp1Qnx1DXN3fwAQDAtfO7i2KzpzcnVc90YSeI3/8KHGhQ==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-darwin-arm64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "781a3eb20d1b3b3a5a41e60987e44678ab0486b3c0fadbfbe7a8ebb32b8cf84d",
+      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-3yNPT2FTwiEBdkevHdXKtP8a0Q6voIUrSQFPEoljKSPJYEUZybGKkWM1sOxbkpC7MxGKEfx7QjIZN0Fjd1KQWA==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-darwin-x64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "16eb28bf685f6bfe8e29f4ddcfcdc6ae63e5da57bd17079a6bacb75a79dc2d80",
+      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-76kz89+iJAc5BsCB9/l1+uD0/OcTAEs2sfYD5chqZzYI8Ndpt8omRYrh5PkXfx7ZGtdLj/0QAPOSvMEKiTnVYA==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-freebsd-x64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "d18b5994cab16dc7a970aaad259b0dbb89538439a2c2e3fd689232018ed33f5d",
+      "source": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-8cKhSRoBx+lZlsSC2wLmxFYRZTdhFL9i2nbmX7X87yV3q0684LJuV/BGLXfegeLq5UDY4I4aaEiMkx3hRaZhlw==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "621a285202f2c4df8e2a358f8960c48ee58fcef11ea080226b2ed11fd7c5eb04",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-UqQU5+Sb1Pz69Owl0aOWPFy0d1n3HAKM5aVATw2nH3IpoZkfMi96p5vJRtjJxEPfPRaA3v5Kdku1ExbeM7lG0A==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "eb68bf9ec4a2f57eff9db36695e5b38ec66abdae30653fc69bcabe418b3534f8",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-i1FzHA/zY03Ri01exOVOjfDEGn2agbJFWcVjUdr13dGHfoLk6L4O/sN/3eyBBhtFJkPamKYols5Z2fIFk7GonA==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "3817e0daefd536fb38dc4aa3e662a0823c79002d26ac3df34e954717c37e1a30",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-2Yj9aJhXZUXjg832eLgdqx1MFqsLWLC0285bJOPDk8xywNaDMqUo+hDhglwDA0/sj25U0RzB7wGZBxbHGWKxug==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "5d59ba1c6361cc9a647a57df0354768c23e9a9b7b3a7d3c55dba962a2d5c655f",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-t3ULUwmiMOnCY/g7FlqGJMbjiNZ0L0JcwD9LKQfo+UOVgC2EYStbptS7E0CkyquNAv1RuVISfLgjkLyNo9KIlw==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "d1914692abae1ba57bd82ca2ab144a4ea0e48bb839605a9cb700a2f1f0429d4b",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-Y9Re7e4aVfA/lfgVMbbMb9+D2d4kZzqnIz1EpfM38anIuz2fE1TkJt+143oXY7qvOk+lyVBxljBXWaWRdUZlCg==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "97606633c6deeef887d05b9a2a0f82342c731a4f57821b104f0e26a9c5f93692",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-OxehJv+vK1JmD950aDJ60SdunzRWgXs3CEu0L7TSObEN9KLfK6ivszN2t7U+Yyd5oFK7ltkkfd3IAdio5triJw==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-linux-x64-musl",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "a31decd4ca176b045d0f6ac2cbc825c000e2b7fa84427f1ae21353310aa7bcec",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-RaxEZO6i52uiwpySyPtHtt+5piyxCGuK+3wKiR79rYpEa8S0/4ckQ4589m8yhRZuRWuZo8JsmfhT/LDF8GbLCA==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-openharmony-arm64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "a8ab01c30801e80557de340bc042e9a2b1fc18257c710313678bb9e92f08a2a1",
+      "source": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-YNbCfRtylAMEQkflmrQoUXmkmJ1lURu/Fm7SWHw3Pb3ZRhnFiOc4Ma+57/qHGF2tiQfOW/3J7gUk6xHpzw1Maw==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-wasm32-wasi",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "91026d884e3781fb2b2d73ccbda0105da4ec8586ffc2dcc305c2b1c7d201f75c",
+      "source": "https://registry.npmjs.org/@rolldown/binding-wasm32-wasi/-/binding-wasm32-wasi-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-8sFFBSzh/1HOH31mK2lvjVKsWB/nWS8SpxV/WmaJEsvhr2xQ4umPknatY2vDVPlq/L8om65dGZyRDlnz5gwD1Q==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "ca6c085b084b27d2f3d20e24ea78bc70fed2792941af3e94fe736852aef9c925",
+      "source": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-LQWydeQypYkdXkFeOVqhzvqajAsiVGaUdwOSa4lojwYv17SNCpelIPhLeTiZt3suqe8SEk1toilbAw77g3pRAw==",
+      "lock": "package-lock.json",
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "0db6ab428b4d5de863eadfa4e3452f2fcabdc6ecb220591814c6cd1995846f6f",
+      "source": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-rMESIYZqufQXLjyBv2L+wZyXLmzS7/GEs0+XMCbiVO9jEBSYWWXZ83HZvCMtJPyrDQ0yQgUafBGQQa2//Hd9Rg==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/core",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "c3999f604e91f74e49ce675a4c4f951f7848a9bb7ea5b7ee6116ba8dbe640cd2",
+      "source": "https://registry.npmjs.org/@shikijs/core/-/core-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-tcSrfkfTyEhDWTQfELVwN44Mnn0oDsjJ0mPEZlblkw7h+zlwusImgMnPqXHclwtoKBaClXJzgWLJj1BUPHarbQ==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/engine-javascript",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "2404e546cb9506c12ed10d6a1ea6b7725fc583b5accd7358cf28552fb0188356",
+      "source": "https://registry.npmjs.org/@shikijs/engine-javascript/-/engine-javascript-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-gmzIrXk7LHQR7X8OzvLy18KKPNEPMySj9DRuwDWNJCEYCEpzBClj916FJBEPGo82tjWBiAT1LIWIvIsIbRC91Q==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/engine-oniguruma",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "d45c03ebcc7d1029c110a7e0e8a2c82e5c94301ca1e4840d4c302f228b97fa1f",
+      "source": "https://registry.npmjs.org/@shikijs/engine-oniguruma/-/engine-oniguruma-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-DwvaeTvHw9wx3FpM6rhNWomAHaf2NdaLgip2vQPGPzisNBUdhw0M4Emg1ZxoqRRQ3KxrvEDdGcFiMgSxo6/0ow==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/langs",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "33eb712201a28096e906c1688308e6eed0d1a1aad96e26782ee81cf719edb5fa",
+      "source": "https://registry.npmjs.org/@shikijs/langs/-/langs-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-ZN7mPn4grhOTThKby24l8YcztnZ7WRxTTI3SNTGsdLN6htm6RCy4eA2EstpeMdP785lDNQUCN5AUIl/y6PJUrA==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/primitive",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "cd97182c4c1a76218aa4df6a47e22209baef402d4bf08cdee4de1a0a57894d18",
+      "source": "https://registry.npmjs.org/@shikijs/primitive/-/primitive-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-8B2Q36LFX7PoESCpaa72sf/xjLp3rCgji2i6KYLu3rDZqQ9Y3ZZZaahWDxxLp/uT5twpigBWnzY3ld829KrLzQ==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/themes",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "2321887f6267e0773e653b9e91109386bc21405dbd894d1cc837aa5aed3481b5",
+      "source": "https://registry.npmjs.org/@shikijs/themes/-/themes-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-j1C8J7ZlbQSzjye9hN28dYqO5NZw4D3ri8MQ8GdAThSqpk7Ib1QEKaV6s9LB3RZJfwFGeH4CGnaIWX8pBG90yA==",
+      "lock": "package-lock.json",
+      "name": "@shikijs/types",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "3769019dfcb51180664ad2893e7e81162f1f7f14d54ad5b09c62eabc2ab3b00e",
+      "source": "https://registry.npmjs.org/@shikijs/types/-/types-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2021, Andrea Giammarchi, @WebReflection",
+      "compatible": true,
+      "declared": "ISC",
+      "integrity": "sha512-Xbfi8Fb8nlnv2fxnjYiTB2lBaeXxMK6v7n+mQsSAZ6F1I8GA8Bv5j01/rjIPswXU2tRL34ZdWBqMYDpGxPpNcA==",
+      "lock": "package-lock.json",
+      "name": "@ungap/structured-clone",
+      "notices": {
+        "LICENSE": "dc6d4961d8b6ee747231582ae9c53ce1d66bf76bc9f5a28f554c0e97210953bf"
+      },
+      "selected": "ISC",
+      "sha256": "d5c7ab840bf17cba5760ef76e2ae5aef745a88da1dcceb3d98688bb67b0544eb",
+      "source": "https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.4.1.tgz",
+      "use": "browser",
+      "version": "1.4.1"
+    },
+    {
+      "attribution": "baseline-browser-mapping upstream contributors",
+      "compatible": true,
+      "declared": "Apache-2.0",
+      "integrity": "sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==",
+      "lock": "package-lock.json",
+      "name": "baseline-browser-mapping",
+      "notices": {
+        "LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "selected": "Apache-2.0",
+      "sha256": "0cea6a1903da97cc21a0195aa25a8fb8a92ced512c8c101110ab398f77f97992",
+      "source": "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.46.tgz",
+      "use": "build",
+      "version": "2.11.46"
+    },
+    {
+      "attribution": "Copyright 2018 Kilian Valkhof",
+      "compatible": true,
+      "declared": "ISC",
+      "integrity": "sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==",
+      "lock": "package-lock.json",
+      "name": "electron-to-chromium",
+      "notices": {
+        "LICENSE": "25ba5c59dad3e0dd8f9540beaa0f0a86a10e3aec35af5fdc8e88c5f6a5c0d8c6"
+      },
+      "selected": "ISC",
+      "sha256": "0ae55bef0decf72c7b7c1e0ed4da714fdc03f0de90a0e2e372c36430db9bcef7",
+      "source": "https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz",
+      "use": "build",
+      "version": "1.5.515"
+    },
+    {
+      "attribution": "Copyright (c) 2017 Sergey Rubanov (https://github.com/chicoxyzzy)",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==",
+      "lock": "package-lock.json",
+      "name": "node-releases",
+      "notices": {
+        "LICENSE": "3706296ed611888111ceccc1dff4712844dea4bde0b185c82d718c3b69895abe"
+      },
+      "selected": "MIT",
+      "sha256": "e1194abb7fa6ce52a6b5ba3c04ee28700ca3285de6b9cffba6a70dcada655f3a",
+      "source": "https://registry.npmjs.org/node-releases/-/node-releases-2.0.71.tgz",
+      "use": "build",
+      "version": "2.0.71"
+    },
+    {
+      "attribution": "path-scurry upstream contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-yVN2n74Tx+DidAeKDI3u4qjpzNdlbCKQOYZD9pXJ1AD2FiT/ND3t6Mgvh+bMob/wmJMvY3W2dxHHA39EYmx0NA==",
+      "lock": "package-lock.json",
+      "name": "path-scurry",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "d704672d63f96970ed2f58bf36c599c0f9bff7b2b2dcd764e050da481956cbaf",
+      "source": "https://registry.npmjs.org/path-scurry/-/path-scurry-4.1.5.tgz",
+      "use": "build",
+      "version": "4.1.5"
+    },
+    {
+      "attribution": "Copyright (c) 2024-present VoidZero Inc. & Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-H0C5vEUKNnSf+RE2ZAx4VHMOX8taWVXwTaQTXVvluKxJyew/IBeyK+WzAIobk4CkV7RGkxb43SVnggpsk4O3MQ==",
+      "lock": "package-lock.json",
+      "name": "rolldown",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734"
+      },
+      "selected": "MIT",
+      "sha256": "5d0fbf7d54ce1af5a6552c65024902fc052b0eedfb8ec82f08c47734dab97708",
+      "source": "https://registry.npmjs.org/rolldown/-/rolldown-1.6.0.tgz",
+      "use": "build",
+      "version": "1.6.0"
+    },
+    {
+      "attribution": "Copyright 2014 Yahoo! Inc.",
+      "compatible": true,
+      "declared": "BSD-3-Clause",
+      "integrity": "sha512-ig+UqQwIFgDLXrhdgJBMEvLQ7SwEDlIy7gOdt/7hhqzivcYAbh/VuAtImD0RjEr5UMO2/elTYnurrdMvZOWhRA==",
+      "lock": "package-lock.json",
+      "name": "serialize-javascript",
+      "notices": {
+        "LICENSE": "d3dfa68a3c80e64eb10e46cef10e4208502da5ffb1387b11db00e42a507ab8f7"
+      },
+      "selected": "BSD-3-Clause",
+      "sha256": "41ad4826b72b2f0c83c88cb764f0afecdd661e1a9e8cdcd589f5c4666ce4acf9",
+      "source": "https://registry.npmjs.org/serialize-javascript/-/serialize-javascript-7.1.6.tgz",
+      "use": "build",
+      "version": "7.1.6"
+    },
+    {
+      "attribution": "Copyright (c) 2021 Pine Wu",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-2lIsVqVzjo8jWNhjCFl1RHKDtDahUz/NhiTKxbOgGb708zUXQOaZDyYl84ADhYOo8KNnRmhp9rP9dsUNCffIqA==",
+      "lock": "package-lock.json",
+      "name": "shiki",
+      "notices": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "selected": "MIT",
+      "sha256": "d161648acd8a6add744684b12570e53d090ba7162830f19e8e5493dc588828ce",
+      "source": "https://registry.npmjs.org/shiki/-/shiki-4.8.2.tgz",
+      "use": "browser",
+      "version": "4.8.2"
+    },
+    {
+      "attribution": "Copyright (c) 2022 Tinylibs",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-0VTuwLCnhglnPcrN1N4QAE2OIjYP25YJy6/o5YEYG6I9vrJ+z60WX4tLgozOyxo4M5P0XwLO/SnwPfH+mlR/Yg==",
+      "lock": "package-lock.json",
+      "name": "tinybench",
+      "notices": {
+        "LICENSE": "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea"
+      },
+      "selected": "MIT",
+      "sha256": "d67a78288e3a847cfdcd27bbc8bae5b8f2dbbabd9ce5f4032d741dfdc8f88808",
+      "source": "https://registry.npmjs.org/tinybench/-/tinybench-6.2.6.tgz",
+      "use": "build",
+      "version": "6.2.6"
+    },
+    {
+      "attribution": "Copyright 2022 Andrey Sitnik <andrey@sitnik.es> and other contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==",
+      "lock": "package-lock.json",
+      "name": "update-browserslist-db",
+      "notices": {
+        "LICENSE": "9877e90da14aa8c931a1f9d07cc2a20ce119106e5dab1ebb41af865266d0cd2a"
+      },
+      "selected": "MIT",
+      "sha256": "97cb1e625bf94eb7ab5bf2b7efbfbb4cfc1314e56f0d2e7c67d27437f9b15d3a",
+      "source": "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz",
+      "use": "build",
+      "version": "1.4.1"
+    },
+    {
+      "attribution": "Copyright (c) 2019-present, VoidZero Inc. and Vite contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-b1z0zEJbkB03Zew5iB1JBhEDjfukt/W8pSMyfe+nkXt6H5Etws8QMNrupnu2+sbvy8zwHmW7He47DrYXSgpdAw==",
+      "lock": "package-lock.json",
+      "name": "vite",
+      "notices": {
+        "LICENSE.md": "32176de26c02f99a2f1b3e0a7f4c2bdc48b267ca54d08c3c4f95ab8a1376d56d"
+      },
+      "selected": "MIT",
+      "sha256": "992480effc589ab2426e9826ca054eba13f23baa95fd41d49c833ba204c7187f",
+      "source": "https://registry.npmjs.org/vite/-/vite-8.4.6.tgz",
+      "use": "build",
+      "version": "8.4.6"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/chat-exportable/compare/6b320c34423ebd2db1d0d599296554069bfcaf04...d151597bf1a422258d83bcdf7e6ef5ba18ad7eee"
+}

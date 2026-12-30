@@ -1,0 +1,361 @@
+{
+  "change": {
+    "added": [
+      [
+        "Cargo.lock",
+        "cc",
+        "1.16.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "libc",
+        "0.2.192",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustix",
+        "1.1.7",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "signal-hook-registry",
+        "1.4.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "smallvec",
+        "1.16.7",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror",
+        "2.0.24",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror-impl",
+        "2.0.24",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tokio",
+        "1.55.0",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "previous": "e8cff74a60a0845eeab8ef23479d0be87e4a8586",
+    "previousSha256": "fb1ffcc51445d85f037df891df21daa169e6781c20cadcf08866b36ba06f0c34",
+    "removed": [
+      [
+        "Cargo.lock",
+        "cc",
+        "1.14.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "getrandom",
+        "0.3.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "libc",
+        "0.2.191",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "ppv-lite86",
+        "0.2.21",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "r-efi",
+        "5.3.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rand",
+        "0.9.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rand_chacha",
+        "0.9.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rand_core",
+        "0.9.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustix",
+        "1.1.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "signal-hook-registry",
+        "1.4.8",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "smallvec",
+        "1.16.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "syn",
+        "2.0.119",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror",
+        "2.0.21",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror-impl",
+        "2.0.21",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tokio",
+        "1.54.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "wasip2",
+        "1.0.4+wasi-0.2.12",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "wit-bindgen",
+        "0.57.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zerocopy",
+        "0.8.66",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zerocopy-derive",
+        "0.8.66",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "mzkpi",
+    "repositoryId": 1498946961,
+    "target": "035bf380b35ceae1ca0d201e668bd7fefe7facd1",
+    "targetSha256": "4c3174aafff6257b809cd72bf215d2a3e7e18e5dbacace70502c7bc4ec2dabc4"
+  },
+  "compatibility": "The package choices below cover the described source and build uses. Keep the full copyright and notice texts, including separate upstream licenses. This review does not determine compatibility of other combinations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Retain the crate notices when distributing linked code. Proc-macros and native build tooling are build inputs. Target-specific runtime crates are reviewed conservatively as potentially linked.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The rand 0.10 adaptation changes the Rust resolution. Eight new crate archives match crates.io lock digests. The MIT choice for rustix 1.1.7 is explicitly listed alongside the Apache options.",
+  "packages": [
+    {
+      "attribution": "Copyright (c) 2014 Alex Crichton",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "cc",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+      },
+      "repository": "https://github.com/rust-lang/cc-rs",
+      "selected": "MIT",
+      "sha256": "7739e4728d64ba8d226aaa7b43327ae0f9c96845bd55e846e2611132900b3be4",
+      "source": "https://static.crates.io/crates/cc/cc-1.16.0.crate",
+      "supplement": {},
+      "use": "build",
+      "version": "1.16.0"
+    },
+    {
+      "attribution": "Copyright (c) The Rust Project Developers",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "libc",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+      },
+      "repository": "https://github.com/rust-lang/libc",
+      "selected": "MIT",
+      "sha256": "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308",
+      "source": "https://static.crates.io/crates/libc/libc-0.2.192.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "0.2.192"
+    },
+    {
+      "attribution": "Bytecode Alliance and rustix contributors",
+      "compatible": true,
+      "declared": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "lock": "Cargo.lock",
+      "name": "rustix",
+      "notices": {
+        "COPYRIGHT": "377c2e7c53250cc5905c0b0532d35973392af16ffb9596a41d99d202cf3617c9",
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-Apache-2.0_WITH_LLVM-exception": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "repository": "https://github.com/bytecodealliance/rustix",
+      "selected": "MIT",
+      "sha256": "78fc28619c8989d5a51b5e9d2aa50debdfbb0ede0659b117f31a1bf800072f51",
+      "source": "https://static.crates.io/crates/rustix/rustix-1.1.7.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "1.1.7"
+    },
+    {
+      "attribution": "Copyright (c) 2017 tokio-jsonrpc developers",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "signal-hook-registry",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "503558bfefe66ca15e4e3f7955b3cb0ec87fd52f29bf24b336af7bd00e946d5c"
+      },
+      "repository": "https://github.com/vorner/signal-hook",
+      "selected": "MIT",
+      "sha256": "e8688983a5d291cd2220e0f2823aa7b29a2c221ae7066b5815408ea3a3808a34",
+      "source": "https://static.crates.io/crates/signal-hook-registry/signal-hook-registry-1.4.9.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "1.4.9"
+    },
+    {
+      "attribution": "Copyright (c) 2018 The Servo Project Developers",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "smallvec",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9"
+      },
+      "repository": "https://github.com/smallvec/smallvec",
+      "selected": "MIT",
+      "sha256": "a45c9b37f353e2af7d6d19bee9af91fb0c46dec0cdf92fa014e882ee916cb56b",
+      "source": "https://static.crates.io/crates/smallvec/smallvec-1.16.7.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "1.16.7"
+    },
+    {
+      "attribution": "David Tolnay and thiserror contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "thiserror",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "repository": "https://github.com/dtolnay/thiserror",
+      "selected": "MIT",
+      "sha256": "c21300cb2a837045128c2d4c73955e9e85128ad08d789c1b41c24ee1b116d8d6",
+      "source": "https://static.crates.io/crates/thiserror/thiserror-2.0.24.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "2.0.24"
+    },
+    {
+      "attribution": "David Tolnay and thiserror contributors",
+      "compatible": true,
+      "declared": "MIT OR Apache-2.0",
+      "lock": "Cargo.lock",
+      "name": "thiserror-impl",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "repository": "https://github.com/dtolnay/thiserror",
+      "selected": "MIT",
+      "sha256": "a34eeede7ab47a68da2c8682932c532f95f05d48040854615b1abea0beb3f2a1",
+      "source": "https://static.crates.io/crates/thiserror-impl/thiserror-impl-2.0.24.crate",
+      "supplement": {},
+      "use": "build",
+      "version": "2.0.24"
+    },
+    {
+      "attribution": "Copyright (c) Tokio Contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "tokio",
+      "notices": {
+        "LICENSE": "253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552"
+      },
+      "repository": "https://github.com/tokio-rs/tokio",
+      "selected": "MIT",
+      "sha256": "ecb21a858e7bdbe77dd1bc4a733743458aa1264d26f127ee7de297c57de2af1e",
+      "source": "https://static.crates.io/crates/tokio/tokio-1.55.0.crate",
+      "supplement": {},
+      "use": "linked",
+      "version": "1.55.0"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/mzkpi/compare/e8cff74a60a0845eeab8ef23479d0be87e4a8586...035bf380b35ceae1ca0d201e668bd7fefe7facd1"
+}

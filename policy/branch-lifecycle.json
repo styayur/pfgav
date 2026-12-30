@@ -24,20 +24,6 @@
       "end_condition": "Draft PR opened and merged, or branch closed and archived offline"
     },
     {
-      "repository": "styayur/site",
-      "branch": "dependabot/npm_and_yarn/minimatch-11.0.10",
-      "kind": "OPEN_PR",
-      "reason": "Open dependabot pull request #53 on the private site repository",
-      "end_condition": "PR #53 merged or closed"
-    },
-    {
-      "repository": "styayur/Skimmer-Scraper",
-      "branch": "codex/default-framebuffer-depth-67a5687",
-      "kind": "PRODUCT_FIX",
-      "reason": "Unique depth-buffer fix still absent from main; reviewed in Phase B2-B (VALID_FIX_REQUIRED)",
-      "end_condition": "Fix implemented through a reviewed Draft PR, or explicitly superseded, then archived offline"
-    },
-    {
       "repository": "styayur/compoto",
       "branch": "gh-pages",
       "kind": "DEPLOYMENT",

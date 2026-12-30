@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices"
+    ],
+    "previous": "87f3bd3be0473f89fe3603ad26eb384c903a5b0a",
+    "previousSha256": "311d1a45aaa25b57bc1d0bb22a9fd98b51d2dedda59f83b3027cae623c6e85cb",
+    "removed": [],
+    "repository": "pearlite727",
+    "repositoryId": 1478679482,
+    "target": "5824a24fcfaa95172e64e7164ba88688be977d2c",
+    "targetSha256": "e0cfd5d433e061ec4a14cef2cdbb6b08b866c1ef8d54dac85c935364a6072437"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The 0.14.0 version metadata and two engineering screenshots introduce no new locked component. Keep generated application material distinct from cited sources and vendor files.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The directory policy adds the dossier text to application files and retains the icon and engineering references under MIT. Vendor exclusions, precedence and the prior terms are unchanged.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/pearlite727/compare/87f3bd3be0473f89fe3603ad26eb384c903a5b0a...5824a24fcfaa95172e64e7164ba88688be977d2c"
+}

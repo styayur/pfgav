@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets"
+    ],
+    "previous": "3d72916e7e28c8bada1f271912b401885bbda649",
+    "previousSha256": "13b6ac65974542fd1d8ad61487217a5c2bc32ed4fbf6a16f8a27f3081ca71356",
+    "removed": [],
+    "repository": "Skimmer-Scraper",
+    "repositoryId": 1450106896,
+    "target": "a580b19741f7c9200e5f87c883b471de0901b0a8",
+    "targetSha256": "9956aaec855042ebdbf993043cb429b7c8146ede331cb3640b5fdc299c9dc8d7"
+  },
+  "compatibility": "No new license choice for the application. Preserve current component attribution, file-specific exclusions and outstanding review flags.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The fixture is retained for project testing. It does not imply a new grant for third-party geometry or approve a game distribution.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "ownership": "The added GLB is the repository regression fixture for the ribbon bridge seed. The root notice and dependencies are unchanged.",
+  "packages": [],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/Skimmer-Scraper/compare/3d72916e7e28c8bada1f271912b401885bbda649...a580b19741f7c9200e5f87c883b471de0901b0a8"
+}
