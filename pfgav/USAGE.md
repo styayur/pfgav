@@ -109,3 +109,9 @@ See the [operator guide](https://github.com/styayur/pfgav/blob/main/docs/empiric
 ## Review public text from a checkout
 
 With Git installed, run `python -m pfgav editorial audit.json clones --policy review.json --output first.json` from trusted source. Each clone in `clones/` must use the repository name and contain the commit in the verified audit. For the next snapshot add `--baseline first.json` and choose a fresh output path. Use `--json` for the review queue. See the [charter and policy format](../docs/foundation/editorial.md) for coverage, exceptions and review limits.
+
+在可信的源码目录中运行上面的命令。每个本地副本以仓库名命名，并包含已核实快照中的提交。用新的输出文件名保存每次结果。第二次运行可附加 `--baseline first.json`。即使没有新增错误，也要复查 `open_errors` 和未读项目。
+
+For an offline review of one or more histories, add `--evidence inputs.json`. Use an object keyed by the numeric repository ID with a `head` matching the verified snapshot. Supply PR titles, release bodies or protected commit IDs only for projects you intend to check. Keep the input private. The [bilingual guide](../docs/foundation/editorial.md) describes the limits of this check.
+
+如需检查历史，添加 `--evidence inputs.json`，用仓库永久 ID 对应快照里的完整 `head`。只填写本次要复查的项目。输入可能含有发行草稿、标题和历史标识，请仅在本地保存。详见[双语指南](../docs/foundation/editorial.md)。

@@ -54,6 +54,7 @@ def parser():
             sub.add_argument("snapshot", type=Path)
             sub.add_argument("root", type=Path, help="parent of trusted local clones named by repository")
             sub.add_argument("--baseline", type=Path)
+            sub.add_argument("--evidence", type=Path, help="local editorial history and review inputs")
             sub.add_argument("--policy", type=Path)
             sub.add_argument("--output", type=Path)
         if name in ("remedy", "preview"):
@@ -219,7 +220,8 @@ def _run(args):
         snapshot = core.load_snapshot(args.snapshot)
         previous = core.read_json(args.baseline) if args.baseline else None
         policy = core.read_json(args.policy) if args.policy else {}
-        result = review(snapshot, args.root, policy, previous)
+        evidence = core.read_json(args.evidence) if args.evidence else None
+        result = review(snapshot, args.root, policy, previous, evidence=evidence)
         if args.output:
             _write_new(args.output, result)
         return result
@@ -299,7 +301,7 @@ def _human(data):
     print(data["status"])
     if data.get("schema") == "pfgav-editorial/1":
         print("Public repositories", data["coverage"]["total"], "Incomplete", data["coverage"]["incomplete"])
-        print("New errors", data["new_errors"], "For review", data["review"])
+        print("New errors", data["new_errors"], "Open errors", data["open_errors"], "For review", data["review"])
     elif "results" in data:
         for item in data["results"]:
             snapshot = item["snapshot"]

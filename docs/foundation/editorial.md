@@ -52,4 +52,55 @@ Review each finding by repository ID, commit, rule, line and locator. To match a
 - **WARNING** covers local paths, temporary handoffs, repeated paragraphs, other local links, approximate anchors and differences in explicit versions or GitHub release links. **INFO** covers capitalization and style. Subjective advice never blocks a release.
 - Only compare trusted reports. A digest detects accidental corruption. The same repository, commit, rules and project policy allow reuse of complete results. Exceptions are evaluated again. Older errors remain visible. `PASS` means no new error or coverage gap in this check. Read `review` even on a successful exit.
 
-检查范围为快照提交中的常见 UTF-8 文档、源码、配置与界面资源。敏感模式也检查受保护目录，编辑建议跳过第三方、样本和历史证据。单文件上限为 2 MB，每仓库至多选择两万个文件、合计 128 MiB。缺失提交、编码、大小或覆盖缺口显示为 `PARTIAL`。链接规则只识别常见行内 Markdown 链接和简单标题。外部链接、语义等价、截图、压缩包、历史发布和实际交互需另行核验。历史基线记录已观察快照之间的差异，不推断未读取的提交。
+## File coverage · 文件覆盖
+
+The reader checks common documentation, source, configuration and interface files. It reads each selected blob once per repository in batches of up to 1,000 objects or 16 MiB. The limits are 8 MiB per file, 20,000 selected paths and 128 MiB per repository. Large files over 2 MB and generator hints appear in `reads`. Check the generator before editing its output. Look for duplicate headings and inline code in headings when reviewing a fragment link. The parser covers common inline Markdown links. It does not render a site or resolve external URLs.
+
+按文件类型选择文档、源码、配置和界面资源。每库按对象去重，单批上限为 1,000 个对象或 16 MiB。单文件最多 8 MiB，每库最多两万条路径、合计 128 MiB。优先读取 UTF-8 和带字节序标记的 UTF-16。仅当纯文本许可证或第三方通知无法按 UTF-8 解码时尝试 Windows-1252，结果标为候选编码。超过 2 MB 的文件及生成标记另行计数。
+
+Symlinks resolve only to already reviewed Git paths in the same tree. A missing target, cycle, binary file or undecodable text leaves a gap. The report stores the path digest and reason in `unread`. An unread object stays unreviewed. An unmatched prior finding may have moved or fallen outside coverage. Check it before closing it. The first run with editorial-2 compares editorial-1 IDs and reads the files again.
+
+符号链接只在同一棵 Git 树中解析，目标必须已经读取。程序不会沿链接打开本机文件。断链、循环、超限和解码失败均留在未读清单内。旧发现本次没有匹配时，应先排除路径变化和覆盖缺口。升级规则后，第一次运行仍比对旧记录，但会重读文件。
+
+## History and release review · 历史与发行审读
+
+Use the source version that includes `--evidence`. Keep inputs and output outside the public tree. Replace the example ID and commit with values from the audit.
+
+在包含此选项的源码目录中执行。将示例 ID 和提交替换为审计中的实际值。输出文件应当尚不存在。
+
+~~~sh
+python -m pfgav editorial audit.json clones --policy review.json --baseline first.json --evidence inputs.json --output checked.json --json
+~~~
+
+~~~json
+{
+  "123": {
+    "head": "1111111111111111111111111111111111111111",
+    "published": true,
+    "protected": ["1111111111111111111111111111111111111111"],
+    "titles": ["docs: explain how to restore a backup"],
+    "releases": ["Back up your library before upgrading."],
+    "deployment": {
+      "sha": "1111111111111111111111111111111111111111",
+      "run_id": 42,
+      "functional": true
+    }
+  }
+}
+~~~
+
+Only `head` is mandatory for a selected project. Set `fork`, `published` and `integrated` from independently checked records. Include release and downstream commit IDs under `protected`. Use `expected_trailers` for exact attribution lines required on the head. A missing required credit, missing protected ancestor in a complete history, credential pattern or inconsistent map is an error. `titles` checks proposed PR titles. Conventional Commits and short, specific summaries are suggestions. A release opens a semantic review item even when no wording rule fires. Confirm version, known limitations and downloads with the original release.
+
+每个项目只必填 `head`。依据已核实的 Fork、发行与下游依赖信息设置标志。把受保护的发行提交及被引用提交列入 `protected`。如需核验当前提交的署名，在 `expected_trailers` 中逐行列出。普通标题和风格问题只作提示。发行审读还需对照原版本的限制、附件、迁移条件和贡献记录。部署回执只记录操作者报告的结果，不能证明线上功能正常。
+
+`COMPLETE_FOR_HEAD` covers the local ancestry of this commit only. Other branches, remote PRs and unreachable objects require separate evidence. A shallow clone, missing object, message over 128 KiB or traversal limit produces partial coverage. The default is 25,000 commits. Set `limit` between 1 and 50,000. Supply only the repository IDs being reviewed in each batch. Omitted histories remain `NOT_REQUESTED`. The provisional risk tier ranges from H1 for single-author history to H4 for forks. H0 requires independent evidence of isolation.
+
+历史覆盖只计算指定提交的祖先。浅克隆、对象缺失、单条提交超出 128 KiB 或超过提交数上限都会留下缺口。默认 25,000 条，可将 `limit` 设为 1 至 50,000。大批量审计可按仓库 ID 拆分输入。未选项目不计为已审历史。H1 至 H4 是初筛，独立实验 H0 需要另行核实。
+
+For a rehearsal, supply `mapping` as a complete JSON object from each original SHA to its proposed SHA, including unchanged commits. Both sets of objects must already exist locally. The checker compares final trees, parent order, author identity and attribution. A many-to-one group must form a single chain. Merges, signatures, credits, supplied anchors and their ancestors are protected. The client does not validate signing trust, inspect every external consumer, back up a repository, move refs or authorize a push.
+
+预演时可用 `mapping` 提供逐条旧新 SHA 对照，未变提交也要列出。两套对象都应已存在于本地。检查包括文件树、父提交顺序、作者和署名。合并组必须是一条连续链。签名、合并、署名和指定的锚点会连同必要祖先受到保护。结果不能替代签名验证、备份恢复、远端引用核验或独立审核。
+
+Run `python -m pytest -q tests/test_editorial.py tests/test_editorial_history.py` for missing-object, mapping, privacy, link and coverage cases. In CI, use trusted source, a read-only checkout and sanitized inputs. Keep the review report private. Omit `--evidence` to disable history checks or remove the optional editorial step to revert to native CI alone. Preserve old reports.
+
+在 CI 中使用可信源码、只读副本和脱敏输入。报告留在私有环境。移除 `--evidence` 即可停用历史审计。移除可选的编辑步骤即可恢复原生 CI，保留旧报告供复核。
