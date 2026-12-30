@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "6c236c09016592cd3dd9d6f5169cf9fdfe9527fc",
+    "previousSha256": "8c1e6dd1f6c4ddf913a69e831b242eb5a8d2993435ad82af3e93057e646a4348",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "26d68c6a391ff5be71c70fd15841ba0ba585d227",
+    "targetSha256": "6ad0cc7cc339105fcae6960139e9b0fd8771bcea4368ccd1da04abefacd00399"
+  },
+  "compatibility": "The prior decision and exact input checks still apply. A substituted predecessor, target, workspace or package fails verification. The release intake decision is separate.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Keep existing source, copyright and attribution duties. No new runtime dependency, asset or package is introduced by these checks.",
+  "limits": "This receipt covers the exact changed script object only. No workflow permission, right to distribute, release acceptance or signing authority is granted. Subsequent source changes require separate review.",
+  "ownership": "The AGPL-3.0-only header and all other notices are unchanged. This is a reference deployment script. The two added checks reject unreviewed pnpm lock changes and npm replacements before the direct-addition resolver.",
+  "packages": [],
+  "reviewer": "Codex, review of this exact input under the limited maintainer authorization, 2026-12-30 UTC",
+  "source": "Reviewed the six added lines in https://github.com/styayur/pfgav/commit/26d68c6a391ff5be71c70fd15841ba0ba585d227 relative to 50305fffbd83ca6fd40319017984d67d075aedd3. The license scanner tracks scripts/license_transition.py as a whole. The notice object changed from 9a4a282cc52f9ad853524255ab495b6eb8318c46 to d3dd3f1556c9db4f8ea31292bb2b9f128810742f."
+}

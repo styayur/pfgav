@@ -86,6 +86,15 @@ fingerprint. All 137 downloads matched the registered digests. Only those
 URL changes advance the existing inventory. New IDs remain separate intake
 subjects. A verified build signature alone does not authorize distribution.
 
+[Skimmer-Scraper v0.21.1](https://github.com/styayur/Skimmer-Scraper/releases/tag/v0.21.1)
+has ten files totaling 551,165,751 bytes. The original intake limit is 512 MiB
+per batch. For this exact publication, scripts/trust_watch.py checks the repository,
+publisher, uploaders and complete release fingerprint before sending the source
+archive and the other nine files through two independent intake calls. Both calls
+retain the original limits and byte checks. Any later additions use the ordinary
+budget. The release stays under review until the separate evidence requirements
+are met.
+
 ### Identity checks for signed tag builds
 
 Run `python3 scripts/verify_subjects.py verified-subjects.json` with curl

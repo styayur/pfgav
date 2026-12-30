@@ -1,0 +1,209 @@
+{
+  "change": {
+    "added": [
+      [
+        "apps/desktop/package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.14",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/desktop/package-lock.json",
+        "brace-expansion",
+        "5.1.6",
+        "MIT",
+        "dev"
+      ],
+      [
+        "apps/desktop/package-lock.json",
+        "minimatch",
+        "11.0.31",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/extension/package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.14",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/extension/package-lock.json",
+        "brace-expansion",
+        "5.1.6",
+        "MIT",
+        "dev"
+      ],
+      [
+        "apps/extension/package-lock.json",
+        "minimatch",
+        "11.0.31",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks",
+      "notices"
+    ],
+    "lockRevision": true,
+    "previous": "7d652d5923d2453b292849a9f1cfa423ea295801",
+    "previousSha256": "89d43b5540a8c0d3495e4837a8a738ddba66c277e796fbe47a7fce5b87271ea8",
+    "removed": [
+      [
+        "apps/desktop/package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.0",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/desktop/package-lock.json",
+        "brace-expansion",
+        "5.1.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "apps/desktop/package-lock.json",
+        "minimatch",
+        "11.0.12",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/extension/package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.0",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/extension/package-lock.json",
+        "brace-expansion",
+        "5.1.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "apps/extension/package-lock.json",
+        "minimatch",
+        "11.0.12",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "repository": "glyphibe",
+    "repositoryId": 1435515075,
+    "target": "5fb15890e41f81128773ea83fe09202d1a139b3d",
+    "targetSha256": "a3c97c955c27851f3292ea39e3f5b9a806ae069cd914a5575612a71afb110c42"
+  },
+  "compatibility": "The selected license terms cover the reviewed build use. Each listed tarball matches the lock integrity, package metadata and original notice text. Existing application and distribution decisions stand.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Reviewed @isaacs/nonrecursive-glob-match 1.1.14, brace-expansion 5.1.6, minimatch 11.0.31 as build tooling. Keep the Blue Oak 1.0.0 texts or license link with copies of those packages. Preserve the MIT attribution and permission text when copying brace-expansion. Check each shipped distribution independently.",
+  "limits": "No new grant, distribution approval, waiver, publisher verification or release identity change. Unresolved coverage remains visible.",
+  "ownership": "Both desktop and extension development locks are checked independently. All ten application grants, their exact Git blobs and the existing release are unchanged. The grants exclude dependencies.",
+  "packages": [
+    {
+      "attribution": "Contributors to isaacs/nonrecursive-glob-match",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
+      "lock": "apps/desktop/package-lock.json",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "4af8d31b918f985641bf6defbe90a6985e505e0fd227734827483ba1e5f2d296",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "use": "build",
+      "version": "1.1.14"
+    },
+    {
+      "attribution": "Julian Gruber and Isaac Z. Schlueter (TypeScript port)",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==",
+      "lock": "apps/desktop/package-lock.json",
+      "name": "brace-expansion",
+      "notices": {
+        "LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+      },
+      "selected": "MIT",
+      "sha256": "b48af9ac230f8fc465a12e6d71dc825fad1816d006e8bddbb324d96b80ec85d5",
+      "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz",
+      "use": "build",
+      "version": "5.1.6"
+    },
+    {
+      "attribution": "Isaac Z. Schlueter and the minimatch contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==",
+      "lock": "apps/desktop/package-lock.json",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "fbfb998d076616014b0c0a0c6c5a7ec497cf86e94fbd5d38e5acd7af0a341f6f",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.31.tgz",
+      "use": "build",
+      "version": "11.0.31"
+    },
+    {
+      "attribution": "Contributors to isaacs/nonrecursive-glob-match",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
+      "lock": "apps/extension/package-lock.json",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "4af8d31b918f985641bf6defbe90a6985e505e0fd227734827483ba1e5f2d296",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "use": "build",
+      "version": "1.1.14"
+    },
+    {
+      "attribution": "Julian Gruber and Isaac Z. Schlueter (TypeScript port)",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==",
+      "lock": "apps/extension/package-lock.json",
+      "name": "brace-expansion",
+      "notices": {
+        "LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+      },
+      "selected": "MIT",
+      "sha256": "b48af9ac230f8fc465a12e6d71dc825fad1816d006e8bddbb324d96b80ec85d5",
+      "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz",
+      "use": "build",
+      "version": "5.1.6"
+    },
+    {
+      "attribution": "Isaac Z. Schlueter and the minimatch contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==",
+      "lock": "apps/extension/package-lock.json",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "fbfb998d076616014b0c0a0c6c5a7ec497cf86e94fbd5d38e5acd7af0a341f6f",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.31.tgz",
+      "use": "build",
+      "version": "11.0.31"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "Compared 7d652d5923d2453b292849a9f1cfa423ea295801 with the merged commit in https://github.com/styayur/glyphibe/pull/83. The npm package paths and all non-development entries match. Verified each changed development resolution and the root declarations. The notice list, registry links, inventory and SPDX relationships track the three desktop tools. The inventory covers extension runtime only, so the extension development lock was verified separately."
+}

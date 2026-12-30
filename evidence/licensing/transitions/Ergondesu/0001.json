@@ -1,0 +1,79 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "87a1d054bd4862880e33994920a4203bc66639f7",
+    "previousSha256": "6e2d322f162f6af7cd18f55c8a8a7f00183217c423f36ae1444a83770e7dd9c0",
+    "removed": [],
+    "repository": "Ergondesu",
+    "repositoryId": 1400085574,
+    "target": "57183ffdf31b3e6913bd298b8b53a06aef777ee0",
+    "targetSha256": "443e3032077b2cc18ce1f1b8b33bd233c730d3e814808fae935354327e897ca0"
+  },
+  "compatibility": "The selected license terms cover the reviewed build use. Each listed tarball matches the lock integrity, package metadata and original notice text. Existing application and distribution decisions stand.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Reviewed @isaacs/nonrecursive-glob-match 1.1.14, brace-expansion 5.1.6, minimatch 11.0.30 as build tooling. Keep the Blue Oak 1.0.0 texts or license link with copies of those packages. Preserve the MIT attribution and permission text when copying brace-expansion. Check each shipped distribution independently.",
+  "limits": "No new grant, distribution approval, waiver, publisher verification or release identity change. Unresolved coverage remains visible.",
+  "ownership": "This is a desktop development tool resolution. The existing desktop and Rust application terms and component records stay in place.",
+  "packages": [
+    {
+      "attribution": "Contributors to isaacs/nonrecursive-glob-match",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
+      "lock": "apps/desktop/pnpm-lock.yaml",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "4af8d31b918f985641bf6defbe90a6985e505e0fd227734827483ba1e5f2d296",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "use": "build",
+      "version": "1.1.14"
+    },
+    {
+      "attribution": "Julian Gruber and Isaac Z. Schlueter (TypeScript port)",
+      "compatible": true,
+      "declared": "MIT",
+      "integrity": "sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==",
+      "lock": "apps/desktop/pnpm-lock.yaml",
+      "name": "brace-expansion",
+      "notices": {
+        "LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+      },
+      "selected": "MIT",
+      "sha256": "b48af9ac230f8fc465a12e6d71dc825fad1816d006e8bddbb324d96b80ec85d5",
+      "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz",
+      "use": "build",
+      "version": "5.1.6"
+    },
+    {
+      "attribution": "Isaac Z. Schlueter and the minimatch contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-7jF/p7FDA/FuNluiP75H1ZBHTpJLQNAVOv4GLorK2Dua+jONERuMawbEJ3Za5UHmK4RxIe4Nth/44zpMQDD+uw==",
+      "lock": "apps/desktop/pnpm-lock.yaml",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "08137ed1b282d98e1997a0c1a83ac2d76e4600a57c242a23a8a48486ab9d76b3",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.30.tgz",
+      "use": "build",
+      "version": "11.0.30"
+    }
+  ],
+  "pnpm": {
+    "documents": 1,
+    "lock": "apps/desktop/pnpm-lock.yaml",
+    "workspaceAfter": "7dc67a5149ddc9949c117af4f49728f663fe7b88",
+    "workspaceBefore": "ced6a59dd8369033ee56a2bd08493f6f6daf5e6f"
+  },
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "Compared 3df3e2a5734fa60fb29346b975ba2ca36ab56b32 with the merged commit in https://github.com/styayur/Ergondesu/pull/118. Read each pnpm YAML document and the exact workspace objects. Importers and unchanged package resolutions match. The existing scanner coverage finding remains open."
+}
