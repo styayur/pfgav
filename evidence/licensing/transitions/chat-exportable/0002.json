@@ -1,0 +1,92 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.14",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "minimatch",
+        "11.0.31",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "d151597bf1a422258d83bcdf7e6ef5ba18ad7eee",
+    "previousSha256": "cb8792be7feadabd88806fc4453bf28d9cd4f809d9620b2b3a204cc892d093bc",
+    "removed": [
+      [
+        "package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.11",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "minimatch",
+        "11.0.20",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "repository": "chat-exportable",
+    "repositoryId": 1504631712,
+    "target": "4392bee0f36c58b4969d1d089b4a2a0e45e3f08a",
+    "targetSha256": "3159be49d25b09d3fe4ba591925607739537e3ea5fb314446d209b962f5ab1a3"
+  },
+  "compatibility": "The package choices below cover the described source and build uses. Keep the full copyright and notice texts, including separate upstream licenses. This review does not determine compatibility of other combinations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "minimatch 11.0.31 and @isaacs/nonrecursive-glob-match 1.1.14 remain build tools. Keep the license texts with any copies and check the actual distribution separately. No runtime declaration or existing release changed in this patch.",
+  "limits": "Input inventory only. No new copyright grant, exception, signature, product behavior, coverage waiver or authorization to distribute.",
+  "localNotices": {
+    "dist/THIRD-PARTY.md": "725a8328c43598d9a9dd3e44fcdd82345fbc70e8455a523ac522d176eae5df71",
+    "sdk-dist/THIRD-PARTY.md": "1538992b48745e6032ccd3b17e1bb6ad4a90ddb2d7fc24b623457f0c28c125ef"
+  },
+  "ownership": "The root application license and distribution boundary are unchanged. Two development-only lock entries move to patched archives. The Blue Oak Model License 1.0.0 choice remains unchanged for both packages.",
+  "packages": [
+    {
+      "attribution": "Isaac Z. Schlueter and the minimatch contributors",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-0VVQGntbs5RFfnaw6ANgBB/l2Vxwxah4TK+yhXnTkpSpnQiBksd+msHqiZj3qhn3iTwZpFWTXZPfnOQCMTtcfA==",
+      "lock": "package-lock.json",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "fbfb998d076616014b0c0a0c6c5a7ec497cf86e94fbd5d38e5acd7af0a341f6f",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.31.tgz",
+      "use": "build",
+      "version": "11.0.31"
+    },
+    {
+      "attribution": "Contributors to isaacs/nonrecursive-glob-match",
+      "compatible": true,
+      "declared": "BlueOak-1.0.0",
+      "integrity": "sha512-eqjzNmPw1AyLqUOgS+CPLPCYk05vmZ1yXZeUg+Mv0Fg2YTCtPWVT87/Mf9Ybmhdvp4MSpUQofsme45w6pj+p9Q==",
+      "lock": "package-lock.json",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "selected": "BlueOak-1.0.0",
+      "sha256": "4af8d31b918f985641bf6defbe90a6985e505e0fd227734827483ba1e5f2d296",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.14.tgz",
+      "use": "build",
+      "version": "1.1.14"
+    }
+  ],
+  "reviewer": "Codex, independent input review under the maintainer’s limited authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/chat-exportable/compare/d151597bf1a422258d83bcdf7e6ef5ba18ad7eee...4392bee0f36c58b4969d1d089b4a2a0e45e3f08a"
+}

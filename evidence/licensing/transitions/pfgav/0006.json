@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "spdx"
+    ],
+    "previous": "3afd394cc1f3f2616b72e746f82b2a8d6c34decf",
+    "previousSha256": "cc2593e0b9d16813e031b775422e0b52f8779fc5b68d25cfd69dc7b05daec72b",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "6c236c09016592cd3dd9d6f5169cf9fdfe9527fc",
+    "targetSha256": "8c1e6dd1f6c4ddf913a69e831b242eb5a8d2993435ad82af3e93057e646a4348"
+  },
+  "compatibility": "Preserve existing notices, copyright and source obligations. A history assessment has no authority over the recorded grants.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Existing Python and source distribution rules still apply. The two newly declared paths introduce no additional dependency or asset.",
+  "limits": "Input inventory only. No signing, release approval, change of rights or authority to rewrite history.",
+  "ownership": "The new editorial history module and its offline regression tests carry AGPL-3.0-only headers, consistent with the surrounding code. No root terms, original documentation choices or other file permissions changed.",
+  "packages": [],
+  "reviewer": "Codex, input review under the limited maintainer authorization, 2026-12-30 UTC",
+  "source": "https://github.com/styayur/pfgav/pull/148"
+}

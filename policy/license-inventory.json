@@ -1723,8 +1723,8 @@
       "files": 329,
       "fingerprints": {
         "assets": "236eecb48768c7e75a6468bce4b2f54ec2534d5405f6095b5c769141ba22754b",
-        "dependencies": "e9d90a1dbc83231c622870ba7a9443f49ba8ddb36b80d6e0899d0041a5e83b5d",
-        "locks": "ba1c46dc1a845c90c6e69c5b6b60863e239763c0fd58439b058f0d12eba39e05",
+        "dependencies": "d97c9a99f98c5c3fcf43ec94fc55b04dc46ce9db8f2c962fcd4f588447bc3278",
+        "locks": "b3996877f0a4254c2ab8094e76f2d2779a9194af746cb3d536c383bc25a86755",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
         "notices": "be7921d13967e997f1924c3cc159b7b79e686c91e91a7e909382fda536c47a5e",
         "readme": "ef2ae81164da4c32df6a3863fbf71be3cc8dab90975160ab68a20fa2115df9c8",
@@ -1869,7 +1869,7 @@
       "reason": "应用分发按 MIT 再许可条款调整。共享核心、SDK、CEA 规范及原创向量保留 MIT，用户对话和媒体自行授权。核对嵌入字体及样式。",
       "releases": 18,
       "review": [],
-      "reviewedCommit": "d151597bf1a422258d83bcdf7e6ef5ba18ad7eee",
+      "reviewedCommit": "4392bee0f36c58b4969d1d089b4a2a0e45e3f08a",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -4160,12 +4160,12 @@
     {
       "archived": false,
       "assets": {
-        "media": 7
+        "media": 10
       },
       "boundaries": {
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
         "LICENSES/MIT.txt": "815fc00be2c63d3f41475982378e253dd732b9b8",
-        "THIRD_PARTY_NOTICES.md": "9d91637349a5e92800d2da131ae272052b2ca3a9",
+        "THIRD_PARTY_NOTICES.md": "b3d967da40dd45d6ba91b32ae584e8a860226044",
         "licensing.json": "eb10ee0258dcd1f62677d330cdcd259d576542f9",
         "scripts/check-licenses.mjs": "65ec0f1d1811dee63aad2a6d29164efbcb57f986"
       },
@@ -4173,13 +4173,13 @@
       "default_branch": "main",
       "default_branch_sha": "2ff660f73cec060bcaafc29313706b6580220007",
       "evidencePath": "THIRD_PARTY_NOTICES.md",
-      "files": 164,
+      "files": 196,
       "fingerprints": {
-        "assets": "6bc6f8a306c6b6b5369f3a00df0ceff73d97755589b5ad9fcdda32a0a0ecc10d",
+        "assets": "5ed5f3ce2955bde423b2fa85b984eddb5a4217680b653e3a3addd1a09971f39d",
         "dependencies": "171dc6eb4e19567591491361243b9250bd863955df2b44207714a731c7f53b7b",
-        "locks": "6b19109c6d261839866146af83cb84df2b665d768e602cc698f5a79c14faad1c",
+        "locks": "88120deae5249ebbf363a6c8db4bfa6338b97c140008ab04df1562a39b5fc4fe",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
-        "notices": "b26c2ab6a6cc52718a894050a9b938fe2bb64e91c2b6118289b24661acc1e9e3",
+        "notices": "4cd31bbf902aa8e8d326454e8018cf2df1b5abedde95888337ee9bca75d54430",
         "readme": "caa0b203328421c5a375db15a51e7bea91dfd9957921fe759788aed44c5f377b",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4237,7 +4237,7 @@
       "reason": "按原 MIT 授权分发应用，保留直接运行依赖全文。课程材料及用户笔记独立。",
       "releases": 7,
       "review": [],
-      "reviewedCommit": "844dd3ff800a34c44a32937c0c2ef7fdf5388f1b",
+      "reviewedCommit": "34cf14aa1344d55bd56161dd64948be563b1c54d",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -4276,7 +4276,7 @@
       "default_branch": "main",
       "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 603,
+      "files": 609,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
@@ -4284,7 +4284,7 @@
         "manifests": "3dd81212d94f6226be8e062dd6c749113c19a6e64692cb2c2be05da7e2f7dfb9",
         "notices": "ebde82496f57f8c353e65c6e8329713f6b633c83d2b191983d01b8ed430cea40",
         "readme": "263a712ee954e081c89c9a63a03d58ba9a6e4b5de335acc80d45c3c8b1776664",
-        "spdx": "61af7a2f3fee10f1239c1415ea393462ee474e0e64702771bd2cf181938e6b4d",
+        "spdx": "c4dcc90b327384f0f51fd96b79a051b697a033255637eb2899fab6c0cfd1ffbc",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
       },
       "fork": false,
@@ -4312,8 +4312,8 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "3afd394cc1f3f2616b72e746f82b2a8d6c34decf",
-      "skipped": 134,
+      "reviewedCommit": "6c236c09016592cd3dd9d6f5169cf9fdfe9527fc",
+      "skipped": 136,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
       "visibility": "PUBLIC"
