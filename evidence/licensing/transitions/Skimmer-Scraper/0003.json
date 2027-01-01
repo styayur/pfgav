@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices"
+    ],
+    "previous": "026f5b1cc97acebc38b22a2ebccde2d7c2dfb601",
+    "previousSha256": "9a246386e0fb52cb011081844a9184b3b0d36a085542c91eee2fc9f8d5a5c992",
+    "removed": [],
+    "repository": "Skimmer-Scraper",
+    "repositoryId": 1450106896,
+    "target": "a2fd9bfcd02047cbd995d56e993e68aec79a1553",
+    "targetSha256": "9a322f10376b2f1faa4139533df154a954d7d4666ea5a8dc9f7b14649d29462d"
+  },
+  "compatibility": "The Jielliuq archive includes the upstream AGPL text and declares AGPL-3.0-only. Preserve the MIT notice for V2Wpro contributors. Keep previous archive versions and corresponding source.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Both snapshots appear in licenses/DEPENDENCIES.json. Package and Cargo locks change the game version only. Three new preview paths are separate from vendored code.",
+  "limits": "No claim of a separate V2Wpro 0.14.0 release. This source review does not certify graphics, binary notices, installation or gameplay.",
+  "ownership": "The vendor subtree advances from 88c8699f921a2c0ba9529457f77cba4b892beacd to 0f00495b4749e6bacad343128e8cc967b08609e9. Only README, pins and two new archives changed. Both archives match their SHA-512 pins. Jielliuq 0.11.0 matches release asset 972935196 (SHA-256 770f3d9db278ea8a3223da293b9222b3011a03609a757ff4ebb439156aa874b5). All 26 regular files in v2w-stream 0.14.0 (SHA-256 2aa413c9e4dd3af92cbd03010f8e845d1bda7ac5beba6450ca92398658c6d95b) match V2Wpro commit aa98bd37a0ef642953277437382f01c00a86656f under stream/.",
+  "packages": [],
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/Skimmer-Scraper/compare/026f5b1cc97acebc38b22a2ebccde2d7c2dfb601...a2fd9bfcd02047cbd995d56e993e68aec79a1553"
+}

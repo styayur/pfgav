@@ -76,3 +76,37 @@ def test_changed_release_url_cannot_mask_a_different_digest():
         changed = snapshot([dict(release, assets=[dict(asset, **{field: value})])], tags)
         assert compare(original, changed) == dict(added=[], removed=[], changed=["a1"])
     assert compare(original, snapshot([release], {tag: "b" * 40}))["changed"] == ["a1", "r2"]
+
+
+def test_replacement_review_includes_supplemental_notices_and_their_sources():
+    path = TRANSITIONS / "Nickspeare" / "0001.json"
+    review = load(path)
+    before = read(EVIDENCE / "Nickspeare.json.gz")["source"]
+    after = read(path.with_suffix(".json.gz"))["snapshot"]
+    verify_review("Nickspeare", before, after, review)
+    assert review["supplements"][0]["name"] == "playwright"
+    for field, replacement in (("source", "https://example.invalid/wheel"), ("notices", {}),
+                               ("sha256", "0" * 64)):
+        tampered = copy.deepcopy(review)
+        tampered["supplements"][0][field] = replacement
+        with pytest.raises(ValueError):
+            verify_review("Nickspeare", before, after, tampered)
+    with pytest.raises(ValueError):
+        verify_review("Nickspeare", before, after, dict(review, supplements=[]))
+
+
+def test_archive_notice_content_is_checked_without_extracting(tmp_path, monkeypatch):
+    from io import BytesIO
+    from zipfile import ZipFile
+    from hashlib import sha256
+
+    monkeypatch.chdir(tmp_path)
+    payload = BytesIO()
+    with ZipFile(payload, "w") as wheel:
+        wheel.writestr("dist-info/LICENSE", b"terms")
+    record = {"file": "test.whl", "notices": {"dist-info/LICENSE": sha256(b"terms").hexdigest()}}
+    lock_review.verify_archive(payload.getvalue(), record)
+    record["notices"]["dist-info/LICENSE"] = sha256(b"edited").hexdigest()
+    with pytest.raises(ValueError):
+        lock_review.verify_archive(payload.getvalue(), record)
+    assert not list(tmp_path.iterdir())

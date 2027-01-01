@@ -1,0 +1,42 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "0b6eb8b588fa427607361d3538bd3848e1d66b3e",
+    "previousSha256": "1ac36b6463ff7cff15b6e92c5d98f7fd6916eb50c9407154ed9a4d6fd82e49e8",
+    "removed": [],
+    "repository": "Nickspeare",
+    "repositoryId": 1386888456,
+    "target": "78820641171f9b4a772b67acaddd03182c5478cd",
+    "targetSha256": "035622a27c233912d87c0db68b82413b2da982dbd5285e3a286a5c6703c31d31"
+  },
+  "compatibility": "Preserve Apache-2.0 and bundled driver terms independently of the AGPL-3.0-or-later software and Folger CC BY-NC 3.0 data.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Reviewed the Linux x86_64 wheel, including the driver license, Playwright notices and distribution metadata. The tool is outside the shipped program.",
+  "limits": "The wheel receipt does not cover separate browser downloads or other platforms.",
+  "ownership": "The only changed manifest line updates the optional Playwright test tool from 1.66.0 to 1.66.1.",
+  "packages": [],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/Nickspeare/compare/0b6eb8b588fa427607361d3538bd3848e1d66b3e...78820641171f9b4a772b67acaddd03182c5478cd",
+  "supplements": [
+    {
+      "declared": "Apache-2.0",
+      "file": "playwright-1.66.1-py3-none-manylinux1_x86_64.whl",
+      "name": "playwright",
+      "notices": {
+        "playwright-1.66.1.dist-info/licenses/LICENSE": "7fab1461b41970ff376f1c9303a637076bfaaeb71cd12dd3a1c44aaf59a1a2b9",
+        "playwright/driver/LICENSE": "1566d3e45ef9276ddbf693d9eb7e4fa60d25261c13f9feebb800158294d88cc8",
+        "playwright/driver/package/LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "playwright/driver/package/NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+      },
+      "sha256": "e7914239af3b60589b8f6c19ee6fb04a9d65ee094d1be30e7e839f5e71440aa7",
+      "source": "https://files.pythonhosted.org/packages/0b/55/27d1c79fe0f0b9d4049fa74913ae5f27cf5ffddb71d2416b17f532aed987/playwright-1.66.1-py3-none-manylinux1_x86_64.whl",
+      "use": "test",
+      "version": "1.66.1"
+    }
+  ]
+}

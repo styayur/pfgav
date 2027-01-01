@@ -1,0 +1,1299 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "@babel/code-frame",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/core",
+        "7.29.21",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/generator",
+        "7.29.21",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helper-module-transforms",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helper-string-parser",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helper-validator-identifier",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helpers",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/parser",
+        "7.29.21",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/traverse",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/types",
+        "7.29.20",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@next/env",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/eslint-plugin-next",
+        "16.5.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-darwin-arm64",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-darwin-x64",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-arm64-gnu",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-arm64-musl",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-x64-gnu",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-x64-musl",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-win32-arm64-msvc",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-win32-x64-msvc",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@types/react",
+        "19.3.4",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "ajv",
+        "6.15.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "async-generator-function",
+        "1.0.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "baseline-browser-mapping",
+        "2.11.46",
+        "Apache-2.0",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "browserslist",
+        "4.30.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "caniuse-lite",
+        "1.0.30001835",
+        "CC-BY-4.0",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "electron-to-chromium",
+        "1.5.515",
+        "ISC",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "enhanced-resolve",
+        "5.27.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "eslint-config-next",
+        "16.5.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "fast-deep-equal",
+        "3.1.5",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "fast-xml-builder",
+        "1.3.4",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "fast-xml-parser",
+        "5.12.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "fastq",
+        "1.20.5",
+        "ISC",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "get-intrinsic",
+        "1.3.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "get-tsconfig",
+        "4.14.8",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "is-core-module",
+        "2.19.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "is-data-view",
+        "1.0.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "is-unsafe",
+        "2.0.4",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "lucide-react",
+        "1.96.0",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "magic-string",
+        "1.5.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "next",
+        "16.5.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "node-releases",
+        "2.0.71",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "ts-api-utils",
+        "2.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "update-browserslist-db",
+        "1.4.1",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "67be133b744dd5bc14dcc2cdaf816c827a297e91",
+    "previousSha256": "61ebcddd723553c18219bae1174135d5b1d35224c02c34980c3b728a30cb1f54",
+    "removed": [
+      [
+        "package-lock.json",
+        "@babel/code-frame",
+        "7.29.17",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/core",
+        "7.29.19",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/generator",
+        "7.29.19",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helper-module-transforms",
+        "7.29.17",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helper-string-parser",
+        "7.29.17",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helper-validator-identifier",
+        "7.29.17",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/helpers",
+        "7.29.19",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/parser",
+        "7.29.19",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/traverse",
+        "7.29.18",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@babel/types",
+        "7.29.18",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@next/env",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/eslint-plugin-next",
+        "16.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-darwin-arm64",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-darwin-x64",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-arm64-gnu",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-arm64-musl",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-x64-gnu",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-linux-x64-musl",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-win32-arm64-msvc",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@next/swc-win32-x64-msvc",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "@types/react",
+        "19.3.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "ajv",
+        "6.15.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "baseline-browser-mapping",
+        "2.11.44",
+        "Apache-2.0",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "browserslist",
+        "4.29.6",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "caniuse-lite",
+        "1.0.30001832",
+        "CC-BY-4.0",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "electron-to-chromium",
+        "1.5.506",
+        "ISC",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "enhanced-resolve",
+        "5.27.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "eslint-config-next",
+        "16.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "fast-deep-equal",
+        "3.1.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "fast-xml-builder",
+        "1.3.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "fast-xml-parser",
+        "5.12.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "fastq",
+        "1.20.3",
+        "ISC",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "get-intrinsic",
+        "1.3.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "get-tsconfig",
+        "4.14.7",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "is-core-module",
+        "2.18.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "is-data-view",
+        "1.0.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "is-unsafe",
+        "2.0.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "lucide-react",
+        "1.90.0",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "magic-string",
+        "1.4.5",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "next",
+        "16.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "package-lock.json",
+        "node-releases",
+        "2.0.69",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "ts-api-utils",
+        "2.5.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "update-browserslist-db",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "repository": "fitimart",
+    "repositoryId": 1364395119,
+    "target": "43974aa3c37de736940d1ed8bb8bb7550186be37",
+    "targetSha256": "683d3d02fd17c619f08921070d223e52d722afe97e0a1eea57d0f1b63bb4c310"
+  },
+  "compatibility": "Respect CC BY 4.0 for redistributed browser data, plus code and icon notices. Keep the separate additional file grant limited to the listed owner blobs.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The archive review includes platform SWC packages, Babel, the XML parser and the caniuse-lite dataset. Optional native binaries depend on the selected platform.",
+  "limits": "Verify the actual Next output and hosted assets. No extension of scope to third-party or user content.",
+  "ownership": "The application and lock retain MPL-2.0. Direct Next, parser and icon changes resolve to 44 new package entries.",
+  "packages": [
+    {
+      "declared": "MIT",
+      "file": "@babel+code-frame-7.29.20.tgz",
+      "integrity": "sha512-ftjFDL2cqMzvvK/x59SijatQjZM4E3T3bPdE7SyLerjEKvoVwQ6KZHGNqadPM75GWCIWNf6oH5HhF+0zP1bVIA==",
+      "lock": "package-lock.json",
+      "name": "@babel/code-frame",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "c4b6d8d975ce2c081866947a394bf6175019819a9d84b762dc966d7eb2d7b794",
+      "source": "https://registry.npmjs.org/@babel/code-frame/-/code-frame-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+core-7.29.21.tgz",
+      "integrity": "sha512-WD4kaNmOSQGaxkOK22xRSuTBuiMmzUkyikrdDB7chb6WGJjhK+WGoKDWzZYMP7cq7/NLKLhRILEjkS04CgDSxg==",
+      "lock": "package-lock.json",
+      "name": "@babel/core",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "a55fd94d5442ae4f94f9c79ca649c27ec1076d08f0783bd2b34bc613be454fcc",
+      "source": "https://registry.npmjs.org/@babel/core/-/core-7.29.21.tgz",
+      "use": "dev",
+      "version": "7.29.21"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+generator-7.29.21.tgz",
+      "integrity": "sha512-XTvECOgxeSxxAn7QIbxC9yVz/FfQ1V3OTu/KXvPMT3oueG3BOHToGVlvRRt2FYV+dXiecxQ5Cc+MbcbQ8QKaBw==",
+      "lock": "package-lock.json",
+      "name": "@babel/generator",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "a776d41ba10d45616f252f110053772f5cae6402a5d780e919c97e921743efab",
+      "source": "https://registry.npmjs.org/@babel/generator/-/generator-7.29.21.tgz",
+      "use": "dev",
+      "version": "7.29.21"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+helper-module-transforms-7.29.20.tgz",
+      "integrity": "sha512-rKaxCI9DAri2gcz+ha+Ck14stgOhrMtJ6GDbh5I2J21YjaR6pjlRG3hCrTmXk0NVmcDJXH0OYQgPanW3k9SI9A==",
+      "lock": "package-lock.json",
+      "name": "@babel/helper-module-transforms",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "96fc5ead1276dd99dd4b4a81bb4d8e23ec73e8e3be64627e934bdea2790b395f",
+      "source": "https://registry.npmjs.org/@babel/helper-module-transforms/-/helper-module-transforms-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+helper-string-parser-7.29.20.tgz",
+      "integrity": "sha512-sPRQqeKNPZPktD7DhGmytVyH0Ay2SSAMww5db18ElaHSYjeQAJU6sDteBQSNRK9lJyOMPReVD5AzsFDAE2vhew==",
+      "lock": "package-lock.json",
+      "name": "@babel/helper-string-parser",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "e3f9a907f126de04a29e329784d070b6a5bac748c7504c75f3111c5e4d80abd4",
+      "source": "https://registry.npmjs.org/@babel/helper-string-parser/-/helper-string-parser-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+helper-validator-identifier-7.29.20.tgz",
+      "integrity": "sha512-k1kpe/n+l8pQW3pgxjRZQbnesfk1DSQpVV7pQ98VEe0EtK4LD79cFg576z6epzA/5WsKv5Gm866TD2tkH2+kvA==",
+      "lock": "package-lock.json",
+      "name": "@babel/helper-validator-identifier",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "b0719b2990bdd59c88990151cfc928b13d76e11fa9c7082541370a908d698c1e",
+      "source": "https://registry.npmjs.org/@babel/helper-validator-identifier/-/helper-validator-identifier-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+helpers-7.29.20.tgz",
+      "integrity": "sha512-4XQ2h72x+yjcaUL1YSrHhd/OOzR5AKC6eIVS1goz1/4oGAMzRAyAiHPUKzHPmia/HWVna43J4IC148e6jEMIUg==",
+      "lock": "package-lock.json",
+      "name": "@babel/helpers",
+      "notices": {
+        "LICENSE": "4be9d87b56a306293223b490c0d0b245e9e94f39884147bf051a6c7b825aeb30"
+      },
+      "root": "package",
+      "sha256": "d237660d0dbf4f8a08dd04ff28e78ea70780739cc90d3c695cceb23edf792a8c",
+      "source": "https://registry.npmjs.org/@babel/helpers/-/helpers-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+parser-7.29.21.tgz",
+      "integrity": "sha512-PBD4t1z/yythmTKxpfqMBzoILri96GfWiGk/oB9N6D9dRdX+8MRgv7SWuS2JKGMgqzPv8OmCRjQndxa0y9km7Q==",
+      "lock": "package-lock.json",
+      "name": "@babel/parser",
+      "notices": {
+        "LICENSE": "2e97627cb278aa7556fb9e8817368302301a595b6c7582512b8d74c57b773652"
+      },
+      "root": "package",
+      "sha256": "e9a8c4d2c17678b0e9b471601ac0ad37cbbed863d39fb804506823a2f2856971",
+      "source": "https://registry.npmjs.org/@babel/parser/-/parser-7.29.21.tgz",
+      "use": "dev",
+      "version": "7.29.21"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+traverse-7.29.20.tgz",
+      "integrity": "sha512-yJWBUn9KwtMmRXwyAd0fSntKcxke1Mre5zP58Img03DpZnp1Rz/w4OFAn0y/7Jz3EaaonB8ENwe68URV8d8Rhg==",
+      "lock": "package-lock.json",
+      "name": "@babel/traverse",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "9e61fb1f331be6648ec67b663bbbf1d4625f418018d3ed7456353f758881a68c",
+      "source": "https://registry.npmjs.org/@babel/traverse/-/traverse-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@babel+types-7.29.20.tgz",
+      "integrity": "sha512-Ba/6lOf3owPUZdMZL2e28M8VRCJ9MTC8Kni0sIdTAneihvp+frPRIuVDBMktmpx2Wpk74ZH7OYQ+SZq+KN58Kg==",
+      "lock": "package-lock.json",
+      "name": "@babel/types",
+      "notices": {
+        "LICENSE": "117da2af0d4ce0fe1c8e19b5cff9dcd806adf973d328d27b11d4448c4ff24f76"
+      },
+      "root": "package",
+      "sha256": "0682b2d4972a93ed325d21f8f72cd05204d8393efce4d32a67be14c63b12b471",
+      "source": "https://registry.npmjs.org/@babel/types/-/types-7.29.20.tgz",
+      "use": "dev",
+      "version": "7.29.20"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+env-16.5.3.tgz",
+      "integrity": "sha512-nbG6LWUHzmaOmclRdHMWDlSUXqnCcYGlnDjSWCWt5YeuKNsRec3GQaBuG6mdK1lDYPnGTm6eurl7qbI4rwadwA==",
+      "lock": "package-lock.json",
+      "name": "@next/env",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "b61969709193f5b78815c07441fdcb38a53a8d63666c6575c6921a0195a31af7",
+      "source": "https://registry.npmjs.org/@next/env/-/env-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+eslint-plugin-next-16.5.3.tgz",
+      "integrity": "sha512-n4h3UnNTOGCuab2o9msLmXKU/mWU8dkUeNzsVdq0tgRBgY3vvhR1W01vE3TfUkqvZdDnLQPd9WW4WjVgGRiqpw==",
+      "lock": "package-lock.json",
+      "name": "@next/eslint-plugin-next",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "023c08ada14993917686ef5f1fb42aeb52e9961f659ef88a384d12b3e0a1f42d",
+      "source": "https://registry.npmjs.org/@next/eslint-plugin-next/-/eslint-plugin-next-16.5.3.tgz",
+      "use": "dev",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-darwin-arm64-16.5.3.tgz",
+      "integrity": "sha512-xo53+fVGnnL/jeFeLj0UvT9b1DV7g7MMok5prtyeyfZTITRXwEJCTZbD1i1GMB/imHrhgdRHoPyo7fZKxmIb4w==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-darwin-arm64",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "3d286fbdb02a8f253d3902024b635b009583bb0209bf97cdf8538e8270f8a266",
+      "source": "https://registry.npmjs.org/@next/swc-darwin-arm64/-/swc-darwin-arm64-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-darwin-x64-16.5.3.tgz",
+      "integrity": "sha512-UvvF2wy1pJ/wWflVN5JyfGv2LZjJis9DkubPA3sEtEs6VQ6iYYycmCo4E90BluPY18QVm6cBgRShrpMAKpzzkA==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-darwin-x64",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "1be04777880d5f60423847300541719bf9e7e1ead8943b4724f618b65e5fc416",
+      "source": "https://registry.npmjs.org/@next/swc-darwin-x64/-/swc-darwin-x64-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-linux-arm64-gnu-16.5.3.tgz",
+      "integrity": "sha512-WkT2WuWhFtTstXYxzg+v3tHkZb/+9ju4+ymnkUfcVGEFq7/gMFHTkgytLeirT8H9F3sHPvruCqIvrjfDoK2zTg==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-linux-arm64-gnu",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "3f45007deda67202767dcab6b264bd7018b9c21f074d8253e5caa3ba8f3d9177",
+      "source": "https://registry.npmjs.org/@next/swc-linux-arm64-gnu/-/swc-linux-arm64-gnu-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-linux-arm64-musl-16.5.3.tgz",
+      "integrity": "sha512-SE6N1V+VNpyubI5A0ubBsFs2KLqyUoGLWdR79Wbm5K1xyzOO/37LbYREyQ+8DZtkZajTqDd0trj/9WMV7NNb7g==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-linux-arm64-musl",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "bbd476d9ec4aab9a9cb5449b142a3ef395d43b8e07ae28f09c29be241e8971f4",
+      "source": "https://registry.npmjs.org/@next/swc-linux-arm64-musl/-/swc-linux-arm64-musl-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-linux-x64-gnu-16.5.3.tgz",
+      "integrity": "sha512-a4NaZ57dpkNJdm82l+tzHht5LzPuM5zlHQ1dQfBAP2WMNSREJc9DGI34QHCHuKb6i5CrrvtG0nyaeTTdZoMLMA==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-linux-x64-gnu",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "8d28ebb05a4e9f4f218dda9bac3ea4ba566322d4aac2947647e27d5111954dbb",
+      "source": "https://registry.npmjs.org/@next/swc-linux-x64-gnu/-/swc-linux-x64-gnu-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-linux-x64-musl-16.5.3.tgz",
+      "integrity": "sha512-fTRp3ylpYTflgPS0mK5JI0zQVpux2wO8plcuXA/NUb1QsvfGejG4uQREWtiGLwYePQy12UL/QbtUEUXPEbCC1Q==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-linux-x64-musl",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "3bfd33339c508fef01713aec6058c77da7bb2677b906919ca90d79bcd6102ede",
+      "source": "https://registry.npmjs.org/@next/swc-linux-x64-musl/-/swc-linux-x64-musl-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-win32-arm64-msvc-16.5.3.tgz",
+      "integrity": "sha512-zcyCKbHd5ICLWYVSxZlbexmkMsnMk0p+1n7/ZU2YiVOQ1A/hYBuxcJJxNBzb+DyTn09hxSpFiO7psgbBT0dxNg==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-win32-arm64-msvc",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "df3c77ea8f5cf1878072e08f22c351fcfa841964827da4969e569660c5e046ac",
+      "source": "https://registry.npmjs.org/@next/swc-win32-arm64-msvc/-/swc-win32-arm64-msvc-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@next+swc-win32-x64-msvc-16.5.3.tgz",
+      "integrity": "sha512-TwnpMTU8jLdN/bPCQpCebVV/8piHpVtp8hbKWoowMWNJnclFgWAgO9kfdqiFTes8E7CofNZSgOL6rgHh8NodUA==",
+      "lock": "package-lock.json",
+      "name": "@next/swc-win32-x64-msvc",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "d17195549ddb990df88a9fa38763ac27b8313286e145c0845313d52c0a1dd7de",
+      "source": "https://registry.npmjs.org/@next/swc-win32-x64-msvc/-/swc-win32-x64-msvc-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@types+react-19.3.4.tgz",
+      "integrity": "sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==",
+      "lock": "package-lock.json",
+      "name": "@types/react",
+      "notices": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "root": "react",
+      "sha256": "861a18d5dfde39cfa5b0c8bc184b856f17f328a51845d614e3ce784a8bedbd0a",
+      "source": "https://registry.npmjs.org/@types/react/-/react-19.3.4.tgz",
+      "use": "runtime-or-optional",
+      "version": "19.3.4"
+    },
+    {
+      "declared": "MIT",
+      "file": "ajv-6.15.1.tgz",
+      "integrity": "sha512-mKs4JNcB+u0Oc33E0AWfBgLCy4SCWKhJHBgpwxem9SwAR4x7AOPWdz/3qhAOQdyNMDMgyE6TttQD7uacwzYj3w==",
+      "lock": "package-lock.json",
+      "name": "ajv",
+      "notices": {
+        "LICENSE": "e85e131fa4ed25538ff1f4962ced1fb6f68b079bd9164a790597a0f30b8fd030"
+      },
+      "root": "package",
+      "sha256": "2c7bd8a325e09eabfa92362e13b3abe07567da173dd321acfe4decfd4e3cfaf4",
+      "source": "https://registry.npmjs.org/ajv/-/ajv-6.15.1.tgz",
+      "use": "dev",
+      "version": "6.15.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "async-generator-function-1.0.0.tgz",
+      "integrity": "sha512-+NAXNqgCrB95ya4Sr66i1CL2hqLVckAk7xwRYWdcm39/ELQ6YNn1aw5r0bdQtqNZgQpEWzc5yc/igXc7aL5SLA==",
+      "lock": "package-lock.json",
+      "name": "async-generator-function",
+      "notices": {
+        "LICENSE": "eab1e270ad6ecc6fdd64f9c149e019633fb6e59b2445002cb33d14f93092c42f"
+      },
+      "root": "package",
+      "sha256": "bd973652f0df84d3d956b8c18a6ad3a88c2796b4e35aa86d0814ce88cf593a45",
+      "source": "https://registry.npmjs.org/async-generator-function/-/async-generator-function-1.0.0.tgz",
+      "use": "dev",
+      "version": "1.0.0"
+    },
+    {
+      "declared": "Apache-2.0",
+      "file": "baseline-browser-mapping-2.11.46.tgz",
+      "integrity": "sha512-Jk24mGVzPSBapc3c6BQYCfVl0utM/TSF2m45rv7N751py9N6Xyfu+gDyAXEUxxREstjLmpCgHq4ucYuQaP9BQQ==",
+      "lock": "package-lock.json",
+      "name": "baseline-browser-mapping",
+      "notices": {
+        "LICENSE.txt": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "root": "package",
+      "sha256": "0cea6a1903da97cc21a0195aa25a8fb8a92ced512c8c101110ab398f77f97992",
+      "source": "https://registry.npmjs.org/baseline-browser-mapping/-/baseline-browser-mapping-2.11.46.tgz",
+      "use": "runtime-or-optional",
+      "version": "2.11.46"
+    },
+    {
+      "declared": "MIT",
+      "file": "browserslist-4.30.0.tgz",
+      "integrity": "sha512-t4ozzUM4hG9tl8A7aKwCVFmXBSbKDkYeduivsnuYQ50ZremInN4uYkxAq4AnwqLxOp03cC4cMf3Dl2VkCxOUEQ==",
+      "lock": "package-lock.json",
+      "name": "browserslist",
+      "notices": {
+        "LICENSE": "21c2679a63d7699c0e644409e2f17d0adbc7a965003feb06b3ff4b833d21f722"
+      },
+      "root": "package",
+      "sha256": "36d259c3fdd389b262a465a540a9bb7f356a5892006ab8724def91847ea38761",
+      "source": "https://registry.npmjs.org/browserslist/-/browserslist-4.30.0.tgz",
+      "use": "dev",
+      "version": "4.30.0"
+    },
+    {
+      "declared": "CC-BY-4.0",
+      "file": "caniuse-lite-1.0.30001835.tgz",
+      "integrity": "sha512-IG9v1v4TDMba/t3JZ1D1z1N+t2WIkFg3OnHbYwKR0tgbFbDK86BjYKUF1tPV4AzSESzvrSEDCPHvNs6oL5oyww==",
+      "lock": "package-lock.json",
+      "name": "caniuse-lite",
+      "notices": {
+        "LICENSE": "fd3a263fe19ed8faa9068b43abaebafc02c77897b0c6fc09abc04bb592e5f16e"
+      },
+      "root": "package",
+      "sha256": "afc931590b2b0ac587355b14f3367ae0726cadf7dc2594e211612ff1f8074102",
+      "source": "https://registry.npmjs.org/caniuse-lite/-/caniuse-lite-1.0.30001835.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.0.30001835"
+    },
+    {
+      "declared": "ISC",
+      "file": "electron-to-chromium-1.5.515.tgz",
+      "integrity": "sha512-WF3ablRiaduQgpJUG2CaaZE/mE9KoJJoe7vbcZ8SgxD1eo3iSEANlgo7UOl34qFxhsFjxq+/9AISR3ySEnrdqw==",
+      "lock": "package-lock.json",
+      "name": "electron-to-chromium",
+      "notices": {
+        "LICENSE": "25ba5c59dad3e0dd8f9540beaa0f0a86a10e3aec35af5fdc8e88c5f6a5c0d8c6"
+      },
+      "root": "package",
+      "sha256": "0ae55bef0decf72c7b7c1e0ed4da714fdc03f0de90a0e2e372c36430db9bcef7",
+      "source": "https://registry.npmjs.org/electron-to-chromium/-/electron-to-chromium-1.5.515.tgz",
+      "use": "dev",
+      "version": "1.5.515"
+    },
+    {
+      "declared": "MIT",
+      "file": "enhanced-resolve-5.27.3.tgz",
+      "integrity": "sha512-2NjfiEb9rnQdwYRribMsOKy+XV7pCs4tMw3Irqmdfw6re4dHxGdTkrbdXH54kdkOy2SOPN191ORPDpWN4K9zQQ==",
+      "lock": "package-lock.json",
+      "name": "enhanced-resolve",
+      "notices": {
+        "LICENSE": "9068a8782d2fb4c6e432cfa25334efa56f722822180570802bf86e71b6003b1e"
+      },
+      "root": "package",
+      "sha256": "c60f583148bb4956bd12d4af987c929f001e17107d6e454f39eb1f3e886be1f5",
+      "source": "https://registry.npmjs.org/enhanced-resolve/-/enhanced-resolve-5.27.3.tgz",
+      "use": "dev",
+      "version": "5.27.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "eslint-config-next-16.5.3.tgz",
+      "integrity": "sha512-MItL1xNBNFF9dakKh/m9JVb6vq767G7nN3YgpWSZ2zohvj6ihlXSrz94r0GUMBGuohEgyM1MxxUgDLNHM96ySA==",
+      "lock": "package-lock.json",
+      "name": "eslint-config-next",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "48801eeb8035d395bb959728c7399f661848017c18d97f67f9a82b627437cec5",
+      "source": "https://registry.npmjs.org/eslint-config-next/-/eslint-config-next-16.5.3.tgz",
+      "use": "dev",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "fast-deep-equal-3.1.5.tgz",
+      "integrity": "sha512-FtbypQDYF6ec2oKHa0VSv9i/6OLyorn5YhL0q72e4VVu8Inec6UaCbRBhvEVluXXr6JO3Y/612ajh9VnS1N2wQ==",
+      "lock": "package-lock.json",
+      "name": "fast-deep-equal",
+      "notices": {
+        "LICENSE": "7bf9b2de73a6b356761c948d0e9eeb4be6c1270bd04c79cd489c1e400ffdfc1a"
+      },
+      "root": "package",
+      "sha256": "5fdbf421ff43044594c3760aec11d09a9d255da5a815097aa842109b2418dbf9",
+      "source": "https://registry.npmjs.org/fast-deep-equal/-/fast-deep-equal-3.1.5.tgz",
+      "use": "dev",
+      "version": "3.1.5"
+    },
+    {
+      "declared": "MIT",
+      "file": "fast-xml-builder-1.3.4.tgz",
+      "integrity": "sha512-BKUAe8H4sxOXpBILAojILqaAyQnqHvBRajhRAO+in9Qojq/4Moq4X3r8e29XcU+0rbyohDkflx7K4QZHtB9gpg==",
+      "lock": "package-lock.json",
+      "name": "fast-xml-builder",
+      "notices": {
+        "LICENSE": "8e75fc0e776c62ccadb8178ece8d3daa9ba7601fb0a49b2dfb0ea9a7a5c0aa07"
+      },
+      "root": "package",
+      "sha256": "6ef0c9c85bfa75b0592d6216f66ecf98eda4e1434bb0c5f0fa4fa90dd71a6319",
+      "source": "https://registry.npmjs.org/fast-xml-builder/-/fast-xml-builder-1.3.4.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.3.4"
+    },
+    {
+      "declared": "MIT",
+      "file": "fast-xml-parser-5.12.2.tgz",
+      "integrity": "sha512-41m7UgssYJpDLS/25I6IS+4ESRp3Qc4MJUKhTKM/nRw9mBvSvu+/VkwAFW7rSrpMNF9ZrEZC3zcZMf7wsgd65Q==",
+      "lock": "package-lock.json",
+      "name": "fast-xml-parser",
+      "notices": {
+        "LICENSE": "7883225d5e84a6bbb9b170c3d891b4bf6d6259cee869c86bd86381a927071745"
+      },
+      "root": "package",
+      "sha256": "050c485e92a1e98e4cf0c3fe9880ba4fbe98af10e7e840c2c4aa089e5c72a052",
+      "source": "https://registry.npmjs.org/fast-xml-parser/-/fast-xml-parser-5.12.2.tgz",
+      "use": "runtime-or-optional",
+      "version": "5.12.2"
+    },
+    {
+      "declared": "ISC",
+      "file": "fastq-1.20.5.tgz",
+      "integrity": "sha512-+dv5giXJKX0KDuv811PTv40wzmuwvan6gane0VJdtiThfHRFUzPIKp+Q9e1kT/oanUDCgj7ppIp8X2E2JWt8KQ==",
+      "lock": "package-lock.json",
+      "name": "fastq",
+      "notices": {
+        "LICENSE": "c3367f6d01a79d368fc4fbb41b3615fcd92f243d6597ab96742f6f976f9325af"
+      },
+      "root": "package",
+      "sha256": "639803a2b1f8121cdddd55696e84f7aa30e1a118b450bdb29c5791199cb1bf33",
+      "source": "https://registry.npmjs.org/fastq/-/fastq-1.20.5.tgz",
+      "use": "dev",
+      "version": "1.20.5"
+    },
+    {
+      "declared": "MIT",
+      "file": "get-intrinsic-1.3.2.tgz",
+      "integrity": "sha512-o5Gl5nl0wVPUgfrwuy7ALBD75jqN3BmAYUmd0+nn5OiRaJByHKuJJBh2VTqny43STuxj3UPsjXnXPzBklwpLYQ==",
+      "lock": "package-lock.json",
+      "name": "get-intrinsic",
+      "notices": {
+        "LICENSE": "39c5ec504cf6bd5cd782a7c695828e09189df79f5d94840e4f08feb97b9fd416"
+      },
+      "root": "package",
+      "sha256": "6fdccf176ca1fcf2320580959b2dfcfc05379d6110c027ca670708a108192c67",
+      "source": "https://registry.npmjs.org/get-intrinsic/-/get-intrinsic-1.3.2.tgz",
+      "use": "dev",
+      "version": "1.3.2"
+    },
+    {
+      "declared": "MIT",
+      "file": "get-tsconfig-4.14.8.tgz",
+      "integrity": "sha512-aqQA2jGYL4N1yJe7hVWK/XqClvOfnRf5xfUU/cvML3TSVv57LBHrpJmFjnH/6WjNYY8K94nwD51VdtpSmIAfLg==",
+      "lock": "package-lock.json",
+      "name": "get-tsconfig",
+      "notices": {
+        "LICENSE": "10c904a49af44409b073532e45a53fd4df19bdf26eaf9afc7917258c2b354382"
+      },
+      "root": "package",
+      "sha256": "746513d47516119fd5158d8f65c1d19227e1b79bd824903cd3f80cf72de5cea0",
+      "source": "https://registry.npmjs.org/get-tsconfig/-/get-tsconfig-4.14.8.tgz",
+      "use": "dev",
+      "version": "4.14.8"
+    },
+    {
+      "declared": "MIT",
+      "file": "is-core-module-2.19.0.tgz",
+      "integrity": "sha512-9RFA8t3DI4yJRmG7MC+rbUmT7pRwW+YdIUdHqSmXgsjNdFNRqqWmlZm8iVxqL6SvuGXFK+MUhGZVPa68KUbZHw==",
+      "lock": "package-lock.json",
+      "name": "is-core-module",
+      "notices": {
+        "LICENSE": "5c496ce5ae47eb8e5ddcaa5e29c27c446a3855b19e3a66991b52f361bed22b28"
+      },
+      "root": "package",
+      "sha256": "9642ff07d4cf9c5ac4c8cfc64bb077861a897a66a887ecf130bf34c253a76b87",
+      "source": "https://registry.npmjs.org/is-core-module/-/is-core-module-2.19.0.tgz",
+      "use": "dev",
+      "version": "2.19.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "is-data-view-1.0.3.tgz",
+      "integrity": "sha512-S6GyzbMh57fT6hRt6C6E9mRQFkt5GFoXjHNb1ZjP07qkaj4QqFuvPtsMDLOy94KcbqlH44x7ikUEOXuRn+c3lQ==",
+      "lock": "package-lock.json",
+      "name": "is-data-view",
+      "notices": {
+        "LICENSE": "166ffde0aa2773f509ba6edb3d0716602e076eb1cb1b21ae50b8262641af13b3"
+      },
+      "root": "package",
+      "sha256": "fbfde3a0771a3c5682d724beeee58881196f1a771782e06c50bc222c55d6276d",
+      "source": "https://registry.npmjs.org/is-data-view/-/is-data-view-1.0.3.tgz",
+      "use": "dev",
+      "version": "1.0.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "is-unsafe-2.0.4.tgz",
+      "integrity": "sha512-H9vAIRrT2wGRwuNu3aj9L7RbsMfNT5tFa0UdnXs+hEedXa6Ai8WiXlqdeRsp6KMrH111S+NwyBlYEwDpSgXhlQ==",
+      "lock": "package-lock.json",
+      "name": "is-unsafe",
+      "notices": {
+        "LICENSE": "8e75fc0e776c62ccadb8178ece8d3daa9ba7601fb0a49b2dfb0ea9a7a5c0aa07"
+      },
+      "root": "package",
+      "sha256": "92a4b57cb7f923dc7f343361d62773608c84ab00579bf27708701f75b3ef9427",
+      "source": "https://registry.npmjs.org/is-unsafe/-/is-unsafe-2.0.4.tgz",
+      "use": "runtime-or-optional",
+      "version": "2.0.4"
+    },
+    {
+      "declared": "ISC",
+      "file": "lucide-react-1.96.0.tgz",
+      "integrity": "sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw==",
+      "lock": "package-lock.json",
+      "name": "lucide-react",
+      "notices": {
+        "LICENSE": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+      },
+      "root": "package",
+      "sha256": "e6b32cfbe9a954664543dbd5ee78e82c8a3e430d47a441423d9c12cb146b784d",
+      "source": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.96.0.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.96.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "magic-string-1.5.3.tgz",
+      "integrity": "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==",
+      "lock": "package-lock.json",
+      "name": "magic-string",
+      "notices": {
+        "LICENSE": "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+      },
+      "root": "package",
+      "sha256": "bbd2916fa62bcec6958021f025dc3de46d0a43689690fe450445c0e0edc41492",
+      "source": "https://registry.npmjs.org/magic-string/-/magic-string-1.5.3.tgz",
+      "use": "dev",
+      "version": "1.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "next-16.5.3.tgz",
+      "integrity": "sha512-B70cRnJcU6bYtTNOp3dA2kQypTQ1hLvqUvKqK/nsuRDXOj6dMpsC3KLk2AFCE3ZAM22/9ZRRbnOkuonQN4k1tA==",
+      "lock": "package-lock.json",
+      "name": "next",
+      "notices": {
+        "license.md": "ee765244e2d59f5234d474f62e0766fa0c8b99af967fdd4c0cb8dcb0c76ea224"
+      },
+      "root": "package",
+      "sha256": "3d2ed912ca104dbcd90d0ee96913fab550f58d49d3c068c1b2603ac6e877b0f1",
+      "source": "https://registry.npmjs.org/next/-/next-16.5.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "16.5.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "node-releases-2.0.71.tgz",
+      "integrity": "sha512-cStaBkGexA4a3nKGgUOEwSMTmRkRtj6KQGFAPpa/erYWTA72Hkc63mAP1pAC+TA96cdXdGbX5mKDojzdqRR1Kg==",
+      "lock": "package-lock.json",
+      "name": "node-releases",
+      "notices": {
+        "LICENSE": "3706296ed611888111ceccc1dff4712844dea4bde0b185c82d718c3b69895abe"
+      },
+      "root": "package",
+      "sha256": "e1194abb7fa6ce52a6b5ba3c04ee28700ca3285de6b9cffba6a70dcada655f3a",
+      "source": "https://registry.npmjs.org/node-releases/-/node-releases-2.0.71.tgz",
+      "use": "dev",
+      "version": "2.0.71"
+    },
+    {
+      "declared": "MIT",
+      "file": "ts-api-utils-2.5.1.tgz",
+      "integrity": "sha512-wscL7l0oyUINhMEGswuaB2APas0nnSyUDSNvesxqTYr4LApo+6f3Q7dMsDKfvKrvBb0SqBqugccb+uJYvnBESA==",
+      "lock": "package-lock.json",
+      "name": "ts-api-utils",
+      "notices": {
+        "LICENSE.md": "76c9d5f5ea942054715c026f33f8717c9e24603196a3737b8899afa216bcbdab"
+      },
+      "root": "package",
+      "sha256": "8856a4395834acf60cb01dbd64821fa271a3e37d77c691bf27837251a52e5bd8",
+      "source": "https://registry.npmjs.org/ts-api-utils/-/ts-api-utils-2.5.1.tgz",
+      "use": "dev",
+      "version": "2.5.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "update-browserslist-db-1.4.1.tgz",
+      "integrity": "sha512-6wmRjs6dnDMdO/Lez70VsBVHFnnKnhH2klppmVds65i3Pf4U93jaxLp789FgG0lJcAdED7bvxPSK5HFDvbMlzQ==",
+      "lock": "package-lock.json",
+      "name": "update-browserslist-db",
+      "notices": {
+        "LICENSE": "9877e90da14aa8c931a1f9d07cc2a20ce119106e5dab1ebb41af865266d0cd2a"
+      },
+      "root": "package",
+      "sha256": "97cb1e625bf94eb7ab5bf2b7efbfbb4cfc1314e56f0d2e7c67d27437f9b15d3a",
+      "source": "https://registry.npmjs.org/update-browserslist-db/-/update-browserslist-db-1.4.1.tgz",
+      "use": "dev",
+      "version": "1.4.1"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/fitimart/compare/67be133b744dd5bc14dcc2cdaf816c827a297e91...43974aa3c37de736940d1ed8bb8bb7550186be37",
+  "supplements": []
+}

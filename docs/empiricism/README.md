@@ -29,11 +29,15 @@ Run `python -m pytest -q` and `python scripts/build_site.py --check`. With the c
 
 执行上述测试和参考采集，输出目录需为新目录。选取个人示例、组织维护项目及归档应用，记录 GitHub 规模字段、所有者类型与主要语言。样本不用于推断项目质量。每个样本正常请求五次，提交变化时不判定两次结果等价。304 也占一次请求。保留部分观测及采集时点、范围。
 
+After Pages deploys the reviewed main revision, run [Anonymous reference audits](../../.github/workflows/reference.yml) from main. Group 1 opens the public site in Chromium at 320 and 1280 pixels, checks both languages against the dispatched commit and copies the installation command. A local preview alone cannot verify the published site.
+
+待 Pages 部署已审主线提交后，从 main 运行 [Anonymous reference audits](../../.github/workflows/reference.yml)。第一组在 Chromium 中以 320 和 1280 像素宽度访问公开站点，核对中英文页面的提交号、导航与复制命令。部署落后于主线时，先检查部署记录。
+
 ## Distribution · 分发
 
 1. Build the reviewed commit twice in empty directories using `python scripts/build_distribution.py DIR` with uv 0.13.13. Run `python scripts/verify_channel.py SHA FIRST SECOND`. The source archive carries the registry and guides. The wheel excludes reference operators and has no runtime dependencies. Test the exact candidate offline with `python -m pip install --no-index PATH_TO_WHEEL`.
 2. Preserve existing releases. Match the new tag to the reviewed commit. After publication, fetch all four GitHub assets anonymously, compare the manifest digest out of band and repeat the comparison against a clean build.
 3. The [Trusted Publishing workflow](../../.github/workflows/publish-pypi.yml) requires a protected main-only GitHub environment named `pypi`, explicit job-scoped OIDC approval, and a [PyPI publisher](https://docs.pypi.org/trusted-publishers/creating-a-project-through-oidc/) for `pfgav`, owner `styayur`, repository `pfgav`, workflow `publish-pypi.yml`, environment `pypi`. Dispatch only from main with the SHA-256 of the accepted GitHub checksum file. Verification runs without OIDC. The upload job never checks out project code.
-4. Verify both PyPI SHA-256 entries, provenance and the public wheel in an empty environment with `python -m pip install --isolated --no-cache-dir --index-url https://pypi.org/simple pfgav==0.3.0` after publication. Compare pip's installation report with the signed publication provenance. Preserve discrepancies. Stop distribution on any mismatch and prepare a new reviewed version.
+4. Set `PFGAV_VERSION` to the published package version from the reviewed manifest, without the leading `v`. Verify both PyPI SHA-256 entries, provenance and the public wheel in a clean environment using a POSIX shell with `python -m pip install --isolated --no-cache-dir --index-url https://pypi.org/simple "pfgav==${PFGAV_VERSION:?set the reviewed package version}"` after publication. Compare pip's installation report with the signed publication provenance. Preserve discrepancies. Stop distribution on any mismatch and prepare a new reviewed version.
 
-从已审提交独立构建两次，逐件比对。使用准确候选包离线安装。正式发布前核对新标签，发布后匿名下载再验。PyPI 工作流仅允许从受保护的 main 分支手动触发，限定 GitHub 环境与发布身份。发布作业只接收核验过的制品。上传后核对两个包的摘要和来源，再从公开索引全新安装。发现不一致须停止该渠道分发，保留证据，通过新版本纠正。
+从已审提交独立构建两次，逐件比对。使用准确候选包离线安装。正式发布前核对新标签，发布后匿名下载再验。PyPI 工作流仅允许从受保护的 main 分支手动触发，限定 GitHub 环境与发布身份。发布作业只接收核验过的制品。上传后核对两个包的摘要和来源，再从公开索引全新安装。使用前文的 POSIX 命令时，将 PFGAV_VERSION 设为已审清单中的包版本，省略开头的 v。发现不一致须停止该渠道分发，保留证据，通过新版本纠正。

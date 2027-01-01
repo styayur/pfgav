@@ -50,7 +50,7 @@ def verify_anchor(scope):
 
 
 def delta(name, previous, current):
-    if current.get("scopeErrors") or not re.fullmatch("[a-f0-9]{40}", current["head"]):
+    if current.get("scopeErrors") or current["head"] == "0" * 40 or not re.fullmatch("[a-f0-9]{40}", current["head"]):
         raise ValueError("file grants or target revision unverified")
     before, after = fingerprints(previous), fingerprints(current)
     changed = sorted(k for k in before if before[k] != after[k])

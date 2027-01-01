@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices"
+    ],
+    "previous": "52c39e2e103522ed9e1077e66ac5e3ade63a262b",
+    "previousSha256": "45f8f05e172d6d348bf93baba756f1a588cdf71180f898bb02868fb55967cf17",
+    "removed": [],
+    "repository": "wumen",
+    "repositoryId": 1490898098,
+    "target": "1a9b5f528de830f7ce7946390f5231964dff3cf9",
+    "targetSha256": "40d0e4f81b2b96a116abebe067903209e23d48671d28832f6dc8f23d5c3cb5c6"
+  },
+  "compatibility": "Keep AGPL-3.0-only for Wumen. Preserve Preact MIT terms. Design references do not convey rights to distribute upstream code, selectors or branding.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The v0.9.0-alpha.1 manifest adds a review command. Preact 10.29.8 remains the sole declared runtime dependency. The new startup profile is test data.",
+  "limits": "No browser package clearance. Recheck converted rules and source-specific obligations on the final artifact.",
+  "ownership": "The third-party table adds margbug01/MyDouyin at a5d903455d as design reference only. Existing filter provenance and the embedded Preact notice are preserved.",
+  "packages": [],
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/wumen/compare/52c39e2e103522ed9e1077e66ac5e3ade63a262b...1a9b5f528de830f7ce7946390f5231964dff3cf9"
+}

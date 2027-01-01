@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "9e6c9296bd403680afba246d2789c382c2484eef",
+    "previousSha256": "be85fa5ebc1bc0b9d5588edda23abb2f142baf7d2bb810f89290e7b162b40dba",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "5eedb974b4a3578fefeac5edaf8a5972759c2205",
+    "targetSha256": "f7c983b52852386e8a12a2a68c1e399e8341e6cd0b823ca34f84afba15a91570"
+  },
+  "compatibility": "Keep the software, specification and historical grants distinct. Pin each replacement review to both input snapshots. Recheck external notices and archive metadata without executing payloads.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "These changes affect portfolio metadata and read-only verifiers. They introduce no runtime packages in the distributed client. The archive verifier uses the existing PyYAML development dependency.",
+  "limits": "This is not an authorization to release, to relicense, or to assume that input review proves the final bundle or network source offer.",
+  "ownership": "The policy records the two additional textbook boundaries already documented in matsh. The scanner reads quoted inline Markdown markers up to their closing backtick. Transition checks reject the null Git revision. No ownership transfer or new license choice.",
+  "packages": [],
+  "reviewer": "Codex, review of the staged inputs under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "Staged Git tree 5eedb974b4a3578fefeac5edaf8a5972759c2205 based on 9e6c9296bd403680afba246d2789c382c2484eef. The tree precedes its own receipt. The scanner records policy/license-policy.json, scripts/license_scan.py and scripts/license_transition.py as full notice objects."
+}

@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices"
+    ],
+    "previous": "5824a24fcfaa95172e64e7164ba88688be977d2c",
+    "previousSha256": "e0cfd5d433e061ec4a14cef2cdbb6b08b866c1ef8d54dac85c935364a6072437",
+    "removed": [],
+    "repository": "pearlite727",
+    "repositoryId": 1478679482,
+    "target": "7bb73dc067173fb2507fc23473ada54162acdee6",
+    "targetSha256": "bcb66686e9b3d8814186b20ed19ccce0653d9c51fc590edb48a983735694a2ea"
+  },
+  "compatibility": "Keep original MIT files and AGPL application scopes. The kinetics-data.js MC-2-2 observations have an explicit CC BY 4.0 attribution that takes precedence over the file default. Preserve NIST conditions and avoid inferring a grant for the NASA collaboration.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The package and lock move from 0.14.0 to 0.17.0 with no new dependencies. Five reference notebooks and the new data and catalogue paths require separate review when packaged.",
+  "limits": "This records source boundaries, not independent clearance of each upstream dataset, notebook output or user project archive.",
+  "ownership": "licensing.json adds research and Techne pages to the application and explicitly separates the data files. Named Zenodo observations, Materials Cloud Charpy curves and NIST measurements retain their individual attributions and terms.",
+  "packages": [],
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/pearlite727/compare/5824a24fcfaa95172e64e7164ba88688be977d2c...7bb73dc067173fb2507fc23473ada54162acdee6"
+}

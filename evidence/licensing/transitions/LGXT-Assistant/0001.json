@@ -1,0 +1,2004 @@
+{
+  "change": {
+    "added": [
+      [
+        "frontend/package-lock.json",
+        "@floating-ui/core",
+        "1.8.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@floating-ui/dom",
+        "1.8.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@floating-ui/utils",
+        "0.2.13",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@oxc-project/types",
+        "0.164.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-android-arm-eabi",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-android-arm64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-darwin-arm64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-darwin-x64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-freebsd-x64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-arm-gnueabihf",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-arm64-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-arm64-musl",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-ppc64-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-s390x-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-x64-gnu",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-x64-musl",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-openharmony-arm64",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-wasm32-wasi",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-win32-arm64-msvc",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-win32-x64-msvc",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/core",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-blockquote",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-bold",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-bubble-menu",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-bullet-list",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-code",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-code-block",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-document",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-dropcursor",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-floating-menu",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-gapcursor",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-hard-break",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-heading",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-horizontal-rule",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-image",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-italic",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-link",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-list",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-list-item",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-list-keymap",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-ordered-list",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-paragraph",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-strike",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-table",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-text",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-underline",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extensions",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/markdown",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/pm",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/react",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/starter-kit",
+        "3.35.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@types/react",
+        "19.3.4",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@ungap/structured-clone",
+        "1.4.1",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "highlight.js",
+        "11.13.0",
+        "BSD-3-Clause",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "inline-style-parser",
+        "0.2.11",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "katex",
+        "0.19.4",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "lucide-react",
+        "1.96.0",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prettier",
+        "3.10.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-changeset",
+        "2.5.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-commands",
+        "1.7.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-model",
+        "1.26.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-transform",
+        "1.14.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-view",
+        "1.46.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "rolldown",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "style-to-object",
+        "2.0.4",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "vite",
+        "8.4.6",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
+    "previousSha256": "8df9a88f907136eab6752f018fa516fb6f00427a5c339df17ed90c7920843b52",
+    "removed": [
+      [
+        "frontend/package-lock.json",
+        "@floating-ui/core",
+        "1.8.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@floating-ui/dom",
+        "1.8.0",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@floating-ui/utils",
+        "0.2.12",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@oxc-project/types",
+        "0.161.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-android-arm-eabi",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-android-arm64",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-darwin-arm64",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-darwin-x64",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-freebsd-x64",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-arm-gnueabihf",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-arm64-gnu",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-arm64-musl",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-ppc64-gnu",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-s390x-gnu",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-x64-gnu",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-linux-x64-musl",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-openharmony-arm64",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-wasm32-wasi",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-win32-arm64-msvc",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@rolldown/binding-win32-x64-msvc",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/core",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-blockquote",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-bold",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-bubble-menu",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-bullet-list",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-code",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-code-block",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-document",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-dropcursor",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-floating-menu",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-gapcursor",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-hard-break",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-heading",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-horizontal-rule",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-image",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-italic",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-link",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-list",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-list-item",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-list-keymap",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-ordered-list",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-paragraph",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-strike",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-table",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-text",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extension-underline",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/extensions",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/markdown",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/pm",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/react",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@tiptap/starter-kit",
+        "3.35.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@types/react",
+        "19.3.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "@ungap/structured-clone",
+        "1.4.0",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "highlight.js",
+        "11.12.0",
+        "BSD-3-Clause",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "inline-style-parser",
+        "0.2.9",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "katex",
+        "0.19.1",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "lucide-react",
+        "1.90.0",
+        "ISC",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prettier",
+        "3.10.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-changeset",
+        "2.4.7",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-commands",
+        "1.7.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-model",
+        "1.25.13",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-transform",
+        "1.12.8",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "prosemirror-view",
+        "1.44.3",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "rolldown",
+        "1.4.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "frontend/package-lock.json",
+        "style-to-object",
+        "2.0.2",
+        "MIT",
+        "runtime-or-optional"
+      ],
+      [
+        "frontend/package-lock.json",
+        "vite",
+        "8.4.2",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "repository": "LGXT-Assistant",
+    "repositoryId": 1362863720,
+    "target": "332d17bc755b2ca47129414fa7f16dc36af347e5",
+    "targetSha256": "f0d7d7427262a5f0c5729894b7068d86b4e441db43f3e8f652ceda708e88a24c"
+  },
+  "compatibility": "Keep BSD-3-Clause highlighting attribution and the editor licenses. The ttkbootstrap metadata includes MIT and Apache or BSD conditions. Retain its Bootstrap icon notice. Do not infer that optional native bundlers ship in the APK.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Rechecked 66 added npm resolutions plus three Python wheels. Flet supplies metadata without a wheel license file. Its Apache text is recorded separately at upstream tag v1.2.2, commit 51d7583b.",
+  "limits": "No statement of APK signature, transitive Python completeness or actual Flutter bundle coverage. Mobile manifest license remains unspecified.",
+  "ownership": "The frontend refresh includes Tiptap, ProseMirror, highlighting, KaTeX and Vite. The mobile declarations and requirements agree on Flet and secure storage 1.2.2. Desktop ttkbootstrap moves to 2.2.12.",
+  "packages": [
+    {
+      "declared": "MIT",
+      "file": "@floating-ui+core-1.8.1.tgz",
+      "integrity": "sha512-ICELHXRERaMRzWhB8/3NbOyS+2C/bCmb1xblaZnXoI8Uv5L1vRLtw7ZHKKWC3OXstsWfBxQQRYFWnJbE4pR1lA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@floating-ui/core",
+      "notices": {
+        "LICENSE": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+      },
+      "root": "package",
+      "sha256": "62d8a3d74357f24e96cd24d80252845990fe2190ffb2e249dfdf2e44949947df",
+      "source": "https://registry.npmjs.org/@floating-ui/core/-/core-1.8.1.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.8.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@floating-ui+dom-1.8.1.tgz",
+      "integrity": "sha512-KNnegGZCJPfvsRRI8EdkX2iV2VLeUgpRg2H7kN4a7YlYLHP1bT3KtN9PDMVdHRbKVSNiZTtyo+fLuVWFJ+RvxQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@floating-ui/dom",
+      "notices": {
+        "LICENSE": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+      },
+      "root": "package",
+      "sha256": "9fada4e4a25c4dfc35ac9fcdc2cfe9c08327a8a6cc3ba87882d6edb0bd9218b5",
+      "source": "https://registry.npmjs.org/@floating-ui/dom/-/dom-1.8.1.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.8.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@floating-ui+utils-0.2.13.tgz",
+      "integrity": "sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@floating-ui/utils",
+      "notices": {
+        "LICENSE": "0e4c9a9b6c71019cbbea3bdc20b01223110a9035700f9c960c8fcbf78c2325ce"
+      },
+      "root": "package",
+      "sha256": "805b5b147def2463b1166c8e18c1b5556a1fe63c2c66dcd0259891019b2b722b",
+      "source": "https://registry.npmjs.org/@floating-ui/utils/-/utils-0.2.13.tgz",
+      "use": "runtime-or-optional",
+      "version": "0.2.13"
+    },
+    {
+      "declared": "MIT",
+      "file": "@oxc-project+types-0.164.0.tgz",
+      "integrity": "sha512-1JjEcP70HexWwqyVcprAljkmeuPuX455ayiUrqnbXEt3NeN/N0+qxCkln3Gywccyd625TfmrqY3nwoLyKO6r6g==",
+      "lock": "frontend/package-lock.json",
+      "name": "@oxc-project/types",
+      "notices": {
+        "LICENSE": "95ced5ecf1133fbf41d409b5555c86c344f83f3b019926057ddbc07cfdcc27b3"
+      },
+      "root": "package",
+      "sha256": "b569ed89db8a90d909538ab3c866863077691250f64ea965092dee25f9c6bdad",
+      "source": "https://registry.npmjs.org/@oxc-project/types/-/types-0.164.0.tgz",
+      "use": "dev",
+      "version": "0.164.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-android-arm-eabi-1.6.0.tgz",
+      "integrity": "sha512-YMjMgmqf/nk+tzo2uKPmggduG4Ep9PU55Q9neFpo1b22ptLEl0+Ojww4pPh9uFaI7En7ylfX/RUh9WU6RBGq6w==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-android-arm-eabi",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "0ca33b4604dc0f87e85f9f5fbe872dd18b391004a2921154206846626cab713b",
+      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-android-arm64-1.6.0.tgz",
+      "integrity": "sha512-Arp/Q73KCgnKzor/mYxJe7+Ev3d6aO+hdkK18DdILNRANJ+13MuE5GW6b1msPa56Glselr+WIIMIgvWswbGuMg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-android-arm64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "e98d2f58af109c09d2783e6955d5b3f264d993250be3045b60d7407e48f75028",
+      "source": "https://registry.npmjs.org/@rolldown/binding-android-arm64/-/binding-android-arm64-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-darwin-arm64-1.6.0.tgz",
+      "integrity": "sha512-kUcrlr6013TFzjkM4tcZfPFRERTn2RsGgrOjdxCCPrp1Qnx1DXN3fwAQDAtfO7i2KzpzcnVc90YSeI3/8KHGhQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-darwin-arm64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "781a3eb20d1b3b3a5a41e60987e44678ab0486b3c0fadbfbe7a8ebb32b8cf84d",
+      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-darwin-x64-1.6.0.tgz",
+      "integrity": "sha512-3yNPT2FTwiEBdkevHdXKtP8a0Q6voIUrSQFPEoljKSPJYEUZybGKkWM1sOxbkpC7MxGKEfx7QjIZN0Fjd1KQWA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-darwin-x64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "16eb28bf685f6bfe8e29f4ddcfcdc6ae63e5da57bd17079a6bacb75a79dc2d80",
+      "source": "https://registry.npmjs.org/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-freebsd-x64-1.6.0.tgz",
+      "integrity": "sha512-76kz89+iJAc5BsCB9/l1+uD0/OcTAEs2sfYD5chqZzYI8Ndpt8omRYrh5PkXfx7ZGtdLj/0QAPOSvMEKiTnVYA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-freebsd-x64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "d18b5994cab16dc7a970aaad259b0dbb89538439a2c2e3fd689232018ed33f5d",
+      "source": "https://registry.npmjs.org/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-arm-gnueabihf-1.6.0.tgz",
+      "integrity": "sha512-8cKhSRoBx+lZlsSC2wLmxFYRZTdhFL9i2nbmX7X87yV3q0684LJuV/BGLXfegeLq5UDY4I4aaEiMkx3hRaZhlw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-arm-gnueabihf",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "621a285202f2c4df8e2a358f8960c48ee58fcef11ea080226b2ed11fd7c5eb04",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-arm64-gnu-1.6.0.tgz",
+      "integrity": "sha512-UqQU5+Sb1Pz69Owl0aOWPFy0d1n3HAKM5aVATw2nH3IpoZkfMi96p5vJRtjJxEPfPRaA3v5Kdku1ExbeM7lG0A==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-arm64-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "eb68bf9ec4a2f57eff9db36695e5b38ec66abdae30653fc69bcabe418b3534f8",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-arm64-musl-1.6.0.tgz",
+      "integrity": "sha512-i1FzHA/zY03Ri01exOVOjfDEGn2agbJFWcVjUdr13dGHfoLk6L4O/sN/3eyBBhtFJkPamKYols5Z2fIFk7GonA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-arm64-musl",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "3817e0daefd536fb38dc4aa3e662a0823c79002d26ac3df34e954717c37e1a30",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-ppc64-gnu-1.6.0.tgz",
+      "integrity": "sha512-2Yj9aJhXZUXjg832eLgdqx1MFqsLWLC0285bJOPDk8xywNaDMqUo+hDhglwDA0/sj25U0RzB7wGZBxbHGWKxug==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-ppc64-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "5d59ba1c6361cc9a647a57df0354768c23e9a9b7b3a7d3c55dba962a2d5c655f",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-s390x-gnu-1.6.0.tgz",
+      "integrity": "sha512-t3ULUwmiMOnCY/g7FlqGJMbjiNZ0L0JcwD9LKQfo+UOVgC2EYStbptS7E0CkyquNAv1RuVISfLgjkLyNo9KIlw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-s390x-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "d1914692abae1ba57bd82ca2ab144a4ea0e48bb839605a9cb700a2f1f0429d4b",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-x64-gnu-1.6.0.tgz",
+      "integrity": "sha512-Y9Re7e4aVfA/lfgVMbbMb9+D2d4kZzqnIz1EpfM38anIuz2fE1TkJt+143oXY7qvOk+lyVBxljBXWaWRdUZlCg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-x64-gnu",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "97606633c6deeef887d05b9a2a0f82342c731a4f57821b104f0e26a9c5f93692",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-linux-x64-musl-1.6.0.tgz",
+      "integrity": "sha512-OxehJv+vK1JmD950aDJ60SdunzRWgXs3CEu0L7TSObEN9KLfK6ivszN2t7U+Yyd5oFK7ltkkfd3IAdio5triJw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-linux-x64-musl",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "a31decd4ca176b045d0f6ac2cbc825c000e2b7fa84427f1ae21353310aa7bcec",
+      "source": "https://registry.npmjs.org/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-openharmony-arm64-1.6.0.tgz",
+      "integrity": "sha512-RaxEZO6i52uiwpySyPtHtt+5piyxCGuK+3wKiR79rYpEa8S0/4ckQ4589m8yhRZuRWuZo8JsmfhT/LDF8GbLCA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-openharmony-arm64",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "a8ab01c30801e80557de340bc042e9a2b1fc18257c710313678bb9e92f08a2a1",
+      "source": "https://registry.npmjs.org/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-wasm32-wasi-1.6.0.tgz",
+      "integrity": "sha512-YNbCfRtylAMEQkflmrQoUXmkmJ1lURu/Fm7SWHw3Pb3ZRhnFiOc4Ma+57/qHGF2tiQfOW/3J7gUk6xHpzw1Maw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-wasm32-wasi",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "91026d884e3781fb2b2d73ccbda0105da4ec8586ffc2dcc305c2b1c7d201f75c",
+      "source": "https://registry.npmjs.org/@rolldown/binding-wasm32-wasi/-/binding-wasm32-wasi-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-win32-arm64-msvc-1.6.0.tgz",
+      "integrity": "sha512-8sFFBSzh/1HOH31mK2lvjVKsWB/nWS8SpxV/WmaJEsvhr2xQ4umPknatY2vDVPlq/L8om65dGZyRDlnz5gwD1Q==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-win32-arm64-msvc",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "ca6c085b084b27d2f3d20e24ea78bc70fed2792941af3e94fe736852aef9c925",
+      "source": "https://registry.npmjs.org/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rolldown+binding-win32-x64-msvc-1.6.0.tgz",
+      "integrity": "sha512-LQWydeQypYkdXkFeOVqhzvqajAsiVGaUdwOSa4lojwYv17SNCpelIPhLeTiZt3suqe8SEk1toilbAw77g3pRAw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@rolldown/binding-win32-x64-msvc",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "0db6ab428b4d5de863eadfa4e3452f2fcabdc6ecb220591814c6cd1995846f6f",
+      "source": "https://registry.npmjs.org/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+core-3.35.3.tgz",
+      "integrity": "sha512-19yPUOZOP9lw3Jyok97qTHFM4mFgan7RoNmT8HXo4aPiH66opOzTSPDMwKhCkUBnDuS5/GEH9kjD8E8AFThXRQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/core",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "b07067dbffcb886dec31f9b7b6f781494b1f48cc44371ef9dac04fd9a0e47e62",
+      "source": "https://registry.npmjs.org/@tiptap/core/-/core-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-blockquote-3.35.3.tgz",
+      "integrity": "sha512-qkdphFSgYENgiBF1o8YQ514b70v7Dj5DC7eZXInnkxORl76iKBc0Oz2/Hqj3JfLsAJR1dqwVRAwo/s5j6P26LA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-blockquote",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "6013604f7614826b34caffc53516da68ef8f80277720d7591d40109a269b1baf",
+      "source": "https://registry.npmjs.org/@tiptap/extension-blockquote/-/extension-blockquote-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-bold-3.35.3.tgz",
+      "integrity": "sha512-462Ltz2x7UarED5Zr+mKc4oa4Jk6UrPsPdjvv0RrnhGwvIc76cLULMojZFfuagPXeIGjAGV5boRWmeSVNr1ggA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-bold",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "4c510dffbf3fad7bcc963426b824643dd541aa779854318a760a891a32d0a87a",
+      "source": "https://registry.npmjs.org/@tiptap/extension-bold/-/extension-bold-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-bubble-menu-3.35.3.tgz",
+      "integrity": "sha512-U7PSIwF7g/S/IjaxffPixFXch5amy0vrusM8E8Mb4hjJeLbT/ONv0R3Q+rj+3Woql7wcD6DE3kAAM/gY1jwM3A==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-bubble-menu",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "7fe200d6ef2c43881fc5cc0e307d8bf73affa0b108df1eb3ff0625b1d48a0f90",
+      "source": "https://registry.npmjs.org/@tiptap/extension-bubble-menu/-/extension-bubble-menu-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-bullet-list-3.35.3.tgz",
+      "integrity": "sha512-BAFJVagHT/SOLi/7qWQCpS6urOD3+ZvccKVOZ7YEBD9bmYE8MqtRDCu274J/WefTxHtiM1NzmHICnA/OFyFevg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-bullet-list",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "2e0342032e3e079a332b0dd33984c24e4960e611b6df325a1aa3e11003898cdf",
+      "source": "https://registry.npmjs.org/@tiptap/extension-bullet-list/-/extension-bullet-list-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-code-3.35.3.tgz",
+      "integrity": "sha512-EHo7wJ0Jlzf/4pmBRtzB22F2cPshuzinZdIwPaezUq+em7JWLDjHewYH2tKg+nyph5QvrBLBrz1OjYt4SVMVjQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-code",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "7b8534f9ec29a39543551579542dfa3bc8c6173e2ecc49d761b4ba19db8cd8b3",
+      "source": "https://registry.npmjs.org/@tiptap/extension-code/-/extension-code-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-code-block-3.35.3.tgz",
+      "integrity": "sha512-jRv53z5KjR9OvQSLMhBWGmYcSasAU2DIGCH3B0mAl/YR7dfvooo2djrbbsaV5w2X2uQGge61sXMYsVgseBgP8w==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-code-block",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "3a83c5d6f25a8179b686200fe87d2f49e5fd2a49cbdde0c687d42e1f662663c6",
+      "source": "https://registry.npmjs.org/@tiptap/extension-code-block/-/extension-code-block-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-document-3.35.3.tgz",
+      "integrity": "sha512-vfWnaRDLfMWyc4L4FeqN9zsbXIXkUVnlpMzJ4bWuwS/awYveYIO1XIMxwpcRNHSdCyfc5DxNcIN1lS5Cny+Vhw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-document",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "75f79c0b92714de7e0d033a850d35869f812582f08761b2d7c255129c917f0ed",
+      "source": "https://registry.npmjs.org/@tiptap/extension-document/-/extension-document-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-dropcursor-3.35.3.tgz",
+      "integrity": "sha512-H8LJSLc/ytGH50Dv09hYILe6Dbjkw2lqtgA89SPodS8MFcZhfESWF7vS/ymxYU8bYl53o3/jrCLaO+hC9hz+fQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-dropcursor",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "7519b1765379e7d6bfe82337ef1c22354ee6f56a5218722b868c431eec8610f5",
+      "source": "https://registry.npmjs.org/@tiptap/extension-dropcursor/-/extension-dropcursor-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-floating-menu-3.35.3.tgz",
+      "integrity": "sha512-Lu8Y91DPQ8VwuoGmyB3eNOFRQVKEBNoIN+oEjLtCgp/FwYbredTpWxYRFUYTpWP5gdyd2dSPBO9v5slE25Ly0w==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-floating-menu",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "67d0a46d2f345e58f6a45aef7d8b9d645a5f9baa539c126691b98b18b44803bd",
+      "source": "https://registry.npmjs.org/@tiptap/extension-floating-menu/-/extension-floating-menu-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-gapcursor-3.35.3.tgz",
+      "integrity": "sha512-IJFgGC8P+VYa9e2gawTJmoK477GGQPkCeSQg7LGiamK4NHsmRlu/T6qKeeFxpm6r3wmReZGAb19mDhn0t58h6Q==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-gapcursor",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "68269015517c61d95bd50fdf2816696554fbafd0f309eb76256d462e979ad058",
+      "source": "https://registry.npmjs.org/@tiptap/extension-gapcursor/-/extension-gapcursor-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-hard-break-3.35.3.tgz",
+      "integrity": "sha512-P/v1e305qLrpDjMlT+p3SiapSfC4Kf9cdvytga+du5IE6QNNu1BvpYCjoPzn2+a/nbOIsGMGWLRA9ccTw1FKLQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-hard-break",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "b746f0493a56e61e5739854372eae4d22fd48860ed19e56875a1ae6ce97245f2",
+      "source": "https://registry.npmjs.org/@tiptap/extension-hard-break/-/extension-hard-break-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-heading-3.35.3.tgz",
+      "integrity": "sha512-Uxnnt2k0yDU+n7t7Ir9ph3qqFmEIAskJTwNc4e4iB3RjxRMuv+Jcc304YIZW8LXXT68v78VA9uq94qKK1QpEAw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-heading",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "c71de26a40d48bba136cb44e472f9e5395811291d2fbb9b240411079e47cf228",
+      "source": "https://registry.npmjs.org/@tiptap/extension-heading/-/extension-heading-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-horizontal-rule-3.35.3.tgz",
+      "integrity": "sha512-UVbduWvA3tqhu/fQqHrfEG8VrC9YxhKXj5tZjHM/hxhL2kCNEajP3l25KW5BL80Tb3JK5wf+83Jtv9zWGo2BjA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-horizontal-rule",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "0b4b99b3610865f3401255754c2c588d91148779e3c0f4a4ab7ea20e0709bc5d",
+      "source": "https://registry.npmjs.org/@tiptap/extension-horizontal-rule/-/extension-horizontal-rule-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-image-3.35.3.tgz",
+      "integrity": "sha512-7nEwvMGTmLEkhTHP0SVLhL8e8uS0VIFjbNcE6YUhif96tOS95AVYitlyqBb0LB7Inl8f7Juhm6hzSTvZr5c3+g==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-image",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "3596d074222a927cc266cc71d43f4e25b664c1d43f7a2a5b3edecd9284ba2f42",
+      "source": "https://registry.npmjs.org/@tiptap/extension-image/-/extension-image-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-italic-3.35.3.tgz",
+      "integrity": "sha512-22dQ/mK6wa81lICPfJnd8XRXjZUix+uZDrOo7B6eg3G9enuPbwEhXVvKr97vcN25Fqa1XitV6L4KgpMnEsKkXQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-italic",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "4c23765f80c75c47e0eff3576af752d97b7da3340d95a2d26079d64d12fb5687",
+      "source": "https://registry.npmjs.org/@tiptap/extension-italic/-/extension-italic-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-link-3.35.3.tgz",
+      "integrity": "sha512-Yb9l2EqH0Mu475m/bvnUVBWXo/ZQrmi3ZAco0jAOlVflwZ03/XHIQs3i5n43UUufuYSAyiiKdYDYy02tiQ0JoQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-link",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "2fc4158cccf12c36f680521acbdb442f96570d974e9c564a31a1663d6b31aa7e",
+      "source": "https://registry.npmjs.org/@tiptap/extension-link/-/extension-link-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-list-3.35.3.tgz",
+      "integrity": "sha512-+RbNb7rUN6lPBQSudFlTlCjr+uY0aWF37mnCRBQ6hKmHW/k5zUZzXmOBOu/nPnSUSpJyMVR6aHBkBC0tU6E6PA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-list",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "a5f0b51adca45722077108868d1f560d739f1fee933bc16020dac5104dfa1a96",
+      "source": "https://registry.npmjs.org/@tiptap/extension-list/-/extension-list-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-list-item-3.35.3.tgz",
+      "integrity": "sha512-2oPpCjmjjEwZBP6TQCQkws7BIEFILoH16E1c8q9ngTTAq34Vo5p1USi/MMM4Kp4tI6K+97GDXgQOEb89x7YO9A==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-list-item",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "049ec920fa5e1481c9bf0751757d2a639df6e33a85af54ee459317620c16f721",
+      "source": "https://registry.npmjs.org/@tiptap/extension-list-item/-/extension-list-item-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-list-keymap-3.35.3.tgz",
+      "integrity": "sha512-9woalZJOHSyD+Zpe9UD7VjxTgmFdyMhsC6TnaHLkNqJnL/Mmp7wt1WkjJE82HXQzElBSQKuzcp3wtVXMUC/9JQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-list-keymap",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "0f707ad3a6a11b962a822d5da54c1ce19ad68c55cf0de6cccec88d5f37370570",
+      "source": "https://registry.npmjs.org/@tiptap/extension-list-keymap/-/extension-list-keymap-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-ordered-list-3.35.3.tgz",
+      "integrity": "sha512-GPU2HCYJgH+HwcMwX2AVMlKwZQi9tmT8HGI0kohAcF3rEDX0mKOSQX0MWGljJDyYV9YFpw/hYD77Zjof62DqDg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-ordered-list",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "c293367970d6a96310cc2e2a9c5764b886a43d5f4e646ada07f9c7c43376c3d4",
+      "source": "https://registry.npmjs.org/@tiptap/extension-ordered-list/-/extension-ordered-list-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-paragraph-3.35.3.tgz",
+      "integrity": "sha512-k1WtcSDCNqnSI2ceuIaXdnQqirQ/My4bajCfynVKL1Jpjr4Tm0Wk/C9+ul7yQeolcr1nYJRAXp3Dyh9q3HX8Ew==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-paragraph",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "94f59154337e6c63e6fbb1448f68a21819fc376058550379f630aae5fd71e30b",
+      "source": "https://registry.npmjs.org/@tiptap/extension-paragraph/-/extension-paragraph-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-strike-3.35.3.tgz",
+      "integrity": "sha512-w+sAF+0DKTTYpigcSysjCeZ6/aw6RLexIybp9NUJg/hKugOU5Xb05ZpeUyFCWl1OkZICsqkTPPnL/kTmNtKhnA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-strike",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "f83dc556650b95f2dee3154bcd3337fa4277c3f4779a14623b639147a129e4df",
+      "source": "https://registry.npmjs.org/@tiptap/extension-strike/-/extension-strike-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-table-3.35.3.tgz",
+      "integrity": "sha512-4egBl/+g5c3+QVNtH0r2X+U6WflDEEB/Or0FDs+48JXa4zwUi0wL+108y6gPHqYYZz5FyWop1Kg8NmaFOkC9qg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-table",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "fdbe0ff442953bb603be12ab9a65bf35b86a83beb3c33c31749ace236e0f4768",
+      "source": "https://registry.npmjs.org/@tiptap/extension-table/-/extension-table-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-text-3.35.3.tgz",
+      "integrity": "sha512-WpF8yYta1vI1S7EooFEbfh1A+OMmxfnLBogVOg0oMpvdF7joxikUb0RdMQ7A20tiFTERvzdhPx9irPXMSFvr6g==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-text",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "594c8f8888ef417e9f4c2141e9313a9380b9b701874e9a5e3b727c520f138f1d",
+      "source": "https://registry.npmjs.org/@tiptap/extension-text/-/extension-text-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extension-underline-3.35.3.tgz",
+      "integrity": "sha512-1lP5TZil1Kbf4PmHYFKgKdCt0HguHUxaDtOot7IFJp5SY1iuyVowuamvx2EwAdSU+QYt3AzW6xK8JmaDFYPCMg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extension-underline",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "9483b613fb78c156e3a25123f1d268c7cbe78ba998994c4d7ee31e4ffe6d3626",
+      "source": "https://registry.npmjs.org/@tiptap/extension-underline/-/extension-underline-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+extensions-3.35.3.tgz",
+      "integrity": "sha512-BE1WnssGBAmpRmJjsigauAImV29TQu8Fm9ovZrQv9MFLCg894Tefc7kPanhCvHfKm/gAP1ulHh7erynynCYgsw==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/extensions",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "16af1574c8464d23a0b61144da67ebd1bbef52d5f5e19ae41694bfc9a6abc52d",
+      "source": "https://registry.npmjs.org/@tiptap/extensions/-/extensions-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+markdown-3.35.3.tgz",
+      "integrity": "sha512-rnNin+LBMgZBk1mT3iQ9SLs9K7NK7X704iq1YTkLLJ/wDQsSiShBv0ZO8L9JLt1BEnO0fRZcTc3imZllEpyjNg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/markdown",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "32ddd7aaf1390d10d0a60692b664dbfa0dc8dbd151d25321fb8c94394b1179a8",
+      "source": "https://registry.npmjs.org/@tiptap/markdown/-/markdown-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+pm-3.35.3.tgz",
+      "integrity": "sha512-4zKEl6cjLywBCx0cgoEIswka2DzSFJLdYITWdcuGFJGo+kgIt+FqVaNgN/IUesW9Qbfl669JNEdELKsbzFwaHg==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/pm",
+      "notices": {
+        "LICENSE": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9",
+        "THIRD_PARTY_LICENSES.md": "eabc218716e37c2439772ed9133ac7ac1e593b6a5c60370dc1295282c93c9b09"
+      },
+      "root": "package",
+      "sha256": "3f2d61462c00d96dfa32094d39888c05801342b69fafd2ceb84bbb759c840318",
+      "source": "https://registry.npmjs.org/@tiptap/pm/-/pm-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+react-3.35.3.tgz",
+      "integrity": "sha512-PQ8bCpfEddvU9rbJG24N9Pr0ijOV8vsh2Qm2qvOSO9Ppn8DxWrmLzCNI5HqYVv/anjPrOQZ5cCbnwHs7XTsbdA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/react",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "5d777a864661c1a2910241727268b17d807e1b248343634e632c754a3faedf3a",
+      "source": "https://registry.npmjs.org/@tiptap/react/-/react-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@tiptap+starter-kit-3.35.3.tgz",
+      "integrity": "sha512-0cd72+ObEXmJHpnbuEuS76YGz208gIjT95jL/LjlkhV/YH4snWYBIbaM1RVCNjOz7oHGnQ+T4vYnt5iZE3XlWA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@tiptap/starter-kit",
+      "notices": {
+        "LICENSE.md": "c96e5ecb55ac593157ad1d21d1f44a611187f494a0f04c235a1ae692c88d6ba9"
+      },
+      "root": "package",
+      "sha256": "18bc5e93e03eaf0a5042750689482e14fb9af777dda7311b29765ea13f2d4070",
+      "source": "https://registry.npmjs.org/@tiptap/starter-kit/-/starter-kit-3.35.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "3.35.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "@types+react-19.3.4.tgz",
+      "integrity": "sha512-T+yZThgNTZ3fbdj82vUZZMO8JtHd6YiHXHhd65LkIyi8wrWmc3rMXgQsFM0M7AqNqkr+A0Yvvg9+Do6MlK5GbA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@types/react",
+      "notices": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "root": "react",
+      "sha256": "861a18d5dfde39cfa5b0c8bc184b856f17f328a51845d614e3ce784a8bedbd0a",
+      "source": "https://registry.npmjs.org/@types/react/-/react-19.3.4.tgz",
+      "use": "runtime-or-optional",
+      "version": "19.3.4"
+    },
+    {
+      "declared": "ISC",
+      "file": "@ungap+structured-clone-1.4.1.tgz",
+      "integrity": "sha512-Xbfi8Fb8nlnv2fxnjYiTB2lBaeXxMK6v7n+mQsSAZ6F1I8GA8Bv5j01/rjIPswXU2tRL34ZdWBqMYDpGxPpNcA==",
+      "lock": "frontend/package-lock.json",
+      "name": "@ungap/structured-clone",
+      "notices": {
+        "LICENSE": "dc6d4961d8b6ee747231582ae9c53ce1d66bf76bc9f5a28f554c0e97210953bf"
+      },
+      "root": "package",
+      "sha256": "d5c7ab840bf17cba5760ef76e2ae5aef745a88da1dcceb3d98688bb67b0544eb",
+      "source": "https://registry.npmjs.org/@ungap/structured-clone/-/structured-clone-1.4.1.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.4.1"
+    },
+    {
+      "declared": "BSD-3-Clause",
+      "file": "highlight.js-11.13.0.tgz",
+      "integrity": "sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw==",
+      "lock": "frontend/package-lock.json",
+      "name": "highlight.js",
+      "notices": {
+        "LICENSE": "6c081431591d9df696c82dc598fe1423765b8a299b200ed00b281afd0f64c490"
+      },
+      "root": "package",
+      "sha256": "5bf3421e28736e40c988eee2a50d449a1d5827d98fd5106bbcef6a028bd9e449",
+      "source": "https://registry.npmjs.org/highlight.js/-/highlight.js-11.13.0.tgz",
+      "use": "runtime-or-optional",
+      "version": "11.13.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "inline-style-parser-0.2.11.tgz",
+      "integrity": "sha512-3/nbHFzf1mNvNFGNHTRcBzNfoWCn6m388jFVDIn3clSp09NRhvN51skXZ7En4CFL2VuJQOseuBHiWdm8JHuaww==",
+      "lock": "frontend/package-lock.json",
+      "name": "inline-style-parser",
+      "notices": {
+        "LICENSE": "395c95f20598da653ff1eb1cb9d74947c7fac689697147f1d192fd0242a0e635"
+      },
+      "root": "package",
+      "sha256": "ee137eab06daf8ffaccc67d14ab7592122283ba920ebafa5eed69969e9b7d84a",
+      "source": "https://registry.npmjs.org/inline-style-parser/-/inline-style-parser-0.2.11.tgz",
+      "use": "runtime-or-optional",
+      "version": "0.2.11"
+    },
+    {
+      "declared": "MIT",
+      "file": "katex-0.19.4.tgz",
+      "integrity": "sha512-A6BFAST8DIJsneMOcyX59AYfUi7CMul1Mr37YVBLGtXNaSvhY0LBLZPffzlrLtWz2eAtV2DYrR6RkK1rvq2aXw==",
+      "lock": "frontend/package-lock.json",
+      "name": "katex",
+      "notices": {
+        "LICENSE": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+      },
+      "root": "package",
+      "sha256": "7f8e10ce07b7eaf55bbe41e2e10e936fccbd153b936215c6cbf8b58f3ac4e9e7",
+      "source": "https://registry.npmjs.org/katex/-/katex-0.19.4.tgz",
+      "use": "runtime-or-optional",
+      "version": "0.19.4"
+    },
+    {
+      "declared": "ISC",
+      "file": "lucide-react-1.96.0.tgz",
+      "integrity": "sha512-ctA7nWIg+xWPGZZDZbvoQuwelmaE0jFLu4NDujKRCLvIH49gV7K/IC0ed+B45YeKo3Gxkd7cEnbups/9k07hhw==",
+      "lock": "frontend/package-lock.json",
+      "name": "lucide-react",
+      "notices": {
+        "LICENSE": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57"
+      },
+      "root": "package",
+      "sha256": "e6b32cfbe9a954664543dbd5ee78e82c8a3e430d47a441423d9c12cb146b784d",
+      "source": "https://registry.npmjs.org/lucide-react/-/lucide-react-1.96.0.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.96.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "prettier-3.10.3.tgz",
+      "integrity": "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==",
+      "lock": "frontend/package-lock.json",
+      "name": "prettier",
+      "notices": {
+        "LICENSE": "b0f2417199889f1c0d28ec4e0244eacf1a15de5819d61f641dd7d8f45153ac9c",
+        "THIRD-PARTY-NOTICES.md": "5321c18612f8d72985609157ad87017df9d344619cb284126611b50a371046f9"
+      },
+      "root": "package",
+      "sha256": "ffa3b7561988ecf005bf73684c2a04364470f11c8c12834224bc8915d797467c",
+      "source": "https://registry.npmjs.org/prettier/-/prettier-3.10.3.tgz",
+      "use": "dev",
+      "version": "3.10.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "prosemirror-changeset-2.5.1.tgz",
+      "integrity": "sha512-QsFXLikkQypTLW06j62tH8Yzukw7CbSZJ17CnEuz/9zMDFlCB/riQcXXBHqS6P/ApQ9n91kNcbqd0zjAQFHEkg==",
+      "lock": "frontend/package-lock.json",
+      "name": "prosemirror-changeset",
+      "notices": {
+        "LICENSE": "7543dfe82fa61d5bb2478c78cbd9dfb2cbd500b6ac2893b24ed925773b67fb70"
+      },
+      "root": "package",
+      "sha256": "05ddb0b97a7d337aace730d963300a866d0a6cf7510831119811800b74aa0ba4",
+      "source": "https://registry.npmjs.org/prosemirror-changeset/-/prosemirror-changeset-2.5.1.tgz",
+      "use": "runtime-or-optional",
+      "version": "2.5.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "prosemirror-commands-1.7.3.tgz",
+      "integrity": "sha512-0qasJJL5b8qa12ofih8FNsEHHGND83CxKHTYqnkyBB0jZXyeoZCnknJW/TjSs9Tv3l5aHWTnCaPeYI8BdpCIJQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "prosemirror-commands",
+      "notices": {
+        "LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8"
+      },
+      "root": "package",
+      "sha256": "accd2608a1f8d5ce28a197113231b00ff00fdda3e56e0c717c1a31d6788973bd",
+      "source": "https://registry.npmjs.org/prosemirror-commands/-/prosemirror-commands-1.7.3.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.7.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "prosemirror-model-1.26.0.tgz",
+      "integrity": "sha512-nCbqZZj862Szny6XpxDHRObBxENtGAX598t0bOecSJA0HznoeQ3fDRJAWZ2HYzdydexnnYgJBVBk9h9qLPCz1Q==",
+      "lock": "frontend/package-lock.json",
+      "name": "prosemirror-model",
+      "notices": {
+        "LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8"
+      },
+      "root": "package",
+      "sha256": "4df0291d9e5863c588a16e7132a74fc6bc3558be773423b721f4c8bb02965b92",
+      "source": "https://registry.npmjs.org/prosemirror-model/-/prosemirror-model-1.26.0.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.26.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "prosemirror-transform-1.14.0.tgz",
+      "integrity": "sha512-jlK8a3GCPkk7KsFPR6I5FhSXL7PuwcIskvXXEFYf6GirCaXh7DIfkEO+fVgHSBRLVIIjuEOP7aZjeu/REJNYOA==",
+      "lock": "frontend/package-lock.json",
+      "name": "prosemirror-transform",
+      "notices": {
+        "LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8"
+      },
+      "root": "package",
+      "sha256": "57ee0b5188cede8857a2542a26d7f7a8f31a51cb56d92cd566587d5b66823302",
+      "source": "https://registry.npmjs.org/prosemirror-transform/-/prosemirror-transform-1.14.0.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.14.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "prosemirror-view-1.46.0.tgz",
+      "integrity": "sha512-roml193dTwXi1JHxLjCWSxqrA1WEquhCE3czpXbOYwDOl0GKFXRBOZUq88tB/FxaVodDPukMF5BV62yjjnVisA==",
+      "lock": "frontend/package-lock.json",
+      "name": "prosemirror-view",
+      "notices": {
+        "LICENSE": "ef0b452ced6304db2ce78ca66de1fc7b97bab05bc1750c95df359ed3fe1d65c8"
+      },
+      "root": "package",
+      "sha256": "859dab639e295722bef84c740f92001266c861ca4a4b04ac42f13a8f708aa249",
+      "source": "https://registry.npmjs.org/prosemirror-view/-/prosemirror-view-1.46.0.tgz",
+      "use": "runtime-or-optional",
+      "version": "1.46.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "rolldown-1.6.0.tgz",
+      "integrity": "sha512-H0C5vEUKNnSf+RE2ZAx4VHMOX8taWVXwTaQTXVvluKxJyew/IBeyK+WzAIobk4CkV7RGkxb43SVnggpsk4O3MQ==",
+      "lock": "frontend/package-lock.json",
+      "name": "rolldown",
+      "notices": {
+        "LICENSE": "23ecfff35a5a2e80d92142f75228912c3b1abc4b5a8337a821ff4397e2f9f734",
+        "THIRD-PARTY-LICENSE": "06ca95d152cebd84d9b67ca6db331a35918fc6a4958f7fb4c6f235a86f74f8e0"
+      },
+      "root": "package",
+      "sha256": "5d0fbf7d54ce1af5a6552c65024902fc052b0eedfb8ec82f08c47734dab97708",
+      "source": "https://registry.npmjs.org/rolldown/-/rolldown-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "style-to-object-2.0.4.tgz",
+      "integrity": "sha512-ZZWe86ddIgJfBZ6ebn4te2Ahz92lSkuV8UyticLZI0ODtaO6fGI/dY9onoLWT9Ybd6TVfTHUtDo+eS2l1K5vaw==",
+      "lock": "frontend/package-lock.json",
+      "name": "style-to-object",
+      "notices": {
+        "LICENSE": "896c9fd6b5fc48ac31800b9d29a6e3ffcb0c2d534ed077ebfa5c2fa388cc38b7"
+      },
+      "root": "package",
+      "sha256": "f1da02837e0daf2fb54cfa8e1801848c82c079c1f064f1dc263003525c4286d7",
+      "source": "https://registry.npmjs.org/style-to-object/-/style-to-object-2.0.4.tgz",
+      "use": "runtime-or-optional",
+      "version": "2.0.4"
+    },
+    {
+      "declared": "MIT",
+      "file": "vite-8.4.6.tgz",
+      "integrity": "sha512-b1z0zEJbkB03Zew5iB1JBhEDjfukt/W8pSMyfe+nkXt6H5Etws8QMNrupnu2+sbvy8zwHmW7He47DrYXSgpdAw==",
+      "lock": "frontend/package-lock.json",
+      "name": "vite",
+      "notices": {
+        "LICENSE.md": "32176de26c02f99a2f1b3e0a7f4c2bdc48b267ca54d08c3c4f95ab8a1376d56d"
+      },
+      "root": "package",
+      "sha256": "992480effc589ab2426e9826ca054eba13f23baa95fd41d49c833ba204c7187f",
+      "source": "https://registry.npmjs.org/vite/-/vite-8.4.6.tgz",
+      "use": "dev",
+      "version": "8.4.6"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/LGXT-Assistant/compare/b69a845011b019a3a6d4f4d883c7c1384d12dd5a...332d17bc755b2ca47129414fa7f16dc36af347e5",
+  "supplements": [
+    {
+      "declared": "MIT AND (Apache-2.0 OR BSD-2-Clause)",
+      "file": "ttkbootstrap-2.2.12-py3-none-any.whl",
+      "name": "ttkbootstrap",
+      "notices": {
+        "ttkbootstrap-2.2.12.dist-info/licenses/LICENSE": "5c9fa759b3f4058c03e8b1108ef7b87885b959cdc50b3abfd91dca06fda327e6",
+        "ttkbootstrap/assets/icons/LICENSE": "6984206e98fbcf746a41a60ca58b29b4827ec43301ecc8c129f6e370cc6e011c"
+      },
+      "sha256": "b97e22b4d24c18f3c0a8d1fd85a56138ab30ab5288273b019a91cf286d5a1252",
+      "source": "https://files.pythonhosted.org/packages/26/f4/95049f7f16b118bda90de096d7f6660f21b7bf14dc2211cdd98c2ce0a215/ttkbootstrap-2.2.12-py3-none-any.whl",
+      "use": "runtime",
+      "version": "2.2.12"
+    },
+    {
+      "declared": "Apache-2.0",
+      "file": "flet-1.2.2-py3-none-any.whl",
+      "name": "flet",
+      "notices": {
+        "supplement/flet-LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "sha256": "cc4d92d582c32db7bd4362da0b23cb6a658c14072e717a267de032832469036f",
+      "source": "https://files.pythonhosted.org/packages/01/95/a618f445e9e57b9822d1a8324403898000b006f021c589699ed489f3a532/flet-1.2.2-py3-none-any.whl",
+      "supplementSources": {
+        "flet-LICENSE": "https://raw.githubusercontent.com/flet-dev/flet/51d7583b3affcdd2cc20c88c8fb79507ecb7dbff/LICENSE"
+      },
+      "use": "runtime",
+      "version": "1.2.2"
+    },
+    {
+      "declared": "Apache-2.0",
+      "file": "flet_secure_storage-1.2.2-py3-none-any.whl",
+      "name": "flet-secure-storage",
+      "notices": {
+        "flet_secure_storage-1.2.2.dist-info/licenses/LICENSE": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "sha256": "a3d029120993457957a72cf3e6b961c379e9f46e56ae6015dc2fd810296ecae7",
+      "source": "https://files.pythonhosted.org/packages/5a/91/c77da288b99297f6947f7c30271791686191ea0108a4ffb2fc738f9c5702/flet_secure_storage-1.2.2-py3-none-any.whl",
+      "use": "runtime",
+      "version": "1.2.2"
+    }
+  ]
+}

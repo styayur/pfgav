@@ -28,6 +28,14 @@ jobs:
         run: python3 -m scripts.reference_audit "$RUNNER_TEMP/reference" --group "$GROUP" --budget 30 --pagination
       - name: Replay the fresh snapshots offline
         run: python3 -m scripts.reference_audit "$RUNNER_TEMP/reference" --replay
+      - name: Verify the deployed revision, both languages and copy commands
+        if: matrix.group == 1
+        env:
+          PFGAV_CHECK_PAGES_SHA: ${{ github.sha }}
+        run: |
+          python3 -m pip install -r requirements-dev.txt playwright==1.62.0
+          python3 -m playwright install --with-deps chromium
+          python3 -m pytest -q tests/test_gui_browser.py::test_public_pages
       - name: Retain partial observations on failure
         if: always()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9

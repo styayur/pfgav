@@ -4,6 +4,8 @@
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 import json
+import os
+import re
 from threading import Thread
 
 import pytest
@@ -80,42 +82,71 @@ def test_workbench(browser, viewer, tmp_path):
     page.close()
 
 
+def check_site(browser, url, revision):
+    errors = []
+    context = browser.new_context()
+    try:
+        context.grant_permissions(["clipboard-read", "clipboard-write"], origin=url)
+        page = context.new_page()
+        page.on("pageerror", lambda error: errors.append(error))
+        page.on("response", lambda response: errors.append(response.status)
+                if response.status >= 400 and response.request.resource_type in
+                {"document", "stylesheet", "script"} else None)
+        page.set_default_timeout(12000)
+
+        def verify(path, locale):
+            assert page.url == url + path
+            assert page.locator('meta[name="source-revision"]').get_attribute("content") == revision
+            assert page.locator("html").get_attribute("lang") == ("zh-CN" if locale else "en")
+            assert page.locator("nav").get_attribute("aria-label")
+            assert page.evaluate("document.styleSheets.length > 0")
+            fits(page)
+
+        for width in [320, 1280]:
+            page.set_viewport_size({"width": width, "height": 800})
+            for locale in ["", "zh/"]:
+                page.goto(url + locale)
+                verify(locale, locale)
+                assert page.locator("#command").inner_text() == COMMAND
+                page.get_by_role("button", name="复制" if locale else "Copy").click()
+                assert page.evaluate("navigator.clipboard.readText()") == COMMAND
+                page.keyboard.press("Tab")
+                assert page.evaluate("document.activeElement.tagName") == "SUMMARY"
+                page.keyboard.press("Enter")
+                assert page.locator(".hint[open]").count() == 1
+                for slug in LINKS:
+                    page.click(f'nav a[href="{slug}/"]')
+                    verify(locale + slug + "/", locale)
+                    page.locator("article summary").first.click()
+                    fits(page)
+                    page.click(".language a:not([aria-current])")
+                    other = "" if locale else "zh/"
+                    verify(other + slug + "/", other)
+                    page.goto(url + locale)
+        assert not errors
+    finally:
+        context.close()
+
+
 def test_site_navigation_and_copy(browser, tmp_path):
     build(tmp_path / "pfgav", "a" * 40)
     with ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=tmp_path)) as web:
         thread = Thread(target=web.serve_forever, daemon=True)
         thread.start()
         try:
-            errors = []
-            page = browser.new_page()
-            page.on("pageerror", lambda error: errors.append(error))
-            page.set_default_timeout(4000)
-            page.context.grant_permissions(["clipboard-read", "clipboard-write"])
-            url = f"http://127.0.0.1:{web.server_port}/pfgav/"
-            for width in [320, 1280]:
-                page.set_viewport_size({"width": width, "height": 800})
-                for locale in ["", "zh/"]:
-                    page.goto(url + locale)
-                    fits(page)
-                    page.click("[data-copy]")
-                    assert page.evaluate("navigator.clipboard.readText()") == COMMAND
-                    page.keyboard.press("Tab")
-                    assert page.evaluate("document.activeElement.tagName") == "SUMMARY"
-                    page.keyboard.press("Enter")
-                    assert page.locator(".hint[open]").count() == 1
-                    for slug in LINKS:
-                        page.click(f'nav a[href="{slug}/"]')
-                        assert page.url == url + locale + slug + "/"
-                        page.locator("article summary").first.click()
-                        fits(page)
-                        page.click(".language a:not([aria-current])")
-                        assert page.url == url + ("" if locale else "zh/") + slug + "/"
-                        page.goto(url + locale)
-            assert not errors
-            page.close()
+            check_site(browser, f"http://127.0.0.1:{web.server_port}/pfgav/", "a" * 40)
         finally:
             web.shutdown()
             thread.join()
+
+
+def test_public_pages(browser):
+    """Opt in explicitly after the corresponding Pages deployment succeeds."""
+    revision = os.environ.get("PFGAV_CHECK_PAGES_SHA")
+    if revision is None:
+        pytest.skip("public HTTPS check requires an explicit deployed revision")
+    assert re.fullmatch("[0-9a-f]{40}", revision)
+    check_site(browser, "https://styayur.github.io/pfgav/", revision)
 
 
 def test_batch_filters_and_evidence(browser, viewer, batch_view):

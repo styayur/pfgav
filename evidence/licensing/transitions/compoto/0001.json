@@ -1,0 +1,170 @@
+{
+  "change": {
+    "added": [
+      [
+        "src-tauri/Cargo.lock",
+        "android_system_properties",
+        "0.1.7",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "jiff",
+        "0.2.46",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "jiff-core",
+        "0.1.8",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "jiff-static",
+        "0.2.46",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "d4d5829182d0b3a5d3147dcc4509940ab6056022",
+    "previousSha256": "357e3c3f3158b7dff81437e8fe0868ba8a615f43e615d25f4754d968f69ab44a",
+    "removed": [
+      [
+        "src-tauri/Cargo.lock",
+        "android_system_properties",
+        "0.1.6",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "defmt",
+        "1.1.1",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "defmt-macros",
+        "1.1.1",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "defmt-parser",
+        "1.0.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "jiff",
+        "0.2.37",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "jiff-core",
+        "0.1.1",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "jiff-static",
+        "0.2.37",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "compoto",
+    "repositoryId": 1388710049,
+    "target": "b34234749c7e13d556a3e3fd6cdee9fe908f8e33",
+    "targetSha256": "a60d1c8c1b9d0f0fa97017afc4a8c5a5d7e14ce022ca4338bc57d573fb021698"
+  },
+  "compatibility": "Keep MIT notices when relying on that option. Platform entries are not proof of inclusion. Preserve the current application grant and separate fixture terms.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Examined the four added archives with their exact Cargo checksums. Jiff, jiff-core and jiff-static include COPYING, the Unlicense and the MIT text.",
+  "limits": "No external scanner, Windows payload or installer is approved by this resolution.",
+  "ownership": "The nested desktop Cargo.lock changes the time library family and Android system properties. No manifest or notice boundary changed.",
+  "packages": [
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "android_system_properties-0.1.7.crate",
+      "integrity": "204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "android_system_properties",
+      "notices": {
+        "LICENSE-APACHE": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06",
+        "LICENSE-MIT": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      },
+      "sha256": "204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f",
+      "source": "https://static.crates.io/crates/android_system_properties/android_system_properties-0.1.7.crate",
+      "use": "locked",
+      "version": "0.1.7"
+    },
+    {
+      "declared": "Unlicense OR MIT",
+      "file": "jiff-0.2.46.crate",
+      "integrity": "175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "jiff",
+      "notices": {
+        "COPYING": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "LICENSE-MIT": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "UNLICENSE": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+      },
+      "sha256": "175dc66334db3b9ab9985bf8b61cfed50dc16d20964bb47f9e479adcae984a7f",
+      "source": "https://static.crates.io/crates/jiff/jiff-0.2.46.crate",
+      "use": "locked",
+      "version": "0.2.46"
+    },
+    {
+      "declared": "Unlicense OR MIT",
+      "file": "jiff-core-0.1.8.crate",
+      "integrity": "e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "jiff-core",
+      "notices": {
+        "COPYING": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "LICENSE-MIT": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "UNLICENSE": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+      },
+      "sha256": "e599b80292e597019b8b3e392de3f4bea2959ddfb8c7dff60e035e9e311a2c1b",
+      "source": "https://static.crates.io/crates/jiff-core/jiff-core-0.1.8.crate",
+      "use": "locked",
+      "version": "0.1.8"
+    },
+    {
+      "declared": "Unlicense OR MIT",
+      "file": "jiff-static-0.2.46.crate",
+      "integrity": "c7b1af7547d47354bc438d797e3854601bde8f8d185780c5ba4ab27afa54f1ba",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "jiff-static",
+      "notices": {
+        "COPYING": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "LICENSE-MIT": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "UNLICENSE": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+      },
+      "sha256": "c7b1af7547d47354bc438d797e3854601bde8f8d185780c5ba4ab27afa54f1ba",
+      "source": "https://static.crates.io/crates/jiff-static/jiff-static-0.2.46.crate",
+      "use": "locked",
+      "version": "0.2.46"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/compoto/compare/d4d5829182d0b3a5d3147dcc4509940ab6056022...b34234749c7e13d556a3e3fd6cdee9fe908f8e33",
+  "supplements": []
+}
