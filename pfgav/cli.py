@@ -54,6 +54,7 @@ def parser():
             sub.add_argument("snapshot", type=Path)
             sub.add_argument("root", type=Path, help="parent of trusted local clones named by repository")
             sub.add_argument("--baseline", type=Path)
+            sub.add_argument("--reviews", type=Path, help="private reading receipts and pinned module inputs")
             sub.add_argument("--evidence", type=Path, help="local editorial history and review inputs")
             sub.add_argument("--policy", type=Path)
             sub.add_argument("--output", type=Path)
@@ -221,7 +222,8 @@ def _run(args):
         previous = core.read_json(args.baseline) if args.baseline else None
         policy = core.read_json(args.policy) if args.policy else {}
         evidence = core.read_json(args.evidence) if args.evidence else None
-        result = review(snapshot, args.root, policy, previous, evidence=evidence)
+        reviews = core.read_json(args.reviews) if args.reviews else None
+        result = review(snapshot, args.root, policy, previous, evidence=evidence, reviews=reviews)
         if args.output:
             _write_new(args.output, result)
         return result
@@ -302,6 +304,8 @@ def _human(data):
     if data.get("schema") == "pfgav-editorial/1":
         print("Public repositories", data["coverage"]["total"], "Incomplete", data["coverage"]["incomplete"])
         print("New errors", data["new_errors"], "Open errors", data["open_errors"], "For review", data["review"])
+        if "reading" in data:
+            print("Reviewed", data["reading"]["reviewed"], "Pending", data["reading"]["pending"])
     elif "results" in data:
         for item in data["results"]:
             snapshot = item["snapshot"]

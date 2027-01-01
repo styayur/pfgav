@@ -6,7 +6,7 @@
 
 **Portfolio Framework for Governance, Assurance & Verification** 帮助个人维护者与 Agent 观察 GitHub 公开仓库。每个项目保留自己的检查、发行和部署流程，权限和规则由仓库所有者决定。
 
-在源码目录中使用[文字检查与编辑规范](docs/foundation/editorial.md)，按公开审计记录离线核对文档、界面文字和本地链接，复查脱敏后的新增发现。
+准备好公开审计快照和本地仓库后，可在源码目录中[核对文档和界面文字](docs/foundation/editorial.md)，比较译文中的发行链接，查看哪些文档还需要通读。把审读笔记保存在仓库之外。
 
 [Praxis 0.4](docs/empiricism/praxis.md) 把已确认的发现转换为可预览的整改计划。客户端保持只读，独立执行器只接受逐项签名授权。
 

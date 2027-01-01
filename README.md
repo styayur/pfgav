@@ -6,7 +6,7 @@
 
 **Portfolio Framework for Governance, Assurance & Verification** helps individual maintainers and agents inspect public GitHub repositories while each project keeps its own checks, releases and deployment. The human owner controls permissions and policy.
 
-[Review documentation and UI text](docs/foundation/editorial.md) against a public audit from a source checkout. Compare versions, follow local links and review redacted findings offline.
+To [review documentation and interface text](docs/foundation/editorial.md), start with a public audit and local clones. The source checkout can compare release links across translations and track which documents still need a full read. Keep your notes outside the repository.
 
 [Praxis 0.4](docs/empiricism/praxis.md) turns a confirmed finding into a reviewable proposal. The client stays read-only. A separate operator verifies each signed grant.
 
