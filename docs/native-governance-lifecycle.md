@@ -3,10 +3,11 @@
 The only governance categories are `ACTIVE` and `LOW_ACTIVITY`. The repository
 owner assigns them manually. They express maintenance priority; they do not
 change maintenance eligibility, security controls, CI requirements, or merge
-permissions. Existing repositories default to `ACTIVE`; TinySTT, Whinset and
-Codex Mode Switcher are explicitly `LOW_ACTIVITY` and receive the same maintenance
-policy. Whinset retains its roadmap; neither low-maintenance tool receives large
-feature development as part of the current portfolio consolidation.
+permissions. Existing repositories default to `ACTIVE`. The three explicit
+`LOW_ACTIVITY` entries are TinySTT, cangeq (formerly Whinset) and cdswitch
+(formerly Codex Mode Switcher). The same maintenance policy applies to both
+categories. cangeq retains its roadmap. Large feature changes to TinySTT and
+cdswitch are outside the current portfolio consolidation.
 
 Both categories use the policy in
 [`policy/repository-lifecycle.json`](../policy/repository-lifecycle.json):
@@ -24,9 +25,11 @@ Both categories use the policy in
   not invalidate a correctly enforced governance architecture by themselves.
 - There is no LLM governance runtime or automatic repair bot.
 
-TinySTT's former maintenance pause is removed: both its Cargo and GitHub Actions
-entries use an ordinary PR limit of three. Low activity never justifies a zero
-ordinary-update limit or disabled security mechanisms.
+TinySTT is archived. Before archival, its Cargo and GitHub Actions entries
+returned to an ordinary PR limit of three. That setting describes the retained
+configuration. It does not establish that updates run on the archived repository.
+Low activity alone never justifies a zero ordinary-update limit or disabled
+security mechanisms.
 
 Archived is an owner-controlled GitHub repository state, not a lifecycle
 category. No activity threshold, scheduled workflow, or script may archive,
