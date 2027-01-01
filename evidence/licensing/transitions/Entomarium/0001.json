@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "5e44543b829dd35a9b86ff07208dfdfc5a3da25e",
+    "previousSha256": "b5712c658db2a07507e59872427e7bca1b89d71b2c52408cc61d62f48c92a622",
+    "removed": [],
+    "repository": "Entomarium",
+    "repositoryId": 1512623118,
+    "target": "430a94823a7f050a575b9e201a5b9b2ce9d2af1e",
+    "targetSha256": "a8d0ad0ae72a7621d3e874eaa459014edf8fa790e42b0b0ced6315ded040e2db"
+  },
+  "compatibility": "Only the notice fingerprint changed. The package lock and four Python requirements are unchanged. The revised notice preserves the duty to credit CC BY images.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "ATTRIBUTIONS.json records 2,579 CC BY 4.0 and 561 CC0 1.0 images, each with credit, a license link and processing notes. The notice distinguishes the image terms from the software licenses.",
+  "limits": "This check covers the recorded credits and dependency declarations. It does not independently verify each upstream rights holder or grant new reuse rights.",
+  "ownership": "Entomarium retains its AGPL v3 source notice. The npm lock confirms MIT for Vite and Vitest and Apache-2.0 for TypeScript and Playwright. The Python tools retain their own terms.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/Entomarium/compare/5e44543b829dd35a9b86ff07208dfdfc5a3da25e...430a94823a7f050a575b9e201a5b9b2ce9d2af1e"
+}

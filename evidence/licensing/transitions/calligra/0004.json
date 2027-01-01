@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "ffd18ee67d51a46f3143edc37461d3a77a200b87",
+    "previousSha256": "7f850de5d881c563957c04ef2f46bc559baf3ef8ca95ed2b0f6aa8aca37f8f1f",
+    "removed": [],
+    "repository": "calligra",
+    "repositoryId": 1371635211,
+    "target": "caf697aa2a4c0bd8bed67821a55046a96ef3b2c3",
+    "targetSha256": "3e81abf7438e1d5cab4b0f50f51b69c3aaab2fdf4495579a29010ae0488e05a3"
+  },
+  "compatibility": "Only the font guide changed among the monitored inputs. The correction keeps the existing restrictions and adds no data, font, permission or dependency.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The guide keeps private manifests and unconfirmed permissions separate from distribution grants. The provider accepts absolute paths or relative paths confined to the manifest directory. Commercial-only filtering requires an explicit true value.",
+  "limits": "No individual dataset or user-supplied font is cleared here. Further source-specific terms and rights checks remain necessary.",
+  "ownership": "CC BY-NC-ND 4.0 section 2(a)(1)(B) permits producing and reproducing adapted material for noncommercial purposes but does not grant permission to share it. More restrictive source or project rules still apply.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/calligra/compare/ffd18ee67d51a46f3143edc37461d3a77a200b87...caf697aa2a4c0bd8bed67821a55046a96ef3b2c3"
+}

@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "previous": "8b522fb4f47822e01ce7b3388cfd2b0aec039832",
+    "previousSha256": "6d6f174068da99c66bbf10b5c68042957247455deae414c010380c14f866ad7d",
+    "removed": [],
+    "repository": "Ergondesu",
+    "repositoryId": 1400085574,
+    "target": "78930dcb4476ca2a54403cf9951f4fc7522d8872",
+    "targetSha256": "3b4c0d38508ae768e6881b17d5c88dfab5716e86ee04b64e63329302dd4e0c37"
+  },
+  "compatibility": "Verified the member manifests against the local lock entries. Reverting only these version strings reproduces the three previous files byte for byte. No new third-party resolution requires a license selection.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The release version changes in the workspace manifest, local lock entries and desktop manifest. No external package, registry checksum or dependency edge changed in Cargo.lock.",
+  "limits": "This input review does not certify built assets, the release process, or any uninspected upstream source.",
+  "ownership": "The Apache-2.0 workspace and its 17 local Rust members retain the same license declarations. The private desktop package also advances from 2.0.0 to 2.0.1.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/Ergondesu/compare/8b522fb4f47822e01ce7b3388cfd2b0aec039832...78930dcb4476ca2a54403cf9951f4fc7522d8872"
+}
