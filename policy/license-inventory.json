@@ -372,7 +372,7 @@
       "boundaries": {
         "LICENSE": "8fc9b81b7396973e2342c8596a5ee8a6dfa1c7b3",
         "NOTICE": "89c62f502795806457c7c312e4cc4deefb63fbf6",
-        "THIRD_PARTY_LICENSES.md": "7e2e560d5a82bdff156a6ca52ae911038eeceb4b",
+        "THIRD_PARTY_LICENSES.md": "dffddfb4f06e6958cd6146dbbc48cd283f3d9689",
         "apps/desktop/public/third-party/dompurify-3.5.1/LICENSE": "d645695673349e3947e8e5ae42332d0ac3164cd7",
         "apps/desktop/public/third-party/monaco-editor-0.57.0/LICENSE": "76fdc58a0d7f76d050f6098fb19e53ee86231b3e",
         "apps/desktop/public/third-party/notice-inventory.json": "122e1f72b190a61e3e6d02664965efd3a48cb55b",
@@ -392,7 +392,7 @@
         "dependencies": "4a465dce97350e828c310e93b7029aa4e6aa4bd1e45c2768b1ebb82dd3d8e7a1",
         "locks": "95a4b21278851d2e96fa1d481ab0953fd021fe1d7ef4038e9dccefd0be4c74b0",
         "manifests": "cdec53e2d1905808f3a4bf7d4ca4ad06229e2e866ae5154e843c14d49747ce83",
-        "notices": "4d5c8ac5df5574a787cb9ef3c21781a61c0601178eaa7bcb53e7d81b3e912f23",
+        "notices": "8221d918d317635df3dbc23cdcdcd80d7e2c13ac0a1edaa7623e7893d04a03d3",
         "readme": "66590041ce1735525316227aaa4970077587b3f2d65b711fd01633648f0eed1d",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -547,7 +547,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "57183ffdf31b3e6913bd298b8b53a06aef777ee0",
+      "reviewedCommit": "8b522fb4f47822e01ce7b3388cfd2b0aec039832",
       "skipped": 1,
       "strategy": "Apache-2.0",
       "template": null,
@@ -1935,10 +1935,10 @@
         "LICENSE": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
         "LICENSE_AUDIT.md": "bbd0243482c3d56f8f22d8084ba18e02e76069ad",
         "NOTICE.md": "563cae370674f6b832bfac203f816c0a70dbdd14",
-        "THIRD_PARTY_LICENSES.md": "ec6309470644b372ea47a81de94488cc421d920d",
+        "THIRD_PARTY_LICENSES.md": "da83339e95acd9676049be04ddf3c37b6348e614",
         "THIRD_PARTY_NOTICES.txt": "2fa4377ea055d4001d57c461a0c97b82fda2fe24",
         "security/glib-regression/LICENSE-APACHE-2.0": "16e96a57b9891bac5f8cdfae39b33bd100c258a5",
-        "security/notice-inputs.json": "d26daa30314f4ed019233f044da1db36e86bf5cb",
+        "security/notice-inputs.json": "fb2730962dea320795df2e412fafc7cb25d83599",
         "src-tauri/src/licenses/mod.rs": "ab173e9cc270c01a40711dc84c49385fa1277115",
         "vendor/glib/COPYRIGHT": "aabc43fe2c90345b52634bd0c73c7fd423eb4848",
         "vendor/glib/LICENSE": "64a801a7baf36086abdeef709e60b2c062d584d1",
@@ -1956,7 +1956,7 @@
         "dependencies": "63a2577df877545f9bf0e79ed906ce335d1343b9f8852e5a7c86b71f4082a876",
         "locks": "15c8f21f670653acffba2c85b112a71e6d93a282ecd3dc2b5fdee9cd3474b6fc",
         "manifests": "e04a2352852eb8aa4c4d6b1045c01e50b23352e4aea1b322630f50c6edafc067",
-        "notices": "80f10bc447fab5793d6c113214a51072b62223a87b7a031a59cd9ed05940771b",
+        "notices": "87c4c724444deb924b740c0db32c5722076b2cada32920dd718263efd6fe98d0",
         "readme": "ecdc86b1f162d581b1f96e24598f795cf7925849d629b2d0a0be23dd381cb2de",
         "spdx": "7ce206f2fb1fcde400a592e7730cbb3e6a69f32abfd3f10df6b1860364fb7c18",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -2020,7 +2020,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "7e0995f6173d6cb5b2bc3551494faebcc57e1ca5",
+      "reviewedCommit": "ecce4d667fee11ee536a6deb35ce886657ddb417",
       "skipped": 3,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -5293,7 +5293,7 @@
       },
       "boundaries": {
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
-        "THIRD_PARTY_NOTICES.md": "0dbc44745a7a75851e8c9556177fe317381ec432",
+        "THIRD_PARTY_NOTICES.md": "b31b9a01cde3ed1c6ee50014858a4a1f7a3aef08",
         "licenses/FFmpeg-GPL-3.0.txt": "94a9ed024d3859793618152ea559a168bbcbb5e2",
         "licenses/KNOWLEDGE_DEPENDENCY_LICENSE_TEXTS.txt": "e8d6b6dcb880165c7c955b1d3fed002ebe52af41",
         "licenses/PyOpenGL-3.1.10-LICENSE.txt": "96d2a11f4fdbb1cc069ed0d905e7f1c2b344c082",
@@ -5329,7 +5329,7 @@
         "dependencies": "5687f4b21a0296b633d200e2f18e565f120c5533cd8021c593035255211ba781",
         "locks": "d7f8ebb2c231d195aa5b87ad1a5d98a2df6a4277f1d1b7cb59e152c01756c907",
         "manifests": "157cdd054e66a2bc056e3dc4516f17dd74624b50baa8fc459138b9e27be08535",
-        "notices": "f0b5fd1c284410c0ee49e5361a43e8986b32323e976a7755faa9e15bab30b83f",
+        "notices": "543e17f5349fe1464fa0c9081dbfffc14b173961546bf632db26fc76856b2a82",
         "readme": "831a080af992cde6a073f54f828ef6f118a978a8c0dff8e44fef18b01d05a71e",
         "spdx": "78ba0dc3626b9b7f5fd6ee26aacf546fde519ffb85719e76aa1f163466e69bc7",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -5384,7 +5384,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "1fa231698c10bdd7873de88c7a4495f4e27b7668",
+      "reviewedCommit": "cfb541dbfce528b799ce2258c5081339ac354e14",
       "skipped": 2,
       "strategy": "AGPL-3.0-only + third party",
       "template": null,
