@@ -130,3 +130,13 @@ def test_workflow_only_reads_protected_main():
     assert job["steps"][-1]["if"] == "always()"
     assert all(re.fullmatch(r"actions/(checkout|upload-artifact)@[a-f0-9]{40}", step["uses"])
                for step in job["steps"] if "uses" in step)
+
+
+def test_public_pages_check_targets_the_dispatched_revision():
+    path = Path(__file__).resolve().parents[1] / ".github/workflows/reference.yml"
+    steps = yaml.load(path.read_text(encoding="utf-8"), Loader=yaml.BaseLoader)["jobs"]["reference"]["steps"]
+    checks = [s for s in steps if "test_public_pages" in s.get("run", "")]
+    assert len(checks) == 1
+    assert checks[0]["if"] == "matrix.group == 1"
+    assert checks[0]["env"] == {"PFGAV_CHECK_PAGES_SHA": "${{ github.sha }}"}
+    assert "continue-on-error" not in checks[0]

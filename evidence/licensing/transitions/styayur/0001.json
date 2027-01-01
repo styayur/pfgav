@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "910d469a30b54374491587d90734fea71384e313",
+    "previousSha256": "698b589e44b29edd52cfd3b5715d711b10207e1725c1f2855b09c79565af82f7",
+    "removed": [],
+    "repository": "styayur",
+    "repositoryId": 1398635384,
+    "target": "f799b98f70630e89fc33c5c265819f03f6972f8f",
+    "targetSha256": "1ea633a9c35d1ae2e822757155d642873665b50aab6504bd690f1d114a83cca2"
+  },
+  "compatibility": "CC BY 4.0 prose and scoped MIT automation remain separate. The linked PFGAV assessment does not grant rights.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The register preserves the 2026-10-22 context. No code, asset or dependency resolution changed.",
+  "limits": "Navigation change only. The register cannot establish authority over unavailable projects.",
+  "ownership": "The only changes in LICENSE_POLICY.md and docs/LICENSE_GOVERNANCE.md point the public decision register at the current pfgav repository. Both files are profile prose.",
+  "packages": [],
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/styayur/compare/910d469a30b54374491587d90734fea71384e313...f799b98f70630e89fc33c5c265819f03f6972f8f"
+}

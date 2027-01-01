@@ -122,3 +122,30 @@ jobs:
             throw 'A missing snapshot should produce INVALID and exit 2'
           }
           exit 0
+      - name: Upgrade a separate 0.4.0 installation and preserve the plan
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          $wheel = Get-Item "$env:RUNNER_TEMP/candidate/*.whl"
+          $dir = New-Item -ItemType Directory -Path "$env:RUNNER_TEMP/upgrade"
+          Set-Location $dir.FullName
+          python -m venv previous
+          $python = '.\previous\Scripts\python.exe'
+          $cli = '.\previous\Scripts\pfgav.exe'
+          'pfgav==0.4.0 --hash=sha256:99db24891f02dfda0b2100335f30cf023969640a8adac8a263227f51f92e14c6' |
+            Set-Content -Encoding ascii previous.txt
+          & $python -m pip install --isolated --only-binary=:all: --no-deps --require-hashes --index-url https://pypi.org/simple -r previous.txt
+          & $cli --version
+          & $cli init
+          $before = (Get-FileHash .pfgav/config.json).Hash
+          & $python -m pip install --no-index --upgrade $wheel.FullName
+          & $cli --version
+          & $cli doctor --json
+          if ($before -ne (Get-FileHash .pfgav/config.json).Hash) {
+            throw 'Upgrading changed the previous review plan'
+          }
+          & $python -m pip uninstall -y pfgav
+          if ((Test-Path $cli) -or $before -ne (Get-FileHash .pfgav/config.json).Hash) {
+            throw 'Uninstallation must remove the CLI and preserve the plan'
+          }

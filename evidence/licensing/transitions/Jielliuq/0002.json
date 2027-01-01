@@ -1,0 +1,43 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "manifests",
+      "readme"
+    ],
+    "lockRevision": true,
+    "previous": "bf2d70dd1b8cd8c9b30d8840f3663d290d7ee6c1",
+    "previousSha256": "53bfe238ccb60c57c728610e99589214e3134c07536b56dddd55a8152523b20b",
+    "removed": [],
+    "repository": "Jielliuq",
+    "repositoryId": 1477891960,
+    "target": "27e02e5cc165823bfc97414d5ddb4fdf3e5a5ddb",
+    "targetSha256": "9ee2620b51e78a9ddd0fa74062abbdc57ba001367b99ea3d374bafc58737afbd"
+  },
+  "compatibility": "Preserve AGPL-3.0-only on the SDK implementation and example archive. No new independent SDK grant is inferred.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The 0.12.0 public archive matches the release digest and the root AGPL text. The project lock changes only its own version.",
+  "limits": "The public package was inspected as data. Test the complete lab installation separately.",
+  "ownership": "The private course example adds no dependency. The lab example points at the local 0.12.0 package in place of 0.10.0. Two verification source records accompany the new examples.",
+  "packages": [],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/Jielliuq/compare/bf2d70dd1b8cd8c9b30d8840f3663d290d7ee6c1...27e02e5cc165823bfc97414d5ddb4fdf3e5a5ddb",
+  "supplements": [
+    {
+      "declared": "AGPL-3.0-only",
+      "file": "jielliuq-0.12.0.tgz",
+      "name": "jielliuq",
+      "notices": {
+        "LICENSE": "0d96a4ff68ad6d4b6f1f30f713b18d5184912ba8dd389f86aa7710db079abcb0"
+      },
+      "root": "package",
+      "sha256": "29d9f5024ee3cad486e0992df67d9d6c1de303e12015414a3edf53e6c4e62f10",
+      "source": "https://github.com/styayur/Jielliuq/releases/download/v0.12.0/jielliuq-0.12.0.tgz",
+      "use": "example",
+      "version": "0.12.0"
+    }
+  ]
+}

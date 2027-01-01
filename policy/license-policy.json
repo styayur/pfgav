@@ -141,8 +141,8 @@
     "matsh": {
       "decision": "MIXED_LICENSE_REQUIRED",
       "evidencePath": "NOTICE",
-      "reason": "站点原创代码及 Julia 教材保留 MIT。IMS 改编按 CC BY-SA 3.0，Diffy Qs 选编及注释按 CC BY-SA 4.0，Random 保留 CC BY 2.0 与 1.0 两处声明。插图按各书清单单独署名。",
-      "strategy": "MIT (site code and Calculus with Julia) + CC BY-SA 3.0/4.0 and CC BY (see NOTICE by work)"
+      "reason": "站点原创代码及 Julia 教材保留 MIT。IMS 改编按 CC BY-SA 3.0，Diffy Qs 选编及注释按 CC BY-SA 4.0，Random 保留 CC BY 2.0 与 1.0 两处声明。《复分析》译本保留 CC BY-NC-SA 4.0，代尔夫特《线性代数》译本保留 CC BY 4.0。右手定则插图与足球积分表示例另适用 CC BY-SA 3.0 与 4.0。插图与交互组件逐项核对。",
+      "strategy": "MIT (site code and Calculus with Julia) + CC BY-SA 3.0/4.0, CC BY and CC BY-NC-SA 4.0 (see NOTICE by work)"
     },
     "musical-spinningtop": {
       "decision": "MIXED_LICENSE_REQUIRED",

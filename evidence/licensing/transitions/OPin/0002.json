@@ -1,0 +1,43 @@
+{
+  "change": {
+    "added": [
+      [
+        "uv.lock",
+        "opportunity-index",
+        "0.10.1",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "assets",
+      "dependencies",
+      "locks",
+      "notices"
+    ],
+    "lockRevision": true,
+    "previous": "a1b82668b17eb7686c932880f3575a89f90afcc0",
+    "previousSha256": "c92c0d571440d04d724196da708f409c422ab88b53da13b97f2faa9430938ce2",
+    "removed": [
+      [
+        "uv.lock",
+        "opportunity-index",
+        "0.10.0",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "OPin",
+    "repositoryId": 1495135856,
+    "target": "65c1da82fc039c2baff17749ab4f9dd72d4a109a",
+    "targetSha256": "739b843114406d08880e3a1930cdde8de5425e63825a01200ad2f2b0704d3f26"
+  },
+  "compatibility": "No outside package version changed. Keep AGPL software separate from observations and third-party terms. The source notice explicitly excludes redistribution of official HTML and attachments.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The OCB notice cites TaiwanJobs 44062 under the Open Government Data License 1.0, UKRI conditions including CC BY-NC-SA exceptions and Simpler.Grants.gov. Preserve calls, audit and receipt references.",
+  "limits": "No rights determination for external postings or a general endorsement of the dataset.",
+  "ownership": "The editable opportunity-index moves from 0.10.0 to 0.10.1. Project and uv resolution agree. OCB v2 adds attributed observations and independently labelled profiles.",
+  "packages": [],
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/OPin/compare/a1b82668b17eb7686c932880f3575a89f90afcc0...65c1da82fc039c2baff17749ab4f9dd72d4a109a"
+}

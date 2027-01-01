@@ -1,0 +1,1379 @@
+{
+  "change": {
+    "added": [
+      [
+        "Cargo.lock",
+        "android_system_properties",
+        "0.1.7",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstream",
+        "1.0.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle",
+        "1.0.15",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle-parse",
+        "1.0.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle-query",
+        "1.1.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle-wincon",
+        "3.0.12",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anyhow",
+        "1.0.105",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "aws-lc-rs",
+        "1.20.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "aws-lc-sys",
+        "0.48.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "bitflags",
+        "2.13.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "cc",
+        "1.16.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "clap",
+        "4.6.10",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "clap_builder",
+        "4.6.10",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "clap_derive",
+        "4.6.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "colorchoice",
+        "1.0.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "find-msvc-tools",
+        "0.1.18",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "http",
+        "1.6.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hyper",
+        "1.13.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hyper-rustls",
+        "0.27.11",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hyper-util",
+        "0.1.23",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "ipnet",
+        "2.12.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "jni",
+        "0.22.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "jni-macros",
+        "0.22.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "jobserver",
+        "0.1.36",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "libc",
+        "0.2.192",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "memchr",
+        "2.8.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "mio",
+        "1.2.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "proc-macro2",
+        "1.0.113",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rand",
+        "0.10.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustc-hash",
+        "2.1.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustix",
+        "1.1.7",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustls",
+        "0.23.49",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "schannel",
+        "0.1.31",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "signal-hook-registry",
+        "1.4.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "simd_cesu8",
+        "1.2.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "smallvec",
+        "1.16.8",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "socket2",
+        "0.6.7",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "sync_wrapper",
+        "1.0.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror",
+        "2.0.30",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror-impl",
+        "2.0.30",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tokio",
+        "1.55.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tracing",
+        "0.1.45",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tracing-core",
+        "0.1.37",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "unicode-segmentation",
+        "1.14.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "windows-link",
+        "0.100.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "windows-link",
+        "0.101.0",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "6cc0527d56744e8f3c13c88d9b0bf2e5cca0cba2",
+    "previousSha256": "4103b0cc2198873aa16c5166944f883f39c9f9818a3b7f3e81204c8abbaaf0b3",
+    "removed": [
+      [
+        "Cargo.lock",
+        "anstream",
+        "1.0.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle",
+        "1.0.14",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle-parse",
+        "1.0.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle-query",
+        "1.1.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anstyle-wincon",
+        "3.0.11",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "anyhow",
+        "1.0.104",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "aws-lc-rs",
+        "1.19.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "aws-lc-sys",
+        "0.47.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "bitflags",
+        "2.13.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "cc",
+        "1.11.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "clap",
+        "4.6.8",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "clap_builder",
+        "4.6.7",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "clap_derive",
+        "4.6.8",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "colorchoice",
+        "1.0.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "combine",
+        "4.6.9",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "find-msvc-tools",
+        "0.1.15",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "fs_extra",
+        "1.3.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "http",
+        "1.5.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hyper",
+        "1.12.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hyper-rustls",
+        "0.27.10",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "hyper-util",
+        "0.1.21",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "ipnet",
+        "2.12.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "jni",
+        "0.22.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "jni-macros",
+        "0.22.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "jobserver",
+        "0.1.35",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "libc",
+        "0.2.191",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "memchr",
+        "2.8.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "mio",
+        "1.2.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "proc-macro2",
+        "1.0.107",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rand",
+        "0.10.4",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustc-hash",
+        "2.1.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustix",
+        "1.1.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "rustls",
+        "0.23.46",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "same-file",
+        "1.0.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "schannel",
+        "0.1.30",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "signal-hook-registry",
+        "1.4.8",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "simd_cesu8",
+        "1.2.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "smallvec",
+        "1.16.6",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "socket2",
+        "0.6.5",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "sync_wrapper",
+        "1.0.2",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror",
+        "2.0.21",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "thiserror-impl",
+        "2.0.21",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tokio",
+        "1.54.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tracing",
+        "0.1.44",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "tracing-core",
+        "0.1.36",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "unicode-segmentation",
+        "1.13.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "walkdir",
+        "2.5.0",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "winapi-util",
+        "0.1.11",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "mzk",
+    "repositoryId": 1435188519,
+    "target": "919c9ba79abf6674b00ed40d9eb94f4b2f5f0b53",
+    "targetSha256": "c6e65c871e228c15f0e877d20815904f1d5d0f62dc5f28fa45235569cdf6cdf5"
+  },
+  "compatibility": "Keep all applicable conditions in compound expressions and upstream notices. Do not collapse the entire dependency tree to the application license.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Record the full AWS-LC compound expression, including ISC, Apache, MIT and BSD obligations. Both JNI crates omit license files. Their VCS records point to the same upstream commit, whose MIT text is recorded separately.",
+  "limits": "Check the final linked targets, bundled notices and source obligations before distribution. An upstream supplement is not proof it was shipped.",
+  "ownership": "The root Cargo.lock updates 46 external resolutions, including CLI, transport, platform and build crates. The application remains MIT.",
+  "packages": [
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "android_system_properties-0.1.7.crate",
+      "integrity": "204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f",
+      "lock": "Cargo.lock",
+      "name": "android_system_properties",
+      "notices": {
+        "LICENSE-APACHE": "216486f29671a4262efe32af6d84a75bef398127f8c5f369b5c8305983887a06",
+        "LICENSE-MIT": "80f275e90d799911ed3830a7f242a2ef5a4ade2092fe0aa07bfb2d2cf2f2b95e"
+      },
+      "sha256": "204ddd8b860c1ff4b89d3cef1d23180caa4d0c34d34c9c2b009bc441ffb94d0f",
+      "source": "https://static.crates.io/crates/android_system_properties/android_system_properties-0.1.7.crate",
+      "use": "locked",
+      "version": "0.1.7"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "anstream-1.0.1.crate",
+      "integrity": "85c097ce94629611e0a15ef1078a2fe2ce3b4a0f4b44708e85eeb09dd5f188eb",
+      "lock": "Cargo.lock",
+      "name": "anstream",
+      "notices": {
+        "LICENSE-APACHE": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "85c097ce94629611e0a15ef1078a2fe2ce3b4a0f4b44708e85eeb09dd5f188eb",
+      "source": "https://static.crates.io/crates/anstream/anstream-1.0.1.crate",
+      "use": "locked",
+      "version": "1.0.1"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "anstyle-1.0.15.crate",
+      "integrity": "6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7",
+      "lock": "Cargo.lock",
+      "name": "anstyle",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "6c7a9e344b352bef7873e51ff425c2f90d5aa2a252db2b84289c93ff30beb3d7",
+      "source": "https://static.crates.io/crates/anstyle/anstyle-1.0.15.crate",
+      "use": "locked",
+      "version": "1.0.15"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "anstyle-parse-1.0.1.crate",
+      "integrity": "a0571a23d2188b4aae7adc1df454cc81d6232cf37674fa717ac119f6c74d0dc1",
+      "lock": "Cargo.lock",
+      "name": "anstyle-parse",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "a0571a23d2188b4aae7adc1df454cc81d6232cf37674fa717ac119f6c74d0dc1",
+      "source": "https://static.crates.io/crates/anstyle-parse/anstyle-parse-1.0.1.crate",
+      "use": "locked",
+      "version": "1.0.1"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "anstyle-query-1.1.6.crate",
+      "integrity": "76a5cf9d05ffa9c878c447b33b069605e890ebcd36d2761f86367873c2ecaa7f",
+      "lock": "Cargo.lock",
+      "name": "anstyle-query",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "76a5cf9d05ffa9c878c447b33b069605e890ebcd36d2761f86367873c2ecaa7f",
+      "source": "https://static.crates.io/crates/anstyle-query/anstyle-query-1.1.6.crate",
+      "use": "locked",
+      "version": "1.1.6"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "anstyle-wincon-3.0.12.crate",
+      "integrity": "2c2d00c1b2d84cef823d89d4da02ad8ff1e76c969e029da990b40f16dc834221",
+      "lock": "Cargo.lock",
+      "name": "anstyle-wincon",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "2c2d00c1b2d84cef823d89d4da02ad8ff1e76c969e029da990b40f16dc834221",
+      "source": "https://static.crates.io/crates/anstyle-wincon/anstyle-wincon-3.0.12.crate",
+      "use": "locked",
+      "version": "3.0.12"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "anyhow-1.0.105.crate",
+      "integrity": "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902",
+      "lock": "Cargo.lock",
+      "name": "anyhow",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "sha256": "2cb931c189b85683d69a5cfad41d4d418671e1ac413dd209f3f2fc31e3cfd902",
+      "source": "https://static.crates.io/crates/anyhow/anyhow-1.0.105.crate",
+      "use": "locked",
+      "version": "1.0.105"
+    },
+    {
+      "declared": "ISC AND (Apache-2.0 OR ISC)",
+      "file": "aws-lc-rs-1.20.0.crate",
+      "integrity": "2dbbdc8722ddc7f6da71858a981715a41419aec33c97fee383567cece1b67ba8",
+      "lock": "Cargo.lock",
+      "name": "aws-lc-rs",
+      "notices": {
+        "LICENSE": "b50b376e7d24a0598488b730c3034ffcd0b58dd36c0913a24b9903a3cfd04bf7"
+      },
+      "sha256": "2dbbdc8722ddc7f6da71858a981715a41419aec33c97fee383567cece1b67ba8",
+      "source": "https://static.crates.io/crates/aws-lc-rs/aws-lc-rs-1.20.0.crate",
+      "use": "locked",
+      "version": "1.20.0"
+    },
+    {
+      "declared": "ISC AND (Apache-2.0 OR ISC) AND Apache-2.0 AND MIT AND BSD-3-Clause AND (Apache-2.0 OR ISC OR MIT) AND (Apache-2.0 OR ISC OR MIT-0)",
+      "file": "aws-lc-sys-0.48.0.crate",
+      "integrity": "82ec955e13eec806cd038e664fd67b891ed5df90d973b525ce6b61464f0e2563",
+      "lock": "Cargo.lock",
+      "name": "aws-lc-sys",
+      "notices": {
+        "LICENSE": "728536b4160e051f86d7c9c388f704866b3d512cd7df97ac3516c65279523c4e"
+      },
+      "sha256": "82ec955e13eec806cd038e664fd67b891ed5df90d973b525ce6b61464f0e2563",
+      "source": "https://static.crates.io/crates/aws-lc-sys/aws-lc-sys-0.48.0.crate",
+      "use": "locked",
+      "version": "0.48.0"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "bitflags-2.13.4.crate",
+      "integrity": "c2d47281998f4d2ec3a63acf067df95af90e24463102b0e318f2bc3a979722cf",
+      "lock": "Cargo.lock",
+      "name": "bitflags",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "6485b8ed310d3f0340bf1ad1f47645069ce4069dcc6bb46c7d5c6faf41de1fdb"
+      },
+      "sha256": "c2d47281998f4d2ec3a63acf067df95af90e24463102b0e318f2bc3a979722cf",
+      "source": "https://static.crates.io/crates/bitflags/bitflags-2.13.4.crate",
+      "use": "locked",
+      "version": "2.13.4"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "cc-1.16.0.crate",
+      "integrity": "7739e4728d64ba8d226aaa7b43327ae0f9c96845bd55e846e2611132900b3be4",
+      "lock": "Cargo.lock",
+      "name": "cc",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+      },
+      "sha256": "7739e4728d64ba8d226aaa7b43327ae0f9c96845bd55e846e2611132900b3be4",
+      "source": "https://static.crates.io/crates/cc/cc-1.16.0.crate",
+      "use": "locked",
+      "version": "1.16.0"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "clap-4.6.10.crate",
+      "integrity": "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3",
+      "lock": "Cargo.lock",
+      "name": "clap",
+      "notices": {
+        "LICENSE-APACHE": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "50066ca966813ca8957ee15361752f19424a8ff620dbe9c8993d9f99d99b04b3",
+      "source": "https://static.crates.io/crates/clap/clap-4.6.10.crate",
+      "use": "locked",
+      "version": "4.6.10"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "clap_builder-4.6.10.crate",
+      "integrity": "a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590",
+      "lock": "Cargo.lock",
+      "name": "clap_builder",
+      "notices": {
+        "LICENSE-APACHE": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "a0ed97c96ef4efb3cc84e09fa388df4463e7cc3224ec38d7b1d9e45749333590",
+      "source": "https://static.crates.io/crates/clap_builder/clap_builder-4.6.10.crate",
+      "use": "locked",
+      "version": "4.6.10"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "clap_derive-4.6.9.crate",
+      "integrity": "b4c174f11f949b9ca8c60580925e282b9cbd5454750e506f08648b2038080cd7",
+      "lock": "Cargo.lock",
+      "name": "clap_derive",
+      "notices": {
+        "LICENSE-APACHE": "249fdb6694467dd615b259f7ddde07be3f8ae5a72cecebb0e24f6629af4215fe",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "b4c174f11f949b9ca8c60580925e282b9cbd5454750e506f08648b2038080cd7",
+      "source": "https://static.crates.io/crates/clap_derive/clap_derive-4.6.9.crate",
+      "use": "locked",
+      "version": "4.6.9"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "colorchoice-1.0.6.crate",
+      "integrity": "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e",
+      "lock": "Cargo.lock",
+      "name": "colorchoice",
+      "notices": {
+        "LICENSE-APACHE": "c6596eb7be8581c18be736c846fb9173b69eccf6ef94c5135893ec56bd92ba08",
+        "LICENSE-MIT": "6efb0476a1cc085077ed49357026d8c173bf33017278ef440f222fb9cbcb66e6"
+      },
+      "sha256": "8f7f11958434c85b6efac08f8299dc08bd263184ce080232e2168940cda4368e",
+      "source": "https://static.crates.io/crates/colorchoice/colorchoice-1.0.6.crate",
+      "use": "locked",
+      "version": "1.0.6"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "find-msvc-tools-0.1.18.crate",
+      "integrity": "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1",
+      "lock": "Cargo.lock",
+      "name": "find-msvc-tools",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+      },
+      "sha256": "4bdf85a5bc8b49a7a104626cda0d7687a65acf630529b5486b88f92a0d1160c1",
+      "source": "https://static.crates.io/crates/find-msvc-tools/find-msvc-tools-0.1.18.crate",
+      "use": "locked",
+      "version": "0.1.18"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "http-1.6.0.crate",
+      "integrity": "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05",
+      "lock": "Cargo.lock",
+      "name": "http",
+      "notices": {
+        "LICENSE-APACHE": "8bb1b50b0e5c9399ae33bd35fab2769010fa6c14e8860c729a52295d84896b7a",
+        "LICENSE-MIT": "dc91f8200e4b2a1f9261035d4c18c33c246911a6c0f7b543d75347e61b249cff"
+      },
+      "sha256": "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05",
+      "source": "https://static.crates.io/crates/http/http-1.6.0.crate",
+      "use": "locked",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "hyper-1.13.1.crate",
+      "integrity": "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c",
+      "lock": "Cargo.lock",
+      "name": "hyper",
+      "notices": {
+        "LICENSE": "2d01890414494742ba4a509fcec8efa40f6d8be22cbd72be7cff08d6fda4ec89"
+      },
+      "sha256": "0b4103e2402359816f712c8d94e2258d6a1af36030e67bdec27448b22526eb0c",
+      "source": "https://static.crates.io/crates/hyper/hyper-1.13.1.crate",
+      "use": "locked",
+      "version": "1.13.1"
+    },
+    {
+      "declared": "Apache-2.0 OR ISC OR MIT",
+      "file": "hyper-rustls-0.27.11.crate",
+      "integrity": "9c0534eaceb2efbacd90cfc1e9263d6b58a94340cafa4f0c3f093181ff5826a1",
+      "lock": "Cargo.lock",
+      "name": "hyper-rustls",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-ISC": "7cfafc877eccc46c0e346ccbaa5c51bb6b894d2b818e617d970211e232785ad4",
+        "LICENSE-MIT": "709e3175b4212f7b13aa93971c9f62ff8c69ec45ad8c6532a7e0c41d7a7d6f8c"
+      },
+      "sha256": "9c0534eaceb2efbacd90cfc1e9263d6b58a94340cafa4f0c3f093181ff5826a1",
+      "source": "https://static.crates.io/crates/hyper-rustls/hyper-rustls-0.27.11.crate",
+      "use": "locked",
+      "version": "0.27.11"
+    },
+    {
+      "declared": "MIT",
+      "file": "hyper-util-0.1.23.crate",
+      "integrity": "3ed6bc133d1596e01ed1c7cffec4c4e3cf6de9ff0e22bd3e805c89977614a2a7",
+      "lock": "Cargo.lock",
+      "name": "hyper-util",
+      "notices": {
+        "LICENSE": "9e0a97848ea543aef745c98e84fde696a9a3e0735538f6daefdd3cb1942effc1"
+      },
+      "sha256": "3ed6bc133d1596e01ed1c7cffec4c4e3cf6de9ff0e22bd3e805c89977614a2a7",
+      "source": "https://static.crates.io/crates/hyper-util/hyper-util-0.1.23.crate",
+      "use": "locked",
+      "version": "0.1.23"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "ipnet-2.12.3.crate",
+      "integrity": "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433",
+      "lock": "Cargo.lock",
+      "name": "ipnet",
+      "notices": {
+        "LICENSE-APACHE": "87d9feb9238c6bd8e0024fc4733b06cff036f89f36d93b7df1c8a0549bbb7a5b",
+        "LICENSE-MIT": "47dc9ff29128ddfb4d6a0435383c9f89120bc374dbcc1dd00b933a0b28aa7865"
+      },
+      "sha256": "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433",
+      "source": "https://static.crates.io/crates/ipnet/ipnet-2.12.3.crate",
+      "use": "locked",
+      "version": "2.12.3"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "jni-0.22.5.crate",
+      "integrity": "4248e6ad2d64f22d2571c2797765524dd5b54edb4fa77179bdee2130d85baf34",
+      "lock": "Cargo.lock",
+      "name": "jni",
+      "notices": {
+        "supplement/jni-LICENSE-MIT": "fea1d5bf3dd71605ce5d7d2ff695c1837e914c77195e523a86b5391716477960"
+      },
+      "sha256": "4248e6ad2d64f22d2571c2797765524dd5b54edb4fa77179bdee2130d85baf34",
+      "source": "https://static.crates.io/crates/jni/jni-0.22.5.crate",
+      "supplementSources": {
+        "jni-LICENSE-MIT": "https://raw.githubusercontent.com/jni-rs/jni-rs/f396f5a9d21583e62df38d78bb66b705167bdde3/LICENSE-MIT"
+      },
+      "use": "locked",
+      "version": "0.22.5"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "jni-macros-0.22.5.crate",
+      "integrity": "672258ce91341391d5c8d2cea722d54890592df5f63c388d8316d01814fb38f9",
+      "lock": "Cargo.lock",
+      "name": "jni-macros",
+      "notices": {
+        "supplement/jni-LICENSE-MIT": "fea1d5bf3dd71605ce5d7d2ff695c1837e914c77195e523a86b5391716477960"
+      },
+      "sha256": "672258ce91341391d5c8d2cea722d54890592df5f63c388d8316d01814fb38f9",
+      "source": "https://static.crates.io/crates/jni-macros/jni-macros-0.22.5.crate",
+      "supplementSources": {
+        "jni-LICENSE-MIT": "https://raw.githubusercontent.com/jni-rs/jni-rs/f396f5a9d21583e62df38d78bb66b705167bdde3/LICENSE-MIT"
+      },
+      "use": "locked",
+      "version": "0.22.5"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "jobserver-0.1.36.crate",
+      "integrity": "a1cd2b3c7d559deea925c21c9ec750b70fccb124d77d9d66bdaad54796a61be2",
+      "lock": "Cargo.lock",
+      "name": "jobserver",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+      },
+      "sha256": "a1cd2b3c7d559deea925c21c9ec750b70fccb124d77d9d66bdaad54796a61be2",
+      "source": "https://static.crates.io/crates/jobserver/jobserver-0.1.36.crate",
+      "use": "locked",
+      "version": "0.1.36"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "libc-0.2.192.crate",
+      "integrity": "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308",
+      "lock": "Cargo.lock",
+      "name": "libc",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "123a331b5dbf04c30097fa43b8f858bc85df671fe776de498d01f3d6b7c1f69e"
+      },
+      "sha256": "8cccbe505377e09edd634cc071be482879f2a2c6e8503a71693da34dba924308",
+      "source": "https://static.crates.io/crates/libc/libc-0.2.192.crate",
+      "use": "locked",
+      "version": "0.2.192"
+    },
+    {
+      "declared": "Unlicense OR MIT",
+      "file": "memchr-2.8.4.crate",
+      "integrity": "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36",
+      "lock": "Cargo.lock",
+      "name": "memchr",
+      "notices": {
+        "COPYING": "01c266bced4a434da0051174d6bee16a4c82cf634e2679b6155d40d75012390f",
+        "LICENSE-MIT": "0f96a83840e146e43c0ec96a22ec1f392e0680e6c1226e6f3ba87e0740af850f",
+        "UNLICENSE": "7e12e5df4bae12cb21581ba157ced20e1986a0508dd10d0e8a4ab9a4cf94e85c"
+      },
+      "sha256": "4566d79b1fa17cb1520b5ec00f8d8865b2121b8e2e27a6ebbac504f45d86eb36",
+      "source": "https://static.crates.io/crates/memchr/memchr-2.8.4.crate",
+      "use": "locked",
+      "version": "2.8.4"
+    },
+    {
+      "declared": "MIT",
+      "file": "mio-1.2.6.crate",
+      "integrity": "2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b",
+      "lock": "Cargo.lock",
+      "name": "mio",
+      "notices": {
+        "LICENSE": "07919255c7e04793d8ea760d6c2ce32d19f9ff02bdbdde3ce90b1e1880929a9b"
+      },
+      "sha256": "2cdc282e00476816b4c0672d24e3cbf09caf9fef4916d8910fd9ffcefaebdc0b",
+      "source": "https://static.crates.io/crates/mio/mio-1.2.6.crate",
+      "use": "locked",
+      "version": "1.2.6"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "proc-macro2-1.0.113.crate",
+      "integrity": "00f528c9ee4b908f08eb962dc889d0131b4f10de6eecd9e83c18fbaee1bef229",
+      "lock": "Cargo.lock",
+      "name": "proc-macro2",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "sha256": "00f528c9ee4b908f08eb962dc889d0131b4f10de6eecd9e83c18fbaee1bef229",
+      "source": "https://static.crates.io/crates/proc-macro2/proc-macro2-1.0.113.crate",
+      "use": "locked",
+      "version": "1.0.113"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "rand-0.10.5.crate",
+      "integrity": "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7",
+      "lock": "Cargo.lock",
+      "name": "rand",
+      "notices": {
+        "COPYRIGHT": "b45e2cf53cd85e1c44330bdaf8dea7102f3703a113c849009b058bb43d6e2d86",
+        "LICENSE-APACHE": "35242e7a83f69875e6edeff02291e688c97caafe2f8902e4e19b49d3e78b4cab",
+        "LICENSE-MIT": "209fbbe0ad52d9235e37badf9cadfe4dbdc87203179c0899e738b39ade42177b"
+      },
+      "sha256": "c3c39e495a89562f371647a166266ac5e2e5e1734a9961edbf41222eab2697d7",
+      "source": "https://static.crates.io/crates/rand/rand-0.10.5.crate",
+      "use": "locked",
+      "version": "0.10.5"
+    },
+    {
+      "declared": "Apache-2.0 OR MIT",
+      "file": "rustc-hash-2.1.5.crate",
+      "integrity": "2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf",
+      "lock": "Cargo.lock",
+      "name": "rustc-hash",
+      "notices": {
+        "LICENSE-APACHE": "95bd3988beee069fa2848f648dab43cc6e0b2add2ad6bcb17360caf749802bcc",
+        "LICENSE-MIT": "30fefc3a7d6a0041541858293bcbea2dde4caa4c0a5802f996a7f7e8c0085652"
+      },
+      "sha256": "2af34bff64b5830c0d8e220b4e63492bc310b6abc7a97cd7dd4e28899b98ffbf",
+      "source": "https://static.crates.io/crates/rustc-hash/rustc-hash-2.1.5.crate",
+      "use": "locked",
+      "version": "2.1.5"
+    },
+    {
+      "declared": "Apache-2.0 WITH LLVM-exception OR Apache-2.0 OR MIT",
+      "file": "rustix-1.1.7.crate",
+      "integrity": "78fc28619c8989d5a51b5e9d2aa50debdfbb0ede0659b117f31a1bf800072f51",
+      "lock": "Cargo.lock",
+      "name": "rustix",
+      "notices": {
+        "COPYRIGHT": "377c2e7c53250cc5905c0b0532d35973392af16ffb9596a41d99d202cf3617c9",
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-Apache-2.0_WITH_LLVM-exception": "268872b9816f90fd8e85db5a28d33f8150ebb8dd016653fb39ef1f94f2686bc5",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "sha256": "78fc28619c8989d5a51b5e9d2aa50debdfbb0ede0659b117f31a1bf800072f51",
+      "source": "https://static.crates.io/crates/rustix/rustix-1.1.7.crate",
+      "use": "locked",
+      "version": "1.1.7"
+    },
+    {
+      "declared": "Apache-2.0 OR ISC OR MIT",
+      "file": "rustls-0.23.49.crate",
+      "integrity": "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f",
+      "lock": "Cargo.lock",
+      "name": "rustls",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-ISC": "7cfafc877eccc46c0e346ccbaa5c51bb6b894d2b818e617d970211e232785ad4",
+        "LICENSE-MIT": "709e3175b4212f7b13aa93971c9f62ff8c69ec45ad8c6532a7e0c41d7a7d6f8c"
+      },
+      "sha256": "4f50569e424c72a5b49c9f321ca3ecde65f8eb362d4e4c97d651575eb6bec11f",
+      "source": "https://static.crates.io/crates/rustls/rustls-0.23.49.crate",
+      "use": "locked",
+      "version": "0.23.49"
+    },
+    {
+      "declared": "MIT",
+      "file": "schannel-0.1.31.crate",
+      "integrity": "9d6a5ee0111f29595ffb95fc780133e0761a4482075b081b45b35a75aa526078",
+      "lock": "Cargo.lock",
+      "name": "schannel",
+      "notices": {
+        "LICENSE.md": "18f1de59396251e74a01790a8bc0fd33c28a4324654560b8b3782a8d7edf25cb"
+      },
+      "sha256": "9d6a5ee0111f29595ffb95fc780133e0761a4482075b081b45b35a75aa526078",
+      "source": "https://static.crates.io/crates/schannel/schannel-0.1.31.crate",
+      "use": "locked",
+      "version": "0.1.31"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "signal-hook-registry-1.4.9.crate",
+      "integrity": "e8688983a5d291cd2220e0f2823aa7b29a2c221ae7066b5815408ea3a3808a34",
+      "lock": "Cargo.lock",
+      "name": "signal-hook-registry",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "503558bfefe66ca15e4e3f7955b3cb0ec87fd52f29bf24b336af7bd00e946d5c"
+      },
+      "sha256": "e8688983a5d291cd2220e0f2823aa7b29a2c221ae7066b5815408ea3a3808a34",
+      "source": "https://static.crates.io/crates/signal-hook-registry/signal-hook-registry-1.4.9.crate",
+      "use": "locked",
+      "version": "1.4.9"
+    },
+    {
+      "declared": "Apache-2.0 OR MIT",
+      "file": "simd_cesu8-1.2.1.crate",
+      "integrity": "51d61a816cde498a2e06c57cadc42c3f2f149eadcaf9e18ab388d4190d683873",
+      "lock": "Cargo.lock",
+      "name": "simd_cesu8",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "sha256": "51d61a816cde498a2e06c57cadc42c3f2f149eadcaf9e18ab388d4190d683873",
+      "source": "https://static.crates.io/crates/simd_cesu8/simd_cesu8-1.2.1.crate",
+      "use": "locked",
+      "version": "1.2.1"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "smallvec-1.16.8.crate",
+      "integrity": "b6aa7f1a21ff270100763253ce249fb77ec7838eb9cf1607f9ce5c900478484e",
+      "lock": "Cargo.lock",
+      "name": "smallvec",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "0b28172679e0009b655da42797c03fd163a3379d5cfa67ba1f1655e974a2a1a9"
+      },
+      "sha256": "b6aa7f1a21ff270100763253ce249fb77ec7838eb9cf1607f9ce5c900478484e",
+      "source": "https://static.crates.io/crates/smallvec/smallvec-1.16.8.crate",
+      "use": "locked",
+      "version": "1.16.8"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "socket2-0.6.7.crate",
+      "integrity": "6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b",
+      "lock": "Cargo.lock",
+      "name": "socket2",
+      "notices": {
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "378f5840b258e2779c39418f3f2d7b2ba96f1c7917dd6be0713f88305dbda397"
+      },
+      "sha256": "6c82ecb6d3ec0fdcb95f7888314ae961077031c05fb6977ed0f27dab5433f17b",
+      "source": "https://static.crates.io/crates/socket2/socket2-0.6.7.crate",
+      "use": "locked",
+      "version": "0.6.7"
+    },
+    {
+      "declared": "Apache-2.0",
+      "file": "sync_wrapper-1.0.3.crate",
+      "integrity": "38e2e59f9899319b8392d162b49e5c1aa92bea310f46378de43eba6e47f5aebb",
+      "lock": "Cargo.lock",
+      "name": "sync_wrapper",
+      "notices": {
+        "LICENSE": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+      },
+      "sha256": "38e2e59f9899319b8392d162b49e5c1aa92bea310f46378de43eba6e47f5aebb",
+      "source": "https://static.crates.io/crates/sync_wrapper/sync_wrapper-1.0.3.crate",
+      "use": "locked",
+      "version": "1.0.3"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "thiserror-2.0.30.crate",
+      "integrity": "e72bd5725cd8a3a56d81a92de131c7ee547b4197a9936e3002faa58f2ab4fbf9",
+      "lock": "Cargo.lock",
+      "name": "thiserror",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "sha256": "e72bd5725cd8a3a56d81a92de131c7ee547b4197a9936e3002faa58f2ab4fbf9",
+      "source": "https://static.crates.io/crates/thiserror/thiserror-2.0.30.crate",
+      "use": "locked",
+      "version": "2.0.30"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "thiserror-impl-2.0.30.crate",
+      "integrity": "8ae202eebd806adbad2b4f062a93543f8994f95f6fb710b3a6a57b4b1a3f6b38",
+      "lock": "Cargo.lock",
+      "name": "thiserror-impl",
+      "notices": {
+        "LICENSE-APACHE": "62c7a1e35f56406896d7aa7ca52d0cc0d272ac022b5d2796e7d6905db8a3636a",
+        "LICENSE-MIT": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "sha256": "8ae202eebd806adbad2b4f062a93543f8994f95f6fb710b3a6a57b4b1a3f6b38",
+      "source": "https://static.crates.io/crates/thiserror-impl/thiserror-impl-2.0.30.crate",
+      "use": "locked",
+      "version": "2.0.30"
+    },
+    {
+      "declared": "MIT",
+      "file": "tokio-1.55.1.crate",
+      "integrity": "a24fcb985fb3225094813ef0a31bf46ac93c9cae3c875f0930cf111b55c347ec",
+      "lock": "Cargo.lock",
+      "name": "tokio",
+      "notices": {
+        "LICENSE": "253cd04c6714889df2d32f3f64d669179a1c95c76ac43c40882c52eb06bc3552"
+      },
+      "sha256": "a24fcb985fb3225094813ef0a31bf46ac93c9cae3c875f0930cf111b55c347ec",
+      "source": "https://static.crates.io/crates/tokio/tokio-1.55.1.crate",
+      "use": "locked",
+      "version": "1.55.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "tracing-0.1.45.crate",
+      "integrity": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
+      "lock": "Cargo.lock",
+      "name": "tracing",
+      "notices": {
+        "LICENSE": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+      },
+      "sha256": "9261c4c33832b1ab2d4467efefbcb48b616461db0bc85dbbb398ef8058d71e77",
+      "source": "https://static.crates.io/crates/tracing/tracing-0.1.45.crate",
+      "use": "locked",
+      "version": "0.1.45"
+    },
+    {
+      "declared": "MIT",
+      "file": "tracing-core-0.1.37.crate",
+      "integrity": "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f",
+      "lock": "Cargo.lock",
+      "name": "tracing-core",
+      "notices": {
+        "LICENSE": "898b1ae9821e98daf8964c8d6c7f61641f5f5aa78ad500020771c0939ee0dea1"
+      },
+      "sha256": "35ce68ad442924d0ecb5b35745e9f6c4acff2825ebb76cfccafacef9eed5315f",
+      "source": "https://static.crates.io/crates/tracing-core/tracing-core-0.1.37.crate",
+      "use": "locked",
+      "version": "0.1.37"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "unicode-segmentation-1.14.0.crate",
+      "integrity": "8d309bcbf7a8c8c9b320728bfe9b8c49c0f177e26fd5bff47528db4cb7df8ddc",
+      "lock": "Cargo.lock",
+      "name": "unicode-segmentation",
+      "notices": {
+        "COPYRIGHT": "23860c2a7b5d96b21569afedf033469bab9fe14a1b24a35068b8641c578ce24d",
+        "LICENSE-APACHE": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2",
+        "LICENSE-MIT": "7b63ecd5f1902af1b63729947373683c32745c16a10e8e6292e2e2dcd7e90ae0"
+      },
+      "sha256": "8d309bcbf7a8c8c9b320728bfe9b8c49c0f177e26fd5bff47528db4cb7df8ddc",
+      "source": "https://static.crates.io/crates/unicode-segmentation/unicode-segmentation-1.14.0.crate",
+      "use": "locked",
+      "version": "1.14.0"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "windows-link-0.100.0.crate",
+      "integrity": "9b39de7c7fe78858b0144c50c3fc000bab3be17d5e9b85b1053871693c7f7415",
+      "lock": "Cargo.lock",
+      "name": "windows-link",
+      "notices": {
+        "license-apache-2.0": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+        "license-mit": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "sha256": "9b39de7c7fe78858b0144c50c3fc000bab3be17d5e9b85b1053871693c7f7415",
+      "source": "https://static.crates.io/crates/windows-link/windows-link-0.100.0.crate",
+      "use": "locked",
+      "version": "0.100.0"
+    },
+    {
+      "declared": "MIT OR Apache-2.0",
+      "file": "windows-link-0.101.0.crate",
+      "integrity": "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4",
+      "lock": "Cargo.lock",
+      "name": "windows-link",
+      "notices": {
+        "license-apache-2.0": "c16f8dcf1a368b83be78d826ea23de4079fe1b4469a0ab9ee20563f37ff3d44b",
+        "license-mit": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "sha256": "f4e57b2aae53a240c62b65069a63eaf8d5fa747f5d0d8e670c5210a98847bce4",
+      "source": "https://static.crates.io/crates/windows-link/windows-link-0.101.0.crate",
+      "use": "locked",
+      "version": "0.101.0"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/mzk/compare/6cc0527d56744e8f3c13c88d9b0bf2e5cca0cba2...919c9ba79abf6674b00ed40d9eb94f4b2f5f0b53",
+  "supplements": []
+}

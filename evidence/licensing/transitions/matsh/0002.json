@@ -1,0 +1,45 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "notices",
+      "readme",
+      "spdx"
+    ],
+    "lockRevision": true,
+    "previous": "b279de434459b9576339d44c0dfbd96a4bcd86ae",
+    "previousSha256": "d143e3d62789b8d6e10c5077af7edf965208d8f25d83c8d66bbfe1eb46591ce9",
+    "removed": [],
+    "repository": "matsh",
+    "repositoryId": 1512384641,
+    "target": "b8938ca1912c42bad50ce6e230af558e1fcf97df",
+    "targetSha256": "9d39bfb16e0928f616091b5e291f03ef88a48fbd63098fc4528aeab94527f29b"
+  },
+  "compatibility": "Preserve MathJax and component-specific notices, original author attribution, unofficial translation statements and the MIT application boundary. Keep commercial use limits scoped to the affected material.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The complex analysis translation carries CC BY-NC-SA 4.0. TU Delft Linear Algebra uses CC BY 4.0 with BY-SA 3.0 and 4.0 exceptions. The book builders now explicitly declare fflate 0.8.4, already locked with the same integrity.",
+  "limits": "Separate permission review remains necessary for third-party images, including the slides.com Laurent diagram, and for uses outside the stated grants.",
+  "ownership": "The additional textbook directories retain individual grants. The quoted Three.js MIT header in a Markdown table describes a third-party file. It does not apply to the whole book.",
+  "packages": [],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/matsh/compare/b279de434459b9576339d44c0dfbd96a4bcd86ae...b8938ca1912c42bad50ce6e230af558e1fcf97df",
+  "supplements": [
+    {
+      "declared": "MIT",
+      "file": "fflate-0.8.4.tgz",
+      "integrity": "sha512-31zLjOeUJqsPvFbeH42HtJbWsD1yuoqmx8qkBr34rC7FbWbN8R8wdFydoXLcT2zM+LjOdXZxUQ6e7lcub5vuoQ==",
+      "lock": "package-lock.json",
+      "name": "fflate",
+      "notices": {
+        "LICENSE": "0a1df3a083d0c010560aa342e87959c8c1070e6fd54545741f083f22d0c8b551"
+      },
+      "root": "package",
+      "sha256": "fb742a2bbbd6a68afe814a60ae109e18433e2fee4a6a4980f3dec0141306c952",
+      "source": "https://registry.npmjs.org/fflate/-/fflate-0.8.4.tgz",
+      "use": "dev",
+      "version": "0.8.4"
+    }
+  ]
+}

@@ -1,0 +1,1136 @@
+{
+  "change": {
+    "added": [
+      [
+        "package-lock.json",
+        "@playwright/test",
+        "1.66.1",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-android-arm-eabi",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-android-arm64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-android-x64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-darwin-arm64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-darwin-x64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-freebsd-arm64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-freebsd-x64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm-gnueabihf",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm-musleabihf",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm64-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm64-musl",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-loong64-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-loong64-musl",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-ppc64-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-ppc64-musl",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-riscv64-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-riscv64-musl",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-s390x-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-x64-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-x64-musl",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-openbsd-x64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-openharmony-arm64",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-arm64-msvc",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-ia32-msvc",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-x64-gnu",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-x64-msvc",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "lru-cache",
+        "11.6.8",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "magic-string",
+        "1.5.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright",
+        "1.66.1",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright-core",
+        "1.66.1",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "prettier",
+        "3.10.3",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "rollup",
+        "4.71.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tinybench",
+        "6.2.6",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tinyexec",
+        "1.6.0",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tldts",
+        "7.6.10",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tldts-core",
+        "7.6.10",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "ws",
+        "8.23.4",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "34cf14aa1344d55bd56161dd64948be563b1c54d",
+    "previousSha256": "2dea3c77b69b38c2d936704627b80c40100aa165c4cc852c0de5e66b634c04d1",
+    "removed": [
+      [
+        "package-lock.json",
+        "@playwright/test",
+        "1.66.0",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-android-arm-eabi",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-android-arm64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-android-x64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-darwin-arm64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-darwin-x64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-freebsd-arm64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-freebsd-x64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm-gnueabihf",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm-musleabihf",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm64-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-arm64-musl",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-loong64-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-loong64-musl",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-ppc64-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-ppc64-musl",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-riscv64-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-riscv64-musl",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-s390x-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-x64-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-linux-x64-musl",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-openbsd-x64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-openharmony-arm64",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-arm64-msvc",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-ia32-msvc",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-x64-gnu",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "@rollup/rollup-win32-x64-msvc",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "lru-cache",
+        "11.6.0",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "magic-string",
+        "1.4.5",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright",
+        "1.66.0",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "playwright-core",
+        "1.66.0",
+        "Apache-2.0",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "prettier",
+        "3.10.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "rollup",
+        "4.70.2",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tinybench",
+        "6.2.5",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tinyexec",
+        "1.5.1",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tldts",
+        "7.6.7",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "tldts-core",
+        "7.6.7",
+        "MIT",
+        "dev"
+      ],
+      [
+        "package-lock.json",
+        "ws",
+        "8.23.2",
+        "MIT",
+        "dev"
+      ]
+    ],
+    "repository": "petite-grace",
+    "repositoryId": 1451642496,
+    "target": "58d5fe025bb4c99e304f249e18db5b7869b1e72e",
+    "targetSha256": "96f4e73aa76d51b4a3bb7b3c162281d15ae170e0896c5c4ed7a607ee451dfcfb"
+  },
+  "compatibility": "The AGPL application retains original MIT and other runtime notices. Build dependencies confer no rights to course media, lectures or user annotations.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Rollup binaries for multiple platforms and build utilities were checked against archive metadata. Keep the Blue Oak text for lru-cache and Playwright notices.",
+  "limits": "Inspect extension and userscript output independently. This review does not assume that every dev entry is absent from bundles.",
+  "ownership": "The 0.8.1 release updates Playwright and Prettier declarations. All 38 added lock entries are marked for development.",
+  "packages": [
+    {
+      "declared": "Apache-2.0",
+      "file": "@playwright+test-1.66.1.tgz",
+      "integrity": "sha512-JDVkFvGJAOGyod8pCw6ts/Xz/IWaL0zo9VFLMRwZhrHocq2jEohmLJo1urZBTISHj2OGodaJX9y+O5Jpi85TgA==",
+      "lock": "package-lock.json",
+      "name": "@playwright/test",
+      "notices": {
+        "LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+      },
+      "root": "package",
+      "sha256": "73f5df3a085b9d23ec84a2aa659b7c103fbb0eb63c1f9d5bc994a3e27f48f726",
+      "source": "https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz",
+      "use": "dev",
+      "version": "1.66.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-android-arm-eabi-4.71.1.tgz",
+      "integrity": "sha512-fjrqCsxCK3mDnavo+hryrEbNpQFq2OzxPdYRPbJMnZ6462VKyv2Y+z8fWh/CZq+ET/vFmluDCRn8qkxt3ZpPUQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-android-arm-eabi",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "43e56efe91720cf62995daa00da99d3d84a5a1fa43d53c0ce63e0cdf71b3d1eb",
+      "source": "https://registry.npmjs.org/@rollup/rollup-android-arm-eabi/-/rollup-android-arm-eabi-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-android-arm64-4.71.1.tgz",
+      "integrity": "sha512-iKhyIycmVFTY0brmT7Ht/LzO4yUQQdKowWI7CXpjGXX4RmD7NpifO158LbEneDuOKVnjXCxbBahuNV/CG+oAdg==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-android-arm64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "265ce82e1ae657ed3b7c7d03dc5e75cc75204becc177d7aacbcb2d70052b8c21",
+      "source": "https://registry.npmjs.org/@rollup/rollup-android-arm64/-/rollup-android-arm64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-android-x64-4.71.1.tgz",
+      "integrity": "sha512-73+KsBIRg5Q7C8G88LV4kyj5ZNKBa7iUim2/GwcsH3rCUIlDQSORU9DfPvjx2NZhVB1fQBoTxrVOUigS3jcjiQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-android-x64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "7c70b6a92f2c8266de9e4e39978027f1901d9657608644b01d5249cc41679471",
+      "source": "https://registry.npmjs.org/@rollup/rollup-android-x64/-/rollup-android-x64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-darwin-arm64-4.71.1.tgz",
+      "integrity": "sha512-FHyAoBKingANmbD/b0Wjq9MxK4oy3x2j/0ewMthgyG06A44gb7h+BZIVw34hmSvlJdmjxYUWgHfqYSSzw6fqRQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-darwin-arm64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "7d3efb9b97e241a8dfc9681e07e46b9d041a1a2a27751d2017ffcd39c588887b",
+      "source": "https://registry.npmjs.org/@rollup/rollup-darwin-arm64/-/rollup-darwin-arm64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-darwin-x64-4.71.1.tgz",
+      "integrity": "sha512-wliuy7lnWh/x108qibnsa/5uRLKSFUhglV9AKMl8yHCzTpINbj95QjfJXSzsWhrTQQj8mA82lBRukQazRxv3mA==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-darwin-x64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "249764e4c06bd7656d94e57dfe9e872566759787ba8e7ec92ae709966d6745a3",
+      "source": "https://registry.npmjs.org/@rollup/rollup-darwin-x64/-/rollup-darwin-x64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-freebsd-arm64-4.71.1.tgz",
+      "integrity": "sha512-/xJZcBAzP+H60LJ4OjZDvsGUoPsDvGgLsabetXTxyiE7uyPSFEM58A0wCQVIWCBL3093xqQ3WQ+m0tVl4PvdrA==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-freebsd-arm64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "6b1797c951907834899ef2d621816a0afc9ce547e9b85c5083f775d1b8d7d070",
+      "source": "https://registry.npmjs.org/@rollup/rollup-freebsd-arm64/-/rollup-freebsd-arm64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-freebsd-x64-4.71.1.tgz",
+      "integrity": "sha512-NteDe2ZJQTNr9zGYnHn/RleLshjjlMp0/aaz9T7PTAl3KnDRx42iSXWqRZrDwJds05y9W3XnaqDii8sox/GAVQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-freebsd-x64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "f44076491f28e2f0e5cb9e6ec03035f27688ab2720525df7976bf9c91f9ef04c",
+      "source": "https://registry.npmjs.org/@rollup/rollup-freebsd-x64/-/rollup-freebsd-x64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-arm-gnueabihf-4.71.1.tgz",
+      "integrity": "sha512-b3Ac6ceH7MONNLygO0hFACEfm+t4hfquu3Qo9i+Bq34l0Gg1zffBdcut639wx4UhISLnzr+wAN3BmmsWSJcYXw==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-arm-gnueabihf",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "452f31ac6e199f696a4b95e8db42eff1dc6076c380b4a9e13ce68ee1acca6d85",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-arm-gnueabihf/-/rollup-linux-arm-gnueabihf-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-arm-musleabihf-4.71.1.tgz",
+      "integrity": "sha512-ehe7bdOI3lF+t0A1MBfKmfJeB1MsA/+iu7NIGwijFRxfXHD018sfnpTSczhlejfeD5gor40jmgxveBdoaXxL4w==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-arm-musleabihf",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "a45b1688735bcd8378503447fec27d1871e24e046a66abe277dd81497fab8960",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-arm-musleabihf/-/rollup-linux-arm-musleabihf-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-arm64-gnu-4.71.1.tgz",
+      "integrity": "sha512-6Iwen4xKerrzWHUwwyxIERx8YiPce3KXD0buLNrhyx+ErEFBXS7B/c3sMA5q6C2LBy+Qh3G7SgN7wbWgN5QiOQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-arm64-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "b80c4d1b969a42cf8a2b537ab2eb72f561cc15a98dc15deaa9c0f0b4fc89bf1d",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-gnu/-/rollup-linux-arm64-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-arm64-musl-4.71.1.tgz",
+      "integrity": "sha512-NA+pAfbiFwYlME7qE/BHKWht7/y3wCxpkwSmiJ5OW2+Ofux2hY0smWbSye42Dby8CggXHIDzghUfcI3cvjtSbg==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-arm64-musl",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "3c58d2165bf110a5912c10796dd05f364d40d7ee91bf99602dad7373dc1d1a36",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-arm64-musl/-/rollup-linux-arm64-musl-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-loong64-gnu-4.71.1.tgz",
+      "integrity": "sha512-uJxkfNn9TprNzxdvn1E/0oaYzpAkeu9EfIGK6wsAiZj13Xc0neV3/pyBfGkXfF/Ay+le7qBjfhSMVk/V15X9Xw==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-loong64-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "4770ba0a15747d78fb0c01663cea17cd53f57c1814a4c0ae13d06bc0f94ce8a0",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-gnu/-/rollup-linux-loong64-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-loong64-musl-4.71.1.tgz",
+      "integrity": "sha512-Tzs+MKtKCwKcHLw1Sd3iRJxK3Lb2dqjbkhA2BPvTjph/UvRBhUwqOjo3hzLxT7j2gh87f1G72JGP0kD6x4KH6w==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-loong64-musl",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "b36c20055f192ea9780274f6d0b5c00dad492b963a0565ccacaae676c718d947",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-loong64-musl/-/rollup-linux-loong64-musl-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-ppc64-gnu-4.71.1.tgz",
+      "integrity": "sha512-b8RrQWKF917qd6tiViqEiIJcEEKHKEoHhaErAwgCdyifYRmAZLG/FWyYGyTas0h6Q1lrU1OuSXqQLL1AzY544g==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-ppc64-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "27f8cadfc7c6ea521373098efa1aaf6c6968165062cfe155bdc232fa81f79452",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-gnu/-/rollup-linux-ppc64-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-ppc64-musl-4.71.1.tgz",
+      "integrity": "sha512-VVndaQZhb1ZSOuh/GeHqyRVJJ+ThYkLfY+drKgOuN6cMo1HTBcbLp5o5QiOXcIA87OpcHqqSLJjhOwKXaDSPVw==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-ppc64-musl",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "a84d318a11390c03a7833573a767854ddef038a9a4c72589f67b3e0c7d399718",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-ppc64-musl/-/rollup-linux-ppc64-musl-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-riscv64-gnu-4.71.1.tgz",
+      "integrity": "sha512-LehnrnI6x2L3afZPZltECU5TBDLR8SDqJ9HcgC2C9dsdDUZsaQUhcMiihSt0c13NLSmhStgA7ENT/jn1nMG8Kw==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-riscv64-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "0cf1a081c037d62c01ed709321d5056274a04edc537d5a3951d588d17975ae67",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-gnu/-/rollup-linux-riscv64-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-riscv64-musl-4.71.1.tgz",
+      "integrity": "sha512-20fj2AMKQkY20lD4aS12UndiHHAoruJLRPzeGWAOjXWC7OAMNpXkC3Q1bX9vc2KaoHY7z9URHY0lahp5PEGBTg==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-riscv64-musl",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "606070a863838c601f6103bc1cc2121de8030bdf40848bd2612522f4fe31d568",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-riscv64-musl/-/rollup-linux-riscv64-musl-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-s390x-gnu-4.71.1.tgz",
+      "integrity": "sha512-HyuWTKxamkXkIsl3tubGd+lrxr3popiJ3v96hYBCHLPTbwGymjVD4d/TC5I6K61R9nxX74L92heFu0lub0s6uA==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-s390x-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "b96a58b6484be2536bb004f4c90d0eeb2bffca3378e1db1a288dab6f7693ebb2",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-s390x-gnu/-/rollup-linux-s390x-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-x64-gnu-4.71.1.tgz",
+      "integrity": "sha512-fY3Xg/5OXMbBVGsVkXfHE5qrVeKOFX02+VXhrU0mYXO2583c4cXYaXYpFLuhNFmuXt2xjff074Vwptb3SrojVg==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-x64-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "c23a04b890fe97ed37a9648e5c1125d7328d954f6f92f3dffb8904984434a1d4",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-x64-gnu/-/rollup-linux-x64-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-linux-x64-musl-4.71.1.tgz",
+      "integrity": "sha512-XnU6zgMUGg/Wz17ByU7nvBv2ZZ+ckf4dbjlNHf6VoQGOq/B3/w27KOCE9tAHNdnmV79YnfNpxQc1f8bq34k3Ow==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-linux-x64-musl",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "e24359f6b6bbe431c8ea07d4d321b2700e06b8056a4bf6bc60e2bb10fafaea97",
+      "source": "https://registry.npmjs.org/@rollup/rollup-linux-x64-musl/-/rollup-linux-x64-musl-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-openbsd-x64-4.71.1.tgz",
+      "integrity": "sha512-zXNu7ZFZpjvGblDH2urAm9Ued6wgY7lULgJ6iQQXljIuT96MkR7aouORtKhq873VWoNwzEMfIA3l2aD9fKSJPQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-openbsd-x64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "4a1b0cd30b5533baaf1687475309bc3fdf14548e87ff70802d2697d2baab8d97",
+      "source": "https://registry.npmjs.org/@rollup/rollup-openbsd-x64/-/rollup-openbsd-x64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-openharmony-arm64-4.71.1.tgz",
+      "integrity": "sha512-qOCv9tnXy1SMLkojF1h4hLTZB02CorS3mKzN+a7/q5g7iqZBdVTXzlDk/6yPzvJdaMmamRGLnc+O5kx9ulmcPQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-openharmony-arm64",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "451fcb568694cc300fdc180f0744be0901d7ac063e3f49a31b47df7144135fe7",
+      "source": "https://registry.npmjs.org/@rollup/rollup-openharmony-arm64/-/rollup-openharmony-arm64-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-win32-arm64-msvc-4.71.1.tgz",
+      "integrity": "sha512-VDXSfAHbFtFCVAUSxktlj5fjQEjoEfyp4+waR1t/AGV71hJrm/EFT2q2GwExhS7MZ7nFljMPZnld/WBTKBXePQ==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-win32-arm64-msvc",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "3c0d05a5cbba4d1ad87d32392c5eeb92bc6d01a1378b17a7c4b461d98c47e312",
+      "source": "https://registry.npmjs.org/@rollup/rollup-win32-arm64-msvc/-/rollup-win32-arm64-msvc-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-win32-ia32-msvc-4.71.1.tgz",
+      "integrity": "sha512-auU34+gvKT+xKM3Z82q3wpBgQwVsD+XGKt7A66tuLZ126vcmrEDHEKK8ml3OOTGai9bnuqcg8z2jngv9e9nSHw==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-win32-ia32-msvc",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "abea87f1bddeeeb9224cdf1935055e1c4d90d56afa9b2d5b248ea5ff2d7886bf",
+      "source": "https://registry.npmjs.org/@rollup/rollup-win32-ia32-msvc/-/rollup-win32-ia32-msvc-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-win32-x64-gnu-4.71.1.tgz",
+      "integrity": "sha512-1/uH2o6WnCEvlNDy58H1bxR6MCFECfBxKPTenBgnVoG5EhC15xjsRYiDri+lnZXdxLMNJ2pSEDH85tML5S9WAA==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-win32-x64-gnu",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "390a97b454db67ee31b52b32f964655c46542e5b0dadc878eb447eb5c0a55492",
+      "source": "https://registry.npmjs.org/@rollup/rollup-win32-x64-gnu/-/rollup-win32-x64-gnu-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "@rollup+rollup-win32-x64-msvc-4.71.1.tgz",
+      "integrity": "sha512-YYcodNoko0rmfbnCZIy5m9TXIHNy1c5AxtQBANLZqvUQCVY5EmV4rZNQes15IIk/xJg9ISV0FVie4IzdWTOe8Q==",
+      "lock": "package-lock.json",
+      "name": "@rollup/rollup-win32-x64-msvc",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "aa000a305ad894051221f737b7785cca4d30062c13516e3fb50dda0d3f0e927f",
+      "source": "https://registry.npmjs.org/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "BlueOak-1.0.0",
+      "file": "lru-cache-11.6.8.tgz",
+      "integrity": "sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==",
+      "lock": "package-lock.json",
+      "name": "lru-cache",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "root": "package",
+      "sha256": "ba4681396d7215e36eb35f8ad1c075fd984de8da83376225b0dcf26cd2a52b3e",
+      "source": "https://registry.npmjs.org/lru-cache/-/lru-cache-11.6.8.tgz",
+      "use": "dev",
+      "version": "11.6.8"
+    },
+    {
+      "declared": "MIT",
+      "file": "magic-string-1.5.3.tgz",
+      "integrity": "sha512-0sEF9Kk18C0lziFk/Dkn8b3q4pCSNp19gNJeWY1FfjMFAjIgq/PgGCq9qzwoTRSVNRkR+lNG0lM7wnsncgmB1w==",
+      "lock": "package-lock.json",
+      "name": "magic-string",
+      "notices": {
+        "LICENSE": "1cbe51b907662f6cb1492b16c359384a595180bf0e4d101603ed525e75c4e484"
+      },
+      "root": "package",
+      "sha256": "bbd2916fa62bcec6958021f025dc3de46d0a43689690fe450445c0e0edc41492",
+      "source": "https://registry.npmjs.org/magic-string/-/magic-string-1.5.3.tgz",
+      "use": "dev",
+      "version": "1.5.3"
+    },
+    {
+      "declared": "Apache-2.0",
+      "file": "playwright-1.66.1.tgz",
+      "integrity": "sha512-dc9JMi1mUPTn0lNKkxLZQBFbFV3pU2xJjjCKx6mNi20ipII36WjWGsf+Yh/J7HrL5dxl4QtR3G892K/FLabMPw==",
+      "lock": "package-lock.json",
+      "name": "playwright",
+      "notices": {
+        "LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+      },
+      "root": "package",
+      "sha256": "572dae9215ae554dcb8356ca57ca636766ca7968bf0acee666156c06dc2af1c2",
+      "source": "https://registry.npmjs.org/playwright/-/playwright-1.66.1.tgz",
+      "use": "dev",
+      "version": "1.66.1"
+    },
+    {
+      "declared": "Apache-2.0",
+      "file": "playwright-core-1.66.1.tgz",
+      "integrity": "sha512-lP5efAl+gYWinAxY57w9Nmrx84KG5xTxwNkMp+wygEFVXHLLjSIoVqRqW0DgJlLcTdr4qOKjyiyMb3tLHxJBAg==",
+      "lock": "package-lock.json",
+      "name": "playwright-core",
+      "notices": {
+        "LICENSE": "45873d00a0dd243596deb4aa23b2493b3d1f0671921bf2538ea431d7380220eb",
+        "NOTICE": "6d602191187b35b9b01d2cffa01c8469c2c8d9de8a96f1bf868e0f264f51c81d"
+      },
+      "root": "package",
+      "sha256": "278b23535e0c0047aba3e773dc6733320afcc029d045664ee56b6e0d272ec743",
+      "source": "https://registry.npmjs.org/playwright-core/-/playwright-core-1.66.1.tgz",
+      "use": "dev",
+      "version": "1.66.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "prettier-3.10.3.tgz",
+      "integrity": "sha512-BTnIlluKDaNehpeqxmLdnGWzqQymkp9A7bk0oPcKBeXaTGreVa0Kc/Wmu/T1baKNCbxvDPBVCaRP4ZGCfL16QA==",
+      "lock": "package-lock.json",
+      "name": "prettier",
+      "notices": {
+        "LICENSE": "b0f2417199889f1c0d28ec4e0244eacf1a15de5819d61f641dd7d8f45153ac9c",
+        "THIRD-PARTY-NOTICES.md": "5321c18612f8d72985609157ad87017df9d344619cb284126611b50a371046f9"
+      },
+      "root": "package",
+      "sha256": "ffa3b7561988ecf005bf73684c2a04364470f11c8c12834224bc8915d797467c",
+      "source": "https://registry.npmjs.org/prettier/-/prettier-3.10.3.tgz",
+      "use": "dev",
+      "version": "3.10.3"
+    },
+    {
+      "declared": "MIT",
+      "file": "rollup-4.71.1.tgz",
+      "integrity": "sha512-5Wu/klxqKQmw8Nm0fihfD8bLQjvHMxaqp1sfJlfWg1mMkKpHcvxeBte2r3Jl1H9Dedm+BheVRtF6Arfsy0+0AQ==",
+      "lock": "package-lock.json",
+      "name": "rollup",
+      "notices": {
+        "LICENSE.md": "63d64ad3bf0a31ef49103cfff03ad56d42793f00749bff5fd0cdea1c44d5dbb6"
+      },
+      "root": "package",
+      "sha256": "ef8b3d1436845927a7a77c59dd9111ad9bc0d617a7191b14fda9c347257f8f23",
+      "source": "https://registry.npmjs.org/rollup/-/rollup-4.71.1.tgz",
+      "use": "dev",
+      "version": "4.71.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "tinybench-6.2.6.tgz",
+      "integrity": "sha512-0VTuwLCnhglnPcrN1N4QAE2OIjYP25YJy6/o5YEYG6I9vrJ+z60WX4tLgozOyxo4M5P0XwLO/SnwPfH+mlR/Yg==",
+      "lock": "package-lock.json",
+      "name": "tinybench",
+      "notices": {
+        "LICENSE": "cebc084d54e6dd99e53292ddb4bc1cdb63d9bfcd9ce438fe3aa6eb106d79e2ea"
+      },
+      "root": "package",
+      "sha256": "d67a78288e3a847cfdcd27bbc8bae5b8f2dbbabd9ce5f4032d741dfdc8f88808",
+      "source": "https://registry.npmjs.org/tinybench/-/tinybench-6.2.6.tgz",
+      "use": "dev",
+      "version": "6.2.6"
+    },
+    {
+      "declared": "MIT",
+      "file": "tinyexec-1.6.0.tgz",
+      "integrity": "sha512-0NVlXz0MHQ2c6UkCEgasj3w0M8hMj3KBF1Gy35yH0yJtOowfcoRj3pei9jZYJz5a4Z4MMLL/S7/5d2Tg0fX4Cw==",
+      "lock": "package-lock.json",
+      "name": "tinyexec",
+      "notices": {
+        "LICENSE": "f95f668fe64081ddb4153b322e34fdd719b991285ed08177d5ad7133b7988d92"
+      },
+      "root": "package",
+      "sha256": "76bc1a982c7ba16e8f95c13ba83f20b35480319f7b3c7bda19067e9842817891",
+      "source": "https://registry.npmjs.org/tinyexec/-/tinyexec-1.6.0.tgz",
+      "use": "dev",
+      "version": "1.6.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "tldts-7.6.10.tgz",
+      "integrity": "sha512-wtF8fVtodOhD/V/JmDIE9HrE1y6tTaLWlCQXHiJ3C7dMEMQqd6QPVMnY4zHlYaLwHZ27vrNSMkb2HAGgPobH7Q==",
+      "lock": "package-lock.json",
+      "name": "tldts",
+      "notices": {
+        "LICENSE": "c64182d48160db948b6aa97a984f1a32974ce4d2053900361264cd33853796cb"
+      },
+      "root": "package",
+      "sha256": "0f323a1d14a21383b68a9d4ac3c5774b8ccb0158f8c181427f5c6c85165296f8",
+      "source": "https://registry.npmjs.org/tldts/-/tldts-7.6.10.tgz",
+      "use": "dev",
+      "version": "7.6.10"
+    },
+    {
+      "declared": "MIT",
+      "file": "tldts-core-7.6.10.tgz",
+      "integrity": "sha512-vzgx1/xfJPXPeq9CsQn1iWvAAlwRiMuy62EXUNo8Sxgb5T2BHKhSt0uFLmx0OCTIECZS5qwaRz1IdolM4UneRA==",
+      "lock": "package-lock.json",
+      "name": "tldts-core",
+      "notices": {
+        "LICENSE": "c64182d48160db948b6aa97a984f1a32974ce4d2053900361264cd33853796cb"
+      },
+      "root": "package",
+      "sha256": "0a84d56d5f62eacd2877fc9bd3d760cf69766a343208a9377e3680e7cb731c0f",
+      "source": "https://registry.npmjs.org/tldts-core/-/tldts-core-7.6.10.tgz",
+      "use": "dev",
+      "version": "7.6.10"
+    },
+    {
+      "declared": "MIT",
+      "file": "ws-8.23.4.tgz",
+      "integrity": "sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==",
+      "lock": "package-lock.json",
+      "name": "ws",
+      "notices": {
+        "LICENSE": "2b29dcfe0d6471f7e8c92c5fb38c9f93edee10330937055440192f1832b1ecef"
+      },
+      "root": "package",
+      "sha256": "59990f8b4b3109a7ad3ce00796bf5bfc59a87e2897e9d104b799e0517339ac76",
+      "source": "https://registry.npmjs.org/ws/-/ws-8.23.4.tgz",
+      "use": "dev",
+      "version": "8.23.4"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/petite-grace/compare/34cf14aa1344d55bd56161dd64948be563b1c54d...58d5fe025bb4c99e304f249e18db5b7869b1e72e",
+  "supplements": []
+}

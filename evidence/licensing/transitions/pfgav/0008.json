@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "spdx"
+    ],
+    "previous": "26d68c6a391ff5be71c70fd15841ba0ba585d227",
+    "previousSha256": "6ad0cc7cc339105fcae6960139e9b0fd8771bcea4368ccd1da04abefacd00399",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "9e6c9296bd403680afba246d2789c382c2484eef",
+    "targetSha256": "be85fa5ebc1bc0b9d5588edda23abb2f142baf7d2bb810f89290e7b162b40dba"
+  },
+  "compatibility": "Preserve AGPL-3.0-only for software, CC-BY-SA-4.0 for original documentation, historical MIT terms and third-party exceptions. No existing file grant changed.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The Python package still declares no runtime dependencies. uv_build remains a build tool. The test suite is separate from the installed CLI.",
+  "limits": "Review of inputs at the merged source only. Installation, hosted source availability, archives and release approval require independent evidence.",
+  "ownership": "The new editorial queue module and its test carry the project software header, AGPL-3.0-only. The only pyproject.toml change from blob e52ccff344dc79a294d52ba5f4fdd0cacd3806c8 is the 0.4.0 to 0.5.0 version.",
+  "packages": [],
+  "reviewer": "Codex, input review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/pfgav/compare/26d68c6a391ff5be71c70fd15841ba0ba585d227...9e6c9296bd403680afba246d2789c382c2484eef"
+}

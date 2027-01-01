@@ -124,6 +124,96 @@ REVIEWS = {
         "a3c97c955c27851f3292ea39e3f5b9a806ae069cd914a5575612a71afb110c42",
         "0e962577a0e44d451936368fcba9c3cbb53808b5085d549b16020660dd3c22ba",
     ),
+    ("OPin", "65c1da82fc039c2baff17749ab4f9dd72d4a109a"): (
+        "a1b82668b17eb7686c932880f3575a89f90afcc0",
+        "c92c0d571440d04d724196da708f409c422ab88b53da13b97f2faa9430938ce2",
+        "739b843114406d08880e3a1930cdde8de5425e63825a01200ad2f2b0704d3f26",
+        "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+    ),
+    ("Jielliuq", "27e02e5cc165823bfc97414d5ddb4fdf3e5a5ddb"): (
+        "bf2d70dd1b8cd8c9b30d8840f3663d290d7ee6c1",
+        "53bfe238ccb60c57c728610e99589214e3134c07536b56dddd55a8152523b20b",
+        "9ee2620b51e78a9ddd0fa74062abbdc57ba001367b99ea3d374bafc58737afbd",
+        "eb53eed0d4938741de38da94b50b5ad3c8605df7bbe5704256a1c69317a262b6",
+    ),
+    ("matsh", "b8938ca1912c42bad50ce6e230af558e1fcf97df"): (
+        "b279de434459b9576339d44c0dfbd96a4bcd86ae",
+        "d143e3d62789b8d6e10c5077af7edf965208d8f25d83c8d66bbfe1eb46591ce9",
+        "9d39bfb16e0928f616091b5e291f03ef88a48fbd63098fc4528aeab94527f29b",
+        "dba8d214f51512d6c1dcc4ed675cc5cf3e57b3cf9607928494361e265111c775",
+    ),
+    ("Nickspeare", "78820641171f9b4a772b67acaddd03182c5478cd"): (
+        "0b6eb8b588fa427607361d3538bd3848e1d66b3e",
+        "1ac36b6463ff7cff15b6e92c5d98f7fd6916eb50c9407154ed9a4d6fd82e49e8",
+        "035622a27c233912d87c0db68b82413b2da982dbd5285e3a286a5c6703c31d31",
+        "12b298df684fe522a215bdb5518be1d98e3aea4f8861c2abf7adf3a3606780b0",
+    ),
+    ("LGXT-Assistant", "332d17bc755b2ca47129414fa7f16dc36af347e5"): (
+        "b69a845011b019a3a6d4f4d883c7c1384d12dd5a",
+        "8df9a88f907136eab6752f018fa516fb6f00427a5c339df17ed90c7920843b52",
+        "f0d7d7427262a5f0c5729894b7068d86b4e441db43f3e8f652ceda708e88a24c",
+        "4c64ccd21df412a635ed52061cfda4cd5d070c1bba0fc2b829977f717ddac33f",
+    ),
+    ("AnamaAura", "01a8ec38a934cd414a7d1302bd8b1bff522d128d"): (
+        "ef123e9b54c1282622dd22029ef70a904ecc8b6f",
+        "60e393d45df0f722e5ef233f752da168edd570e5af5ad637adff2643591f7951",
+        "e962709723b1a36b632326200ccc49adbdab4903d9f5f3f8838e610f580d5c4c",
+        "7350ec13883bbbb7c387599f9ecbcc49c3f23ba38cd7fe3fa0e05ecc8b6d95f0",
+    ),
+    ("V2Wpro", "27bc2b05be037c080b7af819d9d7372ed6c5e00e"): (
+        "1b8a61777cb0303027787ca4971aeededda2ca27",
+        "e1682b62b5eb6a08d2186c5af8e3ae71c36cc71b9b80b83feaa5b4a83873f49b",
+        "05fe41aaff4bc293198187114a0e58deef1f51701542dd0953bd9b1f4131c299",
+        "f2de775cc396c64ff27199b1efd35575cb2ac82005738f55fa5525b924266f61",
+    ),
+    ("compoto", "b34234749c7e13d556a3e3fd6cdee9fe908f8e33"): (
+        "d4d5829182d0b3a5d3147dcc4509940ab6056022",
+        "357e3c3f3158b7dff81437e8fe0868ba8a615f43e615d25f4754d968f69ab44a",
+        "a60d1c8c1b9d0f0fa97017afc4a8c5a5d7e14ce022ca4338bc57d573fb021698",
+        "e1c5f71f4a93df52b3e8896e408ed6a9eb0dbed4293bcf1bc3c57db8800f7afe",
+    ),
+    ("mzk", "919c9ba79abf6674b00ed40d9eb94f4b2f5f0b53"): (
+        "6cc0527d56744e8f3c13c88d9b0bf2e5cca0cba2",
+        "4103b0cc2198873aa16c5166944f883f39c9f9818a3b7f3e81204c8abbaaf0b3",
+        "c6e65c871e228c15f0e877d20815904f1d5d0f62dc5f28fa45235569cdf6cdf5",
+        "2a99a9f37b448a4c9b7d76dd866a3bb5f9550711cbda51fbf27fe80a79224538",
+    ),
+    ("fitimart", "43974aa3c37de736940d1ed8bb8bb7550186be37"): (
+        "67be133b744dd5bc14dcc2cdaf816c827a297e91",
+        "61ebcddd723553c18219bae1174135d5b1d35224c02c34980c3b728a30cb1f54",
+        "683d3d02fd17c619f08921070d223e52d722afe97e0a1eea57d0f1b63bb4c310",
+        "d0a8f4ae5dca36e9287db024b9ceaef46d2b051941e1e5fc8dd274c9b970dd9f",
+    ),
+    ("petite-grace", "58d5fe025bb4c99e304f249e18db5b7869b1e72e"): (
+        "34cf14aa1344d55bd56161dd64948be563b1c54d",
+        "2dea3c77b69b38c2d936704627b80c40100aa165c4cc852c0de5e66b634c04d1",
+        "96f4e73aa76d51b4a3bb7b3c162281d15ae170e0896c5c4ed7a607ee451dfcfb",
+        "063f41c5f577d2e426cd13ce59eefe88e48705a719c3123d6a665acde95a1bee",
+    ),
+    ("ripple", "8649c610358fd4bf3e12aea9425f2036fcd0c1d8"): (
+        "a87d239a5e1a16f1b7725327b3269e48e7df41e9",
+        "ebb62c04ca1d16504f274d15161e901d7771f211df8d3d7f815fb2c4fcd6bc4d",
+        "b3cfc5aefdf1c78100a2f6da5c8c4204b5e6bece7d560dea1dfee3316e50e64b",
+        "0b57ae859aa78dc4ae6f27056f73fb2d2fd74f3bfc1c5ef2abf5b94c14a5799f",
+    ),
+    ("publishing-workbench", "cc853b61127527381d774c12ed9322af2489fedf"): (
+        "c61b126c143e9691bd85a19163264714e40d0066",
+        "59896cf2da21fb34de3e5f522daa8583de3d290d7ed77177294c12be4a77c4c9",
+        "49e10c694f347228e25f5460c007dc1f4390b4a8d6d74dff9ab70aff433733bd",
+        "6864e44903c8a9faf65448b6e44e85fd6268fbd067712d5fc7077afdf6c6ac7b",
+    ),
+    ("gitpad-plus", "8139516ef5e115e896f57a395b0f08bd45b8fb77"): (
+        "702ca61db38226df4a3ef8e8bab73fd8ca96e353",
+        "bd6dcb6ebb6da9b932778e1dc6ecce7122b688ac740f256f4d017c31a705ddc8",
+        "59148ef91c11d0c5701fc28f03dc6dafe878d6ef598bea0b1512b195fa500ae6",
+        "e6a7b873971250ced97c0e0638d25f2cbaf0b0fd43cbb407c8da9d5010b58eb7",
+    ),
+    ("ogleans", "7719d81970dce0bd3ae81a471d197299fc8e160f"): (
+        "7bd37d4e3f0def32a2b9eda78c112af50fafea7c",
+        "0eb80696b4129ce04265459da12d46a2c68bd7d0bff1895bac22be279b813302",
+        "603858d29427c8013653eb9feee83e2195997322bbd4b4fa7f0c23b13254109e",
+        "1d5b668fcf2227e1b1ca096ae3ace04d28d4c71da9f40915a0ffb6ecdb539b4f",
+    ),
 }
 
 
@@ -139,6 +229,8 @@ def matches(name, before, after):
 
 def validate(change, before, after, review):
     name = change["repository"]
+    if review.get("resolutionReview") is True:
+        return validate_resolutions(change, before, after, review)
     entries = review["packages"]
     subjects = entries
     pnpm = review.get("pnpm")
@@ -252,6 +344,8 @@ def verify(repo, before, after, review, folder):
         require(git(repo, "rev-parse", obj).decode().strip() == snapshot["locks"][path])
         return git(repo, "show", obj)
 
+    if review.get("resolutionReview") is True:
+        return verify_resolutions(repo, before, after, review, folder, read)
     if review["change"]["repository"] == "OPin":
         locks = []
         for snapshot in (before, after):
@@ -318,3 +412,121 @@ def verify(repo, before, after, review, folder):
             require(p["noticeFrom"] == "@biomejs/biome" and packages[parent]["notices"] == p["notices"])
             require(manifests[parent]["optionalDependencies"][p["name"]] == p["version"])
             require(manifests[parent]["repository"] == manifests[key]["repository"])
+
+
+def validate_resolutions(change, before, after, review):
+    """A reviewed replacement is bound to the full decision, including every lock and source."""
+    pin = REVIEWS[change["repository"], after["head"]]
+    require(matches(change["repository"], before, after) and digest(review) == pin[3])
+    require(review["decision"] == "ACCEPT_INPUTS_ONLY" and not after.get("scopeErrors"))
+    expected = Counter(tuple(r[:3]) for r in change["added"])
+    entries = review["packages"]
+    actual = Counter((p["lock"], p["name"], p["version"]) for p in entries
+                     if p["lock"] != "pnpm-lock.yaml")
+    require(expected == actual)
+    for p in entries + review["supplements"]:
+        require(p["declared"] and p["use"] and p["notices"])
+        require(all(re.fullmatch(r"[0-9a-f]{64}", h)
+                    for h in [p["sha256"], *p["notices"].values()]))
+        require(re.fullmatch(r"[a-zA-Z0-9_@.+-]+", p["file"]))
+    require(review["packages"] or review["supplements"])
+
+
+def verify_resolutions(repo, before, after, review, folder, read):
+    """Reopen both Git inputs and the pinned package bytes. No installers or build scripts."""
+    import yaml
+
+    require(folder is not None)
+    entries = review["packages"]
+    for revision in (before, after):
+        for path, oid in revision["locks"].items():
+            require(git(repo, "rev-parse", revision["head"] + ":" + path).decode().strip() == oid)
+
+    for path in {p["lock"] for p in entries}:
+        items = {(p["name"], p["version"]): p for p in entries if p["lock"] == path}
+        require(len(items) == sum(p["lock"] == path for p in entries))
+        old, new = (read(rev, path) for rev in (before, after))
+        if path.endswith("Cargo.lock"):
+            def crates(raw):
+                packages = {}
+                for package in tomllib.loads(raw.decode())["package"]:
+                    if "source" not in package:
+                        continue
+                    require(package["source"] == "registry+https://github.com/rust-lang/crates.io-index")
+                    key = package["name"], package["version"]
+                    require(key not in packages)
+                    packages[key] = package["checksum"]
+                return packages
+            prev, curr = crates(old), crates(new)
+            require(items.keys() == curr.keys() - prev.keys())
+            require(all(curr[k] == prev[k] for k in curr.keys() & prev.keys()))
+            require(all(curr[k] == p["sha256"] for k, p in items.items()))
+        elif path == "pnpm-lock.yaml":
+            documents = [list(yaml.safe_load_all(raw)) for raw in (old, new)]
+            require(len(documents[0]) == len(documents[1]) and documents[0][:-1] == documents[1][:-1])
+            prev, curr = (doc[-1]["packages"] for doc in documents)
+            require(all(curr[k] == prev[k] for k in curr.keys() & prev.keys()))
+            pins = {n + "@" + v: p for (n, v), p in items.items()}
+            require(pins.keys() == curr.keys() - prev.keys())
+            for key, entry in pins.items():
+                require(curr[key]["resolution"] == {"integrity": entry["integrity"]})
+                require(any(k.split("(", 1)[0] == key for k in documents[1][-1]["snapshots"]))
+        else:
+            require(path.endswith("package-lock.json"))
+            prev, curr = (json.loads(raw)["packages"] for raw in (old, new))
+            manifest = json.loads(read(after, path.removesuffix("-lock.json") + ".json"))
+            for field in ("name", "version", "dependencies", "devDependencies", "license"):
+                require(manifest.get(field) == curr[""].get(field))
+            for key in curr.keys() & prev.keys():
+                if key and curr[key].get("version") == prev[key].get("version"):
+                    require(prev[key].get("integrity") == curr[key].get("integrity"))
+            for (name, version), entry in items.items():
+                matches = [p for key, p in curr.items() if key.split("node_modules/")[-1] == name
+                           and p.get("version") == version]
+                require(matches)
+                for p in matches:
+                    require((p["integrity"], p["resolved"], p["license"]) ==
+                            (entry["integrity"], entry["source"], entry["declared"]))
+    for p in entries + review["supplements"]:
+        if p["source"].startswith("file:"):
+            data = git(repo, "show", after["head"] + ":" + p["source"][5:])
+        else:
+            filename = folder / p["file"]
+            require(filename.stat().st_size <= 120_000_000)
+            data = filename.read_bytes()
+        require(sha256(data).hexdigest() == p["sha256"])
+        if p["file"].endswith(".tgz") and p.get("integrity"):
+            require("sha512-" + base64.b64encode(sha512(data).digest()).decode() == p["integrity"])
+        # The reviewed hashes bind complete archives. Re-read all recorded license files too.
+        for name, pin in p["notices"].items():
+            if name.startswith("supplement/"):
+                require(sha256((folder / name.split("/")[1]).read_bytes()).hexdigest() == pin)
+        verify_archive(data, p)
+
+
+def verify_archive(data, p):
+    import io
+
+    files = {k: v for k, v in p["notices"].items() if not k.startswith("supplement/")}
+    if p["file"].endswith(".whl"):
+        with zipfile.ZipFile(io.BytesIO(data)) as wheel:
+            for filename, pin in files.items():
+                require(wheel.getinfo(filename).file_size <= 8_000_000)
+                require(sha256(wheel.read(filename)).hexdigest() == pin)
+        return
+    with tarfile.open(mode="r:gz", fileobj=io.BytesIO(data)) as archive:
+        # Read regular files as data. Never extract archive paths to the filesystem.
+        def member(key):
+            entry = archive.getmember(root + "/" + key)
+            require(entry.isfile() and 0 < entry.size <= 8_000_000)
+            return archive.extractfile(entry).read()
+        if p["file"].endswith(".crate"):
+            root = p["name"] + "-" + p["version"]
+            manifest = tomllib.loads(member("Cargo.toml").decode())["package"]
+        else:
+            root = p["root"]
+            manifest = json.loads(member("package.json"))
+        require(all(manifest[k] == p[k] for k in ("name", "version")))
+        require(manifest["license"] == p["declared"])
+        for filename, pin in files.items():
+            require(sha256(member(filename)).hexdigest() == pin)

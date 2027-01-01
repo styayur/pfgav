@@ -40,9 +40,15 @@ def check(expr):
     return value
 
 
-def expression(match):
+def expression(match, *, markdown=False):
     """A generated comment can end at an escaped newline inside a source literal."""
     raw = match.group(1).split("*/")[0].split("-->")[0].strip()
+    # A quoted header in a Markdown table ends before the next column.
+    # Do not truncate bare markers or reinterpret strings in source code.
+    if markdown and match.start() and match.string[match.start() - 1] == "`":
+        value, delimiter, _ = raw.partition("`")
+        if delimiter:
+            return value.strip()
     if r"\n" in raw:
         text = match.string
         left = text[text.rfind("\n", 0, match.start()) + 1:match.start()]
@@ -193,7 +199,7 @@ def scan(root, sha):
             out["readme"][path] = sorted(set(re.findall(
                 r"(?i)\b(?:MIT|(?:A?GPL|LGPL|MPL|Apache)[- v.]*\d(?:\.\d)?(?:-only|-or-later)?|CC-BY[-\w.]+)\b", text)))
         if "SPDX-License-" + "Identifier:" in text and not path.endswith((".json", ".jsonl")):
-            found = [expression(m) for m in SPDX.finditer(text)]
+            found = [expression(m, markdown=name.endswith((".md", ".markdown"))) for m in SPDX.finditer(text)]
             if found:
                 out["spdx"][path] = sorted(set(found))
         if re.search(r"(?i)copyright\s+(?:\(c\)|\d)|©|generated (?:by|with)|AI[- ](?:assisted|generated)|改编自|翻译自|转载自", text):

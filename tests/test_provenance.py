@@ -114,6 +114,18 @@ def test_embedded(prefix):
     assert expression(SPDX.search("# " + marker + r"MIT\nbad")) == r"MIT\nbad"
 
 
+def test_inline_license_quote_has_a_bounded_markdown_context():
+    from license_scan import expression, SPDX, check
+    marker = "SPDX-License-" + "Identifier: "
+    line = "| Three.js | 文件头含 `" + marker + "MIT`） | https://threejs.org/ |"
+    assert expression(SPDX.search(line), markdown=True) == "MIT"
+    assert check(expression(SPDX.search(line))) == "INVALID"
+    for line in (marker + "MIT` junk", "`" + marker + "MIT | unfinished"):
+        assert check(expression(SPDX.search(line), markdown=True)) == "INVALID"
+    bad = "`" + marker + "MIT AND unknown`"
+    assert check(expression(SPDX.search(bad), markdown=True)) == "INVALID"
+
+
 def test_components(monkeypatch):
     from license_audit import changed_components, POLICY, load
     import subprocess
