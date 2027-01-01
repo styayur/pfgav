@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "332d17bc755b2ca47129414fa7f16dc36af347e5",
+    "previousSha256": "f0d7d7427262a5f0c5729894b7068d86b4e441db43f3e8f652ceda708e88a24c",
+    "removed": [],
+    "repository": "LGXT-Assistant",
+    "repositoryId": 1362863720,
+    "target": "aa093386b5b4e1a2ef6f40f287d54ced0508e8e3",
+    "targetSha256": "b7b8ca69573c03af7fbec9b227f34274e31680c7e8d7a5068c2e4f39d5ffaf25"
+  },
+  "compatibility": "The two observed notices changed without altering the license texts, package set, lockfile, license policy or redistribution decisions.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Windows Desktop and Windows Web packaging copy the checked-in editor notices. Version headings now match 31 Tiptap and eight ProseMirror updates in the existing lockfile. The root notice distinguishes those builds from Android, which extracts notices from the APK.",
+  "limits": "This comparison covers the listed editor packages and packaging scripts. It does not attest a historical release, the complete runtime dependency closure or a new signed build.",
+  "ownership": "All 47 editor notice texts match the MIT files in the locked npm archives after normalizing line endings and outer whitespace. SHA-512 integrity matched for each archive. Existing Tiptap and ProseMirror copyrights and the historical notices were preserved.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/LGXT-Assistant/compare/332d17bc755b2ca47129414fa7f16dc36af347e5...aa093386b5b4e1a2ef6f40f287d54ced0508e8e3"
+}

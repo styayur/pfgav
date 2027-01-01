@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "8e3d606960d7dd757fbaec99c8ca5b1ee20274c7",
+    "previousSha256": "8ec62d4aee6d0727b857f3e1dd5c57c3c9e29a1f145c11396a7bb986f6ddee9b",
+    "removed": [],
+    "repository": "terics",
+    "repositoryId": 1446492624,
+    "target": "5d5ae8ab063854b0e19db33bdecf864647c4dc40",
+    "targetSha256": "1051458dbfed4bf93e791c7ad4a4664743f08dd5def959c639c4e84d3f054144"
+  },
+  "compatibility": "No license, dependency, lockfile or fixture changed in the observed inputs. This update records the notice correction without approving redistribution or changing the policy.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The npm audit reads package-lock.json. The Python project declares ranges for three runtime and three development dependencies. The Python audit reads installed distribution metadata. The notice now describes that distinction.",
+  "limits": "Recognizing terms in package metadata does not establish license compatibility. This review does not reconstruct a historical Python environment or verify the origin of all code.",
+  "ownership": "The notice retains the WakeUp Schedule 2025 MIT text and credit for the HTML and XLSX fixtures. Both fixtures match the previous review. Protocol research remains distinct from redistribution.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/terics/compare/8e3d606960d7dd757fbaec99c8ca5b1ee20274c7...5d5ae8ab063854b0e19db33bdecf864647c4dc40"
+}
