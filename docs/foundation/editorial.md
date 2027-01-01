@@ -58,9 +58,9 @@ The reader checks common documentation, source, configuration and interface file
 
 按文件类型选择文档、源码、配置和界面资源。每库按对象去重，单批上限为 1,000 个对象或 16 MiB。单文件最多 8 MiB，每库最多两万条路径、合计 128 MiB。优先读取 UTF-8 和带字节序标记的 UTF-16。仅当纯文本许可证或第三方通知无法按 UTF-8 解码时尝试 Windows-1252，结果标为候选编码。超过 2 MB 的文件及生成标记另行计数。
 
-Symlinks resolve only to already reviewed Git paths in the same tree. A missing target, cycle, binary file or undecodable text leaves a gap. The report stores the path digest and reason in `unread`. An unread object stays unreviewed. An unmatched prior finding may have moved or fallen outside coverage. Check it before closing it. The first run with editorial-2 compares editorial-1 IDs and reads the files again.
+Symlinks resolve only to decoded Git blobs in the same tree or an explicitly supplied module at its recorded commit. A missing target, cycle, binary file or undecodable text leaves a gap. The report stores the path digest and reason in `unread`. An unread object stays unreviewed. An unmatched prior finding may have moved or fallen outside coverage. Check it before closing it. The first run with editorial-3 compares earlier IDs and reads the files again.
 
-符号链接只在同一棵 Git 树中解析，目标必须已经读取。程序不会沿链接打开本机文件。断链、循环、超限和解码失败均留在未读清单内。旧发现本次没有匹配时，应先排除路径变化和覆盖缺口。升级规则后，第一次运行仍比对旧记录，但会重读文件。
+符号链接只解析到本树或明确指定的子模块锁定提交中已解码的文件。程序不会沿链接打开本机文件。断链、循环、超限和解码失败均留在未读清单内。旧发现本次没有匹配时，应先排除路径变化和覆盖缺口。升级规则后，第一次运行仍比对旧记录，但会重读文件。
 
 ## History and release review · 历史与发行审读
 
@@ -104,3 +104,62 @@ For a rehearsal, supply `mapping` as a complete JSON object from each original S
 Run `python -m pytest -q tests/test_editorial.py tests/test_editorial_history.py` for missing-object, mapping, privacy, link and coverage cases. In CI, use trusted source, a read-only checkout and sanitized inputs. Keep the review report private. Omit `--evidence` to disable history checks or remove the optional editorial step to revert to native CI alone. Preserve old reports.
 
 在 CI 中使用可信源码、只读副本和脱敏输入。报告留在私有环境。移除 `--evidence` 即可停用历史审计。移除可选的编辑步骤即可恢复原生 CI，保留旧报告供复核。
+
+## Resume a full read · 继续全文审读
+
+With this source checkout, save `{}` as `reading.json` outside the clones. Add
+`--reviews reading.json --json` to the first command above. A successful scan can
+still have unread documents. Each decoded prose path gets a separate entry in
+`projects[].reading`. Match its `locator` as described above. Equal `content`
+digests let you read the text once, then check links, versions and readers at
+each location. Source files stay in the automatic checks. A missing blob stays
+in `unread` and cannot earn a reading receipt.
+
+在仓库外新建 `reading.json`，写入 `{}`，给上文第一条命令加上
+`--reviews reading.json --json`。扫描通过后仍可能有待审文档。按前文方法匹配
+`projects[].reading` 中的路径摘要。正文摘要相同时可共读一次，再逐处核对链接、
+版本和读者。源码仍参与自动检查。未读到的文件保留在 `unread`，不能登记为已通读。
+
+~~~json
+{
+  "shards": 4,
+  "projects": {
+    "123": {
+      "releases": [{"id": 42, "tag": "v1.2.0", "body": "Back up your settings."}],
+      "modules": {"tools": {"name": "tools-clone", "sha": "1111111111111111111111111111111111111111"}}
+    }
+  },
+  "receipts": {}
+}
+~~~
+
+Replace the example values. Omit unused sections. Each release needs its numeric
+ID, exact tag and full body. For a link into a submodule, supply the Git path,
+the name of a trusted sibling clone and the exact gitlink SHA. Only direct
+regular file targets are read. The client never fetches a URL or follows
+working tree links. A missing or mismatched pin leaves coverage incomplete.
+
+请替换示例值，可省略不用的部分。发行说明需提供数字 ID、原标签和完整正文。
+跨子模块链接需提供模块路径、同级可信副本名和父仓库记录的完整提交号。只读取
+直接指向的普通文件，不联网获取模块，也不跟随工作区链接。锁定提交缺失或不匹配
+会留下覆盖缺口。
+
+Assign each reviewer a different `shard` (0 to `shards - 1`, up to 256 shards).
+After reading, use the item's `key` as a key in `receipts`. Supply nonempty
+strings for `purpose`, `audience`, `summary`, `facts`, `reason`, `change` and
+`verification`. Set `decision` to `KEEP`, `COPYEDIT`, `RESTRUCTURE`, `CORRECTION`,
+`HISTORICAL_NOTICE` or `PROTECTED`. Keep unfinished work pending by omitting
+the receipt. Merge private receipts by key and resolve conflicts before rerunning
+with a new output path. Check `reading.unmatched` for stale or out-of-scope keys.
+
+按 `shard` 分工，从 0 编号，最多 256 组。全文读完后，把条目的 `key` 作为
+`receipts` 的键，按上列英文名填写用途、读者、摘要、事实核查、理由、改动、
+验证及结论。未完成时暂不登记。按键汇总私有记录，核对冲突，再用新输出路径复查。
+文档的提交、路径或对象变化，或发行记录的标签、编号或正文变化，都需要重新核对。
+查看 `reading.unmatched` 中失效或超出范围的键。
+
+A new commit, path or blob invalidates a document receipt. A different release
+ID, tag or body invalidates a release receipt. The report records the decision
+and receipt digest. It cannot verify the reviewer's judgment. Keep inputs and
+outputs private. Receipts cannot waive findings or approve publication.
+审读结论和摘要不能证明判断正确，也不能豁免发现或批准发行。输入输出均须保密。

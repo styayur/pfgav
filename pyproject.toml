@@ -5,7 +5,7 @@ build-backend = "uv_build"
 
 [project]
 name = "pfgav"
-version = "0.4.0"
+version = "0.5.0"
 description = "Read-only, local governance evidence for public GitHub repositories"
 requires-python = ">=3.11"
 authors = [{name = "styayur"}]

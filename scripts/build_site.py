@@ -119,6 +119,8 @@ def render(spec, lang, section, sha):
         }[slug][zh]
         content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/{destination}.md">{caption}</a></p>'
     if slug == "quickstart":
+        reading = "离线审读文档与发行说明" if zh else "Review documents and release notes offline"
+        content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/foundation/editorial.md">{reading}</a></p>'
         label = "自然调度与停止演练" if zh else "Scheduled evidence and shutdown drill"
         content += f'<p><a href="{REPOSITORY}/blob/{sha}/docs/empiricism/consolidation.md">{label}</a></p>'
         title = "跨账户批量审计与 Python API" if zh else "Multi-owner audits and Python API"

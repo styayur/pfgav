@@ -108,9 +108,9 @@ See the [operator guide](https://github.com/styayur/pfgav/blob/main/docs/empiric
 
 ## Review public text from a checkout
 
-With Git installed, run `python -m pfgav editorial audit.json clones --policy review.json --output first.json` from trusted source. Each clone in `clones/` must use the repository name and contain the commit in the verified audit. For the next snapshot add `--baseline first.json` and choose a fresh output path. Use `--json` for the review queue. See the [charter and policy format](../docs/foundation/editorial.md) for coverage, exceptions and review limits.
+With Git installed, run `python -m pfgav editorial audit.json clones --policy review.json --output first.json` from trusted source. Each clone in `clones/` must use the repository name and contain the commit in the verified audit. For the next snapshot add `--baseline first.json` and choose a fresh output path. Use `--json` to see the findings. To track full reads separately, save `{}` in a private file named `reading.json` and add `--reviews reading.json`. Look under `projects[].reading` for each item and `reading.pending` for the totals. See the [charter and policy format](../docs/foundation/editorial.md) for coverage, exceptions and review limits.
 
-在可信的源码目录中运行上面的命令。每个本地副本以仓库名命名，并包含已核实快照中的提交。用新的输出文件名保存每次结果。第二次运行可附加 `--baseline first.json`。即使没有新增错误，也要复查 `open_errors` 和未读项目。
+在可信的源码目录中运行上面的命令。每个本地副本以仓库名命名，并包含已核实快照中的提交。用新的输出文件名保存每次结果。第二次运行可附加 `--baseline first.json`。即使没有新增错误，也要复查 `open_errors` 和未读项目。要单独跟踪全文审读，请将 `{}` 写入私有文件 `reading.json`，再加上 `--reviews reading.json`。逐项记录见 `projects[].reading`，待审数量见 `reading.pending`。
 
 For an offline review of one or more histories, add `--evidence inputs.json`. Use an object keyed by the numeric repository ID with a `head` matching the verified snapshot. Supply PR titles, release bodies or protected commit IDs only for projects you intend to check. Keep the input private. The [bilingual guide](../docs/foundation/editorial.md) describes the limits of this check.
 
