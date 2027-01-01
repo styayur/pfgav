@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "1ef0e7345858ca82538837e2df449681aba7aa32",
+    "previousSha256": "78c4beeb14b2f85df2ab0c58c0829e352a21cfce08060e0f231ee26837af2d90",
+    "removed": [],
+    "repository": "wutnet",
+    "repositoryId": 1409885379,
+    "target": "7c07d43c66dfc3625255ef7e7f27799e9d9225e2",
+    "targetSha256": "fae132a209ba5b993fef74f768610ecacc04b3e6648261d6e0d0ad0fcf887de3"
+  },
+  "compatibility": "The application retains MIT and the Gradle components retain their separate Apache-2.0 terms. No dependency or embedded license text changed in this documentation edit.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The wrapper properties pin Gradle 9.9.4 and its distribution digest. android/build.gradle.kts specifies Android Gradle plugin 9.5.3. The edit links to both inputs.",
+  "limits": "The source notice update does not verify a final APK, installed application or an independent build.",
+  "ownership": "THIRD_PARTY.md separates the checked-in Gradle wrapper JAR from the Gradle distribution. The JAR was updated at e013670 with 9.9.1. Its current SHA-256 is 621008afc4f5d59357fcf06ffa644dd5aade5e091bdc363742710445f73cdaf8.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/wutnet/compare/1ef0e7345858ca82538837e2df449681aba7aa32...7c07d43c66dfc3625255ef7e7f27799e9d9225e2"
+}

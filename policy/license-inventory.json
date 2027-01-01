@@ -955,7 +955,7 @@
       "boundaries": {
         "LICENSE": "6b0b1270ff0ca8f03867efcd09ba6ddb6392b1e1",
         "NOTICE": "a5142e925dc711d70388e74058c3bb3da205e969",
-        "THIRD_PARTY_NOTICES.md": "a74edf820a5817a4307ee96a9991634c5a318f7f"
+        "THIRD_PARTY_NOTICES.md": "31c00ff9619ce49c13e9a428a163c89d837aad05"
       },
       "decision": "KEEP_EXISTING",
       "default_branch": "main",
@@ -967,7 +967,7 @@
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "notices": "5bb407a70ec765eca818bd284e7da6d124e59aceda434801a689d2f788abb180",
+        "notices": "fb04a46eda279e581240eb330405c4a19126de481ec0324273d30f9f0d2bd7f2",
         "readme": "6a37ae50e0acecc75075cd5eea3e3e6fab042b3af59da6f8f8b17a2be684fd3e",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -1007,7 +1007,7 @@
       "reason": "路由与协议集成复用价值高，若演变为独立托管应用再评估。",
       "releases": 2,
       "review": [],
-      "reviewedCommit": "73f0e291be08a9480850e648b1efeadebbad265c",
+      "reviewedCommit": "841d228d3f28a8a4099430c65bc30cdfd6b8501c",
       "skipped": 0,
       "strategy": "Apache-2.0",
       "template": null,
@@ -4096,19 +4096,19 @@
         "LICENSES/MIT.txt": "1c66b163627279553f7870f561fb9c0098670e35",
         "dist/vendor/THREE-LICENSE.txt": "cf781430404b0ae0ba7d8dea3457a3515dd7c9b9",
         "dist/vendor/rapier/LICENSE": "e579674df63f86fde1903c3295a7125d15d83826",
-        "licensing.json": "e8e78a95671086d0ac2bddc2afb8b1158066758f"
+        "licensing.json": "2c1e8668017a78c17a719fa2f11e0309ae4b4ec1"
       },
       "decision": "MIXED_LICENSE_REQUIRED",
       "default_branch": "main",
       "default_branch_sha": "87f3bd3be0473f89fe3603ad26eb384c903a5b0a",
       "evidencePath": "docs/DATA-POLICY.md",
-      "files": 511,
+      "files": 541,
       "fingerprints": {
         "assets": "42743e652db0af066ff0c90f7a896866cc68e4319c15896440234cc826cdb06f",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "locks": "5fc024c29f3d3b1da206cda3e1d48be457abfa3dfaecd8398f263ac3bac7183a",
+        "locks": "d5b71da87dcb4c31125395ff52a0b5035a6bb2fce846daf5a0360f187d00f1ff",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
-        "notices": "a4752ca8b1d79bbbb665784592bbfdd40e601bc657f12cd6dadcd82c4b03a3af",
+        "notices": "bb6d68e576e44d45a27a5955be7e3f2011cdc74771ff3ee15a31a046309abba2",
         "readme": "63c7a7bd66268854fde2626d08fff1cb4cb39d259a8ead3a013d3b0261495aef",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4162,7 +4162,7 @@
       "reason": "MIT 允许应用再许可，原教材和测试授权保留。Rapier 0.19.3 为 Apache，历史 Three.js 声明不删除，外部实验数据须按来源引用。",
       "releases": 17,
       "review": [],
-      "reviewedCommit": "7bb73dc067173fb2507fc23473ada54162acdee6",
+      "reviewedCommit": "471616c3b9e4d80eed8f6dfc814d60e25763cd8f",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -4264,7 +4264,7 @@
         "LICENSES/AGPL-3.0-only.txt": "0c97efd25b5974b974ed9a8a18207bc4f55bb338",
         "LICENSES/CC-BY-SA-4.0.txt": "835a6836b385fa068fdd625685548845cda60c2f",
         "LICENSES/MIT.txt": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
-        "LICENSE_POLICY.md": "fbca88f05ff55ec698cbfefe8b0e4268f3c59459",
+        "LICENSE_POLICY.md": "c63685b83dbe3233f07fa77a40c99960ac3ec281",
         "policy/evidence-reuse-policy.json": "90eda3bdb7fe4f31e087e422427a3c15fb6ff43c",
         "policy/license-compatibility.json": "64a433e2402997be8071faf2c6ff2cb260ad6c2a",
         "policy/license-compatibility.schema.json": "6b4f717c3a9437f1abb710c28937bcaf2df3c1c7",
@@ -4287,13 +4287,13 @@
       "default_branch": "main",
       "default_branch_sha": "88ae857b92d5fe18c4d33e54896c95cc49ac2f88",
       "evidencePath": "LICENSE_POLICY.md",
-      "files": 681,
+      "files": 683,
       "fingerprints": {
         "assets": "bc3b539f86e39ad9a54b9a13cc6a0d24f3095240e7711152377e428f4078121a",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "6984d55c86eebfc065380854f518bb83b2ff4a9d54cc064d6222a3ca5ef560fa",
         "manifests": "3dd81212d94f6226be8e062dd6c749113c19a6e64692cb2c2be05da7e2f7dfb9",
-        "notices": "ec136ad5dea7cdfa46e955476b8bae4f151de1e2bfdea91b8cf358e0d690489f",
+        "notices": "9cd468cdea2d5e65b20c147d9c8289b70628319c56ef9ed034dbd653cbed4283",
         "readme": "263a712ee954e081c89c9a63a03d58ba9a6e4b5de335acc80d45c3c8b1776664",
         "spdx": "5ed26e3f1e92c8ac4193f8629a2e73ad7f4717e17c423f4e1074b25b4deef3ee",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4323,8 +4323,8 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "5eedb974b4a3578fefeac5edaf8a5972759c2205",
-      "skipped": 171,
+      "reviewedCommit": "8687a6b522735cac9df09ddd8397a9f0cd2cd95f",
+      "skipped": 172,
       "strategy": "AGPL-3.0-only AND CC-BY-SA-4.0 AND MIT",
       "template": null,
       "visibility": "PUBLIC"
@@ -5559,7 +5559,7 @@
       },
       "boundaries": {
         "LICENSE": "69a72e050e0e1cc11bcdc4a7fdd5923b2a218b1a",
-        "THIRD_PARTY.md": "e65bb8a64901b76a976924a8989dc59aa4dbf8d5",
+        "THIRD_PARTY.md": "e5867e7a8d6fbd49ac34617d44db80b40201b519",
         "android/app/src/main/res/raw/third_party_notices.txt": "4dabc7980472bc75b680cddd936dae285aaf6435",
         "android/gradle/LICENSE": "5ab898e679a59275347dbc57d5e9be3fa3875702"
       },
@@ -5573,7 +5573,7 @@
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "locks": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "manifests": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-        "notices": "1c6ec5f506706b0c2050d0ff2de11b1c4fe54cd17170df041e98b7c607366878",
+        "notices": "a8fbb640b9547840f42dc9a025bc993d0ab33b35d68873e076ec7512cb2de01a",
         "readme": "5fd893f2f5df8d5ddbacc2832d445b91f5fac79f4da8e4228c99083835d351c5",
         "spdx": "8db19117bde895fcfb29d957adcfa0a554c948076132963b5c39a6ec276ca9ed",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -5618,7 +5618,7 @@
       "reason": "保持工具复用与 Android 通知。",
       "releases": 5,
       "review": [],
-      "reviewedCommit": "1ef0e7345858ca82538837e2df449681aba7aa32",
+      "reviewedCommit": "7c07d43c66dfc3625255ef7e7f27799e9d9225e2",
       "skipped": 0,
       "strategy": "MIT",
       "template": null,

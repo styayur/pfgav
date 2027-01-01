@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "73f0e291be08a9480850e648b1efeadebbad265c",
+    "previousSha256": "773a3376adb8bac7001daba5f3acbb0a147343183835c3f646f5028615b3bd69",
+    "removed": [],
+    "repository": "OmniRoute-PS",
+    "repositoryId": 1401962528,
+    "target": "841d228d3f28a8a4099430c65bc30cdfd6b8501c",
+    "targetSha256": "206dc9a46acfacfb305286c9bbd30c2e407885e7cb099f31568902d49b2e0c22"
+  },
+  "compatibility": "Preserve the Apache-2.0 application license and the separate MIT references to .NET and the conceptual inspiration.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The tools use the host PowerShell runtime. No package, runtime library or model was added by this edit.",
+  "limits": "This input review does not establish the terms of any provider service or authorize redistribution of an external runtime.",
+  "ownership": "THIRD_PARTY_NOTICES.md now identifies the .NET HttpClient and HttpListener types and the PowerShell JSON cmdlets used in omniroute.ps1 and scripts/benchmark.ps1.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/OmniRoute-PS/compare/73f0e291be08a9480850e648b1efeadebbad265c...841d228d3f28a8a4099430c65bc30cdfd6b8501c"
+}
