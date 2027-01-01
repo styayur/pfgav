@@ -1,0 +1,198 @@
+{
+  "change": {
+    "added": [
+      [
+        "src-tauri/Cargo.lock",
+        "zbus",
+        "6.12.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zbus_macros",
+        "6.12.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zbus_utils",
+        "6.3.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zocket",
+        "0.3.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zoter",
+        "0.3.1",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zruntime",
+        "0.3.1",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "b34234749c7e13d556a3e3fd6cdee9fe908f8e33",
+    "previousSha256": "a60d1c8c1b9d0f0fa97017afc4a8c5a5d7e14ce022ca4338bc57d573fb021698",
+    "removed": [
+      [
+        "src-tauri/Cargo.lock",
+        "zbus",
+        "6.9.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zbus_macros",
+        "6.9.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zbus_utils",
+        "6.2.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zocket",
+        "0.2.2",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zoter",
+        "0.3.0",
+        null,
+        "locked"
+      ],
+      [
+        "src-tauri/Cargo.lock",
+        "zruntime",
+        "0.2.5",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "compoto",
+    "repositoryId": 1388710049,
+    "target": "7e0995f6173d6cb5b2bc3551494faebcc57e1ca5",
+    "targetSha256": "d38e517bb4a102e0e813d1e67e0e8acec73f1d716d590be97ce8c247b54430c3"
+  },
+  "compatibility": "All six upstream archives declare MIT. Retain the complete licenses and attributions with substantial copies alongside the AGPL-3.0-only application terms.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The vendored tauri-plugin-opener selects zbus on Linux and supported BSD targets under the desktop feature. The change adds no package name and leaves the vendored source unchanged.",
+  "limits": "This review covers the exact lock inputs. It does not authorize an installer, an external scanner or any separately packaged artifact.",
+  "ownership": "The desktop Cargo lock replaces six registry packages. zruntime retains the async-broadcast credit for Yoshua Wuyts, Stjepan Glavina and Zeeshan Ali Khan. Its LICENSE now references the reorganized broadcast source files.",
+  "packages": [
+    {
+      "declared": "MIT",
+      "file": "zbus-6.12.0.crate",
+      "integrity": "fd203c4e2f4b1ab4d0f23aa334d6efccbddb6d2b749602c57cf8a851a8fdc28f",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "zbus",
+      "notices": {
+        "LICENSE": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+      },
+      "sha256": "fd203c4e2f4b1ab4d0f23aa334d6efccbddb6d2b749602c57cf8a851a8fdc28f",
+      "source": "https://static.crates.io/crates/zbus/zbus-6.12.0.crate",
+      "use": "locked",
+      "version": "6.12.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "zbus_macros-6.12.0.crate",
+      "integrity": "bb4adef236520c0d218d9fa3bb383b48298a1b7e4985adca4c1645abf30065c5",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "zbus_macros",
+      "notices": {
+        "LICENSE": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+      },
+      "sha256": "bb4adef236520c0d218d9fa3bb383b48298a1b7e4985adca4c1645abf30065c5",
+      "source": "https://static.crates.io/crates/zbus_macros/zbus_macros-6.12.0.crate",
+      "use": "locked",
+      "version": "6.12.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "zbus_utils-6.3.0.crate",
+      "integrity": "3cdf7a966acbc1cdf6692f6c11bab4d3a014a0048f5c7bdd35cfe31a2be7c7b4",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "zbus_utils",
+      "notices": {
+        "LICENSE": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+      },
+      "sha256": "3cdf7a966acbc1cdf6692f6c11bab4d3a014a0048f5c7bdd35cfe31a2be7c7b4",
+      "source": "https://static.crates.io/crates/zbus_utils/zbus_utils-6.3.0.crate",
+      "use": "locked",
+      "version": "6.3.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "zocket-0.3.0.crate",
+      "integrity": "be8eafa6d56f6eb4297814ce6df32f8a08a4f48a045e6afcc64704ef7c5cb291",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "zocket",
+      "notices": {
+        "LICENSE": "b4c00db7dba80e6f08a72c5343bb560a21318f561b742fff9597ba168e3f8171"
+      },
+      "sha256": "be8eafa6d56f6eb4297814ce6df32f8a08a4f48a045e6afcc64704ef7c5cb291",
+      "source": "https://static.crates.io/crates/zocket/zocket-0.3.0.crate",
+      "use": "locked",
+      "version": "0.3.0"
+    },
+    {
+      "declared": "MIT",
+      "file": "zoter-0.3.1.crate",
+      "integrity": "b726c9307cab4f40398255f35c4fcab7388ab2a842a1833cef0c33d25c7e35b8",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "zoter",
+      "notices": {
+        "LICENSE": "a76d10f662356f54b99048d616d400a5b758a342e91fb1a1809abafd70305a3a"
+      },
+      "sha256": "b726c9307cab4f40398255f35c4fcab7388ab2a842a1833cef0c33d25c7e35b8",
+      "source": "https://static.crates.io/crates/zoter/zoter-0.3.1.crate",
+      "use": "locked",
+      "version": "0.3.1"
+    },
+    {
+      "declared": "MIT",
+      "file": "zruntime-0.3.1.crate",
+      "integrity": "e2cd8a3fd6e3ebdf7f59450972a15f22d86fb97c6e6b07b574f9c7391ec20e4f",
+      "lock": "src-tauri/Cargo.lock",
+      "name": "zruntime",
+      "notices": {
+        "LICENSE": "37b53ea2c31ebb1b841bbf250b2b945eaff91dfbdbe340164eb3f92cb5e1140a"
+      },
+      "sha256": "e2cd8a3fd6e3ebdf7f59450972a15f22d86fb97c6e6b07b574f9c7391ec20e4f",
+      "source": "https://static.crates.io/crates/zruntime/zruntime-0.3.1.crate",
+      "use": "locked",
+      "version": "0.3.1"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/compoto/compare/b34234749c7e13d556a3e3fd6cdee9fe908f8e33...7e0995f6173d6cb5b2bc3551494faebcc57e1ca5",
+  "supplements": []
+}

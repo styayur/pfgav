@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "01a8ec38a934cd414a7d1302bd8b1bff522d128d",
+    "previousSha256": "e962709723b1a36b632326200ccc49adbdab4903d9f5f3f8838e610f580d5c4c",
+    "removed": [],
+    "repository": "AnamaAura",
+    "repositoryId": 1399679894,
+    "target": "005e32af31197178f540fae783208af477019e81",
+    "targetSha256": "8215906ceaafcb09c13b939259c1d5821a5f22cb3fe4679e6510bea1792a82b3"
+  },
+  "compatibility": "The project retains MPL-2.0. No dependency, grant or notice text was replaced.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "THIRD_PARTY_LICENSES.md still identifies matching project source, Windows notices, external source archives and the separate WebView2 runtime.",
+  "limits": "This review covers the Markdown link change only. It does not verify an installer or the contents of any Windows package.",
+  "ownership": "The only notice edit encloses the AnamaAura repository URL in angle brackets. It changes neither the target nor the attribution.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/AnamaAura/compare/01a8ec38a934cd414a7d1302bd8b1bff522d128d...005e32af31197178f540fae783208af477019e81"
+}
