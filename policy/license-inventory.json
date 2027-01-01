@@ -705,9 +705,9 @@
       },
       "boundaries": {
         "LICENSE": "4a58c382f41858a22329ac960f6ab6b2b9a4ac33",
-        "NOTICE.md": "f03e4134736c99e9acea1e0143e9147e18c4b950",
+        "NOTICE.md": "79dec60fd0d79a1fb66c88766e0e0f1737292144",
         "docs/design/material3-skill/LICENSE": "d4bcb233f96db2ed3a98767847db156f95c296d4",
-        "docs/third-party-editor-notices.txt": "4341fc79ae45b4a0206ce23c3e65040617cdd9f9",
+        "docs/third-party-editor-notices.txt": "e195be664451b056f6c9cc9cb7ccdd5c8fc536b1",
         "packaging/android/licenses/FLET-LICENSE": "29f81d812f3e768fa89638d1f72920dbfd1413a8",
         "packaging/flutter/LICENSE.flutter": "aea51a336a305bd31e4e50af448679ed0c73b95e"
       },
@@ -721,7 +721,7 @@
         "dependencies": "6eaad5d6da04a816feded5703c7be768fe4d6bbb191d5818985d5eba98caee9a",
         "locks": "06be3327397b32c307386f537eee205b5279dd75b20460f719bfffec5921ae39",
         "manifests": "4b102f27a6d7c7359cebe5d9a5a0efc9d1b472b2fc708a1c0291c1ca7e1f1bed",
-        "notices": "a14bf6798d8d47277a615065ae1b53d6acb7736934e293a16df9b32b43957f55",
+        "notices": "62128b97c85aa7245a09f2823eaee27f5d5d0204dde25df6ddb7cca75e5f85f4",
         "readme": "5986c0f59067364e9dc0d7c093e1ff38e36dcf4d8584885d8ab0df5c4e4e420e",
         "spdx": "7070acd3c841b16a93b33f09783b7cfe1b77e87a000c27ac64ee22d626018a06",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -796,7 +796,7 @@
         "COVERAGE_REVIEW",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "332d17bc755b2ca47129414fa7f16dc36af347e5",
+      "reviewedCommit": "aa093386b5b4e1a2ef6f40f287d54ced0508e8e3",
       "skipped": 4,
       "strategy": "AGPL-3.0-only + third party",
       "template": null,
@@ -4693,7 +4693,7 @@
       },
       "boundaries": {
         "LICENSE": "570135f7c18cc45c5a666d9370e4277c25ab08bc",
-        "THIRD_PARTY_NOTICES.md": "fedfd22f9504438d1dd8f7d6db2182ecc76bf426",
+        "THIRD_PARTY_NOTICES.md": "3c192f4db5764545fedd9a827d18485fa3b5db26",
         "docs/evidence/license-summary.json": "1be19b681033086bfa45f3e56b0fea2e9daffbcd",
         "scripts/licenses.mjs": "dac6a3f4f4731ed4dcb109d14ab49081a87320c2"
       },
@@ -4707,7 +4707,7 @@
         "dependencies": "f8b5704fe05fe0952640e2f8c994c302159627034587f068d99d144f937a693e",
         "locks": "7a3d4867a208e652d5ba907d031401bbb03f32468e185665c131046d9ed0cb2c",
         "manifests": "c9c5b05f224f8d1366159ef3e239b9fd7bf4ad17babe9d2df22b8553735c8fd1",
-        "notices": "81d609467907c1881721262d9fb2d15883f7b7a427924f3e1b39e5fd8eac98fe",
+        "notices": "1c76fd3104ce4b0eca0ba0121ded414db2f9ae9ed1f38f7cd7b2f78e18a7cb75",
         "readme": "5bca47bdbe81d57fc8abb07524e06f49a25d3623a26cf5a03e91a45d80f9265c",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -4762,7 +4762,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "8649c610358fd4bf3e12aea9425f2036fcd0c1d8",
+      "reviewedCommit": "2df9f31650982af320b1fc050b3ce3c2c9407201",
       "skipped": 1,
       "strategy": "MPL-2.0",
       "template": null,
@@ -5071,7 +5071,7 @@
       },
       "boundaries": {
         "LICENSE": "02a545a1ed1e229c8be5785d3cd32ef7766b4209",
-        "THIRD_PARTY_NOTICES.md": "62bad6a054e7f9660526ae2fff2d8226d688ccd8",
+        "THIRD_PARTY_NOTICES.md": "462bff9e12ba9cbbb121ff6f30f9b56b0e2fee63",
         "scripts/audit-licenses.mjs": "92cc205e62413f9996abac874759136f8293fa1a",
         "scripts/audit_python_licenses.py": "a3fc95be254a4d0cdfda117e371f9ac24072fbcd"
       },
@@ -5085,7 +5085,7 @@
         "dependencies": "5e9e16eb2cd2d0c5a5be3068c0d524d4ce114a264b4db5f84cd95e96fe7a328d",
         "locks": "f5bd50c53373b8bbd46135911e1398a9cb7c0e5a30a94bfb8936877286b2deca",
         "manifests": "45683f965baab6f5606368ba452d3d0ab86d6c567051a07486ff56a8d8703162",
-        "notices": "78baa0985824efa19f30b5f1c6b83dd90406cf4cb14cadf68c32ff91e1b4332f",
+        "notices": "4fa9a10997471bd5fd1747c6a3b12299cbb321ee44dbc34eb9a68610d4930951",
         "readme": "8047b9e594c7db753daddc4feca05f5c5eb7f0a205781811ef69381838dce269",
         "spdx": "30ee868ff8783b92350bc300b1b945130217175af4510cfda4e7b05e81371995",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -5141,7 +5141,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "8e3d606960d7dd757fbaec99c8ca5b1ee20274c7",
+      "reviewedCommit": "5d5ae8ab063854b0e19db33bdecf864647c4dc40",
       "skipped": 2,
       "strategy": "MIT",
       "template": null,

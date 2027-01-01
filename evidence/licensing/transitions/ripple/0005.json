@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "8649c610358fd4bf3e12aea9425f2036fcd0c1d8",
+    "previousSha256": "b3cfc5aefdf1c78100a2f6da5c8c4204b5e6bece7d560dea1dfee3316e50e64b",
+    "removed": [],
+    "repository": "ripple",
+    "repositoryId": 1433866493,
+    "target": "2df9f31650982af320b1fc050b3ce3c2c9407201",
+    "targetSha256": "dd0121659d7cf8a02cc7a574874c0a196bb6586c87da70ece828e006eac392ab"
+  },
+  "compatibility": "Only the disclosure changed in the observed inputs. No dependency or license was replaced. The PSF-2.0 exception remains limited to argparse 3.0.5. Existing policy and redistribution decisions are unchanged.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The build includes five full license texts in main.js. Web and Chrome each carry twelve dependency texts, Core seven. The current Three.js version is 0.188.0. Tag 0.4.1 locked 0.187.0. Four development version entries and the d3 worker paths now match the build.",
+  "limits": "The Linux rebuild checked bundled license texts against installed files and the current lockfile. It does not attest historical release assets or every transitive package of external reference plugins.",
+  "ownership": "Each installed d3-force, d3-dispatch, d3-quadtree and d3-timer license credits Mike Bostock for 2010–2026. The table now matches those ISC notices. The MIT credit for Three.js remains unchanged.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/ripple/compare/8649c610358fd4bf3e12aea9425f2036fcd0c1d8...2df9f31650982af320b1fc050b3ce3c2c9407201"
+}
