@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "cfb541dbfce528b799ce2258c5081339ac354e14",
+    "previousSha256": "7b76d7caf999db717219bcad22ce87b54a6a22334fc4d197b93b839963b2fd8f",
+    "removed": [],
+    "repository": "vextessera",
+    "repositoryId": 1393107744,
+    "target": "8884fe3b9c669a296e92a8a98ecccb29399af801",
+    "targetSha256": "90acb26fad89b812b79be31d666d8362172823cb69753a34af834287b8fd28b0"
+  },
+  "compatibility": "Archive integrity matched the npm lock. The two notice changes preserve the historical collection, existing terms, package set, lockfiles, policy and redistribution decisions.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The root notice now distinguishes icon and font terms. A supplemental file lists all twelve reserved names and includes the OFL 1.1 text. The desktop resource and portable Windows packaging rules copy the licenses directory. A local frontend build matched 59 separate font files and one embedded font to the locked package.",
+  "limits": "This comparison covers the listed notices and packaging rules. It does not attest a website notice copy, historical release, complete runtime dependency closure or a new signed build.",
+  "ownership": "The locked Lucide React 1.82.0 archive carries ISC terms and a separate MIT notice for the listed Feather icons. KaTeX 0.19.1 code uses MIT. All 60 font files identify SIL OFL 1.1 in name ID 13, with twelve distinct family notices naming Design Science and Khan Academy.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/vextessera/compare/cfb541dbfce528b799ce2258c5081339ac354e14...8884fe3b9c669a296e92a8a98ecccb29399af801"
+}
