@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "03648f21a8f7d8ce1eb5124b959ee40e379d1298",
+    "previousSha256": "b03bebea7e79de830f8e314e86950a7a4ca78a79d1ffabb6881402f2c84ed91f",
+    "removed": [],
+    "repository": "calligra",
+    "repositoryId": 1371635211,
+    "target": "ffd18ee67d51a46f3143edc37461d3a77a200b87",
+    "targetSha256": "7f850de5d881c563957c04ef2f46bc559baf3ef8ca95ed2b0f6aa8aca37f8f1f"
+  },
+  "compatibility": "The ISC label and the bundled MIT text are unchanged. This record accepts the disclosure, without selecting a license, approving compatibility or changing redistribution permissions.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Only the Synapse note changed across the two manifests, two Markdown files and the HTML page. All 55 referenced files for 54 components retained their digests. The generator checks the metadata and license text digest for this version.",
+  "limits": "Confirm the applicable terms with the publisher before redistribution. This comparison does not verify deployed files or establish complete notice coverage.",
+  "ownership": "The npm archive for @capacitor/synapse 1.0.4 matches the lockfile integrity. Its package.json states ISC, while its LICENSE.md credits Ionic (2025) and contains the MIT license. The notice now records both.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/calligra/compare/03648f21a8f7d8ce1eb5124b959ee40e379d1298...ffd18ee67d51a46f3143edc37461d3a77a200b87"
+}

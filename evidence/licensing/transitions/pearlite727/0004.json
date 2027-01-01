@@ -1,0 +1,25 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "assets",
+      "locks",
+      "notices"
+    ],
+    "previous": "471616c3b9e4d80eed8f6dfc814d60e25763cd8f",
+    "previousSha256": "e0127b767f28b1ef11d441193b13bb2dfdcb6c4cf2bbe6c2057b6bc8335f8562",
+    "removed": [],
+    "repository": "pearlite727",
+    "repositoryId": 1478679482,
+    "target": "df7358ae36dcae67dd27c303acb5c3de8b15088e",
+    "targetSha256": "ef2dbff81b56b3167fb860713443c111765331c63465d51475195182da88e3ab"
+  },
+  "compatibility": "The 26 numerical observations in dist/t-open-water.json are excluded from default grants. The repository records an acknowledgement condition for those data. No license is inferred for report pages, diagrams, linked sources or user archives.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The package files change only the project version. Both notebooks have empty outputs. The v0.18.0 web archive contains the VP1304 observations, licensing.json, LICENSING.md and data policy, with credit to SVA Potsdam and U. H. Barkmann, Report 3752 (2011), pp. 2.7 and 2.11.",
+  "limits": "This review checks the repository and release files. The provider terms and original table were unavailable for independent comparison. Confirm those terms before further redistribution. No new license selection, third-party rights or release approval follows from this input record.",
+  "ownership": "Thalassa adds two verification notebooks in scripts and a materials bibliography. The repository retains MIT terms for the scripts and specified course materials. The AGPL-3.0-only application default remains subject to explicit grants, exclusions and retained MIT paths in licensing.json.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/pearlite727/compare/471616c3b9e4d80eed8f6dfc814d60e25763cd8f...df7358ae36dcae67dd27c303acb5c3de8b15088e"
+}
