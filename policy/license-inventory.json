@@ -5293,7 +5293,7 @@
       },
       "boundaries": {
         "LICENSE": "be3f7b28e564e7dd05eaf59d64adba1a4065ac0e",
-        "THIRD_PARTY_NOTICES.md": "b31b9a01cde3ed1c6ee50014858a4a1f7a3aef08",
+        "THIRD_PARTY_NOTICES.md": "ba879ebb4ecf659a6958fa2f8ba3c98764739da7",
         "licenses/FFmpeg-GPL-3.0.txt": "94a9ed024d3859793618152ea559a168bbcbb5e2",
         "licenses/KNOWLEDGE_DEPENDENCY_LICENSE_TEXTS.txt": "e8d6b6dcb880165c7c955b1d3fed002ebe52af41",
         "licenses/PyOpenGL-3.1.10-LICENSE.txt": "96d2a11f4fdbb1cc069ed0d905e7f1c2b344c082",
@@ -5303,6 +5303,7 @@
         "licenses/python-runtime-inventory.json": "2146f7daae4d9708ef04cb5ffd3143784fcc0e22",
         "licenses/rust-build-inventory.json": "9feb1a949f75711f331f13d0cd9a1a11d321fa2c",
         "licenses/supplemental-sources.json": "f29ff9e86d8247e418dd3e49b155127d6bec2755",
+        "licenses/supplemental/KaTeX-0.19.1-OFL.txt": "90541452dd324f42af324270eb6b5168b2b7194d",
         "licenses/supplemental/alloc-stdlib-0.2.4-LICENSE.txt": "cd496ba72eb37e83a44958358d1f89a8a28cbc15",
         "licenses/supplemental/alloc-stdlib-0.3.0-LICENSE.txt": "cd496ba72eb37e83a44958358d1f89a8a28cbc15",
         "licenses/supplemental/defmt-parser-LICENSE-APACHE.txt": "11069edd79019f7dafbe3138841cf289209270dd",
@@ -5323,13 +5324,13 @@
       "default_branch": "main",
       "default_branch_sha": "a30335f19e9c460c9dedaf44af4de131fef67453",
       "evidencePath": "licenses/README.md",
-      "files": 593,
+      "files": 594,
       "fingerprints": {
         "assets": "960862ea01a0512e416f48ac7007c7b246cc927c4408ae2fc1b6970c5f515b30",
         "dependencies": "5687f4b21a0296b633d200e2f18e565f120c5533cd8021c593035255211ba781",
         "locks": "d7f8ebb2c231d195aa5b87ad1a5d98a2df6a4277f1d1b7cb59e152c01756c907",
         "manifests": "157cdd054e66a2bc056e3dc4516f17dd74624b50baa8fc459138b9e27be08535",
-        "notices": "543e17f5349fe1464fa0c9081dbfffc14b173961546bf632db26fc76856b2a82",
+        "notices": "5dcad30edf1d33bad15d2aa963610ec15f8434558b9cd2eaf1aa0e5d35713cd7",
         "readme": "831a080af992cde6a073f54f828ef6f118a978a8c0dff8e44fef18b01d05a71e",
         "spdx": "78ba0dc3626b9b7f5fd6ee26aacf546fde519ffb85719e76aa1f163466e69bc7",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -5384,7 +5385,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "cfb541dbfce528b799ce2258c5081339ac354e14",
+      "reviewedCommit": "8884fe3b9c669a296e92a8a98ecccb29399af801",
       "skipped": 2,
       "strategy": "AGPL-3.0-only + third party",
       "template": null,
