@@ -1,0 +1,191 @@
+{
+  "change": {
+    "added": [
+      [
+        "apps/web/package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.15",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "glob",
+        "15.0.21",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "minimatch",
+        "11.0.33",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "path-scurry",
+        "4.1.8",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "lockRevision": true,
+    "previous": "a4abe9488e8f536daaf2146949782fcd560ca65b",
+    "previousSha256": "176377ee7815d8be563a92761e2427eb20f50bfb188888ab616e46b87f0427d3",
+    "removed": [
+      [
+        "apps/web/package-lock.json",
+        "@isaacs/nonrecursive-glob-match",
+        "1.1.14",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "glob",
+        "14.0.6",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "lru-cache",
+        "11.6.0",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "minimatch",
+        "11.0.31",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "minipass",
+        "7.1.3",
+        "BlueOak-1.0.0",
+        "dev"
+      ],
+      [
+        "apps/web/package-lock.json",
+        "path-scurry",
+        "3.0.3",
+        "BlueOak-1.0.0",
+        "dev"
+      ]
+    ],
+    "repository": "calligra",
+    "repositoryId": 1371635211,
+    "target": "03648f21a8f7d8ce1eb5124b959ee40e379d1298",
+    "targetSha256": "b03bebea7e79de830f8e314e86950a7a4ca78a79d1ffabb6881402f2c84ed91f"
+  },
+  "compatibility": "The application license is unchanged. The pinned glob version satisfies the rimraf range ^15.0.3. The Node 24 test exercised recursion, cancellation and confined deletion via the actual consumer. The web build and production and full dependency audits passed.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The changed packages are development tools. The web lock drops lru-cache and minipass. If redistributing the tooling, include the Blue Oak text or its canonical link and preserve the MIT notices and grants for the bundled sources.",
+  "limits": "This review covers these exact build inputs and the two supplemental notices. It does not certify a browser bundle, installer or Android distribution.",
+  "ownership": "The web override selects glob 15.0.21 for rimraf 6.1.5. All four new npm archives declare BlueOak-1.0.0. The glob license reserves separate terms for packages under src/. The archive contains TypeScript files there, with no nested package or separate license. The glob and minimatch source maps include two MIT sources that match balanced-match 4.0.4 and brace-expansion 5.1.6. Both credit Julian Gruber and Isaac Z. Schlueter.",
+  "packages": [
+    {
+      "declared": "BlueOak-1.0.0",
+      "file": "@isaacs+nonrecursive-glob-match-1.1.15.tgz",
+      "integrity": "sha512-k5L4bTNYePBv0vodIwXOLYyhJRHKI+V0imNgqVNZSAPf7m7Lsrt+4LwmiPAUAkFeNl/d5/V9c59S/IPSreedNg==",
+      "lock": "apps/web/package-lock.json",
+      "name": "@isaacs/nonrecursive-glob-match",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "root": "package",
+      "sha256": "39610f78ee11e9e0573f9ad2851483bb03d9ac6b66fb8ba24e4ef1dca6a7d481",
+      "source": "https://registry.npmjs.org/@isaacs/nonrecursive-glob-match/-/nonrecursive-glob-match-1.1.15.tgz",
+      "use": "build",
+      "version": "1.1.15"
+    },
+    {
+      "declared": "BlueOak-1.0.0",
+      "file": "glob-15.0.21.tgz",
+      "integrity": "sha512-UMX6Kc86y1UWPutrMn4XqfqDsCQMwvZN58FhO9SKYQ4F4Ygj/u6E66XkbGSc2Fgkk8ePiGGqcxHSUhA8GBJceQ==",
+      "lock": "apps/web/package-lock.json",
+      "name": "glob",
+      "notices": {
+        "LICENSE.md": "a49c9ba464796f65b59fca3f1e6ca40912df1e859f575383223f7ec6c5baae09"
+      },
+      "root": "package",
+      "sha256": "abf88cd022b846cf87525e83e1870130e3e10df6e278c3fe21138a5895b4c5a9",
+      "source": "https://registry.npmjs.org/glob/-/glob-15.0.21.tgz",
+      "use": "build",
+      "version": "15.0.21"
+    },
+    {
+      "declared": "BlueOak-1.0.0",
+      "file": "minimatch-11.0.33.tgz",
+      "integrity": "sha512-c3tJtUdqWVMukGJK5Zuw5Ch4dWm3iUYV6+dnHEiAoXedMbXpXBJiP21ZOiUOlYQmsgvORlVZih5gVlDqGQ0ddw==",
+      "lock": "apps/web/package-lock.json",
+      "name": "minimatch",
+      "notices": {
+        "LICENSE.md": "2c7c5d22ed5a8ee968c64757710979afcd77438c48b4a265b94e615babd8a901"
+      },
+      "root": "package",
+      "sha256": "bcf0bf9a6c8d5d9932d9e493061f5db2749f40b699c06124ddc16a35b006a02c",
+      "source": "https://registry.npmjs.org/minimatch/-/minimatch-11.0.33.tgz",
+      "use": "build",
+      "version": "11.0.33"
+    },
+    {
+      "declared": "BlueOak-1.0.0",
+      "file": "path-scurry-4.1.8.tgz",
+      "integrity": "sha512-Mv6fY5Eyc8PaF4BzBYbAWaTzpcF8nEzFF9O6hRVuiPI7TdJg5HYVtqgkilP8HbGAHpfHzI5jtlaB8GDKFMAr3Q==",
+      "lock": "apps/web/package-lock.json",
+      "name": "path-scurry",
+      "notices": {
+        "LICENSE.md": "8a1af140fdfbf5afd3df27f7e662f989c5b963a300020dfafce42033cae9e004"
+      },
+      "root": "package",
+      "sha256": "46668dce4dc7ea28016fb1b759b949ded1fda502e9a6a556aa0b7fc888814bdc",
+      "source": "https://registry.npmjs.org/path-scurry/-/path-scurry-4.1.8.tgz",
+      "use": "build",
+      "version": "4.1.8"
+    }
+  ],
+  "resolutionReview": true,
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/calligra/compare/a4abe9488e8f536daaf2146949782fcd560ca65b...03648f21a8f7d8ce1eb5124b959ee40e379d1298",
+  "supplements": [
+    {
+      "declared": "MIT",
+      "file": "balanced-match-4.0.4.tgz",
+      "integrity": "sha512-BLrgEcRTwX2o6gGxGOCNyMvGSp35YofuYzw9h1IMTRmKqttAZZVU67bdb9Pr2vUHA8+j3i2tJfjO6C6+4myGTA==",
+      "lock": "apps/web/package-lock.json",
+      "name": "balanced-match",
+      "notices": {
+        "LICENSE.md": "d408f38ffa3355c5faec517153295338892eb0f1ea43f57874bb23c6075979b5"
+      },
+      "root": "package",
+      "sha256": "9025508d9125eee531bbc49ce3ae560183975ad595f058c378bd56af4152fb16",
+      "source": "https://registry.npmjs.org/balanced-match/-/balanced-match-4.0.4.tgz",
+      "use": "build",
+      "version": "4.0.4"
+    },
+    {
+      "declared": "MIT",
+      "file": "brace-expansion-5.1.6.tgz",
+      "integrity": "sha512-5lEFQ+l0ycwynRkc7f9Cny32Pe2tmBvE2G7qtlXR+bFo270j9N0v5pUDuJQDzbzFPwVjEEijs70FMeAnv4bsSw==",
+      "lock": "apps/web/package-lock.json",
+      "name": "brace-expansion",
+      "notices": {
+        "LICENSE": "9c63a23124d68cd30cd316a94a1a0bca34f032786df6df69fc4b5f136bac8d2e"
+      },
+      "root": "package",
+      "sha256": "b48af9ac230f8fc465a12e6d71dc825fad1816d006e8bddbb324d96b80ec85d5",
+      "source": "https://registry.npmjs.org/brace-expansion/-/brace-expansion-5.1.6.tgz",
+      "use": "build",
+      "version": "5.1.6"
+    }
+  ]
+}

@@ -1,0 +1,151 @@
+{
+  "change": {
+    "added": [
+      [
+        "Cargo.lock",
+        "zbus",
+        "5.19.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zbus_macros",
+        "5.19.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zvariant",
+        "5.15.3",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zvariant_utils",
+        "4.2.2",
+        null,
+        "locked"
+      ]
+    ],
+    "changed": [
+      "dependencies",
+      "locks"
+    ],
+    "previous": "60a6b97d5293b6f266cfac1db1055a6e371b2f97",
+    "previousSha256": "ca0c7695728521dffb57dc9a1ebaa54291cc00187f4f7c414c60c8fa9117d1c2",
+    "removed": [
+      [
+        "Cargo.lock",
+        "zbus",
+        "5.19.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zbus_macros",
+        "5.19.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zvariant",
+        "5.15.1",
+        null,
+        "locked"
+      ],
+      [
+        "Cargo.lock",
+        "zvariant_utils",
+        "4.2.0",
+        null,
+        "locked"
+      ]
+    ],
+    "repository": "siny",
+    "repositoryId": 1462484035,
+    "target": "91cad5939f6917d035a37171bdff78c55a16354e",
+    "targetSha256": "b28917a3e035287539fb2a2edf06253ac748b9f16a82b7b6cef3c9545eedce83"
+  },
+  "compatibility": "All four upstream terms remain MIT. Preserve their notices and grant with any substantial copies. No application license or model rights changed.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The Linux all-features dependency graph includes zbus through accesskit_unix and the GUI stack. The reviewed Windows graph does not include this target-specific dependency.",
+  "limits": "This verifies the dependency inputs only. No Windows artifact, voice or recognition model, or external native library is approved by this review.",
+  "ownership": "The workspace lock replaces four registry packages. The zbus family retains its contributor notice. zvariant_utils identifies the authors in Cargo.toml and supplies the MIT grant in LICENSE.",
+  "packages": [
+    {
+      "attribution": "Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "zbus",
+      "notices": {
+        "LICENSE": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+      },
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "selected": "MIT",
+      "sha256": "02fe17943936ef422f1e867126531aff27e0380c0d7e4485deb083601536085b",
+      "source": "https://static.crates.io/crates/zbus/zbus-5.19.3.crate",
+      "supplement": {},
+      "use": "other-target",
+      "version": "5.19.3"
+    },
+    {
+      "attribution": "Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "zbus_macros",
+      "notices": {
+        "LICENSE": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+      },
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "selected": "MIT",
+      "sha256": "3d49a8f2c32a21402df58d0ac294716baf057c957baddef07664074211a2c7cf",
+      "source": "https://static.crates.io/crates/zbus_macros/zbus_macros-5.19.3.crate",
+      "supplement": {},
+      "use": "other-target",
+      "version": "5.19.3"
+    },
+    {
+      "attribution": "Copyright (c) 2024 Zeeshan Ali Khan & zbus contributors",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "zvariant",
+      "notices": {
+        "LICENSE": "260e4ff3fc493695880c90774283eb1e3d018f898fabe655bbd52dd2cbd2fcad"
+      },
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "selected": "MIT",
+      "sha256": "89693053b5268f840c5acca0a1308d41ada7e0ff3cfe51b32848f94543dc2a7a",
+      "source": "https://static.crates.io/crates/zvariant/zvariant-5.15.3.crate",
+      "supplement": {},
+      "use": "other-target",
+      "version": "5.15.3"
+    },
+    {
+      "attribution": "Zeeshan Ali Khan and turbocooler (Cargo.toml authors). Preserve the complete MIT license supplied by the crate.",
+      "compatible": true,
+      "declared": "MIT",
+      "lock": "Cargo.lock",
+      "name": "zvariant_utils",
+      "notices": {
+        "LICENSE": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+      },
+      "repository": "https://github.com/z-galaxy/zbus/",
+      "selected": "MIT",
+      "sha256": "dce5c3075f91f12275475657f548c88e9eae55d43a9ea00de470c17b9b8a847b",
+      "source": "https://static.crates.io/crates/zvariant_utils/zvariant_utils-4.2.2.crate",
+      "supplement": {},
+      "use": "other-target",
+      "version": "4.2.2"
+    }
+  ],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/siny/compare/60a6b97d5293b6f266cfac1db1055a6e371b2f97...91cad5939f6917d035a37171bdff78c55a16354e"
+}

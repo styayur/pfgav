@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "previous": "4392bee0f36c58b4969d1d089b4a2a0e45e3f08a",
+    "previousSha256": "3159be49d25b09d3fe4ba591925607739537e3ea5fb314446d209b962f5ab1a3",
+    "removed": [],
+    "repository": "chat-exportable",
+    "repositoryId": 1504631712,
+    "target": "341be08dcc0f0d99c5f61f53df07077aa64eb290",
+    "targetSha256": "418f5207353dd6413981a2b957e5171604875d064d0a2553bcdc058166ccc964"
+  },
+  "compatibility": "The AGPL-3.0-only declaration and all upstream license records are unchanged.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "Every third-party package, URL and integrity value in the npm lock is unchanged.",
+  "limits": "The review covers the version fields only. It does not approve a release or a hosted deployment.",
+  "ownership": "The application version advances from 0.20.2 to 0.20.3. Only the package.json version and the two project version fields in package-lock.json changed in the scanned manifests.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/chat-exportable/compare/4392bee0f36c58b4969d1d089b4a2a0e45e3f08a...341be08dcc0f0d99c5f61f53df07077aa64eb290"
+}

@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks"
+    ],
+    "previous": "7719d81970dce0bd3ae81a471d197299fc8e160f",
+    "previousSha256": "603858d29427c8013653eb9feee83e2195997322bbd4b4fa7f0c23b13254109e",
+    "removed": [],
+    "repository": "ogleans",
+    "repositoryId": 1409441558,
+    "target": "9d51a6b0e07fc23c2f96851918976b35ef5f18dc",
+    "targetSha256": "3c8a58b3eedefe1d1e57d6bc8f6b3c470aa2e74aa1794fc32539deab5e6cbebd"
+  },
+  "compatibility": "The GPL-3.0-or-later extension declaration and all upstream license records are unchanged.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The extension manifest pairs version 0.2.0.6 with the display name 0.2.0-alpha.6. The pnpm lock and dependency inputs are unchanged.",
+  "limits": "This covers the changed manifest fields. It does not establish release availability, extension store acceptance or browser behavior.",
+  "ownership": "The root, browser extension and sixteen package manifests advance from 0.2.0-alpha.5 to 0.2.0-alpha.6. Each of the eighteen package.json edits changes only the version field.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/ogleans/compare/7719d81970dce0bd3ae81a471d197299fc8e160f...9d51a6b0e07fc23c2f96851918976b35ef5f18dc"
+}

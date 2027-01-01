@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: AGPL-3.0-only
-"""Replay the bounded December lock updates. No future object is admitted by this table."""
+"""Replay the bounded lock updates. No future object is admitted by this table."""
 import base64
 from collections import Counter
 from hashlib import sha256, sha512
@@ -213,6 +213,18 @@ REVIEWS = {
         "0eb80696b4129ce04265459da12d46a2c68bd7d0bff1895bac22be279b813302",
         "603858d29427c8013653eb9feee83e2195997322bbd4b4fa7f0c23b13254109e",
         "1d5b668fcf2227e1b1ca096ae3ace04d28d4c71da9f40915a0ffb6ecdb539b4f",
+    ),
+    ("calligra", "03648f21a8f7d8ce1eb5124b959ee40e379d1298"): (
+        "a4abe9488e8f536daaf2146949782fcd560ca65b",
+        "176377ee7815d8be563a92761e2427eb20f50bfb188888ab616e46b87f0427d3",
+        "b03bebea7e79de830f8e314e86950a7a4ca78a79d1ffabb6881402f2c84ed91f",
+        "ec2fc1b500e772fb7f6f3db0d6a43e9b02d3748a40e0b702b8b62c815bbe386e",
+    ),
+    ("compoto", "7e0995f6173d6cb5b2bc3551494faebcc57e1ca5"): (
+        "b34234749c7e13d556a3e3fd6cdee9fe908f8e33",
+        "a60d1c8c1b9d0f0fa97017afc4a8c5a5d7e14ce022ca4338bc57d573fb021698",
+        "d38e517bb4a102e0e813d1e67e0e8acec73f1d716d590be97ce8c247b54430c3",
+        "3351558c3428313c15762b498b9bc2a9e397a836ca2cc2784643211303600f72",
     ),
 }
 

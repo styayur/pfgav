@@ -9,7 +9,7 @@
       },
       "boundaries": {
         "LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
-        "THIRD_PARTY_LICENSES.md": "0e1da4a7dc325d999f75d8a854eb8ad8c238a931",
+        "THIRD_PARTY_LICENSES.md": "bb9af499a4604cb21dee7d1a76d180527dbe3466",
         "security/notices/WebView2Loader-LICENSE.txt": "3199844cbdb580d709723a97a3822bd8e7fdf7c7",
         "security/notices/WebView2Loader-NOTICE.txt": "bb64ba3bd97765174422b672d225205c5c70b488",
         "security/notices/alloc-stdlib-LICENSE.txt": "cd496ba72eb37e83a44958358d1f89a8a28cbc15",
@@ -40,7 +40,7 @@
         "dependencies": "6385ca74fbfbc3cf9131140b149fde782c06a1102253a288ab239750708cd5be",
         "locks": "0c8248f0950d5daf44c3c3a8d4ed77afab87ec5526cf5fc3139879f82ea00cfc",
         "manifests": "fa410794cf13f11a30d6ff409cdd31af2e13fd4bfa8eeb0c9097618f3de09bf7",
-        "notices": "c77ede4a2d00b185258183374d4e230c5414138f694836f4f74d6dedc86fe597",
+        "notices": "a77532cefa6cdf5e55e571579d0542fa525e1b9d94b0576636b7447456797fc0",
         "readme": "644b805f0a29ab4b2a036e876c551fee0a467aea0fd725bd1f833e0a407d8cfc",
         "spdx": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -150,7 +150,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "01a8ec38a934cd414a7d1302bd8b1bff522d128d",
+      "reviewedCommit": "005e32af31197178f540fae783208af477019e81",
       "skipped": 3,
       "strategy": "MPL-2.0",
       "template": null,
@@ -1538,8 +1538,8 @@
       "files": 770,
       "fingerprints": {
         "assets": "d168f46d8197d8a3ff99599955a7b650af63f87a92b043ba832b8b176581a3c6",
-        "dependencies": "862de439553ad40f2e1fefa3047b2f80f700ea7624989cde738c1a2fdd9ffc83",
-        "locks": "f7751540322a8da01c16548e9aa215f24e9f8c15dd627bbe9bae372d0475ad37",
+        "dependencies": "24948640e50113f5b2b32e26e963dbf1c36b4fc4bc33011d5447261c41319876",
+        "locks": "f582486011941f1aa318eddbf94449f54cd5aa281cbf6f03bb18b3f144b98486",
         "manifests": "6037e652854972d6cda34b7513cab36f01db6b8e1fa684c1962039822097de83",
         "notices": "71b52b7466f31d0fe6d7a6f09b0f324a463714e957e2b7790affeecb7ccc4811",
         "readme": "42fb43670cf622016cf56b04607cd78bab492c11707f3b89d9c202e3828d2caf",
@@ -1618,7 +1618,7 @@
         "8bf7f4be1a6aa1954c09beb899a72e5d0f4f804c",
         "3495afe3bcbc655f3a37456c0af6dfbac9ce2238"
       ],
-      "lockedEntries": 288,
+      "lockedEntries": 286,
       "manifests": {
         "apps/api/pyproject.toml": "GPL-3.0-or-later",
         "apps/web/package-lock.json": "GPL-3.0-or-later",
@@ -1634,7 +1634,7 @@
       "review": [
         "COVERAGE_REVIEW"
       ],
-      "reviewedCommit": "a4abe9488e8f536daaf2146949782fcd560ca65b",
+      "reviewedCommit": "03648f21a8f7d8ce1eb5124b959ee40e379d1298",
       "skipped": 28,
       "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only)",
       "template": null,
@@ -1725,11 +1725,11 @@
       "default_branch": "main",
       "default_branch_sha": "6b320c34423ebd2db1d0d599296554069bfcaf04",
       "evidencePath": "scripts/build-sdk.mjs",
-      "files": 329,
+      "files": 331,
       "fingerprints": {
         "assets": "236eecb48768c7e75a6468bce4b2f54ec2534d5405f6095b5c769141ba22754b",
         "dependencies": "d97c9a99f98c5c3fcf43ec94fc55b04dc46ce9db8f2c962fcd4f588447bc3278",
-        "locks": "b3996877f0a4254c2ab8094e76f2d2779a9194af746cb3d536c383bc25a86755",
+        "locks": "c4afee74db43a917ef96a0324e160463ea48db93299199da0ad8185587e54365",
         "manifests": "4a8d8f01690035e7eb28fa22b9652c1aef3cec8d7535df654ac9284f4c8d8675",
         "notices": "be7921d13967e997f1924c3cc159b7b79e686c91e91a7e909382fda536c47a5e",
         "readme": "ef2ae81164da4c32df6a3863fbf71be3cc8dab90975160ab68a20fa2115df9c8",
@@ -1874,7 +1874,7 @@
       "reason": "应用分发按 MIT 再许可条款调整。共享核心、SDK、CEA 规范及原创向量保留 MIT，用户对话和媒体自行授权。核对嵌入字体及样式。",
       "releases": 18,
       "review": [],
-      "reviewedCommit": "4392bee0f36c58b4969d1d089b4a2a0e45e3f08a",
+      "reviewedCommit": "341be08dcc0f0d99c5f61f53df07077aa64eb290",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + MIT",
       "template": null,
@@ -1953,8 +1953,8 @@
       "files": 469,
       "fingerprints": {
         "assets": "fa5f2f0577041ef360d0353537922dba389f4c73a90e8fe6a55b330fc5c6e6e9",
-        "dependencies": "4494a082a458c9fe97146339bc2eaed2f5848d9251827856c705466930965977",
-        "locks": "897a73393528a2e61d55357132256703962f2bbb224fb9cc2ece7ff2aeff6af8",
+        "dependencies": "63a2577df877545f9bf0e79ed906ce335d1343b9f8852e5a7c86b71f4082a876",
+        "locks": "15c8f21f670653acffba2c85b112a71e6d93a282ecd3dc2b5fdee9cd3474b6fc",
         "manifests": "e04a2352852eb8aa4c4d6b1045c01e50b23352e4aea1b322630f50c6edafc067",
         "notices": "80f10bc447fab5793d6c113214a51072b62223a87b7a031a59cd9ed05940771b",
         "readme": "ecdc86b1f162d581b1f96e24598f795cf7925849d629b2d0a0be23dd381cb2de",
@@ -2020,7 +2020,7 @@
         "DEPENDENCY_UNKNOWN",
         "MANIFEST_REVIEW"
       ],
-      "reviewedCommit": "b34234749c7e13d556a3e3fd6cdee9fe908f8e33",
+      "reviewedCommit": "7e0995f6173d6cb5b2bc3551494faebcc57e1ca5",
       "skipped": 3,
       "strategy": "AGPL-3.0-only",
       "template": null,
@@ -3167,7 +3167,7 @@
       "boundaries": {
         "LICENSE": "94a9ed024d3859793618152ea559a168bbcbb5e2",
         "NOTICE": "af107b445f67c767760e0bb75f8097abf12f865e",
-        "THIRD_PARTY_NOTICES.md": "4e73a40de0b6a9dd57d05923564f1a722382d711",
+        "THIRD_PARTY_NOTICES.md": "2b43eb277ba25d8518f92fadc2efbc2c45d11ad7",
         "apps/desktop/LICENSE": "94a9ed024d3859793618152ea559a168bbcbb5e2",
         "apps/palette/LICENSE": "94a9ed024d3859793618152ea559a168bbcbb5e2",
         "crates/alignment-core/LICENSE": "ee6256cdb62a765749a71aae3abea32884301cd1",
@@ -3574,7 +3574,7 @@
         "dependencies": "ef67452fa3572534ef678eabee61c6ae58dcecf373c890c8c16b634ec9d589d4",
         "locks": "482083e304214e89c8e5797fb14a73fddc1604f4d4f7429071f779387942f103",
         "manifests": "e6724f1c52eb15bff4f472ee0d2798cdd393d36658e18efa3c601d780f3c018d",
-        "notices": "c6b8f8fe7b238ccf64f0f0c57e7ec251fb905c1fae7ff2d98231aa6331314255",
+        "notices": "fd440a8ccaac0f9844b734c8dfa34150973fca11f5f913a876e156ad364c33e8",
         "readme": "d91176022d57d28b29c7dba2263145f336f5fb49bd1b2a79b17e077713c95f6f",
         "spdx": "2d7599a887cc22a4cb6048576474368f59fc2226b447259a7d9f080be4e95995",
         "submodules": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
@@ -3663,7 +3663,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
-      "reviewedCommit": "a0f0db2d8706ef499c4eeac230ae5889223c91b5",
+      "reviewedCommit": "166080009389639b35bf5c8ba53a376ea1b2f5a2",
       "skipped": 0,
       "strategy": "GPL-3.0-or-later + MPL-2.0",
       "template": null,
@@ -4007,7 +4007,7 @@
       "fingerprints": {
         "assets": "7bb6a82e9aabd782c3960e8af79946f058163f264e02a5dae9e3b1f139243eb1",
         "dependencies": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "locks": "a46c4cf7990f4a1c8510826f33652550111c3170c1d4b7b230ea188d8daae46d",
+        "locks": "17ce28eb0e8e6888ca3e86dc4216027dffbda3122c3f419695015bad3abfb950",
         "manifests": "380a901014a80056bd02c12b83ea46d02c341b72a93b5aa6bad9769d49b9b867",
         "notices": "e40b291253561852ac43fb1e2256fbf22844ccce6578b9728e6fea15054ce008",
         "readme": "6606aa0dd2395fc7a060aa1ac22f32972a468ff55b4fa7170a48e5ddf628e907",
@@ -4077,7 +4077,7 @@
         "MANIFEST_REVIEW",
         "RESOLUTION_REQUIRED"
       ],
-      "reviewedCommit": "7719d81970dce0bd3ae81a471d197299fc8e160f",
+      "reviewedCommit": "9d51a6b0e07fc23c2f96851918976b35ef5f18dc",
       "skipped": 1,
       "strategy": "AGPL-3.0-only OR GPL-3.0-or-later (listed owner code only) + MPL-2.0 SDK",
       "template": null,
@@ -4866,8 +4866,8 @@
       "files": 214,
       "fingerprints": {
         "assets": "a519ceea1450ec6ba028da1fde0c5457a6d40be8694380ee01176a2305e95ff7",
-        "dependencies": "7c82544b3b348d97ebd71e92ffe80e1ec423c47598a46402d11b1ae3eebc1f06",
-        "locks": "a2913dcb41a2ddbe2bf6a02bed6d3823a41b70ebda965b154731a2bdf4a36d81",
+        "dependencies": "04582c1478d0fb6522c502b64b5cfe1c80dddc9f837c58b121fecff019a520ae",
+        "locks": "e68b1e6326d8a80b8c55eba4dcc5860ad626087e8d3154f5b29bc1e6aa441f43",
         "manifests": "e02ab95c2c6b5c0c3a099c4730aa24570178e096317fe3bd333898d193149daf",
         "notices": "f86a7a628ca34427dcf68eddff2d2143f08adc2a4dfb5a708103173bca9ecf1c",
         "readme": "ba9bf634d40a44c278bab7938bb8ef7c3ce42bfc656e01086ab3bae93b70e010",
@@ -4957,7 +4957,7 @@
       "review": [
         "DEPENDENCY_UNKNOWN"
       ],
-      "reviewedCommit": "60a6b97d5293b6f266cfac1db1055a6e371b2f97",
+      "reviewedCommit": "91cad5939f6917d035a37171bdff78c55a16354e",
       "skipped": 0,
       "strategy": "AGPL-3.0-only + GPL-3.0-or-later",
       "template": null,

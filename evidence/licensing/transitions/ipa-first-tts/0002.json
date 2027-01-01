@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "a0f0db2d8706ef499c4eeac230ae5889223c91b5",
+    "previousSha256": "d0b8c644a9c707d8094daa2717a29e94b16d4704d1512ed00ecf3a76d00b67e2",
+    "removed": [],
+    "repository": "ipa-first-tts",
+    "repositoryId": 1409449480,
+    "target": "166080009389639b35bf5c8ba53a376ea1b2f5a2",
+    "targetSha256": "626e1b7059d009c60dd4b2589cad110a2f1514447598fef0126ce80a87e42615"
+  },
+  "compatibility": "The edit preserves project license scopes, Unicode notices, model terms and the separate Microsoft runtime terms. It adds no dependency.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The notice distinguishes corresponding source for the full application from the standalone palette source. The asset names match the v0.1.0 application and both v0.2.0-alpha.1 and v0.3.0-alpha.1 release listings. The GPL speech components retain their source requirements.",
+  "limits": "The check covers notice references and published filenames. It does not establish the completeness of any archive or authorize redistribution of models or runtimes.",
+  "ownership": "THIRD_PARTY_NOTICES.md now points to the Rust inventory without a stale count. The 125 name and version pairs match Cargo.lock, including local packages. The recorded notice digests match their files.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/ipa-first-tts/compare/a0f0db2d8706ef499c4eeac230ae5889223c91b5...166080009389639b35bf5c8ba53a376ea1b2f5a2"
+}
