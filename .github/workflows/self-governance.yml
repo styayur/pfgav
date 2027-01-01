@@ -88,3 +88,37 @@ jobs:
           pfgav --version
           pfgav doctor --json
           pfgav init
+  windows-install:
+    name: Windows wheel installation
+    if: github.ref == 'refs/heads/main' && github.ref_protected
+    runs-on: windows-latest
+    timeout-minutes: 12
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - name: Install the committed distribution in a clean environment
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $PSNativeCommandUseErrorActionPreference = $true
+          python -m pip install uv==0.13.13
+          $out = Join-Path $env:RUNNER_TEMP 'candidate'
+          python scripts/build_distribution.py $out
+          Set-Location $out
+          $wheel = Get-Item *.whl
+          Get-FileHash $wheel.FullName -Algorithm SHA256
+          python -m venv smoke
+          .\smoke\Scripts\python.exe -m pip install --no-index $wheel.FullName
+          $cli = '.\smoke\Scripts\pfgav.exe'
+          & $cli --version
+          & $cli doctor --json
+          & $cli init
+          $PSNativeCommandUseErrorActionPreference = $false
+          $result = & $cli verify missing.json --json
+          if ($LASTEXITCODE -ne 2 -or ($result | ConvertFrom-Json).status -ne 'INVALID') {
+            throw 'A missing snapshot should produce INVALID and exit 2'
+          }
+          exit 0
