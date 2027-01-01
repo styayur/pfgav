@@ -1,0 +1,24 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "locks",
+      "notices"
+    ],
+    "previous": "7bb73dc067173fb2507fc23473ada54162acdee6",
+    "previousSha256": "bcb66686e9b3d8814186b20ed19ccce0653d9c51fc590edb48a983735694a2ea",
+    "removed": [],
+    "repository": "pearlite727",
+    "repositoryId": 1478679482,
+    "target": "471616c3b9e4d80eed8f6dfc814d60e25763cd8f",
+    "targetSha256": "e0127b767f28b1ef11d441193b13bb2dfdcb6c4cf2bbe6c2057b6bc8335f8562"
+  },
+  "compatibility": "Retain the AGPL-3.0-only application scope, MIT documentation and test scope, dataset credits and independent user rights. The new exchange formats do not grant rights over their contents.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The identifiers occur in dist/tech-archive.js, dist/cohesion.js and dist/geometry-transfer.js. Both npm files change only the project version from 0.17.0 to 0.17.1 and add no dependency.",
+  "limits": "Check each actual export and distributed bundle separately. Test tools and browser binaries are outside this approval.",
+  "ownership": "The Cohesion entry in LICENSING.md preserves site application terms and excludes user records and third-party drawings. licensing.json adds techne-zip/2, engineering-index/1, engineering-link/1 and geometry-transfer/1.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/pearlite727/compare/7bb73dc067173fb2507fc23473ada54162acdee6...471616c3b9e4d80eed8f6dfc814d60e25763cd8f"
+}

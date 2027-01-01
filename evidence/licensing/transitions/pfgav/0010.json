@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "5eedb974b4a3578fefeac5edaf8a5972759c2205",
+    "previousSha256": "f7c983b52852386e8a12a2a68c1e399e8341e6cd0b823ca34f84afba15a91570",
+    "removed": [],
+    "repository": "pfgav",
+    "repositoryId": 1449400406,
+    "target": "8687a6b522735cac9df09ddd8397a9f0cd2cd95f",
+    "targetSha256": "69880af4f5dfe617084f3006864335e106fa8b26edd3b032095d97a3e0569eb0"
+  },
+  "compatibility": "The correction changes historical counts and references only. It preserves the existing AGPL software, CC BY-SA prose, historical MIT scope and upstream rights.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "LICENSE_POLICY.md ships with both the wheel and source distribution. Regenerate and compare both distributions for the new source revision. The edit adds no software or dependency.",
+  "limits": "Git metadata alone cannot establish ownership of imported work. This receipt neither changes a grant nor qualifies a release.",
+  "ownership": "All three views count 115 commits by styayur and four by Dependabot. The bot updated workflow references in #48, #54 and #59 and the PyYAML development requirement in #55. Co-author trailers identify the same two names. The original MIT grant is byte-identical to LICENSES/MIT.txt.",
+  "packages": [],
+  "reviewer": "Codex, historical attribution review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "Staged Git tree 8687a6b522735cac9df09ddd8397a9f0cd2cd95f based on 7862993105d167583a66c8dba8c6f5db3700ce6c before appending this receipt. Only LICENSE_POLICY.md changed. Compared the complete history through 9d72785a5ceb53b85fc0fe7852491342ab72ffeb with its first-parent and non-merge logs."
+}
