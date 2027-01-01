@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "57183ffdf31b3e6913bd298b8b53a06aef777ee0",
+    "previousSha256": "443e3032077b2cc18ce1f1b8b33bd233c730d3e814808fae935354327e897ca0",
+    "removed": [],
+    "repository": "Ergondesu",
+    "repositoryId": 1400085574,
+    "target": "8b522fb4f47822e01ce7b3388cfd2b0aec039832",
+    "targetSha256": "6d6f174068da99c66bbf10b5c68042957247455deae414c010380c14f866ad7d"
+  },
+  "compatibility": "The Monaco Editor MIT license and ThirdPartyNotices.txt remain unchanged. DOMPurify offers MPL-2.0 OR Apache-2.0 and the frontend carries its Apache-2.0 text. No component grant changes.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The pnpm patch imports DOMPurify 3.5.1 for Monaco Editor 0.57.0. The three local texts match their inventory SHA-256 values and the files in both npm archives, each verified against the lockfile integrity.",
+  "limits": "This comparison covers the edited summary and the three listed files. It does not establish complete notice coverage for other components or verify the contents of a distributed installer.",
+  "ownership": "THIRD_PARTY_LICENSES.md names Ergondesu and its former name CodeForge Engine, and links to the existing notice inventory. The original contributor notice in NOTICE and the Apache-2.0 grant remain intact.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/Ergondesu/compare/57183ffdf31b3e6913bd298b8b53a06aef777ee0...8b522fb4f47822e01ce7b3388cfd2b0aec039832"
+}

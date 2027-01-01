@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "1fa231698c10bdd7873de88c7a4495f4e27b7668",
+    "previousSha256": "4e7cf418f9099332342ef6f9fcef69b03be38c166bceeba83a791554992c578e",
+    "removed": [],
+    "repository": "vextessera",
+    "repositoryId": 1393107744,
+    "target": "cfb541dbfce528b799ce2258c5081339ac354e14",
+    "targetSha256": "7b76d7caf999db717219bcad22ce87b54a6a22334fc4d197b93b839963b2fd8f"
+  },
+  "compatibility": "The application retains the MIT option of the upstream MIT OR LGPL-3.0-or-later offer. Preserve the original copyright and permission notices with substantial copies.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The primary and supplemental text collections identify JSXGraph 1.13.3 and 1.14.2 respectively. Both contain the MIT and LGPL texts from 1.14.3 after line ending normalization. The installed-package inventory still refers to 1.14.2.",
+  "limits": "This checks the corrected notice and upstream terms. Rebuild the installed inventories and inspect the actual bundle and any separately downloaded runtime before distribution.",
+  "ownership": "THIRD_PARTY_NOTICES.md corrects the JSXGraph version to 1.14.3. The npm archive matches the package-lock.json integrity. Its MIT text names Matthias Ehmann, Michael Gerhaeuser, Carsten Miller, Bianca Valentin, Alfred Wassermann, Peter Wilfahrt and the years 2008 to 2012.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/vextessera/compare/1fa231698c10bdd7873de88c7a4495f4e27b7668...cfb541dbfce528b799ce2258c5081339ac354e14"
+}

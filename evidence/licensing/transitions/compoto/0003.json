@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "7e0995f6173d6cb5b2bc3551494faebcc57e1ca5",
+    "previousSha256": "d38e517bb4a102e0e813d1e67e0e8acec73f1d716d590be97ce8c247b54430c3",
+    "removed": [],
+    "repository": "compoto",
+    "repositoryId": 1388710049,
+    "target": "ecce4d667fee11ee536a6deb35ce886657ddb417",
+    "targetSha256": "ba621406c63471a02cf07b3e917a8e90c83fd6928441d0854ca0ca34135c5102"
+  },
+  "compatibility": "The package still offers MPL-2.0 OR Apache-2.0. The change preserves the existing selection, Monaco attribution and application terms.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The Windows notice collection selects Apache-2.0 and retains both upstream texts. The Cargo lock digest now matches the reviewed input. The x86_64-pc-windows-msvc desktop and CLI dependency trees, including build edges, match those at d4d5829182d0b3a5d3147dcc4509940ab6056022.",
+  "limits": "This checks source references, the resolved graph and 316 notice entries. A native build and verification of the shipped files remain separate.",
+  "ownership": "THIRD_PARTY_LICENSES.md moves the unchanged DOMPurify 3.5.1 row from Rust to JavaScript. The Monaco 0.58.0 patch imports the npm package. The lock integrity matches the archive and both normalized license texts match THIRD_PARTY_NOTICES.txt.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/compoto/compare/7e0995f6173d6cb5b2bc3551494faebcc57e1ca5...ecce4d667fee11ee536a6deb35ce886657ddb417"
+}
