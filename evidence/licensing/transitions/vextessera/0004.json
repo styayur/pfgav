@@ -1,0 +1,23 @@
+{
+  "change": {
+    "added": [],
+    "changed": [
+      "notices"
+    ],
+    "previous": "8884fe3b9c669a296e92a8a98ecccb29399af801",
+    "previousSha256": "90acb26fad89b812b79be31d666d8362172823cb69753a34af834287b8fd28b0",
+    "removed": [],
+    "repository": "vextessera",
+    "repositoryId": 1393107744,
+    "target": "125e6fd77ef79313139af344d548c9376da058a8",
+    "targetSha256": "99ff9ba4c528f98dec2e109565ce1a2054fe10c378064db8aa03140f052d19ac"
+  },
+  "compatibility": "Checked the crate, wheel and source archive against the lock digests. Two supplements and the notice guide preserve the historical collections and lockfiles. Anyone copying the runtime separately should include both notices.",
+  "decision": "ACCEPT_INPUTS_ONLY",
+  "distribution": "The Windows dependency graph reaches ring through rustls. Desktop and portable packaging include the licenses directory. Python is installed separately. The matching Windows wheel includes the binding notice but omits the Mapbox library notice.",
+  "limits": "The crate lacks the referenced fiat AUTHORS file. This review does not determine which objects reach each binary or certify old assets, a repackaged runtime or a signed release.",
+  "ownership": "The locked ring 0.17.14 archive supplies the nested once_cell Apache-2.0 and MIT texts and the fiat notice. The mapbox-earcut 2.1.0 source archive includes the Mapbox ISC notice separately from the Python binding notice.",
+  "packages": [],
+  "reviewer": "Codex, source and notice review under the maintainer’s limited authorization, 2027-01-01 UTC",
+  "source": "https://github.com/styayur/vextessera/compare/8884fe3b9c669a296e92a8a98ecccb29399af801...125e6fd77ef79313139af344d548c9376da058a8"
+}
